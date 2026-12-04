@@ -1,0 +1,76 @@
+{
+  "site": {
+    "name": "Zumbido Informativo",
+    "tagline": "Zumbando la Noticia en Nayarit y México",
+    "domain": "https://zumbidoinformativo.online",
+    "facebookPageUrl": "https://www.facebook.com/1511578112037084",
+    "updatedAt": "2026-12-04T21:22:34+00:00"
+  },
+  "posts": [
+    {
+      "id": 27,
+      "slug": "imagen-oficial-zumbido-informativo-27",
+      "title": "Imagen Oficial · Zumbido Informativo",
+      "lead": "Nayarit y todo México tienen desde hoy un nuevo punto de encuentro para la noticia oportuna, las historias que perduran y el pulso diario de nuestra sociedad.",
+      "paragraphs": [
+        "Nayarit y todo México tienen desde hoy un nuevo punto de encuentro para la noticia oportuna, las historias que perduran y el pulso diario de nuestra sociedad.",
+        "Gracias por acompañarnos desde el primer día en esta cobertura."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-04T20:48:32+00:00",
+      "fbPostId": "1511578112037084_122096262003575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-27-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-27-1.jpg"
+        }
+      ],
+      "slogan": "🐝 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 26,
+      "slug": "presentacion-oficial-zumbido-informativo-26",
+      "title": "Presentación Oficial · Zumbido Informativo",
+      "lead": "Iniciamos este espacio informativo dedicado a contar con seriedad, claridad y oportunidad lo que ocurre en todo Nayarit y en el país.",
+      "paragraphs": [
+        "Iniciamos este espacio informativo dedicado a contar con seriedad, claridad y oportunidad lo que ocurre en todo Nayarit y en el país.",
+        "Aquí encontrarás noticias relevantes, reportes de última hora, crónicas de nuestra tierra, historias, leyendas y cobertura deportiva con voz propia y cercana a la gente.",
+        "Te invitamos a seguir la página, activar las notificaciones y compartir este proyecto informativo con tu comunidad."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-04T20:48:18+00:00",
+      "fbPostId": "1883407146194897",
+      "media": [
+        {
+          "type": "video",
+          "url": "/media/post-26-0.mp4"
+        }
+      ],
+      "slogan": "🐝 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 3,
+      "slug": "videos-que-circulan-momentos-despues-de-los-hechos-donde-el-vehi-3",
+      "title": "Videos que circulan momentos después de los hechos donde el vehículo Óptima Kia en Color Blanco impacta en la parte trasera de un auto Tsuru Nissan Taxi de la Boca de C… Ver más",
+      "lead": "Se me hace increíble que en las condiciones que estaba se hubiera escapado",
+      "paragraphs": [
+        "Se me hace increíble que en las condiciones que estaba se hubiera escapado",
+        "Fuente: Facebook"
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-04T19:45:59+00:00",
+      "fbPostId": "dryrun_1511578112037084_3",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-3-0.jpg"
+        }
+      ],
+      "slogan": "🐝 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    }
+  ]
+}
