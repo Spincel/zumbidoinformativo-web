@@ -4,9 +4,28 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-04T21:40:43+00:00"
+    "updatedAt": "2026-12-04T21:42:24+00:00"
   },
   "posts": [
+    {
+      "id": 65,
+      "slug": "hombre-m4t4-a-su-mama-en-la-localidad-de-lerdo-de-tejada-en-sant-65",
+      "title": "Hombre m4t4 a su mamá en la localidad de Lerdo de Tejada en Santiago Ixcuintla",
+      "lead": "quien presuntamente se encontraba bajo los efectos de sustancias nocivas, le propinó múltiples golpes de gravedad, dejándola desfigurada por lo que fue trasladada de emergencia a atención médica donde lamentablemente...",
+      "paragraphs": [
+        "quien presuntamente se encontraba bajo los efectos de sustancias nocivas, le propinó múltiples golpes de gravedad, dejándola desfigurada por lo que fue trasladada de emergencia a atención médica donde lamentablemente perdió la vida en clínica de Rosamorada a donde había sido trasladada."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-04T21:42:24+00:00",
+      "fbPostId": "1511578112037084_122096285793575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-65-0.jpg"
+        }
+      ],
+      "slogan": "🐝 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 59,
       "slug": "de-ultima-hora-59",
