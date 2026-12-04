@@ -272,15 +272,15 @@ function renderStyles() {
       margin-inline: auto;
     }
 
-    /* Barra superior de edición */
+    /* Barra superior de edición + clima dinámico */
     .edition-bar {
-      background: var(--green-dark);
+      background: linear-gradient(90deg, #0f2c1b 0%, #173f27 50%, #0f2c1b 100%);
       color: #f4efe4;
-      font-size: 0.8rem;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 0.74rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
     }
     html[data-theme="dark"] .edition-bar {
-      background: #0c120e;
+      background: linear-gradient(90deg, #090f0b 0%, #111b15 50%, #090f0b 100%);
       color: #dfd8ca;
       border-bottom-color: var(--border);
     }
@@ -289,35 +289,135 @@ function renderStyles() {
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 0.5rem 1rem;
-      padding-block: 0.45rem;
+      gap: 0.4rem 0.6rem;
+      padding-block: 0.4rem;
     }
     .edition-meta {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 0.45rem 0.85rem;
+      gap: 0.35rem 0.5rem;
     }
     .edition-badge {
       display: inline-flex;
       align-items: center;
       gap: 0.35rem;
-      font-weight: 700;
+      font-weight: 800;
       letter-spacing: 0.04em;
       text-transform: uppercase;
       color: #f3c87a;
     }
+    .edition-live-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #6ee7a0;
+      box-shadow: 0 0 0 0 rgba(110, 231, 160, 0.6);
+      animation: pulse-live 2.2s infinite;
+    }
+    @keyframes pulse-live {
+      0% { box-shadow: 0 0 0 0 rgba(110, 231, 160, 0.6); }
+      70% { box-shadow: 0 0 0 6px rgba(110, 231, 160, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(110, 231, 160, 0); }
+    }
     .edition-sep { opacity: 0.45; }
+    .edition-weather {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.3rem 0.45rem;
+      padding: 0.16rem 0.5rem;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+    .edition-city-select {
+      font: inherit;
+      font-size: 0.73rem;
+      font-weight: 700;
+      color: #f8f4eb;
+      background: rgba(0, 0, 0, 0.24);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 999px;
+      padding: 0.1rem 0.45rem;
+      min-block-size: 26px;
+      cursor: pointer;
+    }
+    .edition-city-select option {
+      color: #191e1a;
+      background: #fffdf8;
+    }
+    .weather-current {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+    .weather-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #f3c87a;
+      flex-shrink: 0;
+      animation: weather-float 3.6s ease-in-out infinite;
+    }
+    @keyframes weather-float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-2px); }
+    }
+    .weather-temp {
+      font-family: var(--font-serif);
+      font-weight: 800;
+      font-size: 0.88rem;
+      color: #f3c87a;
+    }
+    .weather-cond {
+      font-weight: 600;
+      color: #f4efe4;
+    }
+    .weather-cycle {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.72rem;
+      color: rgba(244, 239, 228, 0.9);
+      padding: 0.08rem 0.42rem;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+    .weather-cycle.is-updating {
+      opacity: 0;
+      transform: translateY(-3px);
+    }
+    .weather-forecast-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.2rem;
+      min-block-size: 24px;
+      padding: 0.1rem 0.48rem;
+      border-radius: 999px;
+      border: 1px solid rgba(243, 200, 122, 0.45);
+      background: rgba(243, 200, 122, 0.14);
+      color: #f8e3b8;
+      font: inherit;
+      font-size: 0.71rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .weather-forecast-btn:hover {
+      background: rgba(243, 200, 122, 0.26);
+      border-color: #f3c87a;
+    }
     .edition-actions {
       display: flex;
       align-items: center;
-      gap: 0.65rem;
+      gap: 0.45rem;
     }
     .edition-link {
       text-decoration: none;
       font-weight: 600;
       opacity: 0.9;
-      padding: 0.2rem 0.45rem;
+      padding: 0.18rem 0.4rem;
       border-radius: 6px;
     }
     .edition-link:hover { opacity: 1; background: rgba(255, 255, 255, 0.1); }
@@ -325,17 +425,17 @@ function renderStyles() {
     .theme-toggle {
       display: inline-flex;
       align-items: center;
-      gap: 0.4rem;
+      gap: 0.35rem;
       background: rgba(255, 255, 255, 0.12);
       color: inherit;
       border: 1px solid rgba(255, 255, 255, 0.22);
       border-radius: 999px;
-      padding: 0.28rem 0.7rem;
+      padding: 0.2rem 0.6rem;
       font: inherit;
-      font-size: 0.78rem;
+      font-size: 0.73rem;
       font-weight: 600;
       cursor: pointer;
-      min-block-size: 32px;
+      min-block-size: 28px;
       transition: background 0.15s ease;
     }
     .theme-toggle:hover { background: rgba(255, 255, 255, 0.22); }
@@ -478,7 +578,7 @@ function renderStyles() {
       color: inherit;
     }
 
-    /* Cinta de Última Hora */
+    /* Cinta de Última Hora animada (marquee continuo con pausa al pasar o enfocar) */
     .ticker-bar {
       margin-block-start: 1rem;
       background: var(--surface);
@@ -490,6 +590,7 @@ function renderStyles() {
       align-items: center;
       gap: 0.85rem;
       box-shadow: var(--shadow-sm);
+      overflow: hidden;
     }
     .ticker-label {
       display: inline-flex;
@@ -516,23 +617,60 @@ function renderStyles() {
       70% { box-shadow: 0 0 0 7px rgba(184, 93, 34, 0); }
       100% { box-shadow: 0 0 0 0 rgba(184, 93, 34, 0); }
     }
-    .ticker-items {
+    .ticker-viewport {
+      flex: 1;
+      min-inline-size: 0;
+      overflow: hidden;
+      mask-image: linear-gradient(90deg, transparent, #000 20px, #000 calc(100% - 20px), transparent);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 20px, #000 calc(100% - 20px), transparent);
+    }
+    .ticker-track {
       display: flex;
       align-items: center;
-      gap: 1.25rem;
-      overflow-x: auto;
-      scrollbar-width: none;
-      min-width: 0;
+      width: max-content;
+      animation: ticker-marquee var(--ticker-duration, 32s) linear infinite;
+      will-change: transform;
     }
-    .ticker-items::-webkit-scrollbar { display: none; }
+    .ticker-bar:hover .ticker-track,
+    .ticker-bar:focus-within .ticker-track {
+      animation-play-state: paused;
+    }
+    @keyframes ticker-marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .ticker-group {
+      display: flex;
+      align-items: center;
+      gap: 1.15rem;
+      padding-inline-end: 1.15rem;
+    }
     .ticker-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
       font-size: 0.88rem;
       font-weight: 600;
       text-decoration: none;
       white-space: nowrap;
       color: var(--ink);
     }
+    .ticker-link::after {
+      content: "◆";
+      font-size: 0.6rem;
+      color: var(--amber);
+      opacity: 0.65;
+    }
     .ticker-link:hover { color: var(--amber); text-decoration: underline; }
+    @media (prefers-reduced-motion: reduce) {
+      .ticker-viewport {
+        overflow-x: auto;
+        mask-image: none;
+        -webkit-mask-image: none;
+      }
+      .ticker-track { animation: none; }
+      .ticker-group[aria-hidden="true"] { display: none; }
+    }
 
     /* Escenario principal con carriles laterales de Google AdSense (sin mover la columna central de 1180px) */
     .portal-stage {
@@ -618,127 +756,6 @@ function renderStyles() {
         padding-inline: 16px;
       }
       .side-slot { inline-size: 160px; }
-    }
-
-    /* Banda oficial de servicio informativo, clima y pronóstico */
-    .utility-band {
-      margin-block-start: 1rem;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-top: 3px solid var(--green);
-      border-radius: var(--radius-sm);
-      padding: 0.65rem 0.9rem;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.65rem 1rem;
-      box-shadow: var(--shadow-sm);
-    }
-    .weather-strip {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.5rem 0.85rem;
-      min-inline-size: 0;
-    }
-    .weather-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-      font-size: 0.72rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--green);
-      white-space: nowrap;
-    }
-    .weather-city-select {
-      font: inherit;
-      font-size: 0.84rem;
-      font-weight: 700;
-      color: var(--ink-strong);
-      background: var(--surface-soft);
-      border: 1px solid var(--border-strong);
-      border-radius: 999px;
-      padding: 0.25rem 0.7rem;
-      min-block-size: 36px;
-      cursor: pointer;
-    }
-    .weather-current {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      font-size: 0.88rem;
-      color: var(--ink-strong);
-      min-block-size: 28px;
-    }
-    .weather-icon {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--amber);
-      flex-shrink: 0;
-    }
-    .weather-temp {
-      font-family: var(--font-serif);
-      font-weight: 800;
-      font-size: 1.08rem;
-    }
-    .weather-cond {
-      font-weight: 600;
-      color: var(--ink);
-    }
-    .weather-details {
-      display: inline-flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.35rem 0.65rem;
-      font-size: 0.78rem;
-      color: var(--muted);
-    }
-    .weather-forecast-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-      min-block-size: 36px;
-      padding: 0.28rem 0.75rem;
-      border-radius: 999px;
-      border: 1px solid var(--border-strong);
-      background: var(--paper);
-      color: var(--ink-strong);
-      font: inherit;
-      font-size: 0.78rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: background 0.15s ease, border-color 0.15s ease;
-    }
-    .weather-forecast-btn:hover {
-      background: var(--green-soft);
-      border-color: var(--green);
-    }
-    .utility-official {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.4rem;
-    }
-    .official-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.3rem;
-      padding: 0.22rem 0.6rem;
-      border-radius: 999px;
-      background: var(--surface-soft);
-      border: 1px solid var(--border);
-      font-size: 0.76rem;
-      font-weight: 600;
-      color: var(--ink);
-      white-space: nowrap;
-    }
-    .official-chip strong {
-      color: var(--green);
-      font-weight: 800;
     }
 
     /* Popover nativo de pronóstico de 3 días */
@@ -1692,6 +1709,54 @@ function renderStyles() {
       font-weight: 500;
     }
     .footer-links a:hover { color: var(--green); text-decoration: underline; }
+    .footer-emergency {
+      margin-top: 1.5rem;
+      padding: 0.85rem 1rem;
+      border-radius: var(--radius-sm);
+      background: var(--paper);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem 1rem;
+    }
+    .footer-emergency-title {
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--green);
+    }
+    .footer-emergency-list {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .emergency-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      min-block-size: 36px;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      text-decoration: none;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--ink-strong);
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .emergency-chip strong {
+      color: var(--green);
+      font-weight: 800;
+    }
+    .emergency-chip:hover {
+      border-color: var(--green);
+      background: var(--green-soft);
+    }
     .footer-bottom {
       margin-top: 1.5rem;
       padding-top: 1rem;
@@ -1737,45 +1802,33 @@ function renderAdRail(position, adsense) {
   </aside>`;
 }
 
-function renderUtilityBand() {
+function renderTopWeatherWidget() {
   const cityOptions = WEATHER_CITIES.map(
     (c, idx) => `<option value="${escapeHtml(c.id)}"${idx === 0 ? " selected" : ""}>${escapeHtml(c.name)}</option>`
   ).join("");
 
   return `
-  <div class="wrap">
-    <section class="utility-band" aria-label="Clima, pronóstico y servicios informativos">
-      <div class="weather-strip">
-        <span class="weather-badge">Clima Nayarit</span>
+      <div class="edition-weather" aria-label="Clima y pronóstico en Nayarit">
         <label for="weather-city" class="sr-only">Seleccionar municipio de Nayarit</label>
-        <select id="weather-city" class="weather-city-select">
+        <select id="weather-city" class="edition-city-select">
           ${cityOptions}
         </select>
         <div class="weather-current" id="weather-current" aria-live="polite">
           <span class="weather-icon" id="weather-icon" aria-hidden="true">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
           </span>
           <span class="weather-temp" id="weather-temp">--°C</span>
-          <span class="weather-cond" id="weather-cond">Consultando clima…</span>
+          <span class="weather-cond" id="weather-cond">Clima…</span>
         </div>
-        <div class="weather-details" id="weather-details">
-          <span id="weather-minmax">Máx/Mín: --</span>
-          <span aria-hidden="true">·</span>
-          <span id="weather-rain">Lluvia: --</span>
-          <span aria-hidden="true">·</span>
-          <span id="weather-wind">Viento: --</span>
-        </div>
+        <span class="weather-cycle" id="weather-cycle">Máx / Mín: --</span>
         <button type="button" class="weather-forecast-btn" id="weather-forecast-btn" popovertarget="weather-forecast-popover">
           Pronóstico 3 días ▾
         </button>
-      </div>
-      <div class="utility-official" aria-label="Números de atención y uso oficial">
-        <span class="official-chip">Emergencias <strong>911</strong></span>
-        <span class="official-chip">Denuncia <strong>089</strong></span>
-        <span class="official-chip">Cruz Roja <strong>065</strong></span>
-      </div>
-    </section>
-  </div>
+      </div>`;
+}
+
+function renderWeatherPopover() {
+  return `
   <div id="weather-forecast-popover" class="weather-popover" popover>
     <div class="weather-popover-head">
       <h2 id="weather-popover-title">Pronóstico · Tepic, Nay.</h2>
@@ -1849,26 +1902,38 @@ function renderUtilityScript() {
           clockEl.textContent = new Intl.DateTimeFormat('es-MX', {
             hour: '2-digit',
             minute: '2-digit',
+            second: '2-digit',
             hour12: true,
             timeZone: 'America/Mazatlan',
-          }).format(now) + ' (Nayarit)';
+          }).format(now);
         }
       };
       syncDateTime();
-      setInterval(syncDateTime, 30000);
+      setInterval(syncDateTime, 1000);
 
       const CITIES = ${citiesJson};
       const selectEl = document.getElementById('weather-city');
       const tempEl = document.getElementById('weather-temp');
       const condEl = document.getElementById('weather-cond');
       const iconEl = document.getElementById('weather-icon');
-      const minmaxEl = document.getElementById('weather-minmax');
-      const rainEl = document.getElementById('weather-rain');
-      const windEl = document.getElementById('weather-wind');
+      const cycleEl = document.getElementById('weather-cycle');
       const popTitleEl = document.getElementById('weather-popover-title');
       const popBodyEl = document.getElementById('weather-forecast-body');
       const sunEl = document.getElementById('weather-sun-times');
       if (!selectEl || !tempEl || !condEl) return;
+
+      let weatherNotes = [];
+      let cycleIdx = 0;
+      const updateCycleText = () => {
+        if (!cycleEl || !weatherNotes.length) return;
+        cycleEl.classList.add('is-updating');
+        setTimeout(() => {
+          cycleIdx = (cycleIdx + 1) % weatherNotes.length;
+          cycleEl.textContent = weatherNotes[cycleIdx];
+          cycleEl.classList.remove('is-updating');
+        }, 240);
+      };
+      setInterval(updateCycleText, 3800);
 
       const WMO = {
         0: ['Despejado', 'sun'],
@@ -1920,14 +1985,18 @@ function renderUtilityScript() {
         const maxToday = daily.temperature_2m_max?.[0];
         const minToday = daily.temperature_2m_min?.[0];
         const rainToday = daily.precipitation_probability_max?.[0];
-        if (minmaxEl && maxToday != null && minToday != null) {
-          minmaxEl.textContent = 'Máx ' + Math.round(maxToday) + '° / Mín ' + Math.round(minToday) + '°';
+        const nextNotes = [];
+        if (maxToday != null && minToday != null) {
+          nextNotes.push('Máx ' + Math.round(maxToday) + '° / Mín ' + Math.round(minToday) + '°');
         }
-        if (rainEl) {
-          rainEl.textContent = 'Lluvia: ' + (rainToday != null ? rainToday + '%' : '--');
+        if (rainToday != null) {
+          nextNotes.push('Lluvia: ' + rainToday + '%');
         }
-        if (windEl) {
-          windEl.textContent = 'Viento: ' + Math.round(cur.wind_speed_10m ?? 0) + ' km/h';
+        nextNotes.push('Viento: ' + Math.round(cur.wind_speed_10m ?? 0) + ' km/h');
+        weatherNotes = nextNotes;
+        cycleIdx = 0;
+        if (cycleEl && weatherNotes.length) {
+          cycleEl.textContent = weatherNotes[0];
         }
         if (popTitleEl) popTitleEl.textContent = 'Pronóstico 3 días · ' + city.name;
         if (popBodyEl && Array.isArray(daily.time)) {
@@ -2054,25 +2123,31 @@ function renderLayout({
   const fullDayText = formatFullDayEs(site.updatedAt || new Date().toISOString());
   const clockText = formatClockEs(site.updatedAt || new Date().toISOString());
 
-  const tickerPosts = posts.slice(0, 3);
+  const tickerPosts = posts.slice(0, 5);
+  const tickerDuration = Math.max(24, tickerPosts.length * 8);
+  const tickerLinksPrimary = tickerPosts
+    .map((p) => `<a class="ticker-link" href="/nota/${escapeHtml(p.slug)}">${escapeHtml(p.title)}</a>`)
+    .join("");
+  const tickerLinksClone = tickerPosts
+    .map((p) => `<a class="ticker-link" href="/nota/${escapeHtml(p.slug)}" tabindex="-1">${escapeHtml(p.title)}</a>`)
+    .join("");
   const tickerHtml = tickerPosts.length
     ? `
     <div class="wrap">
       <div class="ticker-bar" aria-label="Últimas publicaciones">
         <span class="ticker-label"><span class="ticker-dot" aria-hidden="true"></span>Última hora</span>
-        <div class="ticker-items">
-          ${tickerPosts
-            .map(
-              (p) =>
-                `<a class="ticker-link" href="/nota/${escapeHtml(p.slug)}">${escapeHtml(p.title)}</a>`
-            )
-            .join("")}
+        <div class="ticker-viewport">
+          <div class="ticker-track" style="--ticker-duration:${tickerDuration}s;">
+            <div class="ticker-group">${tickerLinksPrimary}</div>
+            <div class="ticker-group" aria-hidden="true">${tickerLinksClone}</div>
+          </div>
         </div>
       </div>
     </div>`
     : "";
 
-  const utilityBandHtml = renderUtilityBand();
+  const topWeatherHtml = renderTopWeatherWidget();
+  const weatherPopoverHtml = renderWeatherPopover();
   const audienciaHtml = renderAudienciaBar(posts);
 
   const adsenseHeadHtml = site.adsense.ready
@@ -2125,13 +2200,13 @@ function renderLayout({
   <div class="edition-bar">
     <div class="wrap edition-inner">
       <div class="edition-meta">
-        <span class="edition-badge">Edición Digital</span>
+        <span class="edition-badge"><span class="edition-live-dot" aria-hidden="true"></span>Edición Digital</span>
         <span class="edition-sep" aria-hidden="true">·</span>
         <time id="live-full-date" datetime="${escapeHtml((site.updatedAt || new Date().toISOString()).slice(0, 10))}">${escapeHtml(fullDayText)}</time>
         <span class="edition-sep" aria-hidden="true">·</span>
-        <span id="live-clock">${escapeHtml(clockText)} (Nayarit)</span>
-        ${updatedText ? `<span class="edition-sep" aria-hidden="true">·</span><span>Actualizado: ${escapeHtml(updatedText)}</span>` : ""}
+        <span id="live-clock">${escapeHtml(clockText)}</span>
       </div>
+      ${topWeatherHtml}
       <div class="edition-actions">
         <a class="edition-link" href="/rss.xml">RSS</a>
         <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false">
@@ -2140,6 +2215,7 @@ function renderLayout({
       </div>
     </div>
   </div>
+  ${weatherPopoverHtml}
 
   <header class="masthead">
     <div class="wrap masthead-top">
@@ -2174,7 +2250,6 @@ function renderLayout({
   <div class="portal-stage">
     ${renderAdRail("left", site.adsense)}
     <div class="portal-center">
-      ${utilityBandHtml}
       ${tickerHtml}
       ${audienciaHtml}
       <main class="wrap">
@@ -2211,6 +2286,14 @@ function renderLayout({
             <li><a href="/rss.xml">Suscripción RSS</a></li>
             <li><a href="/sitemap.xml">Mapa del sitio</a></li>
           </ul>
+        </div>
+      </div>
+      <div class="footer-emergency" aria-label="Números de emergencia y atención ciudadana">
+        <span class="footer-emergency-title">Líneas de emergencia y atención ciudadana</span>
+        <div class="footer-emergency-list">
+          <a class="emergency-chip" href="tel:911">Emergencias <strong>911</strong></a>
+          <a class="emergency-chip" href="tel:089">Denuncia Anónima <strong>089</strong></a>
+          <a class="emergency-chip" href="tel:065">Cruz Roja <strong>065</strong></a>
         </div>
       </div>
       <div class="footer-bottom">
