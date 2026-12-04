@@ -62,6 +62,27 @@ const CATEGORIES = [
 
 const CATEGORY_BY_SLUG = Object.fromEntries(CATEGORIES.map((c) => [c.slug, c]));
 
+/**
+ * Configuración de Google AdSense para los carriles laterales (160x600 / 120x600).
+ * También puede sobreescribirse en `data/posts.json` bajo `site.adsense` o con variables de entorno.
+ */
+const ADSENSE_DEFAULTS = {
+  enabled: Boolean(process.env.ADSENSE_CLIENT_ID),
+  clientId: process.env.ADSENSE_CLIENT_ID || "",
+  leftSlotId: process.env.ADSENSE_LEFT_SLOT || "",
+  rightSlotId: process.env.ADSENSE_RIGHT_SLOT || "",
+};
+
+const WEATHER_CITIES = [
+  { id: "tepic", name: "Tepic, Nay.", lat: 21.5085, lon: -104.8957 },
+  { id: "santiago", name: "Santiago Ixcuintla", lat: 21.8142, lon: -105.2089 },
+  { id: "bahia", name: "Bahía de Banderas", lat: 20.7936, lon: -105.2528 },
+  { id: "compostela", name: "Compostela", lat: 21.2367, lon: -104.9006 },
+  { id: "tuxpan", name: "Tuxpan", lat: 21.9464, lon: -105.3006 },
+  { id: "acaponeta", name: "Acaponeta", lat: 22.4964, lon: -105.3606 },
+  { id: "ixtlan", name: "Ixtlán del Río", lat: 21.0369, lon: -104.3711 },
+];
+
 function escapeHtml(value) {
   return String(value ?? "")
     .replace(/&/g, "&amp;")
@@ -113,6 +134,30 @@ function formatCardDateEs(isoString) {
     year: "numeric",
     hour: "numeric",
     minute: "2-digit",
+    timeZone: "America/Mazatlan",
+  }).format(dt);
+}
+
+function formatFullDayEs(isoString) {
+  const dt = isoString ? new Date(isoString) : new Date();
+  if (Number.isNaN(dt.getTime())) return "";
+  const formatted = new Intl.DateTimeFormat("es-MX", {
+    weekday: "long",
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    timeZone: "America/Mazatlan",
+  }).format(dt);
+  return formatted.charAt(0).toUpperCase() + formatted.slice(1);
+}
+
+function formatClockEs(isoString) {
+  const dt = isoString ? new Date(isoString) : new Date();
+  if (Number.isNaN(dt.getTime())) return "";
+  return new Intl.DateTimeFormat("es-MX", {
+    hour: "2-digit",
+    minute: "2-digit",
+    hour12: true,
     timeZone: "America/Mazatlan",
   }).format(dt);
 }
@@ -217,7 +262,7 @@ function renderStyles() {
       white-space: nowrap;
     }
 
-    a:focus-visible, button:focus-visible, input:focus-visible {
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
       outline: 3px solid var(--amber);
       outline-offset: 2px;
     }
@@ -488,6 +533,393 @@ function renderStyles() {
       color: var(--ink);
     }
     .ticker-link:hover { color: var(--amber); text-decoration: underline; }
+
+    /* Escenario principal con carriles laterales de Google AdSense (sin mover la columna central de 1180px) */
+    .portal-stage {
+      flex: 1;
+      width: 100%;
+    }
+    .portal-center {
+      min-inline-size: 0;
+      width: 100%;
+    }
+    .ad-rail {
+      display: none;
+    }
+    .ad-slot {
+      inline-size: 160px;
+      min-block-size: 600px;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.35rem;
+    }
+    .ad-slot[data-ad-ready="true"] {
+      display: flex;
+    }
+    .ad-slot[data-ad-ready="false"] {
+      display: none;
+    }
+    .ad-label {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .ad-preview-note {
+      display: none;
+    }
+    html[data-ad-preview="true"] .ad-slot[data-ad-ready="false"] {
+      display: flex;
+      justify-content: center;
+      padding: 0.9rem 0.65rem;
+      border: 1.5px dashed var(--border-strong);
+      border-radius: var(--radius-sm);
+      background: var(--surface);
+      color: var(--muted);
+      text-align: center;
+    }
+    html[data-ad-preview="true"] .ad-slot[data-ad-ready="false"] .ad-preview-note {
+      display: block;
+      font-size: 0.76rem;
+      line-height: 1.45;
+    }
+    @media (min-width: 1480px) {
+      .portal-stage {
+        display: grid;
+        grid-template-columns: minmax(120px, 1fr) minmax(0, 1180px) minmax(120px, 1fr);
+        column-gap: 12px;
+        align-items: start;
+        padding-inline: 12px;
+      }
+      .portal-center > .wrap,
+      .portal-center > main.wrap {
+        width: 100%;
+      }
+      .ad-rail {
+        display: flex;
+        position: sticky;
+        inset-block-start: 1rem;
+        padding-block: 1rem;
+      }
+      .ad-rail--left { justify-content: flex-end; }
+      .ad-rail--right { justify-content: flex-start; }
+      .ad-slot { inline-size: 120px; }
+    }
+    @media (min-width: 1580px) {
+      .portal-stage {
+        grid-template-columns: minmax(160px, 1fr) minmax(0, 1180px) minmax(160px, 1fr);
+        column-gap: 16px;
+        padding-inline: 16px;
+      }
+      .ad-slot { inline-size: 160px; }
+    }
+
+    /* Banda oficial de servicio informativo, clima y pronóstico */
+    .utility-band {
+      margin-block-start: 1rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--green);
+      border-radius: var(--radius-sm);
+      padding: 0.65rem 0.9rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem 1rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .weather-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem 0.85rem;
+      min-inline-size: 0;
+    }
+    .weather-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--green);
+      white-space: nowrap;
+    }
+    .weather-city-select {
+      font: inherit;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--ink-strong);
+      background: var(--surface-soft);
+      border: 1px solid var(--border-strong);
+      border-radius: 999px;
+      padding: 0.25rem 0.7rem;
+      min-block-size: 36px;
+      cursor: pointer;
+    }
+    .weather-current {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.88rem;
+      color: var(--ink-strong);
+      min-block-size: 28px;
+    }
+    .weather-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--amber);
+      flex-shrink: 0;
+    }
+    .weather-temp {
+      font-family: var(--font-serif);
+      font-weight: 800;
+      font-size: 1.08rem;
+    }
+    .weather-cond {
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .weather-details {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.35rem 0.65rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    .weather-forecast-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      min-block-size: 36px;
+      padding: 0.28rem 0.75rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--paper);
+      color: var(--ink-strong);
+      font: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .weather-forecast-btn:hover {
+      background: var(--green-soft);
+      border-color: var(--green);
+    }
+    .utility-official {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .official-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      padding: 0.22rem 0.6rem;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+    .official-chip strong {
+      color: var(--green);
+      font-weight: 800;
+    }
+
+    /* Popover nativo de pronóstico de 3 días */
+    .weather-popover {
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      background: var(--surface);
+      color: var(--ink);
+      padding: 1rem 1.15rem;
+      width: min(92vw, 440px);
+      max-height: 85dvh;
+      overflow-y: auto;
+      box-shadow: var(--shadow-md);
+      margin: auto;
+    }
+    @supports not selector(:popover-open) {
+      [popover]:not(.\:popover-open) {
+        display: none;
+      }
+    }
+    .weather-popover:is(:popover-open, .\:popover-open) {
+      display: block;
+    }
+    .weather-popover::backdrop {
+      background: rgba(16, 22, 18, 0.55);
+      backdrop-filter: blur(3px);
+    }
+    .weather-popover-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding-bottom: 0.65rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 0.85rem;
+    }
+    .weather-popover-head h2 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      color: var(--ink-strong);
+    }
+    .weather-popover-close {
+      min-block-size: 36px;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-soft);
+      color: var(--ink-strong);
+      font: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .forecast-grid {
+      display: grid;
+      gap: 0.55rem;
+    }
+    .forecast-day {
+      display: grid;
+      grid-template-columns: 1fr auto auto;
+      align-items: center;
+      gap: 0.65rem;
+      padding: 0.55rem 0.7rem;
+      border-radius: var(--radius-sm);
+      background: var(--paper);
+      border: 1px solid var(--border);
+      font-size: 0.85rem;
+    }
+    .forecast-day-name {
+      font-weight: 700;
+      color: var(--ink-strong);
+      display: block;
+    }
+    .forecast-day-cond {
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+    .forecast-temps {
+      font-weight: 700;
+      white-space: nowrap;
+      color: var(--ink-strong);
+    }
+    .forecast-rain {
+      font-size: 0.76rem;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    .weather-astro {
+      margin-top: 0.85rem;
+      padding-top: 0.65rem;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.45rem;
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+
+    /* Barra condicional de La Audiencia Zumba (solo visible cuando hay notas de comunidad) */
+    .audiencia-bar {
+      --audiencia-accent: #9a5b13;
+      margin-block-start: 0.75rem;
+      background: linear-gradient(90deg, rgba(154, 91, 19, 0.09), var(--surface) 45%);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--audiencia-accent);
+      border-radius: var(--radius-sm);
+      padding: 0.6rem 0.9rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6rem 0.95rem;
+      box-shadow: var(--shadow-sm);
+    }
+    html[data-theme="dark"] .audiencia-bar {
+      --audiencia-accent: #e6a84c;
+      background: linear-gradient(90deg, rgba(230, 168, 76, 0.12), var(--surface) 45%);
+    }
+    .audiencia-head {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      flex-shrink: 0;
+    }
+    .audiencia-label {
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--audiencia-accent);
+      white-space: nowrap;
+    }
+    .audiencia-count {
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 0.08rem 0.45rem;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      color: var(--audiencia-accent);
+    }
+    .audiencia-items {
+      flex: 1 1 260px;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      overflow-x: auto;
+      scrollbar-width: none;
+      min-inline-size: 0;
+    }
+    .audiencia-items::-webkit-scrollbar { display: none; }
+    .audiencia-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.25rem 0.6rem 0.25rem 0.3rem;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--ink-strong);
+      white-space: nowrap;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .audiencia-item:hover {
+      border-color: var(--audiencia-accent);
+      background: var(--surface-hover);
+    }
+    .audiencia-thumb {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+    .audiencia-more {
+      margin-inline-start: auto;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--audiencia-accent);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .audiencia-more:hover { text-decoration: underline; }
 
     /* Portada Hero sin recortes */
     .hero-showcase {
@@ -1268,6 +1700,322 @@ function renderStyles() {
   `;
 }
 
+function renderAdRail(position, adsense) {
+  const isLeft = position === "left";
+  const slotId = isLeft ? adsense.leftSlotId : adsense.rightSlotId;
+  const ready = adsense.ready && Boolean(slotId);
+  const labelText = isLeft ? "Publicidad lateral izquierda" : "Publicidad lateral derecha";
+  const slotMarkup = ready
+    ? `
+      <span class="ad-label">Publicidad</span>
+      <ins class="adsbygoogle"
+           style="display:block;width:100%;height:600px"
+           data-ad-client="${escapeHtml(adsense.clientId)}"
+           data-ad-slot="${escapeHtml(slotId)}"
+           data-ad-format="vertical"
+           data-full-width-responsive="false"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>`
+    : `
+      <span class="ad-label">Publicidad</span>
+      <div class="ad-preview-note">
+        <strong>Google AdSense</strong><br>
+        Carril lateral ${isLeft ? "izquierdo" : "derecho"}<br>
+        (160×600 / 120×600)
+      </div>`;
+
+  return `
+  <aside class="ad-rail ad-rail--${isLeft ? "left" : "right"}" aria-label="${labelText}">
+    <!-- Estructura lista para Google AdSense lateral (${isLeft ? "izquierdo" : "derecho"}) -->
+    <div class="ad-slot" data-ad-position="${isLeft ? "left" : "right"}" data-ad-ready="${ready ? "true" : "false"}">
+      ${slotMarkup}
+    </div>
+  </aside>`;
+}
+
+function renderUtilityBand() {
+  const cityOptions = WEATHER_CITIES.map(
+    (c, idx) => `<option value="${escapeHtml(c.id)}"${idx === 0 ? " selected" : ""}>${escapeHtml(c.name)}</option>`
+  ).join("");
+
+  return `
+  <div class="wrap">
+    <section class="utility-band" aria-label="Clima, pronóstico y servicios informativos">
+      <div class="weather-strip">
+        <span class="weather-badge">Clima Nayarit</span>
+        <label for="weather-city" class="sr-only">Seleccionar municipio de Nayarit</label>
+        <select id="weather-city" class="weather-city-select">
+          ${cityOptions}
+        </select>
+        <div class="weather-current" id="weather-current" aria-live="polite">
+          <span class="weather-icon" id="weather-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          </span>
+          <span class="weather-temp" id="weather-temp">--°C</span>
+          <span class="weather-cond" id="weather-cond">Consultando clima…</span>
+        </div>
+        <div class="weather-details" id="weather-details">
+          <span id="weather-minmax">Máx/Mín: --</span>
+          <span aria-hidden="true">·</span>
+          <span id="weather-rain">Lluvia: --</span>
+          <span aria-hidden="true">·</span>
+          <span id="weather-wind">Viento: --</span>
+        </div>
+        <button type="button" class="weather-forecast-btn" id="weather-forecast-btn" popovertarget="weather-forecast-popover">
+          Pronóstico 3 días ▾
+        </button>
+      </div>
+      <div class="utility-official" aria-label="Números de atención y uso oficial">
+        <span class="official-chip">Emergencias <strong>911</strong></span>
+        <span class="official-chip">Denuncia <strong>089</strong></span>
+        <span class="official-chip">Cruz Roja <strong>065</strong></span>
+      </div>
+    </section>
+  </div>
+  <div id="weather-forecast-popover" class="weather-popover" popover>
+    <div class="weather-popover-head">
+      <h2 id="weather-popover-title">Pronóstico · Tepic, Nay.</h2>
+      <button type="button" class="weather-popover-close" popovertarget="weather-forecast-popover" popovertargetaction="hide">Cerrar</button>
+    </div>
+    <div class="forecast-grid" id="weather-forecast-body">
+      <p style="margin:0;color:var(--muted);font-size:0.88rem;">Cargando pronóstico extendido…</p>
+    </div>
+    <div class="weather-astro" id="weather-astro">
+      <span>Fuente: Open-Meteo (SMN / NOAA)</span>
+      <span id="weather-sun-times"></span>
+    </div>
+  </div>`;
+}
+
+function renderAudienciaBar(posts) {
+  const audienciaPosts = posts.filter((p) => p.category === "comunidad");
+  if (!audienciaPosts.length) return "";
+
+  const previewPosts = audienciaPosts.slice(0, 5);
+  const itemsHtml = previewPosts
+    .map((p) => {
+      const thumb = (p.media || []).find((m) => m.type === "image");
+      const thumbHtml = thumb
+        ? `<img class="audiencia-thumb" src="${escapeHtml(thumb.url)}" alt="" width="24" height="24" loading="lazy">`
+        : "";
+      return `<a class="audiencia-item" href="/nota/${escapeHtml(p.slug)}">${thumbHtml}<span>${escapeHtml(p.title)}</span></a>`;
+    })
+    .join("");
+
+  return `
+  <div class="wrap">
+    <section class="audiencia-bar" aria-label="La Audiencia Zumba: notas enviadas por la comunidad">
+      <div class="audiencia-head">
+        <span class="audiencia-label">La Audiencia Zumba</span>
+        <span class="audiencia-count">${audienciaPosts.length}</span>
+      </div>
+      <div class="audiencia-items">
+        ${itemsHtml}
+      </div>
+      <a class="audiencia-more" href="/categoria/comunidad">Ver sección →</a>
+    </section>
+  </div>`;
+}
+
+function renderUtilityScript() {
+  const citiesJson = JSON.stringify(WEATHER_CITIES);
+  return `
+  <script>
+    (() => {
+      if (!Object.hasOwn(HTMLElement.prototype, 'popover')) {
+        import('https://unpkg.com/@oddbird/popover-polyfill@latest/dist/popover.min.js').catch(() => {});
+      }
+
+      const dateEl = document.getElementById('live-full-date');
+      const clockEl = document.getElementById('live-clock');
+      const syncDateTime = () => {
+        const now = new Date();
+        if (dateEl) {
+          const full = new Intl.DateTimeFormat('es-MX', {
+            weekday: 'long',
+            day: 'numeric',
+            month: 'long',
+            year: 'numeric',
+            timeZone: 'America/Mazatlan',
+          }).format(now);
+          dateEl.textContent = full.charAt(0).toUpperCase() + full.slice(1);
+          dateEl.setAttribute('datetime', now.toISOString().slice(0, 10));
+        }
+        if (clockEl) {
+          clockEl.textContent = new Intl.DateTimeFormat('es-MX', {
+            hour: '2-digit',
+            minute: '2-digit',
+            hour12: true,
+            timeZone: 'America/Mazatlan',
+          }).format(now) + ' (Nayarit)';
+        }
+      };
+      syncDateTime();
+      setInterval(syncDateTime, 30000);
+
+      const CITIES = ${citiesJson};
+      const selectEl = document.getElementById('weather-city');
+      const tempEl = document.getElementById('weather-temp');
+      const condEl = document.getElementById('weather-cond');
+      const iconEl = document.getElementById('weather-icon');
+      const minmaxEl = document.getElementById('weather-minmax');
+      const rainEl = document.getElementById('weather-rain');
+      const windEl = document.getElementById('weather-wind');
+      const popTitleEl = document.getElementById('weather-popover-title');
+      const popBodyEl = document.getElementById('weather-forecast-body');
+      const sunEl = document.getElementById('weather-sun-times');
+      if (!selectEl || !tempEl || !condEl) return;
+
+      const WMO = {
+        0: ['Despejado', 'sun'],
+        1: ['Mayormente despejado', 'sun'],
+        2: ['Parcialmente nublado', 'partly'],
+        3: ['Nublado', 'cloud'],
+        45: ['Neblina', 'cloud'],
+        48: ['Niebla densa', 'cloud'],
+        51: ['Llovizna ligera', 'rain'],
+        53: ['Llovizna moderada', 'rain'],
+        55: ['Llovizna intensa', 'rain'],
+        61: ['Lluvia ligera', 'rain'],
+        63: ['Lluvia moderada', 'rain'],
+        65: ['Lluvia fuerte', 'rain'],
+        80: ['Chubascos ligeros', 'rain'],
+        81: ['Chubascos moderados', 'rain'],
+        82: ['Chubascos fuertes', 'rain'],
+        95: ['Tormenta eléctrica', 'storm'],
+        96: ['Tormenta con granizo', 'storm'],
+        99: ['Tormenta severa', 'storm'],
+      };
+
+      const ICONS = {
+        sun: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>',
+        partly: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v2m-7.07.93 1.41 1.41M20 12h2M6.34 17.66l-1.41 1.41M17.5 19H9a5 5 0 0 1-.5-9.97A4.5 4.5 0 0 1 17 11a3.5 3.5 0 0 1 .5 6.96"/><path d="M16 7a4 4 0 0 0-7.45-1.2"/></svg>',
+        cloud: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>',
+        rain: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"/><path d="m16 14-2 6m-6-6-2 6m6-4-2 6"/></svg>',
+        storm: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16.326A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 .5 8.973"/><path d="m13 12-3 5h4l-3 5"/></svg>',
+      };
+
+      const describeCode = (code) => WMO[code] || ['Condición variable', 'partly'];
+
+      const formatDayLabel = (isoDate, idx) => {
+        if (idx === 0) return 'Hoy';
+        if (idx === 1) return 'Mañana';
+        const d = new Date(isoDate + 'T12:00:00');
+        const label = new Intl.DateTimeFormat('es-MX', { weekday: 'long', day: 'numeric', month: 'short' }).format(d);
+        return label.charAt(0).toUpperCase() + label.slice(1);
+      };
+
+      const renderWeather = (city, data) => {
+        const cur = data.current || {};
+        const daily = data.daily || {};
+        const [condText, iconKey] = describeCode(cur.weather_code);
+        tempEl.textContent = Math.round(cur.temperature_2m ?? 0) + '°C';
+        condEl.textContent = condText;
+        if (iconEl) iconEl.innerHTML = ICONS[iconKey] || ICONS.sun;
+
+        const maxToday = daily.temperature_2m_max?.[0];
+        const minToday = daily.temperature_2m_min?.[0];
+        const rainToday = daily.precipitation_probability_max?.[0];
+        if (minmaxEl && maxToday != null && minToday != null) {
+          minmaxEl.textContent = 'Máx ' + Math.round(maxToday) + '° / Mín ' + Math.round(minToday) + '°';
+        }
+        if (rainEl) {
+          rainEl.textContent = 'Lluvia: ' + (rainToday != null ? rainToday + '%' : '--');
+        }
+        if (windEl) {
+          windEl.textContent = 'Viento: ' + Math.round(cur.wind_speed_10m ?? 0) + ' km/h';
+        }
+        if (popTitleEl) popTitleEl.textContent = 'Pronóstico 3 días · ' + city.name;
+        if (popBodyEl && Array.isArray(daily.time)) {
+          popBodyEl.replaceChildren();
+          daily.time.slice(0, 3).forEach((isoDate, idx) => {
+            const [dText] = describeCode(daily.weather_code?.[idx]);
+            const row = document.createElement('div');
+            row.className = 'forecast-day';
+
+            const left = document.createElement('div');
+            const nameEl = document.createElement('span');
+            nameEl.className = 'forecast-day-name';
+            nameEl.textContent = formatDayLabel(isoDate, idx);
+            const descEl = document.createElement('span');
+            descEl.className = 'forecast-day-cond';
+            descEl.textContent = dText;
+            left.append(nameEl, descEl);
+
+            const rainBox = document.createElement('span');
+            rainBox.className = 'forecast-rain';
+            const prob = daily.precipitation_probability_max?.[idx];
+            rainBox.textContent = 'Lluvia ' + (prob != null ? prob + '%' : '--');
+
+            const temps = document.createElement('span');
+            temps.className = 'forecast-temps';
+            temps.textContent = Math.round(daily.temperature_2m_max?.[idx] ?? 0) + '° / ' + Math.round(daily.temperature_2m_min?.[idx] ?? 0) + '°';
+
+            row.append(left, rainBox, temps);
+            popBodyEl.appendChild(row);
+          });
+        }
+        if (sunEl && daily.sunrise?.[0] && daily.sunset?.[0]) {
+          const rise = daily.sunrise[0].slice(11, 16);
+          const set = daily.sunset[0].slice(11, 16);
+          sunEl.textContent = 'Sol: ' + rise + ' – ' + set;
+        }
+      };
+
+      const loadWeather = async (cityId) => {
+        const city = CITIES.find((c) => c.id === cityId) || CITIES[0];
+        const cacheKey = 'zi-weather-v1-' + city.id;
+        try {
+          const cachedRaw = localStorage.getItem(cacheKey);
+          if (cachedRaw) {
+            const cached = JSON.parse(cachedRaw);
+            if (cached && Date.now() - cached.ts < 20 * 60 * 1000 && cached.data) {
+              renderWeather(city, cached.data);
+              return;
+            }
+          }
+        } catch {}
+
+        condEl.textContent = 'Actualizando…';
+        const ctrl = new AbortController();
+        const timer = setTimeout(() => ctrl.abort(), 6000);
+        try {
+          const url = 'https://api.open-meteo.com/v1/forecast?latitude=' + city.lat +
+            '&longitude=' + city.lon +
+            '&current=temperature_2m,weather_code,wind_speed_10m' +
+            '&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,sunrise,sunset' +
+            '&timezone=auto&forecast_days=3';
+          const res = await fetch(url, { signal: ctrl.signal });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          const data = await res.json();
+          try {
+            localStorage.setItem(cacheKey, JSON.stringify({ ts: Date.now(), data }));
+          } catch {}
+          renderWeather(city, data);
+        } catch {
+          tempEl.textContent = '--°C';
+          condEl.textContent = 'Sin conexión al pronóstico';
+        } finally {
+          clearTimeout(timer);
+        }
+      };
+
+      try {
+        const savedCity = localStorage.getItem('zi-weather-city');
+        if (savedCity && CITIES.some((c) => c.id === savedCity)) {
+          selectEl.value = savedCity;
+        }
+      } catch {}
+
+      selectEl.addEventListener('change', () => {
+        try { localStorage.setItem('zi-weather-city', selectEl.value); } catch {}
+        loadWeather(selectEl.value);
+      });
+
+      loadWeather(selectEl.value);
+    })();
+  </script>`;
+}
+
 function renderLayout({
   title,
   description,
@@ -1298,6 +2046,8 @@ function renderLayout({
   ].join("");
 
   const updatedText = site.updatedAt ? formatShortDateEs(site.updatedAt) : "";
+  const fullDayText = formatFullDayEs(site.updatedAt || new Date().toISOString());
+  const clockText = formatClockEs(site.updatedAt || new Date().toISOString());
 
   const tickerPosts = posts.slice(0, 3);
   const tickerHtml = tickerPosts.length
@@ -1315,6 +2065,15 @@ function renderLayout({
         </div>
       </div>
     </div>`
+    : "";
+
+  const utilityBandHtml = renderUtilityBand();
+  const audienciaHtml = renderAudienciaBar(posts);
+
+  const adsenseHeadHtml = site.adsense.ready
+    ? `
+  <meta name="google-adsense-account" content="${escapeHtml(site.adsense.clientId)}">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(site.adsense.clientId)}" crossorigin="anonymous"></script>`
     : "";
 
   const footerCategoryLinks = CATEGORIES.map(
@@ -1340,13 +2099,16 @@ function renderLayout({
   <link rel="icon" href="/brand/logo.jpg" type="image/jpeg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">${adsenseHeadHtml}
   <script>
     (() => {
       try {
         const saved = localStorage.getItem('zi-theme');
         const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
         document.documentElement.dataset.theme = saved || (prefersDark ? 'dark' : 'light');
+        if (new URLSearchParams(window.location.search).get('preview-ads') === '1') {
+          document.documentElement.dataset.adPreview = 'true';
+        }
       } catch {}
     })();
   </script>
@@ -1360,7 +2122,9 @@ function renderLayout({
       <div class="edition-meta">
         <span class="edition-badge">Edición Digital</span>
         <span class="edition-sep" aria-hidden="true">·</span>
-        <span>Nayarit y México</span>
+        <time id="live-full-date" datetime="${escapeHtml((site.updatedAt || new Date().toISOString()).slice(0, 10))}">${escapeHtml(fullDayText)}</time>
+        <span class="edition-sep" aria-hidden="true">·</span>
+        <span id="live-clock">${escapeHtml(clockText)} (Nayarit)</span>
         ${updatedText ? `<span class="edition-sep" aria-hidden="true">·</span><span>Actualizado: ${escapeHtml(updatedText)}</span>` : ""}
       </div>
       <div class="edition-actions">
@@ -1402,11 +2166,18 @@ function renderLayout({
     </nav>
   </header>
 
-  ${tickerHtml}
-
-  <main class="wrap">
-    ${contentHtml}
-  </main>
+  <div class="portal-stage">
+    ${renderAdRail("left", site.adsense)}
+    <div class="portal-center">
+      ${utilityBandHtml}
+      ${tickerHtml}
+      ${audienciaHtml}
+      <main class="wrap">
+        ${contentHtml}
+      </main>
+    </div>
+    ${renderAdRail("right", site.adsense)}
+  </div>
 
   <footer class="site-footer">
     <div class="wrap">
@@ -1463,6 +2234,7 @@ function renderLayout({
       });
     })();
   </script>
+  ${renderUtilityScript()}
   ${extraScript}
 </body>
 </html>
@@ -1658,12 +2430,23 @@ function writePage(relPath, html) {
 
 function build() {
   const payload = JSON.parse(readFileSync(DATA_PATH, "utf-8"));
+  const adsenseClientId = String(payload.site?.adsense?.clientId || ADSENSE_DEFAULTS.clientId || "").trim();
+  const adsenseEnabled = Boolean(payload.site?.adsense?.enabled ?? ADSENSE_DEFAULTS.enabled);
+  const adsense = {
+    enabled: adsenseEnabled,
+    clientId: adsenseClientId,
+    leftSlotId: String(payload.site?.adsense?.leftSlotId || ADSENSE_DEFAULTS.leftSlotId || "").trim(),
+    rightSlotId: String(payload.site?.adsense?.rightSlotId || ADSENSE_DEFAULTS.rightSlotId || "").trim(),
+    ready: adsenseEnabled && /^ca-pub-\d+$/.test(adsenseClientId),
+  };
+
   const site = {
     name: payload.site?.name || "Zumbido Informativo",
     tagline: payload.site?.tagline || "Zumbando la Noticia en Nayarit y México",
     domain: (payload.site?.domain || "https://zumbidoinformativo.online").replace(/\/+$/, ""),
     facebookPageUrl: payload.site?.facebookPageUrl || "https://www.facebook.com/1511578112037084",
     updatedAt: payload.site?.updatedAt || "",
+    adsense,
   };
   const posts = [...(payload.posts || [])].sort(
     (a, b) => new Date(b.publishedAt || 0).getTime() - new Date(a.publishedAt || 0).getTime()
@@ -2039,6 +2822,11 @@ ${urls.map((u) => `  <url><loc>${escapeXml(u)}</loc></url>`).join("\n")}
 `
   );
   writePage("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${site.domain}/sitemap.xml\n`);
+
+  const pubMatch = site.adsense.clientId.match(/^ca-(pub-\d+)$/);
+  if (pubMatch) {
+    writePage("ads.txt", `google.com, ${pubMatch[1]}, DIRECT, f08c47fec0942fa0\n`);
+  }
 
   console.log(`Built zumbidoinformativo-web: ${posts.length} post(s) -> ${DIST_DIR}`);
 }

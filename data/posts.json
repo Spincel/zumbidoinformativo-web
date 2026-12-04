@@ -4,9 +4,53 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-04T22:51:09+00:00"
+    "updatedAt": "2026-12-04T22:59:05+00:00"
   },
   "posts": [
+    {
+      "id": 98,
+      "slug": "se-solicita-el-apoyo-urgente-de-la-comunidad-98",
+      "title": "SE SOLICITA EL APOYO URGENTE DE LA COMUNIDAD –",
+      "lead": "Pedimos el apoyo de toda la ciudadanía para dar con el paradero de Bradon Parra, señalado como presunto responsable del accidente ocurrido el día de hoy en la comunidad de Cañada.",
+      "paragraphs": [
+        "Pedimos el apoyo de toda la ciudadanía para dar con el paradero de Bradon Parra, señalado como presunto responsable del accidente ocurrido el día de hoy en la comunidad de Cañada.",
+        "Brenda Idilia, madre de Bradon Parra.",
+        "Ximena Parra, hermana.",
+        "Michael HP, hermano.",
+        "Yoselin Pérez.",
+        "Manuel Torres.",
+        "Según información que aún está por confirmarse, algunas de estas personas presuntamente lo habrían ayudado a salir del lugar de los hechos y posiblemente a trasladarse al estado de Sinaloa.",
+        "¡NECESITAMOS DE SU AYUDA!",
+        "Si alguien sabe dónde se encuentra Bradon Parra, tiene información sobre su posible traslado, conoce algún detalle de lo sucedido o cuenta con fotografías, videos, mensajes o cualquier evidencia que pueda ayudar, les pedimos que nos la hagan llegar.",
+        "Pueden enviarnos toda la información directamente por Messenger. Nos comprometemos a manejarla con discreción y confidencialidad.",
+        "No queremos que este hecho quede impune. Queremos que se esclarezca lo sucedido, que el presunto responsable sea localizado y que responda ante las autoridades para que se haga justicia.",
+        "Cualquier información, por pequeña que parezca, puede ser de gran importancia.",
+        "COMPARTAN ESTA PUBLICACIÓN. AYÚDENNOS A QUE LLEGUE A MÁS PERSONAS.",
+        "¡Gracias por su apoyo y solidaridad!"
+      ],
+      "category": "comunidad",
+      "publishedAt": "2026-12-04T22:59:05+00:00",
+      "fbPostId": "1511578112037084_122096312961575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-98-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-98-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-98-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-98-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 93,
       "slug": "ella-es-la-senora-rocio-zepeda-quien-lamentablemente-su-hijo-le-93",
