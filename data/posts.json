@@ -4,9 +4,38 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-04T23:27:36+00:00"
+    "updatedAt": "2026-12-04T23:34:51+00:00"
   },
   "posts": [
+    {
+      "id": 116,
+      "slug": "hombre-asesina-a-golpes-a-su-madre-en-santiago-ixcuintla-116",
+      "title": "Hombre asesina a golpes a su madre en Santiago Ixcuintla",
+      "lead": "Un sujeto de 41 años fue asegurado por elementos de la Policía Municipal tras ser señalado como el presunto responsable de privar de la vida a su madre en el municipio de Santiago Ixcuintla. El reporte se recibió alre...",
+      "paragraphs": [
+        "Un sujeto de 41 años fue asegurado por elementos de la Policía Municipal tras ser señalado como el presunto responsable de privar de la vida a su madre en el municipio de Santiago Ixcuintla. El reporte se recibió alrededor de las 7:30 de la mañana, cuando las fuerzas de seguridad acudieron a un domicilio ubicado en la calle Guillermo Prieto, esquina con Lerdo de Tejada, en la colonia Juárez.",
+        "En el lugar fue detenido al interior de la vivienda Sergio “N”, quien residía con la víctima, identificada como María del Rocío Zepeda Arjona, de 66 años. De acuerdo con los datos recabados, vecinos escucharon gritos de auxilio y alertaron a las autoridades, permitiendo la captura del individuo en la escena para su puesta a disposición del Ministerio Público.",
+        "La afectada presentaba severas lesiones contundentes en el rostro y la cabeza, por lo que paramédicos de Protección Civil de Santiago Ixcuintla le brindaron los primeros auxilios y la trasladaron inicialmente al Hospital General de ese municipio. Posteriormente fue canalizada al Hospital de Rosamorada, donde lamentablemente perdió la vida a causa de la gravedad de sus heridas, mientras la carpeta de investigación quedó a cargo de la Fiscalía General del Estado."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-04T23:34:51+00:00",
+      "fbPostId": "1511578112037084_122096323383575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-116-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-116-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-116-2.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 103,
       "slug": "exigen-justicia-en-redes-sociales-tras-aparatoso-choque-vial-103",
