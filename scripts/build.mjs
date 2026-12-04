@@ -51,6 +51,13 @@ const CATEGORIES = [
     accent: "#6c3159",
     accentDark: "#cf7fb5",
   },
+  {
+    slug: "comunidad",
+    label: "La Audiencia Zumba",
+    description: "Notas, fotos y reportes ciudadanos enviados directamente por nuestra audiencia.",
+    accent: "#9a5b13",
+    accentDark: "#e6a84c",
+  },
 ];
 
 const CATEGORY_BY_SLUG = Object.fromEntries(CATEGORIES.map((c) => [c.slug, c]));
