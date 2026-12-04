@@ -4,9 +4,24 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-04T23:06:10+00:00"
+    "updatedAt": "2026-12-04T23:09:26+00:00"
   },
   "posts": [
+    {
+      "id": 103,
+      "slug": "exigen-justicia-en-redes-sociales-tras-aparatoso-choque-vial-103",
+      "title": "Exigen justicia en redes sociales tras aparatoso choque vial",
+      "lead": "Un fuerte percance vehicular ha generado indignación pública luego de que los familiares de las víctimas señalaran directamente a los presuntos responsables del incidente. A través de plataformas digitales, los afecta...",
+      "paragraphs": [
+        "Un fuerte percance vehicular ha generado indignación pública luego de que los familiares de las víctimas señalaran directamente a los presuntos responsables del incidente. A través de plataformas digitales, los afectados denunciaron que un individuo identificado como Brandon Parra conducía el automóvil involucrado en el choque donde viajaban sus tíos.",
+        "En la misma denuncia ciudadana se señaló a una joven llamada Yoselin por presuntamente haber auxiliado a Parra tras el impacto. Los denunciantes hicieron un llamado masivo a la ciudadanía para compartir la información con el objetivo de localizar a los involucrados y exigir que respondan legalmente por sus actos."
+      ],
+      "category": "comunidad",
+      "publishedAt": "2026-12-04T23:09:26+00:00",
+      "fbPostId": "1511578112037084_122096317119575904",
+      "media": [],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 98,
       "slug": "se-solicita-el-apoyo-urgente-de-la-comunidad-98",

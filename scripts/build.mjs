@@ -543,33 +543,33 @@ function renderStyles() {
       min-inline-size: 0;
       width: 100%;
     }
-    .ad-rail {
+    .side-rail {
       display: none;
     }
-    .ad-slot {
+    .side-slot {
       inline-size: 160px;
       min-block-size: 600px;
       flex-direction: column;
       align-items: center;
       gap: 0.35rem;
     }
-    .ad-slot[data-ad-ready="true"] {
+    .side-slot[data-slot-ready="true"] {
       display: flex;
     }
-    .ad-slot[data-ad-ready="false"] {
+    .side-slot[data-slot-ready="false"] {
       display: none;
     }
-    .ad-label {
+    .side-slot-label {
       font-size: 0.68rem;
       font-weight: 700;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--muted);
     }
-    .ad-preview-note {
+    .side-preview-note {
       display: none;
     }
-    html[data-ad-preview="true"] .ad-slot[data-ad-ready="false"] {
+    html[data-ad-preview="true"] .side-slot[data-slot-ready="false"] {
       display: flex;
       justify-content: center;
       padding: 0.9rem 0.65rem;
@@ -579,7 +579,7 @@ function renderStyles() {
       color: var(--muted);
       text-align: center;
     }
-    html[data-ad-preview="true"] .ad-slot[data-ad-ready="false"] .ad-preview-note {
+    html[data-ad-preview="true"] .side-slot[data-slot-ready="false"] .side-preview-note {
       display: block;
       font-size: 0.76rem;
       line-height: 1.45;
@@ -588,31 +588,36 @@ function renderStyles() {
       .portal-stage {
         display: grid;
         grid-template-columns: minmax(120px, 1fr) minmax(0, 1180px) minmax(120px, 1fr);
+        grid-template-areas: "left-rail center right-rail";
         column-gap: 12px;
         align-items: start;
         padding-inline: 12px;
+      }
+      .portal-center {
+        grid-area: center;
       }
       .portal-center > .wrap,
       .portal-center > main.wrap {
         width: 100%;
       }
-      .ad-rail {
+      .side-rail {
         display: flex;
         position: sticky;
         inset-block-start: 1rem;
         padding-block: 1rem;
       }
-      .ad-rail--left { justify-content: flex-end; }
-      .ad-rail--right { justify-content: flex-start; }
-      .ad-slot { inline-size: 120px; }
+      .side-rail--left { grid-area: left-rail; justify-content: flex-end; }
+      .side-rail--right { grid-area: right-rail; justify-content: flex-start; }
+      .side-slot { inline-size: 120px; }
     }
     @media (min-width: 1580px) {
       .portal-stage {
         grid-template-columns: minmax(160px, 1fr) minmax(0, 1180px) minmax(160px, 1fr);
+        grid-template-areas: "left-rail center right-rail";
         column-gap: 16px;
         padding-inline: 16px;
       }
-      .ad-slot { inline-size: 160px; }
+      .side-slot { inline-size: 160px; }
     }
 
     /* Banda oficial de servicio informativo, clima y pronóstico */
@@ -1704,10 +1709,10 @@ function renderAdRail(position, adsense) {
   const isLeft = position === "left";
   const slotId = isLeft ? adsense.leftSlotId : adsense.rightSlotId;
   const ready = adsense.ready && Boolean(slotId);
-  const labelText = isLeft ? "Publicidad lateral izquierda" : "Publicidad lateral derecha";
+  const labelText = isLeft ? "Espacio lateral izquierdo" : "Espacio lateral derecho";
   const slotMarkup = ready
     ? `
-      <span class="ad-label">Publicidad</span>
+      <span class="side-slot-label">Publicidad</span>
       <ins class="adsbygoogle"
            style="display:block;width:100%;height:600px"
            data-ad-client="${escapeHtml(adsense.clientId)}"
@@ -1716,17 +1721,17 @@ function renderAdRail(position, adsense) {
            data-full-width-responsive="false"></ins>
       <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>`
     : `
-      <span class="ad-label">Publicidad</span>
-      <div class="ad-preview-note">
+      <span class="side-slot-label">Publicidad</span>
+      <div class="side-preview-note">
         <strong>Google AdSense</strong><br>
         Carril lateral ${isLeft ? "izquierdo" : "derecho"}<br>
         (160×600 / 120×600)
       </div>`;
 
   return `
-  <aside class="ad-rail ad-rail--${isLeft ? "left" : "right"}" aria-label="${labelText}">
+  <aside class="side-rail side-rail--${isLeft ? "left" : "right"}" aria-label="${labelText}">
     <!-- Estructura lista para Google AdSense lateral (${isLeft ? "izquierdo" : "derecho"}) -->
-    <div class="ad-slot" data-ad-position="${isLeft ? "left" : "right"}" data-ad-ready="${ready ? "true" : "false"}">
+    <div class="side-slot" data-slot-position="${isLeft ? "left" : "right"}" data-slot-ready="${ready ? "true" : "false"}">
       ${slotMarkup}
     </div>
   </aside>`;
