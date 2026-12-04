@@ -4,9 +4,36 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-04T22:36:24+00:00"
+    "updatedAt": "2026-12-04T22:36:50+00:00"
   },
   "posts": [
+    {
+      "id": 92,
+      "slug": "oficial-92",
+      "title": "OFICIAL",
+      "lead": "CARAVANA COCA-COLA EN TEPIC",
+      "paragraphs": [
+        "CARAVANA COCA-COLA EN TEPIC",
+        "La Caravana Coca-Cola recorrerá las principales avenidas de la capital nayarita y este será el recorrido:",
+        "Av. Insurgentes, a la altura de Planta Tepic.",
+        "Av. Paseo de la Loma.",
+        "Av. México.",
+        "Av. Ignacio Allende.",
+        "Av. P. Sánchez.",
+        "Av. Insurgentes.",
+        "La cita será este domingo 6 de diciembre, a partir de las 6:30 de la tarde"
+      ],
+      "category": "cultura",
+      "publishedAt": "2026-12-04T22:36:50+00:00",
+      "fbPostId": "1511578112037084_122096302029575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-92-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 65,
       "slug": "hombre-m4t4-a-su-mama-en-la-localidad-de-lerdo-de-tejada-en-sant-65",
