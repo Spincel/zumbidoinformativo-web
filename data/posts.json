@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T20:04:35+00:00"
+    "updatedAt": "2026-12-05T20:04:54+00:00"
   },
   "posts": [
+    {
+      "id": 329,
+      "slug": "gobierno-estadounidense-externa-reconocimiento-a-mexico-por-cont-329",
+      "title": "Gobierno estadounidense externa reconocimiento a México por contención de flujos migratorios",
+      "lead": "El gobierno de los Estados Unidos expresó una felicitación formal dirigida a la administración mexicana, destacando las medidas implementadas para frenar el avance de las caravanas de migrantes que se desplazan hacia...",
+      "paragraphs": [
+        "El gobierno de los Estados Unidos expresó una felicitación formal dirigida a la administración mexicana, destacando las medidas implementadas para frenar el avance de las caravanas de migrantes que se desplazan hacia territorio norteamericano.",
+        "El pronunciamiento oficial subraya la efectividad de las acciones operativas desplegadas en territorio nacional para contener el tránsito de estas agrupaciones humanas con destino a la frontera norte."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-05T20:04:54+00:00",
+      "fbPostId": "1511578112037084_122096928561575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-329-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 324,
       "slug": "alerta-en-canada-del-tabaco-habitantes-denuncian-situacion-de-ri-324",
