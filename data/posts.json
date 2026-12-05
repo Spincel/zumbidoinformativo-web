@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T20:04:54+00:00"
+    "updatedAt": "2026-12-05T20:07:19+00:00"
   },
   "posts": [
+    {
+      "id": 332,
+      "slug": "demandan-en-plataformas-digitales-que-funcionarios-inscriban-a-s-332",
+      "title": "Demandan en plataformas digitales que funcionarios inscriban a sus hijos en escuelas públicas",
+      "lead": "Una iniciativa difundida en internet plantea que los servidores públicos, abarcando desde alcaldes hasta legisladores federales y la titularidad de la Presidencia de la República, tengan la imposición legal de matricu...",
+      "paragraphs": [
+        "Una iniciativa difundida en internet plantea que los servidores públicos, abarcando desde alcaldes hasta legisladores federales y la titularidad de la Presidencia de la República, tengan la imposición legal de matricular a sus descendientes en el sistema educativo público del país.",
+        "El argumento central de la propuesta señala que, al experimentar directamente las condiciones imperantes en los planteles oficiales, los tomadores de decisiones contarían con un motivo directo para procurar mejores instalaciones, suficiencia docente, recursos didácticos, seguridad y servicios adecuados para el estudiantado mexicano.",
+        "Asimismo, los defensores de esta postura indican que el planteamiento busca estimular el debate en torno a la equidad en el acceso a oportunidades y la rendición de cuentas de las personas que detentan puestos de poder en la estructura gubernamental."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-05T20:07:19+00:00",
+      "fbPostId": "1511578112037084_122096929725575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-332-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 329,
       "slug": "gobierno-estadounidense-externa-reconocimiento-a-mexico-por-cont-329",
