@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T06:18:33+00:00"
+    "updatedAt": "2026-12-05T06:21:00+00:00"
   },
   "posts": [
+    {
+      "id": 274,
+      "slug": "el-dia-de-hoy-acompanamos-a-sergio-arturo-castillo-alfaro-aspira-274",
+      "title": "El día de hoy acompañamos a Sergio Arturo Castillo Alfaro aspirante a la Coordinación...",
+      "lead": "El día de hoy acompañamos a Sergio Arturo Castillo Alfaro aspirante a la Coordinación Municipal de Morena en el Municipio de Santiago Ixcuintla. Siempre es grato ver cuando la gente recibe a alguien querido por la com...",
+      "paragraphs": [
+        "El día de hoy acompañamos a Sergio Arturo Castillo Alfaro aspirante a la Coordinación Municipal de Morena en el Municipio de Santiago Ixcuintla. Siempre es grato ver cuando la gente recibe a alguien querido por la comunidad en este caso fue la comunidad de Tizate Nay. Las imágenes valen más que mil palabras, pues no sé necesito una multitud para las muestras al por mayor de empatía y afecto, así como palabras de respaldo a su aspiración, \"Masecas\" con la humildad que le caracteriza no llego con las manos vacías, muchas de las solicitudes y necesidades se resolvieron al momento o les dio una esperanza de solución muy viable.",
+        "Pues el servicio es parte de su formación como seminarista y el ayudar a la gente También. Nos llamó mucho la atención los rostros sonrientes y las caras de satisfacción invitándolo a pasar literalmente hasta la cocina. En esta ocasión no le dimos micrófonos a el, sino a la gente que contenta por su visita lo recibían con él saludo de ¡Ánimo Masecas estamos contigo!"
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-05T06:21:00+00:00",
+      "fbPostId": "1511578112037084_122096494899575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-274-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-274-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-274-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-274-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 273,
       "slug": "jugadores-del-toluca-piden-unidad-nacional-en-qatar-273",
