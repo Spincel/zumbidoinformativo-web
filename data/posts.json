@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T17:45:22+00:00"
+    "updatedAt": "2026-12-05T17:59:53+00:00"
   },
   "posts": [
+    {
+      "id": 308,
+      "slug": "aprehenden-a-exdirectivo-de-tim-hortons-mexico-por-presunto-frau-308",
+      "title": "Aprehenden a exdirectivo de Tim Hortons México por presunto fraude",
+      "lead": "Un exfuncionario de la directiva de Tim Hortons México fue detenido tras ser señalado por su probable responsabilidad en un fraude millonario cometido en perjuicio de los socios de la empresa.",
+      "paragraphs": [
+        "Un exfuncionario de la directiva de Tim Hortons México fue detenido tras ser señalado por su probable responsabilidad en un fraude millonario cometido en perjuicio de los socios de la empresa.",
+        "La captura de este personaje se llevó a cabo luego de que las acusaciones de los inversionistas escalaran legalmente, derivando en las acciones judiciales correspondientes por el manejo financiero irregular denunciado al interior de la firma."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-05T17:59:53+00:00",
+      "fbPostId": "1511578112037084_122096859927575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-308-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 307,
       "slug": "crean-un-kit-para-transformar-la-consola-de-lego-en-una-platafor-307",
