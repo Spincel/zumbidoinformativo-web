@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T17:59:53+00:00"
+    "updatedAt": "2026-12-05T18:00:21+00:00"
   },
   "posts": [
+    {
+      "id": 309,
+      "slug": "tragedia-en-carretera-abuelos-pierden-la-vida-rumbo-a-bautizo-de-309",
+      "title": "Tragedia en carretera: Abuelos pierden la vida rumbo a bautizo de su nieto",
+      "lead": "Un viaje familiar que tenía como destino la celebración de un bautizo culminó en tragedia, luego de que un automovilista provocara un fatal accidente que costó la vida a una pareja de abuelos en la carretera.",
+      "paragraphs": [
+        "Un viaje familiar que tenía como destino la celebración de un bautizo culminó en tragedia, luego de que un automovilista provocara un fatal accidente que costó la vida a una pareja de abuelos en la carretera.",
+        "Los afectados se trasladaban con entusiasmo para presenciar el sacramento religioso de su descendiente. Sin embargo, la presunta negligencia al volante por parte de otro operador derivó en el trágico impacto que les arrebató la existencia de manera instantánea.",
+        "El suceso ha generado profunda consternación entre sus allegados, quienes ahora exigen justicia ante este lamentable episodio que enluta a una familia de la región."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-05T18:00:20+00:00",
+      "fbPostId": "1511578112037084_122096860353575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-309-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 308,
       "slug": "aprehenden-a-exdirectivo-de-tim-hortons-mexico-por-presunto-frau-308",
