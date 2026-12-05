@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T16:45:22+00:00"
+    "updatedAt": "2026-12-05T16:47:26+00:00"
   },
   "posts": [
+    {
+      "id": 304,
+      "slug": "yago-expresa-su-respaldo-a-marisol-contreras-rumbo-a-la-coordina-304",
+      "title": "Yago expresa su respaldo a Marisol Contreras rumbo a la coordinación municipal",
+      "lead": "De cara al proceso interno para definir la coordinación municipal, la aspirante Marisol Contreras ha recibido el apoyo público de Yago, quien manifestó su respaldo a sus aspiraciones políticas dentro de la demarcación.",
+      "paragraphs": [
+        "De cara al proceso interno para definir la coordinación municipal, la aspirante Marisol Contreras ha recibido el apoyo público de Yago, quien manifestó su respaldo a sus aspiraciones políticas dentro de la demarcación.",
+        "Este pronunciamiento suma adhesiones importantes para Contreras en su ruta hacia la designación mencionada, consolidando su presencia en el escenario político local conforme avanzan los tiempos definidos para este nombramiento."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-05T16:47:26+00:00",
+      "fbPostId": "1511578112037084_122096827101575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-304-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-304-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-304-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-304-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 301,
       "slug": "llaman-a-extremar-precauciones-durante-la-temporada-vacacional-301",
