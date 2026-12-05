@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T15:45:22+00:00"
+    "updatedAt": "2026-12-05T15:47:49+00:00"
   },
   "posts": [
+    {
+      "id": 293,
+      "slug": "dictan-prision-preventiva-contra-la-alcaldesa-de-valle-de-bravo-293",
+      "title": "Dictan prisión preventiva contra la alcaldesa de Valle de Bravo",
+      "lead": "La presidenta municipal de Valle de Bravo enfrentará su proceso judicial encarcelada, luego de que un juez determinara su reclusión mientras se define su situación legal.",
+      "paragraphs": [
+        "La presidenta municipal de Valle de Bravo enfrentará su proceso judicial encarcelada, luego de que un juez determinara su reclusión mientras se define su situación legal.",
+        "La exfuncionaria municipal fue trasladada a un centro penitenciario para dar cumplimiento a las disposiciones de las autoridades judiciales correspondientes durante el desarrollo de la causa penal en su contra."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-05T15:47:49+00:00",
+      "fbPostId": "1511578112037084_122096790147575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-293-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 292,
       "slug": "rapina-en-tabasco-tras-volcadura-de-un-trailer-292",
