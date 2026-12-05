@@ -1093,13 +1093,20 @@ function renderStyles() {
       transition: opacity 0.2s ease;
     }
     .hero-slide-overlay--minimal {
-      padding: 0.85rem 1rem 1.8rem;
-      background: linear-gradient(to top, rgba(10, 15, 11, 0.72) 0%, transparent 100%);
+      inset-block-start: 0.65rem;
+      inset-block-end: auto;
+      inset-inline-start: 0.65rem;
+      inset-inline-end: auto;
+      padding: 0;
+      background: none;
       flex-direction: row;
-      flex-wrap: wrap;
       align-items: center;
-      justify-content: space-between;
-      gap: 0.5rem;
+      gap: 0.45rem;
+    }
+    .hero-slide-overlay--minimal .hero-slide-tag {
+      background: rgba(12, 18, 14, 0.72);
+      border-color: rgba(243, 200, 122, 0.45);
+      backdrop-filter: blur(6px);
     }
     .hero-slide-meta {
       display: flex;
@@ -2188,10 +2195,6 @@ function renderHeroCarousel(site, posts) {
         s.type === "brand"
           ? `<figcaption class="hero-slide-overlay hero-slide-overlay--minimal">
               <span class="hero-slide-tag">${escapeHtml(s.categoryLabel)}</span>
-              <div class="hero-slide-actions" style="margin-top:0;">
-                <a class="hero-slide-btn" href="${escapeHtml(s.siteUrl)}">${escapeHtml(s.siteCta)}</a>
-                <a class="hero-slide-btn hero-slide-btn--fb" href="${escapeHtml(s.fbUrl)}" target="_blank" rel="noopener noreferrer">Ver en Facebook ↗</a>
-              </div>
             </figcaption>`
           : `<figcaption class="hero-slide-overlay">
               <div class="hero-slide-meta">
