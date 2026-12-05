@@ -4,9 +4,28 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T03:24:57+00:00"
+    "updatedAt": "2026-12-05T03:25:26+00:00"
   },
   "posts": [
+    {
+      "id": 245,
+      "slug": "nayarit-supera-el-crecimiento-nacional-en-puestos-de-trabajo-rem-245",
+      "title": "Nayarit supera el crecimiento nacional en puestos de trabajo remunerados",
+      "lead": "Nayarit supera el crecimiento nacional en puestos de trabajo remunerados.… Ver más",
+      "paragraphs": [
+        "Nayarit supera el crecimiento nacional en puestos de trabajo remunerados.… Ver más"
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-05T03:25:26+00:00",
+      "fbPostId": "1511578112037084_122096404689575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-245-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 240,
       "slug": "fraudes-y-extorsiones-proliferan-en-facebook-bajo-el-pretexto-de-240",
