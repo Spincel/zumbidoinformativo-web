@@ -73,6 +73,38 @@ const ADSENSE_DEFAULTS = {
   rightSlotId: process.env.ADSENSE_RIGHT_SLOT || "",
 };
 
+/**
+ * Configuración del canal de YouTube / transmisiones EN VIVO ("Zumbido TV").
+ * Puede configurarse con variables de entorno o en `data/posts.json` bajo `site.youtube`.
+ */
+const YOUTUBE_DEFAULTS = {
+  channelUrl: process.env.YOUTUBE_CHANNEL_URL || "",
+  liveVideoId: process.env.YOUTUBE_LIVE_VIDEO_ID || "",
+  isLive: process.env.YOUTUBE_IS_LIVE === "true",
+  title: process.env.YOUTUBE_LIVE_TITLE || "Zumbido TV · Transmisión en Vivo",
+  description:
+    process.env.YOUTUBE_LIVE_DESC ||
+    "Espacio preparado para noticieros en directo, cápsulas especiales, entrevistas y cobertura desde Nayarit y México.",
+};
+
+function extractYouTubeId(raw) {
+  const val = String(raw || "").trim();
+  if (!val) return "";
+  if (/^[A-Za-z0-9_-]{11}$/.test(val)) return val;
+  const match = val.match(/(?:v=|youtu\.be\/|\/live\/|\/embed\/)([A-Za-z0-9_-]{11})/);
+  return match ? match[1] : "";
+}
+
+function buildFacebookPostUrl(fbPostId, fallbackPageUrl) {
+  const raw = String(fbPostId || "").trim();
+  if (!raw) return fallbackPageUrl;
+  const parts = raw.split("_");
+  if (parts.length === 2 && parts[0] && parts[1]) {
+    return `https://www.facebook.com/${encodeURIComponent(parts[0])}/posts/${encodeURIComponent(parts[1])}`;
+  }
+  return `https://www.facebook.com/${encodeURIComponent(raw)}`;
+}
+
 const WEATHER_CITIES = [
   { id: "tepic", name: "Tepic, Nay.", lat: 21.5085, lon: -104.8957 },
   { id: "santiago", name: "Santiago Ixcuintla", lat: 21.8142, lon: -105.2089 },
@@ -516,6 +548,39 @@ function renderStyles() {
       transform: translateY(-1px);
     }
     html[data-theme="dark"] .btn-primary { color: #0c140e; }
+    .btn-live {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      min-block-size: 44px;
+      padding: 0.55rem 1.05rem;
+      border-radius: 999px;
+      background: #8f1d1d;
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.86rem;
+      text-decoration: none;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .btn-live:hover {
+      background: #b12424;
+      transform: translateY(-1px);
+    }
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #ff5c5c;
+      box-shadow: 0 0 0 0 rgba(255, 92, 92, 0.75);
+      animation: pulse-live-red 1.8s infinite;
+      flex-shrink: 0;
+    }
+    @keyframes pulse-live-red {
+      0% { box-shadow: 0 0 0 0 rgba(255, 92, 92, 0.75); }
+      70% { box-shadow: 0 0 0 7px rgba(255, 92, 92, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(255, 92, 92, 0); }
+    }
 
     /* Barra de navegación por secciones */
     .nav-bar {
@@ -943,9 +1008,9 @@ function renderStyles() {
     }
     .audiencia-more:hover { text-decoration: underline; }
 
-    /* Portada Hero sin recortes */
+    /* Portada Hero dinámica (carrusel de portada, video y últimas notas) */
     .hero-showcase {
-      margin-block: 1.15rem 1.5rem;
+      margin-block: 1.15rem 1.25rem;
       display: grid;
       grid-template-columns: 1fr;
       gap: 1.15rem;
@@ -956,23 +1021,313 @@ function renderStyles() {
         grid-template-columns: 1.38fr 1fr;
       }
     }
-    .hero-artwork {
-      margin: 0;
-      background: var(--surface);
+    .hero-stage {
+      position: relative;
+      background: #101612;
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 0.5rem;
+      overflow: hidden;
       box-shadow: var(--shadow-sm);
+      aspect-ratio: 2000 / 1116;
+      min-block-size: 240px;
+    }
+    .hero-slides {
+      position: relative;
+      width: 100%;
+      height: 100%;
+    }
+    .hero-slide {
+      position: absolute;
+      inset: 0;
+      margin: 0;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      z-index: 0;
+      transition: opacity 0.35s ease, visibility 0.35s ease;
       display: flex;
       align-items: center;
+      justify-content: center;
+      background: #101612;
     }
-    .hero-artwork img {
+    .hero-slide.is-active {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      z-index: 2;
+    }
+    .hero-slide:not(.is-active) .hero-slide-overlay {
+      opacity: 0;
+    }
+    .hero-slide-bg {
+      position: absolute;
+      inset: -12px;
+      width: calc(100% + 24px);
+      height: calc(100% + 24px);
+      object-fit: cover;
+      filter: blur(18px) brightness(0.45);
+      transform: scale(1.06);
+      pointer-events: none;
+    }
+    .hero-slide-media {
+      position: relative;
+      z-index: 1;
       width: 100%;
-      height: auto;
-      aspect-ratio: 2000 / 1116;
+      height: 100%;
       object-fit: contain;
-      border-radius: calc(var(--radius) - 5px);
     }
+    .hero-slide[data-slide-type="brand"] .hero-slide-media {
+      background: #f5efe2;
+    }
+    .hero-slide-overlay {
+      position: absolute;
+      inset-inline: 0;
+      inset-block-end: 0;
+      z-index: 2;
+      padding: 2.2rem 1rem 2.25rem;
+      background: linear-gradient(to top, rgba(10, 15, 11, 0.94) 0%, rgba(10, 15, 11, 0.72) 62%, transparent 100%);
+      color: #f8f4eb;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      transition: opacity 0.2s ease;
+    }
+    .hero-slide-overlay--minimal {
+      padding: 0.85rem 1rem 1.8rem;
+      background: linear-gradient(to top, rgba(10, 15, 11, 0.72) 0%, transparent 100%);
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    .hero-slide-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.72rem;
+      color: #e0d7c3;
+    }
+    .hero-slide-tag {
+      padding: 0.14rem 0.5rem;
+      border-radius: 999px;
+      background: rgba(243, 200, 122, 0.2);
+      border: 1px solid rgba(243, 200, 122, 0.45);
+      color: #f6d591;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .hero-slide-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: clamp(0.98rem, 0.85rem + 0.55vw, 1.28rem);
+      line-height: 1.22;
+      color: #fff;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .hero-slide-lead {
+      margin: 0;
+      font-size: 0.82rem;
+      line-height: 1.4;
+      color: rgba(248, 244, 235, 0.86);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    @media (max-width: 560px) {
+      .hero-slide-lead { display: none; }
+      .hero-slide-overlay { padding: 1.5rem 0.75rem 2rem; }
+    }
+    .hero-slide-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+      margin-top: 0.2rem;
+    }
+    .hero-slide-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      min-block-size: 32px;
+      padding: 0.22rem 0.72rem;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-decoration: none;
+      background: #2f7a4e;
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      transition: background 0.15s ease;
+    }
+    .hero-slide-btn:hover { background: #1f5a38; }
+    .hero-slide-btn--fb {
+      background: rgba(255, 255, 255, 0.14);
+      color: #f8f4eb;
+    }
+    .hero-slide-btn--fb:hover { background: rgba(255, 255, 255, 0.24); }
+
+    .hero-controls {
+      position: absolute;
+      inset-block-start: 0.65rem;
+      inset-inline-end: 0.65rem;
+      z-index: 4;
+      display: flex;
+      align-items: center;
+      gap: 0.32rem;
+    }
+    .hero-ctrl-btn {
+      min-inline-size: 32px;
+      min-block-size: 32px;
+      padding: 0.2rem 0.52rem;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(12, 18, 14, 0.72);
+      color: #fff;
+      font: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      backdrop-filter: blur(6px);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero-ctrl-btn:hover { background: rgba(12, 18, 14, 0.92); }
+    .hero-ctrl-btn[hidden] { display: none; }
+    .hero-dots {
+      position: absolute;
+      inset-inline: 0;
+      inset-block-end: 0.55rem;
+      z-index: 4;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 0.38rem;
+      pointer-events: auto;
+    }
+    .hero-dot {
+      width: 20px;
+      height: 5px;
+      border-radius: 999px;
+      border: none;
+      padding: 0;
+      background: rgba(255, 255, 255, 0.38);
+      cursor: pointer;
+      transition: width 0.2s ease, background 0.2s ease;
+    }
+    .hero-dot[aria-selected="true"] {
+      width: 34px;
+      background: #f3c87a;
+    }
+
+    /* Sección Zumbido TV · Canal de YouTube En Vivo */
+    .live-tv-section {
+      margin-block: 0 1.35rem;
+      background: linear-gradient(135deg, #101813 0%, #19281f 60%, #141c17 100%);
+      color: #f4efe4;
+      border: 1px solid #2d3f33;
+      border-left: 4px solid #d93829;
+      border-radius: var(--radius);
+      padding: clamp(0.9rem, 0.8rem + 0.6vw, 1.3rem);
+      box-shadow: var(--shadow-sm);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem 1.35rem;
+      align-items: center;
+    }
+    @media (min-width: 820px) {
+      .live-tv-section {
+        grid-template-columns: minmax(260px, 380px) 1fr;
+      }
+    }
+    .live-tv-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: radial-gradient(circle at 30% 25%, rgba(217, 56, 41, 0.22), transparent 55%),
+                  radial-gradient(circle at 80% 75%, rgba(84, 168, 115, 0.18), transparent 55%),
+                  #0b100d;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      padding: 1rem;
+      text-align: center;
+    }
+    .live-tv-frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .live-studio-logo {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #f3c87a;
+      box-shadow: 0 0 0 6px rgba(217, 56, 41, 0.16);
+    }
+    .live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      background: rgba(217, 56, 41, 0.22);
+      border: 1px solid rgba(255, 92, 92, 0.5);
+      color: #ffb4ad;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .live-tv-info h2 {
+      margin: 0.45rem 0 0.4rem;
+      font-family: var(--font-serif);
+      font-size: clamp(1.18rem, 1.05rem + 0.55vw, 1.55rem);
+      line-height: 1.2;
+      color: #fff;
+    }
+    .live-tv-info p {
+      margin: 0 0 0.85rem;
+      color: #cfd8d1;
+      font-size: 0.9rem;
+      max-width: 60ch;
+    }
+    .live-tv-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.55rem;
+    }
+    .live-tv-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      min-block-size: 40px;
+      padding: 0.4rem 0.95rem;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      background: rgba(255, 255, 255, 0.08);
+      color: #f4efe4;
+      font-size: 0.84rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .live-tv-secondary:hover { background: rgba(255, 255, 255, 0.16); }
     .hero-panel {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -1770,6 +2125,347 @@ function renderStyles() {
   `;
 }
 
+function renderHeroCarousel(site, posts) {
+  const slides = [
+    {
+      type: "brand",
+      mediaUrl: "/brand/portada.jpg",
+      categoryLabel: "Edición Oficial",
+      dateText: site.updatedAt ? formatShortDateEs(site.updatedAt) : "Nayarit y México",
+      title: site.name,
+      lead: site.tagline,
+      siteUrl: "#ultimas-publicaciones",
+      siteCta: "Ver noticias ↓",
+      fbUrl: site.facebookPageUrl,
+    },
+  ];
+
+  const videoPost = posts.find((p) => (p.media || []).some((m) => m.type === "video"));
+  if (videoPost) {
+    const vid = (videoPost.media || []).find((m) => m.type === "video");
+    const cat = CATEGORY_BY_SLUG[videoPost.category] || CATEGORIES[0];
+    slides.push({
+      type: "video",
+      mediaUrl: vid.url,
+      categoryLabel: `Video · ${cat.label}`,
+      dateText: formatShortDateEs(videoPost.publishedAt),
+      title: videoPost.title,
+      lead: videoPost.lead,
+      siteUrl: `/nota/${videoPost.slug}`,
+      siteCta: "Leer nota →",
+      fbUrl: buildFacebookPostUrl(videoPost.fbPostId, site.facebookPageUrl),
+    });
+  }
+
+  const imagePosts = posts
+    .filter((p) => (!videoPost || p.slug !== videoPost.slug) && (p.media || []).some((m) => m.type === "image"))
+    .slice(0, 5);
+  for (const p of imagePosts) {
+    const img = (p.media || []).find((m) => m.type === "image");
+    const cat = CATEGORY_BY_SLUG[p.category] || CATEGORIES[0];
+    slides.push({
+      type: "post",
+      mediaUrl: img.url,
+      categoryLabel: cat.label,
+      dateText: formatShortDateEs(p.publishedAt),
+      title: p.title,
+      lead: p.lead,
+      siteUrl: `/nota/${p.slug}`,
+      siteCta: "Leer nota →",
+      fbUrl: buildFacebookPostUrl(p.fbPostId, site.facebookPageUrl),
+    });
+  }
+
+  const slidesHtml = slides
+    .map((s, idx) => {
+      const activeClass = idx === 0 ? " is-active" : "";
+      const mediaMarkup =
+        s.type === "video"
+          ? `<video class="hero-slide-media" poster="/brand/portada.jpg" muted playsinline preload="metadata"><source src="${escapeHtml(s.mediaUrl)}" type="video/mp4"></video>`
+          : `${s.type === "post" ? `<img class="hero-slide-bg" src="${escapeHtml(s.mediaUrl)}" alt="" aria-hidden="true"${idx > 0 ? ' loading="lazy"' : ""}>` : ""}<img class="hero-slide-media" src="${escapeHtml(s.mediaUrl)}" alt="${escapeHtml(s.title)}"${idx === 0 ? ' fetchpriority="high"' : ' loading="lazy"'}>`;
+
+      const captionMarkup =
+        s.type === "brand"
+          ? `<figcaption class="hero-slide-overlay hero-slide-overlay--minimal">
+              <span class="hero-slide-tag">${escapeHtml(s.categoryLabel)}</span>
+              <div class="hero-slide-actions" style="margin-top:0;">
+                <a class="hero-slide-btn" href="${escapeHtml(s.siteUrl)}">${escapeHtml(s.siteCta)}</a>
+                <a class="hero-slide-btn hero-slide-btn--fb" href="${escapeHtml(s.fbUrl)}" target="_blank" rel="noopener noreferrer">Ver en Facebook ↗</a>
+              </div>
+            </figcaption>`
+          : `<figcaption class="hero-slide-overlay">
+              <div class="hero-slide-meta">
+                <span class="hero-slide-tag">${escapeHtml(s.categoryLabel)}</span>
+                ${s.dateText ? `<span>${escapeHtml(s.dateText)}</span>` : ""}
+              </div>
+              <h2 class="hero-slide-title">${escapeHtml(s.title)}</h2>
+              ${s.lead ? `<p class="hero-slide-lead">${escapeHtml(s.lead)}</p>` : ""}
+              <div class="hero-slide-actions">
+                <a class="hero-slide-btn" href="${escapeHtml(s.siteUrl)}">${escapeHtml(s.siteCta)}</a>
+                <a class="hero-slide-btn hero-slide-btn--fb" href="${escapeHtml(s.fbUrl)}" target="_blank" rel="noopener noreferrer">Ver en Facebook ↗</a>
+              </div>
+            </figcaption>`;
+
+      return `
+      <figure class="hero-slide${activeClass}" data-slide-index="${idx}" data-slide-type="${s.type}" aria-hidden="${idx === 0 ? "false" : "true"}">
+        ${mediaMarkup}
+        ${captionMarkup}
+      </figure>`;
+    })
+    .join("");
+
+  const dotsHtml =
+    slides.length > 1
+      ? `<div class="hero-dots" role="tablist" aria-label="Diapositivas de portada">
+          ${slides
+            .map(
+              (s, idx) =>
+                `<button type="button" class="hero-dot" role="tab" data-go-slide="${idx}" aria-selected="${idx === 0 ? "true" : "false"}" aria-label="Mostrar ${escapeHtml(s.title)}"></button>`
+            )
+            .join("")}
+        </div>`
+      : "";
+
+  const controlsHtml =
+    slides.length > 1
+      ? `<div class="hero-controls">
+          <button type="button" class="hero-ctrl-btn" id="hero-mute-btn" hidden aria-label="Activar sonido del video" title="Sonido">🔇</button>
+          <button type="button" class="hero-ctrl-btn" id="hero-prev-btn" aria-label="Diapositiva anterior">‹</button>
+          <button type="button" class="hero-ctrl-btn" id="hero-pause-btn" aria-pressed="false" aria-label="Pausar carrusel">⏸</button>
+          <button type="button" class="hero-ctrl-btn" id="hero-next-btn" aria-label="Siguiente diapositiva">›</button>
+        </div>`
+      : "";
+
+  return `
+  <div class="hero-stage" id="hero-carousel" aria-roledescription="carrusel" aria-label="Escaparate informativo">
+    <div class="hero-slides">
+      ${slidesHtml}
+    </div>
+    ${controlsHtml}
+    ${dotsHtml}
+  </div>`;
+}
+
+function renderHeroCarouselScript() {
+  return `
+  <script>
+    (() => {
+      const root = document.getElementById('hero-carousel');
+      if (!root) return;
+      const slides = [...root.querySelectorAll('.hero-slide')];
+      const dots = [...root.querySelectorAll('.hero-dot')];
+      const prevBtn = document.getElementById('hero-prev-btn');
+      const nextBtn = document.getElementById('hero-next-btn');
+      const pauseBtn = document.getElementById('hero-pause-btn');
+      const muteBtn = document.getElementById('hero-mute-btn');
+      if (slides.length <= 1) return;
+
+      const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let current = 0;
+      let timerId = null;
+      let userPaused = reducedMotion;
+      let hoverPaused = false;
+      let isMuted = true;
+
+      const clearTimer = () => {
+        if (timerId) {
+          clearTimeout(timerId);
+          timerId = null;
+        }
+      };
+
+      const pauseAllVideos = (exceptVideo) => {
+        for (const s of slides) {
+          const v = s.querySelector('video');
+          if (v && v !== exceptVideo) {
+            v.pause();
+            v.currentTime = 0;
+          }
+        }
+      };
+
+      const scheduleNext = () => {
+        clearTimer();
+        if (userPaused || hoverPaused) return;
+        const activeSlide = slides[current];
+        if (!activeSlide) return;
+        if (activeSlide.dataset.slideType === 'video') {
+          const vid = activeSlide.querySelector('video');
+          if (vid && !vid.error) return;
+        }
+        timerId = setTimeout(() => goTo(current + 1), 5500);
+      };
+
+      const syncMuteUi = (vid) => {
+        if (!muteBtn) return;
+        if (!vid) {
+          muteBtn.hidden = true;
+          return;
+        }
+        muteBtn.hidden = false;
+        vid.muted = isMuted;
+        muteBtn.textContent = isMuted ? '🔇' : '🔊';
+        muteBtn.setAttribute('aria-label', isMuted ? 'Activar sonido del video' : 'Silenciar video');
+      };
+
+      const goTo = (nextIdx) => {
+        clearTimer();
+        const target = (nextIdx + slides.length) % slides.length;
+        slides.forEach((s, idx) => {
+          const active = idx === target;
+          s.classList.toggle('is-active', active);
+          s.setAttribute('aria-hidden', active ? 'false' : 'true');
+        });
+        dots.forEach((d, idx) => {
+          d.setAttribute('aria-selected', idx === target ? 'true' : 'false');
+        });
+        current = target;
+
+        const activeSlide = slides[current];
+        const activeVideo = activeSlide ? activeSlide.querySelector('video') : null;
+        pauseAllVideos(activeVideo);
+        syncMuteUi(activeVideo);
+
+        if (activeVideo) {
+          activeVideo.currentTime = 0;
+          if (!userPaused) {
+            const playPromise = activeVideo.play();
+            if (playPromise && typeof playPromise.catch === 'function') {
+              playPromise.catch(() => {
+                timerId = setTimeout(() => goTo(current + 1), 6500);
+              });
+            }
+          }
+        } else {
+          scheduleNext();
+        }
+      };
+
+      slides.forEach((s, idx) => {
+        const vid = s.querySelector('video');
+        if (!vid) return;
+        vid.addEventListener('ended', () => {
+          if (current === idx && !userPaused) {
+            goTo(current + 1);
+          }
+        });
+        vid.addEventListener('error', () => {
+          if (current === idx) {
+            timerId = setTimeout(() => goTo(current + 1), 4500);
+          }
+        });
+      });
+
+      if (prevBtn) prevBtn.addEventListener('click', () => goTo(current - 1));
+      if (nextBtn) nextBtn.addEventListener('click', () => goTo(current + 1));
+      dots.forEach((d) => {
+        d.addEventListener('click', () => {
+          const idx = Number(d.dataset.goSlide || 0);
+          goTo(idx);
+        });
+      });
+
+      if (pauseBtn) {
+        const syncPauseBtn = () => {
+          pauseBtn.setAttribute('aria-pressed', String(userPaused));
+          pauseBtn.textContent = userPaused ? '▶' : '⏸';
+          pauseBtn.setAttribute('aria-label', userPaused ? 'Reanudar carrusel' : 'Pausar carrusel');
+        };
+        syncPauseBtn();
+        pauseBtn.addEventListener('click', () => {
+          userPaused = !userPaused;
+          syncPauseBtn();
+          const vid = slides[current]?.querySelector('video');
+          if (vid) {
+            if (userPaused) vid.pause();
+            else vid.play().catch(() => {});
+          } else {
+            scheduleNext();
+          }
+        });
+      }
+
+      if (muteBtn) {
+        muteBtn.addEventListener('click', () => {
+          isMuted = !isMuted;
+          const vid = slides[current]?.querySelector('video');
+          syncMuteUi(vid);
+        });
+      }
+
+      root.addEventListener('mouseenter', () => {
+        hoverPaused = true;
+        clearTimer();
+      });
+      root.addEventListener('mouseleave', () => {
+        hoverPaused = false;
+        scheduleNext();
+      });
+      root.addEventListener('focusin', () => {
+        hoverPaused = true;
+        clearTimer();
+      });
+      root.addEventListener('focusout', () => {
+        hoverPaused = false;
+        scheduleNext();
+      });
+
+      let touchStartX = 0;
+      root.addEventListener('touchstart', (e) => {
+        touchStartX = e.changedTouches[0]?.clientX || 0;
+      }, { passive: true });
+      root.addEventListener('touchend', (e) => {
+        const dx = (e.changedTouches[0]?.clientX || 0) - touchStartX;
+        if (Math.abs(dx) > 45) {
+          goTo(dx < 0 ? current + 1 : current - 1);
+        }
+      }, { passive: true });
+
+      scheduleNext();
+    })();
+  </script>`;
+}
+
+function renderYouTubeLiveSection(site) {
+  const yt = site.youtube;
+  const videoId = extractYouTubeId(yt.liveVideoId);
+  const hasChannel = Boolean(yt.channelUrl);
+  const badgeText = yt.isLive || videoId ? "EN VIVO · ZUMBIDO TV" : "EN VIVO · PRÓXIMAMENTE";
+
+  const mediaFrameHtml = videoId
+    ? `<div class="live-tv-frame">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/${escapeHtml(videoId)}?rel=0"
+          title="${escapeHtml(yt.title)}"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen></iframe>
+      </div>`
+    : `<div class="live-tv-frame">
+        <img class="live-studio-logo" src="/brand/logo.jpg" alt="Logo ${escapeHtml(site.name)}" width="56" height="56" loading="lazy">
+        <span class="live-pill"><span class="live-dot" aria-hidden="true"></span>${escapeHtml(badgeText)}</span>
+        <span style="font-size:0.84rem;font-weight:700;color:#f8f4eb;">Canal de YouTube listo para transmitir</span>
+      </div>`;
+
+  const primaryCta = hasChannel
+    ? `<a class="btn-live" href="${escapeHtml(yt.channelUrl)}" target="_blank" rel="noopener noreferrer"><span class="live-dot" aria-hidden="true"></span>Suscribirse en YouTube ↗</a>`
+    : `<a class="btn-live" href="${escapeHtml(site.facebookPageUrl)}" target="_blank" rel="noopener noreferrer"><span class="live-dot" aria-hidden="true"></span>Seguir en Facebook mientras iniciamos ↗</a>`;
+
+  return `
+  <section id="zumbido-live" class="live-tv-section" aria-label="Canal de YouTube y transmisiones en vivo">
+    ${mediaFrameHtml}
+    <div class="live-tv-info">
+      <span class="live-pill"><span class="live-dot" aria-hidden="true"></span>${escapeHtml(badgeText)}</span>
+      <h2>${escapeHtml(yt.title)}</h2>
+      <p>${escapeHtml(yt.description)}</p>
+      <div class="live-tv-actions">
+        ${primaryCta}
+        <a class="live-tv-secondary" href="https://t.me/autofpost_bot?start=reporte" target="_blank" rel="noopener noreferrer">Enviar tema o reporte ciudadano</a>
+      </div>
+    </div>
+  </section>`;
+}
+
 function renderAdRail(position, adsense) {
   const isLeft = position === "left";
   const slotId = isLeft ? adsense.leftSlotId : adsense.rightSlotId;
@@ -2229,6 +2925,10 @@ function renderLayout({
         </div>
       </a>
       <div class="masthead-cta" style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+        <a class="btn-live" href="${currentCategory === null ? "#zumbido-live" : "/#zumbido-live"}">
+          <span class="live-dot" aria-hidden="true"></span>
+          En vivo · YouTube
+        </a>
         <a class="btn-primary" style="background:var(--gold,#8c621d);" href="https://t.me/autofpost_bot?start=reporte" target="_blank" rel="noopener noreferrer">
           Enviar nota / reporte
         </a>
@@ -2283,6 +2983,7 @@ function renderLayout({
           <h2 class="footer-heading">Canales</h2>
           <ul class="footer-links">
             <li><a href="${escapeHtml(site.facebookPageUrl)}" target="_blank" rel="noopener noreferrer">Página oficial en Facebook</a></li>
+            <li><a href="${escapeHtml(site.youtube.channelUrl || "/#zumbido-live")}"${site.youtube.channelUrl ? ' target="_blank" rel="noopener noreferrer"' : ""}>Zumbido TV · YouTube En Vivo</a></li>
             <li><a href="/rss">Suscripción RSS</a></li>
             <li><a href="/sitemap.xml">Mapa del sitio</a></li>
           </ul>
@@ -2528,6 +3229,14 @@ function build() {
     ready: adsenseEnabled && /^ca-pub-\d+$/.test(adsenseClientId),
   };
 
+  const youtube = {
+    channelUrl: String(payload.site?.youtube?.channelUrl || YOUTUBE_DEFAULTS.channelUrl || "").trim(),
+    liveVideoId: String(payload.site?.youtube?.liveVideoId || YOUTUBE_DEFAULTS.liveVideoId || "").trim(),
+    isLive: Boolean(payload.site?.youtube?.isLive ?? YOUTUBE_DEFAULTS.isLive),
+    title: String(payload.site?.youtube?.title || YOUTUBE_DEFAULTS.title).trim(),
+    description: String(payload.site?.youtube?.description || YOUTUBE_DEFAULTS.description).trim(),
+  };
+
   const site = {
     name: payload.site?.name || "Zumbido Informativo",
     tagline: payload.site?.tagline || "Zumbando la Noticia en Nayarit y México",
@@ -2535,6 +3244,7 @@ function build() {
     facebookPageUrl: payload.site?.facebookPageUrl || "https://www.facebook.com/1511578112037084",
     updatedAt: payload.site?.updatedAt || "",
     adsense,
+    youtube,
   };
   const posts = [...(payload.posts || [])].sort(
     (a, b) => new Date(b.publishedAt || 0).getTime() - new Date(a.publishedAt || 0).getTime()
@@ -2552,9 +3262,7 @@ function build() {
 
   const heroSection = `
     <section class="hero-showcase" aria-label="Presentación del portal">
-      <figure class="hero-artwork">
-        <img src="/brand/portada.jpg" alt="${escapeHtml(site.name)} - ${escapeHtml(site.tagline)}" width="2000" height="1116" fetchpriority="high">
-      </figure>
+      ${renderHeroCarousel(site, posts)}
       <aside class="hero-panel">
         <div>
           <div class="hero-kicker">Crónica · Noticia · Memoria</div>
@@ -2581,6 +3289,8 @@ function build() {
     </section>
   `;
 
+  const liveTvSection = renderYouTubeLiveSection(site);
+
   const filterChipsHtml = activeCategories.length
     ? `
       <div class="filter-chips" role="group" aria-label="Filtrar publicaciones por sección">
@@ -2595,7 +3305,7 @@ function build() {
     : "";
 
   const toolbarHtml = `
-    <div class="toolbar">
+    <div class="toolbar" id="ultimas-publicaciones">
       <div class="toolbar-top">
         <h2 class="section-heading">Últimas publicaciones <span>(${posts.length})</span></h2>
         <search>
@@ -2613,7 +3323,7 @@ function build() {
     </div>
   `;
 
-  let homeContent = `${heroSection}${toolbarHtml}`;
+  let homeContent = `${heroSection}${liveTvSection}${toolbarHtml}`;
 
   if (posts.length === 0) {
     homeContent += `
@@ -2649,7 +3359,7 @@ function build() {
       site,
       posts,
       contentHtml: homeContent,
-      extraScript: renderFilterScript(),
+      extraScript: `${renderHeroCarouselScript()}${renderFilterScript()}`,
     })
   );
 
