@@ -4,9 +4,24 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T00:01:50+00:00"
+    "updatedAt": "2026-12-05T00:02:22+00:00"
   },
   "posts": [
+    {
+      "id": 126,
+      "slug": "incertidumbre-sobre-el-destino-de-los-viajeros-hacia-california-126",
+      "title": "Incertidumbre sobre el destino de los viajeros hacia California",
+      "lead": "Surgen dudas en torno a los planes de viaje de diversas personas con rumbo al estado de California, generando inquietud sobre las rutas y los itinerarios previstos.",
+      "paragraphs": [
+        "Surgen dudas en torno a los planes de viaje de diversas personas con rumbo al estado de California, generando inquietud sobre las rutas y los itinerarios previstos.",
+        "Hasta el momento, los detalles específicos sobre las causas que motivan este cuestionamiento permanecen limitados, mientras los afectados evalúan sus siguientes pasos."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-05T00:02:22+00:00",
+      "fbPostId": "1511578112037084_122096329233575904",
+      "media": [],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 116,
       "slug": "hombre-asesina-a-golpes-a-su-madre-en-santiago-ixcuintla-116",
