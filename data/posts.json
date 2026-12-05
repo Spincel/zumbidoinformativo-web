@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T17:15:22+00:00"
+    "updatedAt": "2026-12-05T17:34:11+00:00"
   },
   "posts": [
+    {
+      "id": 307,
+      "slug": "crean-un-kit-para-transformar-la-consola-de-lego-en-una-platafor-307",
+      "title": "Crean un kit para transformar la consola de LEGO en una plataforma funcional de PlayStation",
+      "lead": "Un nuevo proyecto denominado BrickStation ha logrado superar con éxito su financiamiento inicial en la plataforma Kickstarter, con el objetivo de convertir el conocido modelo de PlayStation fabricado con bloques en un...",
+      "paragraphs": [
+        "Un nuevo proyecto denominado BrickStation ha logrado superar con éxito su financiamiento inicial en la plataforma Kickstarter, con el objetivo de convertir el conocido modelo de PlayStation fabricado con bloques en un sistema operativo real capaz de ejecutar títulos clásicos de PS1.",
+        "El sistema integra una placa Raspberry Pi que sustituye el diorama original inspirado en Ape Escape, manteniendo la total funcionalidad tanto del botón de encendido del juguete como de los puertos destinados a los mandos y las tarjetas de memoria tradicionales.",
+        "De acuerdo con la planeación del proyecto, la distribución de las primeras unidades fabricadas para los patrocinadores está programada para dar inicio oficialmente durante el transcurso del año 2027."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-05T17:34:10+00:00",
+      "fbPostId": "1511578112037084_122096846751575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-307-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 304,
       "slug": "yago-expresa-su-respaldo-a-marisol-contreras-rumbo-a-la-coordina-304",
