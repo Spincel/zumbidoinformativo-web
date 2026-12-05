@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T16:19:05+00:00"
+    "updatedAt": "2026-12-05T16:19:43+00:00"
   },
   "posts": [
+    {
+      "id": 298,
+      "slug": "abren-periodo-de-inscripciones-en-nayarit-298",
+      "title": "Abren periodo de inscripciones en Nayarit",
+      "lead": "El medio digital Zumbido Informativo ha dado a conocer que se encuentran oficialmente abiertas las inscripciones para los interesados en participar en las actividades programadas.",
+      "paragraphs": [
+        "El medio digital Zumbido Informativo ha dado a conocer que se encuentran oficialmente abiertas las inscripciones para los interesados en participar en las actividades programadas.",
+        "La convocatoria está dirigida a la población general que cumpla con los requisitos establecidos, con el propósito de sumar participantes en esta nueva etapa.",
+        "Las personas interesadas pueden acudir a realizar su registro dentro de los plazos establecidos para asegurar su lugar en el proceso."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-05T16:19:43+00:00",
+      "fbPostId": "1511578112037084_122096809149575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-298-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 295,
       "slug": "continua-abierta-la-convocatoria-para-el-concurso-estatal-de-ora-295",
