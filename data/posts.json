@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T03:51:41+00:00"
+    "updatedAt": "2026-12-05T04:10:51+00:00"
   },
   "posts": [
+    {
+      "id": 251,
+      "slug": "6-cosas-que-las-mesas-de-seguridad-no-han-podido-resolver-en-nay-251",
+      "title": "6 COSAS QUE LAS MESAS DE SEGURIDAD NO HAN PODIDO RESOLVER EN NAYARIT",
+      "lead": "La respuesta habitual por parte del gobierno del estado a una crisis de seguridad es la sesión de una mesa de seguridad en casa de gobierno. A dicha reunión se dan cita autoridades de todos los órdenes de gobierno y e...",
+      "paragraphs": [
+        "La respuesta habitual por parte del gobierno del estado a una crisis de seguridad es la sesión de una mesa de seguridad en casa de gobierno. A dicha reunión se dan cita autoridades de todos los órdenes de gobierno y el comunicado que emite el gobierno estatal suele asegurar que se trabaja en analizar y dar soluciones a la crisis que se enfrenta en la materia.",
+        "El boletín, además, va acompañado de un álbum fotográfico que, a juzgar por la seriedad de los funcionarios, nos haría pensar que de verdad están trabajando por nosotros. Aquí van seis datos que contradicen esta tesis:"
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-05T04:10:51+00:00",
+      "fbPostId": "1511578112037084_122096426619575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-251-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-251-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-251-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-251-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 250,
       "slug": "nayarit-consolida-su-posicion-nacional-en-materia-de-transparenc-250",
