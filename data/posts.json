@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T16:19:57+00:00"
+    "updatedAt": "2026-12-05T16:20:14+00:00"
   },
   "posts": [
+    {
+      "id": 301,
+      "slug": "llaman-a-extremar-precauciones-durante-la-temporada-vacacional-301",
+      "title": "Llaman a extremar precauciones durante la temporada vacacional",
+      "lead": "Ante el inicio del periodo de descanso, diversas instancias han emitido recomendaciones urgentes para prevenir incidentes que puedan afectar la tranquilidad de los hogares y de los paseantes durante su estancia fuera...",
+      "paragraphs": [
+        "Ante el inicio del periodo de descanso, diversas instancias han emitido recomendaciones urgentes para prevenir incidentes que puedan afectar la tranquilidad de los hogares y de los paseantes durante su estancia fuera de casa.",
+        "Las medidas preventivas buscan evitar que las familias enfrenten situaciones imprevistas, exhortando a la ciudadanía a planificar con cuidado sus traslados y a resguardar adecuadamente sus bienes antes de emprender cualquier viaje."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-05T16:20:14+00:00",
+      "fbPostId": "1511578112037084_122096809527575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-301-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 299,
       "slug": "falta-de-informacion-en-el-reporte-original-299",
