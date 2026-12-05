@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T21:45:22+00:00"
+    "updatedAt": "2026-12-05T21:49:01+00:00"
   },
   "posts": [
+    {
+      "id": 348,
+      "slug": "exhiben-en-video-a-automovilistas-circulando-de-manera-imprudent-348",
+      "title": "Exhiben en video a automovilistas circulando de manera imprudente en Santiago Ixcuintla",
+      "lead": "Un registro audiovisual difundido recientemente muestra a conductores realizando maniobras riesgosas mientras transitaban por el bulevar del municipio de Santiago Ixcuintla, en el estado de Nayarit.",
+      "paragraphs": [
+        "Un registro audiovisual difundido recientemente muestra a conductores realizando maniobras riesgosas mientras transitaban por el bulevar del municipio de Santiago Ixcuintla, en el estado de Nayarit.",
+        "La grabación generó diversas reacciones entre la ciudadanía respecto a la falta de precaución al volante y los peligros potenciales que este tipo de conductas representan para la seguridad vial en la zona."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-05T21:49:01+00:00",
+      "fbPostId": "1511578112037084_122096977263575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-348-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 345,
       "slug": "alerta-en-carreteras-evite-caer-en-fraudes-viales-345",
