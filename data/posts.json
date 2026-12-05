@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T06:15:22+00:00"
+    "updatedAt": "2026-12-05T06:18:33+00:00"
   },
   "posts": [
+    {
+      "id": 273,
+      "slug": "jugadores-del-toluca-piden-unidad-nacional-en-qatar-273",
+      "title": "Jugadores del Toluca piden unidad nacional en Qatar",
+      "lead": "Nueve integrantes del equipo Diablos Rojos arribaron a territorio qatarí para emitir un pronunciamiento dirigido a la afición nacional, solicitando dejar de lado las rivalidades de la liga local.",
+      "paragraphs": [
+        "Nueve integrantes del equipo Diablos Rojos arribaron a territorio qatarí para emitir un pronunciamiento dirigido a la afición nacional, solicitando dejar de lado las rivalidades de la liga local.",
+        "Mediante un mensaje difundido por los deportistas, se hizo un llamado a superar las diferencias de colores, escudos y preferencias por clubes específicos para respaldar al conjunto en su representación internacional.",
+        "Los futbolistas señalaron que, al competir en el extranjero, la participación trasciende el ámbito de los equipos particulares para enfocar el respaldo en la representación del país."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-05T06:18:33+00:00",
+      "fbPostId": "1511578112037084_122096493375575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-273-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 270,
       "slug": "vuelca-vehiculo-en-la-carretera-federal-200-en-nayarit-sin-dejar-270",
