@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T06:12:11+00:00"
+    "updatedAt": "2026-12-05T06:15:05+00:00"
   },
   "posts": [
+    {
+      "id": 270,
+      "slug": "vuelca-vehiculo-en-la-carretera-federal-200-en-nayarit-sin-dejar-270",
+      "title": "Vuelca vehículo en la carretera federal 200 en Nayarit sin dejar personas lesionadas",
+      "lead": "Un automóvil particular sufrió una volcadura este día sobre la carretera federal 200, en el tramo que conecta a Tepic con Puerto Vallarta, específicamente a la altura de la localidad de Monteón, en la franja costera d...",
+      "paragraphs": [
+        "Un automóvil particular sufrió una volcadura este día sobre la carretera federal 200, en el tramo que conecta a Tepic con Puerto Vallarta, específicamente a la altura de la localidad de Monteón, en la franja costera del estado de Nayarit. El incidente vial se registró en las inmediaciones del centro escolar de la zona, previo a los reductores de velocidad ubicados en el segundo acceso a dicha comunidad.",
+        "En el automóvil siniestrado viajaban dos ocupantes, los cuales salieron totalmente ilesos del percance y se reportan fuera de peligro, por lo que el saldo del incidente quedó limitado exclusivamente a daños materiales de consideración en la unidad.",
+        "Ante estos hechos, se emitió una recomendación para los conductores que circulan por este tramo carretero para que reduzcan la velocidad, guarden precauciones y presten atención a las labores necesarias para el retiro del vehículo accidentado."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-05T06:15:05+00:00",
+      "fbPostId": "1511578112037084_122096491677575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-270-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 268,
       "slug": "tragedia-en-la-colonia-los-pinos-fallece-candelario-perez-ramire-268",
