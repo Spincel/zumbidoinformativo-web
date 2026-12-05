@@ -4,9 +4,31 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T05:36:32+00:00"
+    "updatedAt": "2026-12-05T05:38:15+00:00"
   },
   "posts": [
+    {
+      "id": 261,
+      "slug": "cuestionan-a-claudia-sheinbaum-sobre-la-distribucion-de-la-inver-261",
+      "title": "Cuestionan a Claudia Sheinbaum sobre la distribución de la inversión extranjera en México",
+      "lead": "Durante la conferencia matutina de este viernes 4 de diciembre, el comunicador Carlos Pozos, identificado como Lord Molécula, planteó un cuestionamiento a la presidenta Claudia Sheinbaum en torno a la concentración de...",
+      "paragraphs": [
+        "Durante la conferencia matutina de este viernes 4 de diciembre, el comunicador Carlos Pozos, identificado como Lord Molécula, planteó un cuestionamiento a la presidenta Claudia Sheinbaum en torno a la concentración de capitales extranjeros en entidades administradas por fuerzas políticas de oposición.",
+        "El planteamiento se originó tras revelarse que el 52.9 por ciento de las nuevas inversiones extranjeras captadas en el país durante los primeros tres trimestres de 2026 se concentró en Baja California Sur, Nuevo León, Jalisco y Querétaro, de los cuales tres son gobernados por partidos diferentes a Morena.",
+        "Al respecto, la mandataria federal descartó que la filiación partidista de los gobiernos estatales sea el factor determinante para la atracción de recursos internacionales, señalando que las decisiones empresariales responden a elementos como la posición geográfica, la infraestructura disponible, la trayectoria industrial y las cadenas productivas regionales.",
+        "Un tema clave para el país. ¿Cuál es tu punto de vista?"
+      ],
+      "category": "nacional",
+      "publishedAt": "2026-12-05T05:38:15+00:00",
+      "fbPostId": "1511578112037084_122096476911575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-261-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 260,
       "slug": "circulo-visual-recuperado-mas-de-medio-millar-accederan-a-cirugi-260",
