@@ -4,9 +4,28 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T05:45:22+00:00"
+    "updatedAt": "2026-12-05T05:59:30+00:00"
   },
   "posts": [
+    {
+      "id": 263,
+      "slug": "por-18-dias-cerraran-la-21-de-febrero-para-reparaciones-de-la-ca-263",
+      "title": "Por 18 días cerrarán la 21 de febrero para reparaciones de la calle",
+      "lead": "La principal y Metates serán las únicas vialidades para conectar. *Aunque la publicación no dice a partir de qué día",
+      "paragraphs": [
+        "La principal y Metates serán las únicas vialidades para conectar. *Aunque la publicación no dice a partir de qué día"
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-05T05:59:30+00:00",
+      "fbPostId": "1511578112037084_122096483637575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-263-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 262,
       "slug": "cuauhtemoc-blanco-defiende-al-america-y-cuestiona-la-atencion-me-262",
