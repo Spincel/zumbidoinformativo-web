@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T06:06:20+00:00"
+    "updatedAt": "2026-12-05T06:10:29+00:00"
   },
   "posts": [
+    {
+      "id": 267,
+      "slug": "aseguran-a-presunto-implicado-con-drogas-sinteticas-en-tepic-267",
+      "title": "Aseguran a presunto implicado con drogas sintéticas en Tepic",
+      "lead": "Elementos de seguridad concretaron la detención de un individuo en la ciudad de Tepic, capital del estado de Nayarit, tras detectarlo en posesión de sustancias catalogadas como psicotrópicas y diversas dosis de metanf...",
+      "paragraphs": [
+        "Elementos de seguridad concretaron la detención de un individuo en la ciudad de Tepic, capital del estado de Nayarit, tras detectarlo en posesión de sustancias catalogadas como psicotrópicas y diversas dosis de metanfetaminas.",
+        "El operativo se llevó a cabo conforme a los protocolos establecidos, logrando el aseguramiento tanto del implicado como de los narcóticos decomisados durante la acción policial en territorio nayarita.",
+        "Posteriormente, la persona detenida y los indicios materiales fueron puestos a disposición de las instancias correspondientes para determinar su situación legal conforme a derecho."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-05T06:10:29+00:00",
+      "fbPostId": "1511578112037084_122096488311575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-267-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 263,
       "slug": "por-18-dias-cerraran-la-21-de-febrero-para-reparaciones-de-la-ca-263",
