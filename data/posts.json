@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T01:19:59+00:00"
+    "updatedAt": "2026-12-05T01:21:04+00:00"
   },
   "posts": [
     {
@@ -35,6 +35,38 @@
         {
           "type": "image",
           "url": "/media/post-224-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 217,
+      "slug": "beatriz-estrada-impulsa-mejores-espacios-de-convivencia-para-adu-217",
+      "title": "Beatriz Estrada impulsa mejores espacios de convivencia para adultos mayores en Nayarit",
+      "lead": "La titular del DIF Nayarit, Beatriz Estrada, ha enfocado sus acciones en optimizar los lugares destinados al desarrollo y la socialización de las personas de la tercera edad en la entidad.",
+      "paragraphs": [
+        "La titular del DIF Nayarit, Beatriz Estrada, ha enfocado sus acciones en optimizar los lugares destinados al desarrollo y la socialización de las personas de la tercera edad en la entidad.",
+        "Estas acciones buscan garantizar entornos adecuados y dignos para que este sector de la población en Nayarit pueda realizar actividades recreativas y de integración comunitaria."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-05T01:21:04+00:00",
+      "fbPostId": "1511578112037084_122096359335575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-217-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-217-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-217-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-217-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
