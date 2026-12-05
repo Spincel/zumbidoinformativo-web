@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T01:21:21+00:00"
+    "updatedAt": "2026-12-05T01:22:32+00:00"
   },
   "posts": [
+    {
+      "id": 228,
+      "slug": "la-huella-imborrable-de-leopoldo-polo-jimenez-camarena-en-la-mem-228",
+      "title": "La huella imborrable de Leopoldo “Polo” Jiménez Camarena en la memoria colectiva",
+      "lead": "El legado de Leopoldo “Polo” Jiménez Camarena trasciende el tiempo, consolidándose como un relato arraigado en la memoria de la comunidad. Su figura evoca una época y un conjunto de vivencias que continúan resonando e...",
+      "paragraphs": [
+        "El legado de Leopoldo “Polo” Jiménez Camarena trasciende el tiempo, consolidándose como un relato arraigado en la memoria de la comunidad. Su figura evoca una época y un conjunto de vivencias que continúan resonando en la identidad local.",
+        "A través del recuerdo de su trayectoria y su significado, la figura de Jiménez Camarena permanece vigente como parte del patrimonio histórico y cultural que da forma a la narrativa tradicional de la región."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-05T01:22:32+00:00",
+      "fbPostId": "1511578112037084_122096360913575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-228-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-228-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-228-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-228-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 224,
       "slug": "hoy-recibi-en-nuevo-nayarit-municipio-de-bahia-de-banderas-a-gob-224",
