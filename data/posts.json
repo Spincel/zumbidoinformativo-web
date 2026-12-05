@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T19:45:22+00:00"
+    "updatedAt": "2026-12-05T20:03:23+00:00"
   },
   "posts": [
+    {
+      "id": 312,
+      "slug": "operativo-enjambre-en-edomex-deja-15-nuevos-detenidos-entre-poli-312",
+      "title": "Operativo Enjambre en Edomex deja 15 nuevos detenidos entre policías y funcionarios",
+      "lead": "Las acciones coordinadas de seguridad en el Estado de México continuaron con la captura de quince servidores públicos y elementos policiales adicionales, alcanzando un total de veintiocho aprehensiones vinculadas a es...",
+      "paragraphs": [
+        "Las acciones coordinadas de seguridad en el Estado de México continuaron con la captura de quince servidores públicos y elementos policiales adicionales, alcanzando un total de veintiocho aprehensiones vinculadas a estas diligencias en la entidad.",
+        "Los aseguramientos se llevaron a cabo como parte de las acciones institucionales desplegadas bajo la estrategia de intervención en distintos puntos del territorio mexiquense, consolidando el avance de las aprehensiones anunciadas por las instancias correspondientes."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-05T20:03:23+00:00",
+      "fbPostId": "1511578112037084_122096927679575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-312-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 311,
       "slug": "activan-protocolo-alba-en-nayarit-para-buscar-a-samantha-pammela-311",
