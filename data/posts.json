@@ -4,9 +4,38 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T06:10:29+00:00"
+    "updatedAt": "2026-12-05T06:12:11+00:00"
   },
   "posts": [
+    {
+      "id": 268,
+      "slug": "tragedia-en-la-colonia-los-pinos-fallece-candelario-perez-ramire-268",
+      "title": "Tragedia en la colonia Los Pinos: fallece Candelario Pérez Ramírez por un infarto",
+      "lead": "Un infarto fulminante le arrebató la vida a Candelario Pérez Ramírez en su domicilio particular, ubicado en el cruce de la calle Heroico Batallón y Prolongación Amado Nervo, justo al inicio de la colonia Los Pinos y f...",
+      "paragraphs": [
+        "Un infarto fulminante le arrebató la vida a Candelario Pérez Ramírez en su domicilio particular, ubicado en el cruce de la calle Heroico Batallón y Prolongación Amado Nervo, justo al inicio de la colonia Los Pinos y frente al kiosko.",
+        "Los servicios de emergencia atendieron el reporte sobre una persona desvanecida en el inmueble, por lo que paramédicos de la Cruz Roja Mexicana acudieron al sitio; sin embargo, al revisar a Cande confirmaron que ya no contaba con signos vitales. Posteriormente, personal oficial se presentó en el lugar para dar fe de lo ocurrido.",
+        "Vecinos y conocidos recordaban a Candelario por su habitual presencia en la entrada de su vivienda durante las tardes. Sus restos serán velados en el domicilio de sus padres, situado en la comunidad de Campo de los Limones."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-05T06:12:11+00:00",
+      "fbPostId": "1511578112037084_122096489187575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-268-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-268-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-268-2.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 267,
       "slug": "aseguran-a-presunto-implicado-con-drogas-sinteticas-en-tepic-267",
