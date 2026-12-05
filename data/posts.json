@@ -4,9 +4,38 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T06:45:22+00:00"
+    "updatedAt": "2026-12-05T07:00:43+00:00"
   },
   "posts": [
+    {
+      "id": 279,
+      "slug": "coinciden-tres-circos-itinerantes-en-la-capital-nayarita-con-pro-279",
+      "title": "Coinciden tres circos itinerantes en la capital nayarita con propuestas escénicas diferenciadas",
+      "lead": "La ciudad de Tepic registra actualmente la presencia simultánea de tres casas circenses en distintos puntos de la zona urbana, cada una con una oferta de entretenimiento particular que abarca desde la destreza acrobát...",
+      "paragraphs": [
+        "La ciudad de Tepic registra actualmente la presencia simultánea de tres casas circenses en distintos puntos de la zona urbana, cada una con una oferta de entretenimiento particular que abarca desde la destreza acrobática hasta los espectáculos infantiles y la tradición itinerante.",
+        "El Circo Espectaculares Fuentes Boys, instalado desde el pasado 6 de noviembre sobre el bulevar Gobernadores junto a Plaza Forum, destaca por actos de riesgo como el trapecio doble invertido y el globo de la mu3rt3, implementando localidades a cincuenta pesos en gradas y la aceptación de cupones de otras compañías. Por su parte, el Circo Americano prevé su debut para este sábado 5 de diciembre en el Parque Metropolitano con funciones programadas a las 18:30 y 20:45 horas, enfocándose en un concepto familiar que incluye números de magia, fuego y personajes populares infantiles con costos generales de doscientos pesos. Finalmente, el Circo Ayala Hermanos completa la oferta como un proyecto de arraigada trayectoria en el territorio nacional.",
+        "La confluencia de estas tres producciones en la misma plaza ha generado diversas reacciones y estrategias comerciales entre los distintos elencos, mientras que sectores especializados señalan que la diversidad de propuestas representa una alternativa amplia para el público asistente en la región."
+      ],
+      "category": "cultura",
+      "publishedAt": "2026-12-05T07:00:42+00:00",
+      "fbPostId": "1511578112037084_122096521725575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-279-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-279-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-279-2.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 276,
       "slug": "trasladan-bajo-fuerte-dispositivo-de-seguridad-a-12-detenidos-ha-276",
