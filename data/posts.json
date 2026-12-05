@@ -4,9 +4,34 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T15:47:49+00:00"
+    "updatedAt": "2026-12-05T15:57:11+00:00"
   },
   "posts": [
+    {
+      "id": 294,
+      "slug": "baja-convocatoria-de-candidatos-del-pipiripao-en-yago-refleja-re-294",
+      "title": "Baja convocatoria de candidatos del Pipiripao en Yago refleja rechazo ciudadano",
+      "lead": "Durante un acto proselitista realizado en la localidad de Yago, perteneciente al municipio de Santiago Ixcuintla y donde radica una de las aspirantes, las postulaciones respaldadas por el grupo político conocido como...",
+      "paragraphs": [
+        "Durante un acto proselitista realizado en la localidad de Yago, perteneciente al municipio de Santiago Ixcuintla y donde radica una de las aspirantes, las postulaciones respaldadas por el grupo político conocido como el Pipiripao registraron una asistencia reducida, evidenciando un escaso respaldo popular reflejado en múltiples espacios vacíos durante el encuentro.",
+        "El panorama en dicha comunidad pone de manifiesto el descontento social existente en el municipio hacia este sector político y sus representantes, quienes buscan mantener la influencia local mediante eventos públicos que contrastan con la apatía de los habitantes.",
+        "La falta de concurrencia en la propia zona de residencia de una de las candidaturas evidencia la magnitud de la negativa ciudadana hacia los actores políticos que integran este grupo, evidenciando los obstáculos que enfrentan en su campaña proselitista."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-05T15:57:11+00:00",
+      "fbPostId": "1511578112037084_122096798049575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-294-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-294-1.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 293,
       "slug": "dictan-prision-preventiva-contra-la-alcaldesa-de-valle-de-bravo-293",
