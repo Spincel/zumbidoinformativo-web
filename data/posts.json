@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T15:26:07+00:00"
+    "updatedAt": "2026-12-05T15:42:51+00:00"
   },
   "posts": [
+    {
+      "id": 291,
+      "slug": "emiten-pronostico-meteorologico-para-este-5-de-diciembre-de-2026-291",
+      "title": "Emiten pronóstico meteorológico para este 5 de diciembre de 2026",
+      "lead": "El Servicio Meteorológico ha dado a conocer el reporte de precipitaciones previsto para este 5 de diciembre de 2026, fecha en la cual se esperan condiciones climáticas específicas en distintas regiones del territorio...",
+      "paragraphs": [
+        "El Servicio Meteorológico ha dado a conocer el reporte de precipitaciones previsto para este 5 de diciembre de 2026, fecha en la cual se esperan condiciones climáticas específicas en distintas regiones del territorio nacional.",
+        "La información compartida detalla el panorama atmosférico actual para que la población tome las previsiones necesarias ante los cambios esperados en el clima durante la jornada."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-05T15:42:51+00:00",
+      "fbPostId": "1511578112037084_122096785509575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-291-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 290,
       "slug": "ingreso-de-sistema-frontal-provoca-precipitaciones-dispersas-en-290",
