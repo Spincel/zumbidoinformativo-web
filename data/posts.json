@@ -4,9 +4,24 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T03:15:22+00:00"
+    "updatedAt": "2026-12-05T03:24:57+00:00"
   },
   "posts": [
+    {
+      "id": 240,
+      "slug": "fraudes-y-extorsiones-proliferan-en-facebook-bajo-el-pretexto-de-240",
+      "title": "Fraudes y extorsiones proliferan en Facebook bajo el pretexto de servicios de brujería",
+      "lead": "Usuarios de la red social Facebook han comenzado a ser blanco de redes de extorsión que operan mediante la oferta simulada de servicios esotéricos, específicamente trabajos de magia negra y amarres amorosos. Las perso...",
+      "paragraphs": [
+        "Usuarios de la red social Facebook han comenzado a ser blanco de redes de extorsión que operan mediante la oferta simulada de servicios esotéricos, específicamente trabajos de magia negra y amarres amorosos. Las personas interesadas en este tipo de prácticas son enganchadas en plataformas digitales para posteriormente ser amenazadas con la divulgación de su información personal si se niegan a realizar depósitos económicos adicionales.",
+        "El modus operandi consiste en captar a las víctimas ofreciendo rituales sentimentales a bajo costo, pero una vez iniciado el supuesto proceso, los extorsionadores exigen sumas de dinero cada vez más altas bajo intimidaciones. Este ilimitado uso de las redes sociales para cometer fraudes pone en evidencia los riesgos latentes al interactuar con perfiles anónimos que prometen soluciones mágicas en internet."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-05T03:24:57+00:00",
+      "fbPostId": "1511578112037084_122096404449575904",
+      "media": [],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 239,
       "slug": "identifican-a-mujer-asesinada-por-su-hijo-en-santiago-ixcuintla-239",
