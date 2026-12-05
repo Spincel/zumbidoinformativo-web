@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T04:12:19+00:00"
+    "updatedAt": "2026-12-05T04:14:01+00:00"
   },
   "posts": [
+    {
+      "id": 253,
+      "slug": "destacan-trabajo-territorial-y-cercania-con-la-ciudadania-en-jal-253",
+      "title": "Destacan trabajo territorial y cercanía con la ciudadanía en Jala",
+      "lead": "Durante una reciente visita al municipio de Jala, se enfatizó que el desarrollo y los cambios sociales se consolidan mediante la organización comunitaria y el contacto directo con la población. Asimismo, se reiteró el...",
+      "paragraphs": [
+        "Durante una reciente visita al municipio de Jala, se enfatizó que el desarrollo y los cambios sociales se consolidan mediante la organización comunitaria y el contacto directo con la población. Asimismo, se reiteró el compromiso de mantener una gestión basada en la honestidad y la responsabilidad para impulsar una nueva perspectiva de desarrollo en el estado de Nayarit.",
+        "En el encuentro, donde se reconoció la recepción cálida por parte de los habitantes, se subrayó la importancia de dar continuidad a los lineamientos establecidos a nivel nacional por la titular del Ejecutivo federal, Claudia Sheinbaum Pardo, consolidando los trabajos con paso firme en la región."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-05T04:14:01+00:00",
+      "fbPostId": "1511578112037084_122096428203575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-253-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-253-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-253-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-253-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 252,
       "slug": "avanzan-en-san-lazaro-reformas-prioritarias-en-salud-medio-ambie-252",
