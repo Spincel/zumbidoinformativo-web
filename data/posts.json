@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T20:15:22+00:00"
+    "updatedAt": "2026-12-05T20:35:42+00:00"
   },
   "posts": [
+    {
+      "id": 336,
+      "slug": "tragico-accidente-cobro-la-vida-de-un-trabajador-en-tecuala-336",
+      "title": "Trágico accidente cobró la vida de un trabajador en Tecuala",
+      "lead": "Un hombre que se dirigía a laborar perdió la vida de manera trágica en el municipio de Tecuala, Nayarit, tras sufrir un fatal suceso cuando se trasladaba hacia su centro de trabajo con el propósito de sostener a su fa...",
+      "paragraphs": [
+        "Un hombre que se dirigía a laborar perdió la vida de manera trágica en el municipio de Tecuala, Nayarit, tras sufrir un fatal suceso cuando se trasladaba hacia su centro de trabajo con el propósito de sostener a su familia.",
+        "Los hechos ocurrieron en esta demarcación de la zona norte del estado, generando consternación entre los habitantes locales debido a las circunstancias repentinas en las que ocurrió el deceso del trabajador."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-05T20:35:42+00:00",
+      "fbPostId": "1511578112037084_122096941635575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-336-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 332,
       "slug": "demandan-en-plataformas-digitales-que-funcionarios-inscriban-a-s-332",
