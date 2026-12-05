@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T01:21:04+00:00"
+    "updatedAt": "2026-12-05T01:21:21+00:00"
   },
   "posts": [
     {
@@ -35,6 +35,29 @@
         {
           "type": "image",
           "url": "/media/post-224-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 220,
+      "slug": "marina-en-coordinacion-interinstitucional-asegura-dos-vehiculos-220",
+      "title": "Marina, en coordinación interinstitucional, asegura dos vehículos, cargadores y cartuchos...",
+      "lead": "Marina, en coordinación interinstitucional, asegura dos vehículos, cargadores y cartuchos útiles en Nayarit",
+      "paragraphs": [
+        "Marina, en coordinación interinstitucional, asegura dos vehículos, cargadores y cartuchos útiles en Nayarit"
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-05T01:21:21+00:00",
+      "fbPostId": "1511578112037084_122096359701575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-220-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-220-1.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
