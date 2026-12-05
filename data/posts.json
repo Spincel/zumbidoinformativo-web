@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T16:15:22+00:00"
+    "updatedAt": "2026-12-05T16:19:05+00:00"
   },
   "posts": [
+    {
+      "id": 295,
+      "slug": "continua-abierta-la-convocatoria-para-el-concurso-estatal-de-ora-295",
+      "title": "Continúa abierta la convocatoria para el Concurso Estatal de Oratoria",
+      "lead": "El proceso de registro sigue disponible para quienes deseen participar en el Concurso Estatal de Oratoria, un certamen enfocado en impulsar la elocuencia y la expresión verbal entre los interesados.",
+      "paragraphs": [
+        "El proceso de registro sigue disponible para quienes deseen participar en el Concurso Estatal de Oratoria, un certamen enfocado en impulsar la elocuencia y la expresión verbal entre los interesados.",
+        "La invitación permanece activa conforme a los lineamientos establecidos, brindando la oportunidad a los convocados de sumarse a esta competencia de carácter estatal."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-05T16:19:05+00:00",
+      "fbPostId": "1511578112037084_122096808123575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-295-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-295-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-295-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-295-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 294,
       "slug": "baja-convocatoria-de-candidatos-del-pipiripao-en-yago-refleja-re-294",
