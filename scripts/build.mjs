@@ -2991,6 +2991,15 @@ function renderLayout({
             <li><a href="/sitemap.xml">Mapa del sitio</a></li>
           </ul>
         </div>
+        <div>
+          <h2 class="footer-heading">Legal y Privacidad</h2>
+          <ul class="footer-links">
+            <li><a href="/privacidad">Política de Privacidad</a></li>
+            <li><a href="/condiciones">Condiciones del Servicio</a></li>
+            <li><a href="/eliminacion-datos">Eliminación de Datos</a></li>
+            <li><a href="mailto:zancudocomunicador@gmail.com">Contacto editorial</a></li>
+          </ul>
+        </div>
       </div>
       <div class="footer-emergency" aria-label="Números de emergencia y atención ciudadana">
         <span class="footer-emergency-title">Líneas de emergencia y atención ciudadana</span>
@@ -3671,9 +3680,104 @@ function build() {
     })
   );
 
+  // 5. Páginas legales y cumplimiento Meta / Facebook Developers
+  const contactEmail = "zancudocomunicador@gmail.com";
+  const legalPages = [
+    {
+      slug: "privacidad",
+      title: "Política de Privacidad",
+      description: `Aviso y política de privacidad de ${site.name} (${site.domain}).`,
+      kicker: "Aviso de Privacidad",
+      lead: `En ${site.name} respetamos la privacidad de nuestros lectores, colaboradores y audiencia en Nayarit y México.`,
+      paragraphs: [
+        `${site.name} (${site.domain}) es un portal informativo digital de acceso libre. No solicitamos registro ni recopilamos datos personales sensibles para navegar o leer las publicaciones del sitio.`,
+        `Cuando una persona decide enviarnos de forma voluntaria reportes ciudadanos, fotografías, videos o mensajes a través de nuestros canales oficiales (Facebook, Telegram o correo electrónico), dicha información se utiliza únicamente para verificar, redactar o dar seguimiento a las notas informativas dentro del proyecto editorial.`,
+        `El sitio emplea almacenamiento local del navegador (localStorage) estrictamente para recordar preferencias de interfaz (tema claro u oscuro, municipio seleccionado para el pronóstico del clima y caché temporal de Open-Meteo). Asimismo, puede mostrar enlaces o reproductores embebidos de plataformas de terceros como Facebook, YouTube o servicios de publicidad autorizados.`,
+        `No vendemos ni cedemos bases de datos personales a terceros. Para ejercer derechos de acceso, rectificación o eliminación de cualquier dato enviado a nuestros canales, puedes escribir en cualquier momento a ${contactEmail}.`,
+      ],
+    },
+    {
+      slug: "condiciones",
+      title: "Condiciones del Servicio",
+      description: `Términos y condiciones de uso de ${site.name} (${site.domain}).`,
+      kicker: "Términos de Uso",
+      lead: `Condiciones generales que rigen el acceso y uso del portal informativo ${site.name} y sus canales digitales asociados.`,
+      paragraphs: [
+        `El acceso y navegación en ${site.domain} es gratuito y tiene fines estrictamente informativos, periodísticos y de difusión cultural y comunitaria en Nayarit y México.`,
+        `Los textos, logotipos, gráficos y material audiovisual propios de ${site.name} están protegidos por la normativa aplicable. Se permite compartir los enlaces directos de nuestras notas y citar fragmentos breves otorgando el crédito correspondiente.`,
+        `Los reportes enviados por la comunidad para la sección "La Audiencia Zumba" o por nuestros bots y redes sociales son evaluados por el equipo editorial antes de su publicación. Quien envía material declara contar con autorización para difundirlo y se abstiene de remitir contenido ilícito o difamatorio.`,
+        `${site.name} se reserva el derecho de actualizar contenidos, secciones y presentes condiciones sin previo aviso. Para dudas o aclaraciones, escríbenos a ${contactEmail}.`,
+      ],
+    },
+    {
+      slug: "eliminacion-datos",
+      title: "Eliminación de Datos de Usuario",
+      description: `Instrucciones para solicitar la eliminación de datos de usuario en ${site.name} y sus aplicaciones conectadas.`,
+      kicker: "Instrucciones Meta / Facebook",
+      lead: `Si interactuaste con ${site.name}, nuestra página de Facebook o nuestras integraciones automatizadas y deseas eliminar tus datos, sigue estas instrucciones.`,
+      paragraphs: [
+        `Para solicitar la eliminación definitiva de cualquier información, mensaje, reporte ciudadano o registro asociado a tu cuenta de Facebook, Telegram u otro canal conectado con ${site.name}, envía un correo electrónico a ${contactEmail}.`,
+        `Incluye en el asunto "Eliminación de datos de usuario" e indica en el cuerpo del mensaje tu nombre o identificador de usuario con el que interactuaste (y, si aplica, la fecha aproximada o enlace del reporte) para localizar y borrar tus registros.`,
+        `Una vez recibida tu solicitud, el equipo de ${site.name} confirmará la recepción y procederá a eliminar de forma permanente los datos almacenados en nuestros sistemas en un plazo máximo de 72 horas hábiles.`,
+      ],
+    },
+  ];
+
+  for (const page of legalPages) {
+    const pageUrl = `${site.domain}/${page.slug}`;
+    const legalBody = `
+      <nav class="breadcrumb" aria-label="Ruta de navegación">
+        <a href="/">Portada</a>
+        <span aria-hidden="true">›</span>
+        <span aria-current="page">${escapeHtml(page.title)}</span>
+      </nav>
+      <article class="article-shell">
+        <header class="article-header">
+          <span class="cat-pill" style="--cat-accent:var(--green);--cat-accent-dark:var(--green);">${escapeHtml(page.kicker)}</span>
+          <h1>${escapeHtml(page.title)}</h1>
+          <p class="article-lead">${escapeHtml(page.lead)}</p>
+          <div class="article-meta">
+            <span>Responsable: <strong>${escapeHtml(site.name)}</strong></span>
+            <span>·</span>
+            <span>Dominio: <strong>zumbidoinformativo.online</strong></span>
+            <span>·</span>
+            <span>Contacto: <a href="mailto:${escapeHtml(contactEmail)}"><strong>${escapeHtml(contactEmail)}</strong></a></span>
+          </div>
+        </header>
+        <div class="article-body">
+          ${page.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join("")}
+        </div>
+        <div class="article-seal">Contacto directo para privacidad y eliminación de datos: ${escapeHtml(contactEmail)}</div>
+        <div class="share-bar">
+          <a class="share-btn" href="mailto:${escapeHtml(contactEmail)}?subject=${encodeURIComponent(page.title + " - " + site.name)}">Escribir a ${escapeHtml(contactEmail)}</a>
+          <a class="share-btn" href="/privacidad">Política de Privacidad</a>
+          <a class="share-btn" href="/condiciones">Condiciones del Servicio</a>
+          <a class="share-btn" href="/eliminacion-datos">Eliminación de Datos</a>
+          <a class="share-btn" href="/">← Volver a la portada</a>
+        </div>
+      </article>
+    `;
+
+    writePage(
+      join(page.slug, "index.html"),
+      renderLayout({
+        title: `${page.title} · ${site.name}`,
+        description: page.description,
+        canonicalUrl: pageUrl,
+        ogImage: `${site.domain}/brand/portada.jpg`,
+        ogType: "website",
+        currentCategory: `__${page.slug}__`,
+        site,
+        posts,
+        contentHtml: legalBody,
+      })
+    );
+  }
+
   const urls = [
     `${site.domain}/`,
     `${site.domain}/rss`,
+    ...legalPages.map((p) => `${site.domain}/${p.slug}`),
     ...CATEGORIES.map((c) => `${site.domain}/categoria/${c.slug}`),
     ...posts.map((p) => `${site.domain}/nota/${p.slug}`),
   ];
