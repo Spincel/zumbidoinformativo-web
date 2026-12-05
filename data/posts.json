@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T07:15:22+00:00"
+    "updatedAt": "2026-12-05T07:19:16+00:00"
   },
   "posts": [
+    {
+      "id": 282,
+      "slug": "gobierno-ucraniano-senala-a-rusia-por-reclutar-con-enganos-a-ciu-282",
+      "title": "Gobierno ucraniano señala a Rusia por reclutar con engaños a ciudadanos mexicanos para el frente de batalla",
+      "lead": "El gobierno de Ucrania ha emitido acusaciones formales en contra de la Federación Rusa, a la que señala de utilizar métodos engañosos para captar a ciudadanos de nacionalidad mexicana con el propósito de incorporarlos...",
+      "paragraphs": [
+        "El gobierno de Ucrania ha emitido acusaciones formales en contra de la Federación Rusa, a la que señala de utilizar métodos engañosos para captar a ciudadanos de nacionalidad mexicana con el propósito de incorporarlos a sus filas en el conflicto bélico.",
+        "De acuerdo con la información difundida por las autoridades ucranianas, esta estrategia de reclutamiento opera mediante falsas promesas o información distorsionada, logrando así que personas provenientes de México sean trasladadas hacia las zonas de combate."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-05T07:19:16+00:00",
+      "fbPostId": "1511578112037084_122096528373575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-282-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 280,
       "slug": "ajuste-de-contenido-aclaracion-sobre-el-evento-de-backstreet-boy-280",
