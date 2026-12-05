@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T03:45:22+00:00"
+    "updatedAt": "2026-12-05T03:51:41+00:00"
   },
   "posts": [
+    {
+      "id": 250,
+      "slug": "nayarit-consolida-su-posicion-nacional-en-materia-de-transparenc-250",
+      "title": "Nayarit consolida su posición nacional en materia de transparencia",
+      "lead": "El estado de Nayarit ha logrado destacar a nivel federal por sus resultados en las acciones implementadas para prevenir y erradicar la corrupción en la administración pública.",
+      "paragraphs": [
+        "El estado de Nayarit ha logrado destacar a nivel federal por sus resultados en las acciones implementadas para prevenir y erradicar la corrupción en la administración pública.",
+        "Este avance posiciona a la entidad como un referente dentro del territorio mexicano en el cumplimiento de los estándares de rendición de cuentas y vigilancia institucional."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-05T03:51:41+00:00",
+      "fbPostId": "1511578112037084_122096418147575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-250-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-250-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-250-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-250-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 247,
       "slug": "fuerte-percance-vial-en-el-libramiento-de-tepic-deja-dos-persona-247",
