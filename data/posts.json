@@ -4,9 +4,34 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T04:10:51+00:00"
+    "updatedAt": "2026-12-05T04:12:19+00:00"
   },
   "posts": [
+    {
+      "id": 252,
+      "slug": "avanzan-en-san-lazaro-reformas-prioritarias-en-salud-medio-ambie-252",
+      "title": "Avanzan en San Lázaro reformas prioritarias en salud, medio ambiente y cultura",
+      "lead": "Durante una reciente sesión en el Pleno de la Cámara de Diputados, la legisladora Any Porras participó en la aprobación de diversos dictámenes orientados a fortalecer el marco legal del país. Entre los asuntos avalado...",
+      "paragraphs": [
+        "Durante una reciente sesión en el Pleno de la Cámara de Diputados, la legisladora Any Porras participó en la aprobación de diversos dictámenes orientados a fortalecer el marco legal del país. Entre los asuntos avalados destacan modificaciones a la Ley General de Salud, junto con la creación de la Ley de Servicios de Salud del IMSS-Bienestar, así como cambios en la normatividad sobre monumentos y zonas arqueológicas, artísticas e históricas.",
+        "El paquete de iniciativas también incluyó ajustes en materia de desarrollo forestal sustentable, la expedición de la Ley General de Protección Ecológica y Justicia Ambiental, y modificaciones a la Ley de Vías Generales de Comunicación. Estas acciones buscan atender temas fundamentales para el bienestar de la ciudadanía y la protección de los recursos naturales a nivel nacional.",
+        "Con estas votaciones, el trabajo legislativo continúa enfocado en consolidar políticas públicas que respondan a las demandas actuales de México y de la entidad nayarita, de acuerdo con la postura emitida desde la máxima tribuna del país."
+      ],
+      "category": "nacional",
+      "publishedAt": "2026-12-05T04:12:18+00:00",
+      "fbPostId": "1511578112037084_122096427459575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-252-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-252-1.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 251,
       "slug": "6-cosas-que-las-mesas-de-seguridad-no-han-podido-resolver-en-nay-251",
