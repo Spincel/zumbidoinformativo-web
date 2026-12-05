@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-05T02:32:13+00:00"
+    "updatedAt": "2026-12-05T02:32:30+00:00"
   },
   "posts": [
+    {
+      "id": 239,
+      "slug": "identifican-a-mujer-asesinada-por-su-hijo-en-santiago-ixcuintla-239",
+      "title": "Identifican a mujer asesinada por su hijo en Santiago Ixcuintla",
+      "lead": "Las diligencias ministeriales permitieron establecer la identidad de la persona del sexo femenino que perdió la vida tras ser agredida por su propio descendiente en el municipio de Santiago Ixcuintla, Nayarit.",
+      "paragraphs": [
+        "Las diligencias ministeriales permitieron establecer la identidad de la persona del sexo femenino que perdió la vida tras ser agredida por su propio descendiente en el municipio de Santiago Ixcuintla, Nayarit.",
+        "La víctima fue reconocida formalmente como Rocío Zepeda, cuyos lamentables hechos ocurrieron en esta demarcación de la entidad, donde su hijo atentó contra su vida en circunstancias que ya forman parte de los registros oficiales."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-05T02:32:30+00:00",
+      "fbPostId": "1511578112037084_122096381679575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-239-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 238,
       "slug": "descartan-autoridades-disturbios-en-el-penal-de-tepic-tras-inten-238",
