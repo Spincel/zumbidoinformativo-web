@@ -2208,7 +2208,7 @@ function renderLayout({
       </div>
       ${topWeatherHtml}
       <div class="edition-actions">
-        <a class="edition-link" href="/rss.xml">RSS</a>
+        <a class="edition-link" href="/rss">RSS</a>
         <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false">
           <span id="theme-label">Modo oscuro</span>
         </button>
@@ -2283,7 +2283,7 @@ function renderLayout({
           <h2 class="footer-heading">Canales</h2>
           <ul class="footer-links">
             <li><a href="${escapeHtml(site.facebookPageUrl)}" target="_blank" rel="noopener noreferrer">Página oficial en Facebook</a></li>
-            <li><a href="/rss.xml">Suscripción RSS</a></li>
+            <li><a href="/rss">Suscripción RSS</a></li>
             <li><a href="/sitemap.xml">Mapa del sitio</a></li>
           </ul>
         </div>
@@ -2575,7 +2575,7 @@ function build() {
               ? `<a class="hero-latest-link" href="/nota/${escapeHtml(latestPost.slug)}">Leer nota más reciente →</a>`
               : `<span>Próximamente primeras publicaciones</span>`
           }
-          <a class="edition-link" style="color:var(--muted);padding:0;" href="/rss.xml">Suscribirse por RSS</a>
+          <a class="edition-link" style="color:var(--muted);padding:0;" href="/rss">Suscribirse por RSS</a>
         </div>
       </aside>
     </section>
@@ -2866,9 +2866,9 @@ function build() {
     );
   }
 
-  // 4. RSS (con hoja de estilo XSL para navegadores) y Sitemap
-  const rssItems = posts
-    .slice(0, 20)
+  // 4. RSS (XML puro para lectores + página amigable /rss para navegadores) y Sitemap
+  const rssPosts = posts.slice(0, 20);
+  const rssItems = rssPosts
     .map((p) => {
       const cat = CATEGORY_BY_SLUG[p.category] || CATEGORIES[0];
       return `
@@ -2886,7 +2886,6 @@ function build() {
   writePage(
     "rss.xml",
     `<?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="/rss.xsl"?>
 <rss version="2.0">
   <channel>
     <title>${escapeXml(site.name)}</title>
@@ -2899,256 +2898,69 @@ function build() {
 `
   );
 
-  writePage(
-    "rss.xsl",
-    `<?xml version="1.0" encoding="UTF-8"?>
-<xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
-  <xsl:output method="html" version="1.0" encoding="UTF-8" indent="yes"/>
-  <xsl:template match="/">
-    <html lang="es">
-      <head>
-        <meta charset="utf-8"/>
-        <meta name="viewport" content="width=device-width, initial-scale=1"/>
-        <title>Canal RSS · <xsl:value-of select="/rss/channel/title"/></title>
-        <link rel="icon" href="/brand/logo.jpg" type="image/jpeg"/>
-        <style>
-          :root {
-            color-scheme: light dark;
-            --paper: #f5efe2;
-            --surface: #fffdf8;
-            --surface-soft: #ece3d0;
-            --ink: #191e1a;
-            --ink-strong: #101511;
-            --muted: #555e55;
-            --border: #d8ccb6;
-            --green: #1d4a2f;
-            --green-dark: #133320;
-            --gold: #855a1c;
-          }
-          @media (prefers-color-scheme: dark) {
-            :root {
-              --paper: #101612;
-              --surface: #17201a;
-              --surface-soft: #202c24;
-              --ink: #ebe5d8;
-              --ink-strong: #f8f4eb;
-              --muted: #aab5ac;
-              --border: #2c3a30;
-              --green: #3c8759;
-              --green-dark: #54a873;
-              --gold: #dca44e;
-            }
-          }
-          * { box-sizing: border-box; }
-          body {
-            margin: 0;
-            background: var(--paper);
-            color: var(--ink);
-            font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-            line-height: 1.6;
-          }
-          .top-strip {
-            background: var(--green-dark);
-            color: #f4efe4;
-            font-size: 0.8rem;
-            padding: 0.5rem 1rem;
-            text-align: center;
-          }
-          html[data-theme="dark"] .top-strip { background: #0c120e; }
-          .wrap {
-            width: min(920px, 100% - 2rem);
-            margin-inline: auto;
-            padding-block: 1.5rem 2.5rem;
-          }
-          .hero {
-            background: var(--surface);
-            border: 1px solid var(--border);
-            border-top: 4px solid var(--green);
-            border-radius: 16px;
-            padding: 1.35rem 1.5rem;
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            justify-content: space-between;
-            gap: 1rem;
-            margin-bottom: 1.25rem;
-          }
-          .brand {
-            display: flex;
-            align-items: center;
-            gap: 0.9rem;
-          }
-          .brand img {
-            width: 56px;
-            height: 56px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 2px solid var(--gold);
-          }
-          .kicker {
-            font-size: 0.72rem;
-            font-weight: 800;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            color: var(--gold);
-          }
-          h1 {
-            margin: 0.1rem 0 0.15rem;
-            font-family: Georgia, "Times New Roman", serif;
-            font-size: clamp(1.35rem, 1.1rem + 1vw, 1.85rem);
-            color: var(--ink-strong);
-          }
-          .sub { margin: 0; color: var(--muted); font-size: 0.92rem; }
-          .actions {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-          }
-          .btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.4rem;
-            min-block-size: 40px;
-            padding: 0.45rem 1rem;
-            border-radius: 999px;
-            font: inherit;
-            font-size: 0.85rem;
-            font-weight: 700;
-            text-decoration: none;
-            cursor: pointer;
-            border: 1px solid var(--border);
-            background: var(--surface-soft);
-            color: var(--ink-strong);
-          }
-          .btn-primary {
-            background: var(--green);
-            border-color: transparent;
-            color: #fff;
-          }
-          .btn-primary:hover { background: var(--green-dark); }
-          .info-note {
-            background: var(--surface-soft);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 0.75rem 1rem;
-            font-size: 0.86rem;
-            color: var(--muted);
-            margin-bottom: 1.35rem;
-          }
-          .items {
-            display: grid;
-            gap: 0.95rem;
-          }
-          .item-card {
-            background: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: 14px;
-            padding: 1.05rem 1.25rem;
-            transition: border-color 0.15s ease, transform 0.15s ease;
-          }
-          .item-card:hover {
-            border-color: var(--green);
-            transform: translateY(-2px);
-          }
-          .item-meta {
-            display: flex;
-            flex-wrap: wrap;
-            align-items: center;
-            gap: 0.5rem;
-            margin-bottom: 0.4rem;
-            font-size: 0.78rem;
-            color: var(--muted);
-          }
-          .cat-badge {
-            padding: 0.14rem 0.55rem;
-            border-radius: 999px;
-            background: var(--surface-soft);
-            border: 1px solid var(--border);
-            color: var(--ink-strong);
-            font-weight: 700;
-            text-transform: uppercase;
-            font-size: 0.7rem;
-          }
-          .item-card h2 {
-            margin: 0 0 0.4rem;
-            font-family: Georgia, "Times New Roman", serif;
-            font-size: 1.15rem;
-            line-height: 1.28;
-          }
-          .item-card h2 a {
-            color: var(--ink-strong);
-            text-decoration: none;
-          }
-          .item-card h2 a:hover { color: var(--green); text-decoration: underline; }
-          .item-card p {
-            margin: 0 0 0.6rem;
-            color: var(--muted);
-            font-size: 0.92rem;
-          }
-          .read-more {
-            font-size: 0.84rem;
-            font-weight: 700;
-            color: var(--green);
-            text-decoration: none;
-          }
-          .read-more:hover { text-decoration: underline; }
-        </style>
-      </head>
-      <body>
-        <div class="top-strip">
-          Canal RSS 2.0 oficial de <strong><xsl:value-of select="/rss/channel/title"/></strong> · Copia la dirección de esta página en tu lector RSS favorito.
+  const rssUrl = `${site.domain}/rss.xml`;
+  const rssPageBody = `
+    <nav class="breadcrumb" aria-label="Ruta de navegación">
+      <a href="/">Portada</a>
+      <span aria-hidden="true">›</span>
+      <span aria-current="page">Suscripción RSS</span>
+    </nav>
+    <section class="category-banner">
+      <div>
+        <span class="cat-pill" style="--cat-accent:var(--green);--cat-accent-dark:var(--green);">RSS 2.0</span>
+        <h1>Canal RSS de ${escapeHtml(site.name)}</h1>
+        <p>Copia la dirección oficial del canal en tu lector RSS favorito (Feedly, Inoreader, Apple News u otro) para recibir automáticamente cada nueva nota.</p>
+      </div>
+      <div class="category-banner-aside">
+        <div class="category-count">${rssPosts.length} publicación(es) en el feed</div>
+        <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+          <button type="button" class="btn-primary" id="copy-rss-feed-btn" data-rss-url="${escapeHtml(rssUrl)}">Copiar enlace RSS</button>
+          <a class="share-btn" href="/rss.xml">Ver XML directo</a>
         </div>
-        <main class="wrap">
-          <section class="hero">
-            <div class="brand">
-              <img src="/brand/logo.jpg" alt="Logo"/>
-              <div>
-                <div class="kicker">Suscripción RSS 2.0</div>
-                <h1><xsl:value-of select="/rss/channel/title"/></h1>
-                <p class="sub"><xsl:value-of select="/rss/channel/description"/></p>
-              </div>
-            </div>
-            <div class="actions">
-              <button type="button" class="btn btn-primary" onclick="if(navigator.clipboard){navigator.clipboard.writeText(location.href);this.textContent='¡Enlace RSS copiado!';}">Copiar enlace RSS</button>
-              <a class="btn" href="/">← Volver a la portada</a>
-            </div>
-          </section>
-          <p class="info-note">
-            Este archivo se actualiza automáticamente con las últimas publicaciones del portal para lectores RSS (Feedly, Inoreader, Apple News, etc.).
-          </p>
-          <section class="items">
-            <xsl:for-each select="/rss/channel/item">
-              <article class="item-card">
-                <div class="item-meta">
-                  <xsl:if test="category != ''">
-                    <span class="cat-badge"><xsl:value-of select="category"/></span>
-                  </xsl:if>
-                  <time><xsl:value-of select="pubDate"/></time>
-                </div>
-                <h2>
-                  <a>
-                    <xsl:attribute name="href"><xsl:value-of select="link"/></xsl:attribute>
-                    <xsl:value-of select="title"/>
-                  </a>
-                </h2>
-                <p><xsl:value-of select="description"/></p>
-                <a class="read-more">
-                  <xsl:attribute name="href"><xsl:value-of select="link"/></xsl:attribute>
-                  Leer nota completa →
-                </a>
-              </article>
-            </xsl:for-each>
-          </section>
-        </main>
-      </body>
-    </html>
-  </xsl:template>
-</xsl:stylesheet>
-`
+      </div>
+    </section>
+    ${
+      rssPosts.length
+        ? `<section class="news-grid" aria-label="Últimas notas en el canal RSS">${rssPosts.map((p, idx) => renderCard(p, false, idx > 2)).join("")}</section>`
+        : `<div class="empty-box"><h2>El canal RSS aún no tiene notas</h2><p>En cuanto se publiquen noticias aparecerán aquí y en el feed XML.</p></div>`
+    }
+  `;
+  const rssPageScript = `
+  <script>
+    (() => {
+      const btn = document.getElementById('copy-rss-feed-btn');
+      if (!btn) return;
+      btn.addEventListener('click', async () => {
+        const url = btn.dataset.rssUrl || (window.location.origin + '/rss.xml');
+        try {
+          await navigator.clipboard.writeText(url);
+          const prev = btn.textContent;
+          btn.textContent = '¡Enlace RSS copiado!';
+          setTimeout(() => { btn.textContent = prev; }, 2200);
+        } catch {}
+      });
+    })();
+  </script>`;
+
+  writePage(
+    join("rss", "index.html"),
+    renderLayout({
+      title: `Canal RSS · ${site.name}`,
+      description: `Suscripción RSS 2.0 oficial de ${site.name} — ${site.tagline}`,
+      canonicalUrl: `${site.domain}/rss`,
+      ogImage: `${site.domain}/brand/portada.jpg`,
+      ogType: "website",
+      currentCategory: "__rss__",
+      site,
+      posts,
+      contentHtml: rssPageBody,
+      extraScript: rssPageScript,
+    })
   );
 
   const urls = [
     `${site.domain}/`,
+    `${site.domain}/rss`,
     ...CATEGORIES.map((c) => `${site.domain}/categoria/${c.slug}`),
     ...posts.map((p) => `${site.domain}/nota/${p.slug}`),
   ];
