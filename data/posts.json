@@ -4,9 +4,28 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-06T01:45:22+00:00"
+    "updatedAt": "2026-12-06T02:01:21+00:00"
   },
   "posts": [
+    {
+      "id": 373,
+      "slug": "nota-informativa-373",
+      "title": "Nota informativa",
+      "lead": "Nota informativa",
+      "paragraphs": [
+        "Nota informativa"
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-06T02:01:12+00:00",
+      "fbPostId": "1511578112037084_122097094449575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-373-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 369,
       "slug": "anuncian-jornada-dominical-de-la-via-recreativa-para-las-familia-369",
