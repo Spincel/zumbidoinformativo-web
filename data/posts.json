@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-06T15:32:20+00:00"
+    "updatedAt": "2026-12-06T15:34:16+00:00"
   },
   "posts": [
+    {
+      "id": 416,
+      "slug": "emiten-alerta-nacional-por-falsificacion-de-analgesicos-de-conoc-416",
+      "title": "Emiten alerta nacional por falsificación de analgésicos de conocida marca",
+      "lead": "La Comisión Federal para la Protección contra Riesgos Sanitarios lanzó un aviso oficial dirigido a la ciudadanía debido a la detección de irregularidades en las presentaciones en tabletas de ASPIRINA PROTECT® de 100 m...",
+      "paragraphs": [
+        "La Comisión Federal para la Protección contra Riesgos Sanitarios lanzó un aviso oficial dirigido a la ciudadanía debido a la detección de irregularidades en las presentaciones en tabletas de ASPIRINA PROTECT® de 100 mg y ASPIRINA® de 500 mg. La compañía Bayer de México, responsable de los registros sanitarios correspondientes, detectó la clonación de estos fármacos.",
+        "El organismo regulador enfatizó que la ingesta de artículos apócrifos pone en peligro el bienestar físico de los consumidores, debido a que se ignoran por completo sus orígenes, así como los métodos empleados en su elaboración, conservación y traslado. Por este motivo, se hizo un llamado enérgico a la población para evitar la compra y empleo de los artículos referidos, recomendando adquirir tratamientos únicamente en comercios legalmente establecidos."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-06T15:34:16+00:00",
+      "fbPostId": "1511578112037084_122097578781575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-416-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 415,
       "slug": "choque-multiple-en-la-autopista-tepic-guadalajara-deja-dos-lesio-415",
