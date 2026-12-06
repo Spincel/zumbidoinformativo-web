@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-06T21:15:22+00:00"
+    "updatedAt": "2026-12-06T21:27:40+00:00"
   },
   "posts": [
+    {
+      "id": 465,
+      "slug": "la-gran-atajada-de-hugo-gonzalez-ante-disparo-lejano-de-gonzalo-465",
+      "title": "La gran atajada de Hugo González ante disparo lejano de Gonzalo Piovi",
+      "lead": "Durante el partido de Vuelta de las Semifinales del Apertura 2026 en el Estadio Azteca, el zaguero de Cruz Azul, Gonzalo Piovi, protagonizó una jugada de peligro al ejecutar un tiro desde media cancha, aprovechando la...",
+      "paragraphs": [
+        "Durante el partido de Vuelta de las Semifinales del Apertura 2026 en el Estadio Azteca, el zaguero de Cruz Azul, Gonzalo Piovi, protagonizó una jugada de peligro al ejecutar un tiro desde media cancha, aprovechando la posición adelantada del guardameta rival tras una recuperación en el sector central del terreno de juego.",
+        "El esférico lanzado por el jugador celeste llevaba dirección de anotación, obligando al arquero de los Diablos Rojos, Hugo González, a realizar un rápido retroceso y un vuelo espectacular para desviar la pelota con una mano, evitando así que los locales abrieran el marcador en este duelo de la Liga BBVA MX."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-06T21:27:40+00:00",
+      "fbPostId": "1511578112037084_122097747717575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-465-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 458,
       "slug": "registran-baja-asistencia-en-marcha-convocada-por-pri-y-pan-sobr-458",
