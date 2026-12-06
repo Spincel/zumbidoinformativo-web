@@ -4,9 +4,24 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-06T02:15:22+00:00"
+    "updatedAt": "2026-12-06T02:17:04+00:00"
   },
   "posts": [
+    {
+      "id": 378,
+      "slug": "violento-choque-deja-dos-automoviles-severamente-danados-en-naya-378",
+      "title": "Violento choque deja dos automóviles severamente dañados en Nayarit",
+      "lead": "Un fuerte percance vial registrado en el estado provocó cuantiosos daños materiales en dos unidades de transporte, las cuales terminaron completamente destrozadas tras la colisión.",
+      "paragraphs": [
+        "Un fuerte percance vial registrado en el estado provocó cuantiosos daños materiales en dos unidades de transporte, las cuales terminaron completamente destrozadas tras la colisión.",
+        "Tras el impacto, los conductores presuntamente involucrados en el incidente optaron por abandonar el lugar de los hechos antes de la llegada de los cuerpos de auxilio, evadiendo su responsabilidad."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-06T02:17:04+00:00",
+      "fbPostId": "1511578112037084_122097103317575904",
+      "media": [],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 373,
       "slug": "nota-informativa-373",
