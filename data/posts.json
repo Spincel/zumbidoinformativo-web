@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-06T21:45:22+00:00"
+    "updatedAt": "2026-12-06T22:13:15+00:00"
   },
   "posts": [
+    {
+      "id": 469,
+      "slug": "motociclista-resulta-lesionado-tras-fuerte-choque-en-nayarit-469",
+      "title": "Motociclista resulta lesionado tras fuerte choque en Nayarit",
+      "lead": "Un automóvil y una motocicleta protagonizaron un fuerte impacto sobre la carpeta asfáltica, lo que dejó al conductor de la unidad de dos ruedas con diversas lesiones de consideración tras quedar tendido sobre la vía p...",
+      "paragraphs": [
+        "Un automóvil y una motocicleta protagonizaron un fuerte impacto sobre la carpeta asfáltica, lo que dejó al conductor de la unidad de dos ruedas con diversas lesiones de consideración tras quedar tendido sobre la vía pública.",
+        "Los automovilistas que transitaban por la zona detuvieron su marcha para abanderar el sitio y solicitar el apoyo de los cuerpos de emergencia, mientras se esperaba la llegada del personal médico para brindar los primeros auxilios al afectado."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-06T22:13:15+00:00",
+      "fbPostId": "1511578112037084_122097764061575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-469-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 466,
       "slug": "localizan-cuerpo-en-avanzado-estado-de-descomposicion-en-canal-d-466",
