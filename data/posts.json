@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-06T23:15:22+00:00"
+    "updatedAt": "2026-12-06T23:20:04+00:00"
   },
   "posts": [
+    {
+      "id": 473,
+      "slug": "tragico-deceso-por-falta-de-atencion-medica-especializada-473",
+      "title": "Trágico deceso por falta de atención médica especializada",
+      "lead": "Una persona perdió la vida tras un proceso prolongado de deterioro físico, debido a la carencia de servicios médicos especializados que requería su condición de salud de manera urgente.",
+      "paragraphs": [
+        "Una persona perdió la vida tras un proceso prolongado de deterioro físico, debido a la carencia de servicios médicos especializados que requería su condición de salud de manera urgente.",
+        "El lamentable hecho fue dado a conocer públicamente mediante un reporte que evidenció las graves deficiencias en la cobertura y acceso a tratamientos médicos oportunos para pacientes en situación crítica."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-06T23:20:04+00:00",
+      "fbPostId": "1511578112037084_122097786687575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-473-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-473-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-473-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-473-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 470,
       "slug": "despliegue-de-la-marina-en-rincon-de-guayabitos-genera-fuerte-mo-470",
