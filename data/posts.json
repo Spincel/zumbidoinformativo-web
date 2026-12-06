@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-06T02:17:04+00:00"
+    "updatedAt": "2026-12-06T02:27:57+00:00"
   },
   "posts": [
+    {
+      "id": 383,
+      "slug": "manuel-narvaez-el-bora-destaca-la-importancia-de-la-unidad-en-sa-383",
+      "title": "Manuel Narváez \"El Bora\" destaca la importancia de la unidad en Santiago Ixcuintla",
+      "lead": "Durante un encuentro con pobladores de la localidad de Yago, Manuel Narváez, popularmente conocido como \"El Bora\", externó su gratitud por las muestras de respaldo recibidas, enfatizando que el centro de la labor polí...",
+      "paragraphs": [
+        "Durante un encuentro con pobladores de la localidad de Yago, Manuel Narváez, popularmente conocido como \"El Bora\", externó su gratitud por las muestras de respaldo recibidas, enfatizando que el centro de la labor política debe ser el bienestar de los hogares en el municipio de Santiago Ixcuintla.",
+        "El representante político señaló que mediante la colaboración coordinada y el contacto directo con la comunidad se consolidarán los objetivos planteados para la región, reiterando su disposición de trabajar de la mano con la ciudadanía bajo un esquema de equipo."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-06T02:27:57+00:00",
+      "fbPostId": "1511578112037084_122097109677575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-383-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 378,
       "slug": "violento-choque-deja-dos-automoviles-severamente-danados-en-naya-378",
