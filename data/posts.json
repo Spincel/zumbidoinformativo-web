@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-06T18:45:22+00:00"
+    "updatedAt": "2026-12-06T18:49:46+00:00"
   },
   "posts": [
+    {
+      "id": 442,
+      "slug": "exalcalde-recupera-su-libertad-tras-dos-anos-de-prision-preventi-442",
+      "title": "Exalcalde recupera su libertad tras dos años de prisión preventiva",
+      "lead": "Un tribunal determinó la absolución de un exalcalde, quien cumplió un periodo de dos años recluido bajo la medida cautelar de prisión preventiva sin que se dictara una sentencia condenatoria previa.",
+      "paragraphs": [
+        "Un tribunal determinó la absolución de un exalcalde, quien cumplió un periodo de dos años recluido bajo la medida cautelar de prisión preventiva sin que se dictara una sentencia condenatoria previa.",
+        "Tras el fallo judicial que decretó su inocencia o el cierre del proceso a su favor, el exfuncionario abandonó el centro penitenciario donde permanecía confinado desde el inicio de las indagatorias en su contra.",
+        "Un tema clave para el país. ¿Cuál es tu punto de vista?"
+      ],
+      "category": "nacional",
+      "publishedAt": "2026-12-06T18:49:46+00:00",
+      "fbPostId": "1511578112037084_122097679233575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-442-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 438,
       "slug": "fatal-volcadura-sobre-la-carretera-federal-15-deja-un-hombre-sin-438",
