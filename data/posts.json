@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-06T22:15:22+00:00"
+    "updatedAt": "2026-12-06T22:23:42+00:00"
   },
   "posts": [
+    {
+      "id": 470,
+      "slug": "despliegue-de-la-marina-en-rincon-de-guayabitos-genera-fuerte-mo-470",
+      "title": "Despliegue de la Marina en Rincón de Guayabitos genera fuerte movilización",
+      "lead": "Un operativo implementado por elementos de la Secretaría de Marina sorprendió a los habitantes y turistas en la localidad de Rincón de Guayabitos, ubicada en el municipio de Compostela, tras la presencia de un fuerte...",
+      "paragraphs": [
+        "Un operativo implementado por elementos de la Secretaría de Marina sorprendió a los habitantes y turistas en la localidad de Rincón de Guayabitos, ubicada en el municipio de Compostela, tras la presencia de un fuerte dispositivo de seguridad en la zona turística.",
+        "Durante las acciones de las fuerzas federales, se difundió la versión extraoficial sobre la posible captura de un hombre identificado con el apodo de \"El Negro Plazas\", quien presuntamente operaría como jefe de plaza en esta región del estado de Nayarit, aunque esta información permanece sin confirmación oficial.",
+        "La intervención militar transcurrió sin que se reportaran b4l4c3r4s o confrontaciones armadas, mientras que la presencia de los vehículos oficiales provocó expectación y registros visuales por parte de los ciudadanos en plataformas digitales, a la espera de que las instancias correspondientes brinden un informe oficial sobre los resultados de las acciones."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-06T22:23:42+00:00",
+      "fbPostId": "1511578112037084_122097770019575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-470-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 469,
       "slug": "motociclista-resulta-lesionado-tras-fuerte-choque-en-nayarit-469",
