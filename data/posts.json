@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-06T02:27:57+00:00"
+    "updatedAt": "2026-12-06T02:31:13+00:00"
   },
   "posts": [
     {
@@ -315,6 +315,37 @@
       "publishedAt": "2026-12-05T20:04:35+00:00",
       "fbPostId": "1511578112037084_122096928357575904",
       "media": [],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 317,
+      "slug": "nota-informativa-317",
+      "title": "Nota informativa",
+      "lead": "Nota informativa",
+      "paragraphs": [
+        "Nota informativa"
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-06T02:31:09+00:00",
+      "fbPostId": "1511578112037084_122097111291575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-317-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-317-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-317-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-317-3.jpg"
+        }
+      ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
     },
     {
