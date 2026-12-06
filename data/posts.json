@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-06T01:15:22+00:00"
+    "updatedAt": "2026-12-06T01:17:26+00:00"
   },
   "posts": [
+    {
+      "id": 369,
+      "slug": "anuncian-jornada-dominical-de-la-via-recreativa-para-las-familia-369",
+      "title": "Anuncian jornada dominical de la Vía Recreativa para las familias",
+      "lead": "Este fin de semana, la ciudadanía tendrá la oportunidad de disfrutar de una nueva edición de la Vía Recreativa, un espacio diseñado para la convivencia familiar y la recreación al aire libre.",
+      "paragraphs": [
+        "Este fin de semana, la ciudadanía tendrá la oportunidad de disfrutar de una nueva edición de la Vía Recreativa, un espacio diseñado para la convivencia familiar y la recreación al aire libre.",
+        "El evento se llevará a cabo durante el transcurso del próximo domingo, ofreciendo a los asistentes la posibilidad de realizar diversas actividades en un ambiente seguro y familiar."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-06T01:17:26+00:00",
+      "fbPostId": "1511578112037084_122097077169575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-369-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 363,
       "slug": "avanza-la-estructuracion-territorial-de-morena-rumbo-a-la-design-363",
