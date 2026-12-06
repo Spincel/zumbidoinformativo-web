@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-06T16:15:22+00:00"
+    "updatedAt": "2026-12-06T16:19:07+00:00"
   },
   "posts": [
+    {
+      "id": 428,
+      "slug": "asesinan-a-agente-municipal-tras-denunciar-desvio-de-recursos-fr-428",
+      "title": "Asesinan a agente municipal tras denunciar desvío de recursos frente al gobernador",
+      "lead": "Justo Guzmán de Jesús, agente municipal de Concepción Carrizal, fue privado de la vida en una agresión armada registrada este viernes 4 de diciembre en el municipio de Santiago Juxtlahuaca, Oaxaca. El fallecimiento fu...",
+      "paragraphs": [
+        "Justo Guzmán de Jesús, agente municipal de Concepción Carrizal, fue privado de la vida en una agresión armada registrada este viernes 4 de diciembre en el municipio de Santiago Juxtlahuaca, Oaxaca. El fallecimiento fue confirmado por la Fiscalía General del Estado, lo que propició la intervención de personal ministerial, peritos y agentes de investigación pertenecientes a la Vicefiscalía Regional de la Mixteca.",
+        "El h0m1c1d10 se perpetró a escasos ocho días de que la víctima increpara públicamente al alcalde Arsenio Mejía durante una visita oficial del gobernador Salomón Jara Cruz, realizada el pasado 26 de noviembre. En dicho evento, el representante comunitario reclamó la reducción de las participaciones anuales, las cuales habrían bajado de un millón 200 mil pesos a 500 mil pesos, y acusó al Ayuntamiento de acumular un adeudo superior a los dos millones de pesos.",
+        "Asimismo, Guzmán de Jesús afirmó poseer expedientes sobre una obra pública valuada en 850 mil pesos que presuntamente fue justificada por más de un millón 350 mil pesos. Pese a que el mandatario estatal prometió una audiencia en la capital del estado tras escuchar los señalamientos, la reunión programada no llegó a celebrarse antes del atentado."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-06T16:19:07+00:00",
+      "fbPostId": "1511578112037084_122097604167575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-428-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 417,
       "slug": "christian-martinoli-senala-la-falta-de-interes-sin-el-america-en-417",
