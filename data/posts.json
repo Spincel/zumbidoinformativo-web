@@ -4,9 +4,42 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-06T15:25:48+00:00"
+    "updatedAt": "2026-12-06T15:32:20+00:00"
   },
   "posts": [
+    {
+      "id": 415,
+      "slug": "choque-multiple-en-la-autopista-tepic-guadalajara-deja-dos-lesio-415",
+      "title": "Choque múltiple en la autopista Tepic-Guadalajara deja dos lesionados y vehículos destrozados",
+      "lead": "Un fuerte percance vial registrado durante la noche sobre el kilómetro 213 de la autopista Tepic - Guadalajara dejó un saldo de dos personas lesionadas y cuantiosos daños materiales en unidades que terminaron completa...",
+      "paragraphs": [
+        "Un fuerte percance vial registrado durante la noche sobre el kilómetro 213 de la autopista Tepic - Guadalajara dejó un saldo de dos personas lesionadas y cuantiosos daños materiales en unidades que terminaron completamente destrozadas. El incidente inicial ocurrió cuando una camioneta de carga colisionó por alcance contra un automóvil Nissan Sentra, proyectando a este último hacia el carril contrario de circulación tras un impacto severo.",
+        "Derivado de esta primera colisión, otro automóvil intentó frenar para evitar un choque, pero fue impactado en la parte posterior por otro automotor, cuyos tripulantes decidieron escapar de la zona al igual que los responsables del primer impacto. Tras el aviso a los números de emergencia, personal de la Policía Estatal división Caminos y paramédicos de la Policía Médica Táctica de GAMT arribaron al sitio para brindar atención médica a los dos heridos.",
+        "Las corporaciones de seguridad tomaron conocimiento de los hechos para realizar los procedimientos legales correspondientes, mientras se notificaba que una de las camionetas involucradas transportaba jitomates y huyó con rumbo al libramiento carretero de Tepic tras los sucesos."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-06T15:32:20+00:00",
+      "fbPostId": "1511578112037084_122097576735575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-415-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-415-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-415-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-415-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 410,
       "slug": "incidente-con-camion-recolector-en-tuxpan-410",
