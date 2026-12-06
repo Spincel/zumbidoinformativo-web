@@ -4,9 +4,33 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1511578112037084",
-    "updatedAt": "2026-12-06T18:18:41+00:00"
+    "updatedAt": "2026-12-06T18:18:50+00:00"
   },
   "posts": [
+    {
+      "id": 438,
+      "slug": "fatal-volcadura-sobre-la-carretera-federal-15-deja-un-hombre-sin-438",
+      "title": "Fatal volcadura sobre la carretera Federal 15 deja un hombre sin vida y una mujer grave",
+      "lead": "Un trágico percance vial registrado en la rúa federal provocó la mu3rt3 de una persona del sexo masculino y dejó a una mujer con lesiones de gravedad, luego de que el vehículo en el que viajaban sufriera un aparatoso...",
+      "paragraphs": [
+        "Un trágico percance vial registrado en la rúa federal provocó la mu3rt3 de una persona del sexo masculino y dejó a una mujer con lesiones de gravedad, luego de que el vehículo en el que viajaban sufriera un aparatoso accidente.",
+        "Los equipos de emergencia acudieron al lugar del siniestro para brindar los primeros auxilios a la sobreviviente, quien fue trasladada de urgencia a un hospital cercano para recibir atención médica especializada debido a su delicado estado de salud."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-06T18:18:50+00:00",
+      "fbPostId": "1511578112037084_122097661881575904",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-438-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-438-1.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 437,
       "slug": "ejecutan-a-lider-regional-de-catem-y-a-su-socio-en-veracruz-437",
