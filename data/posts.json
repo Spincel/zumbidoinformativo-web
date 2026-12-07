@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-07T20:56:06+00:00"
+    "updatedAt": "2026-12-07T21:03:39+00:00"
   },
   "posts": [
+    {
+      "id": 553,
+      "slug": "advierten-por-proliferacion-de-registros-urbanos-danados-en-naya-553",
+      "title": "Advierten por proliferación de registros urbanos dañados en Nayarit",
+      "lead": "El director de Protección Civil advirtió sobre un aumento en los reportes de registros en malas condiciones, tanto en el centro de la ciudad como en diversas áreas urbanas del estado. La alerta fue emitida durante un...",
+      "paragraphs": [
+        "El director de Protección Civil advirtió sobre un aumento en los reportes de registros en malas condiciones, tanto en el centro de la ciudad como en diversas áreas urbanas del estado. La alerta fue emitida durante un encuentro con medios de comunicación llevado a cabo en las instalaciones de la Ciudad de las Artes Indígenas.",
+        "El funcionario municipal indicó que gran parte de estos desperfectos provienen del periodo reciente de precipitaciones pluviales, por lo que enfatizó que las entidades responsables tienen la obligación de implementar revisiones y labores de mantenimiento.",
+        "En la zona urbana se pueden observar múltiples coladeras y registros abiertos o deteriorados sobre vialidades y banquetas, lo que constituye un riesgo permanente para las personas que caminan diariamente por esos sectores."
+      ],
+      "category": "comunidad",
+      "publishedAt": "2026-12-07T21:03:39+00:00",
+      "fbPostId": "1702980446226659_122098205091576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-553-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 550,
       "slug": "jaguares-pierde-la-serie-como-local-en-cerrado-encuentro-550",
