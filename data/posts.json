@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-07T21:26:06+00:00"
+    "updatedAt": "2026-12-07T21:38:20+00:00"
   },
   "posts": [
+    {
+      "id": 569,
+      "slug": "infante-de-cuatro-anos-cae-a-un-canal-de-riego-en-santiago-ixcui-569",
+      "title": "Infante de cuatro años cae a un canal de riego en Santiago Ixcuintla",
+      "lead": "Un menor de cuatro años de edad sufrió una caída dentro de un canal de riego ubicado en el municipio de Santiago Ixcuintla, Nayarit.",
+      "paragraphs": [
+        "Un menor de cuatro años de edad sufrió una caída dentro de un canal de riego ubicado en el municipio de Santiago Ixcuintla, Nayarit.",
+        "El incidente ocurrió específicamente a la altura de la zona conocida como la curva Los Tulipanes, según los datos preliminares disponibles sobre el suceso.",
+        "Las autoridades locales emitieron un aviso en el que señalaron que los pormenores de este acontecimiento y la situación del infante se darán a conocer conforme avance la cobertura."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-07T21:38:20+00:00",
+      "fbPostId": "1702980446226659_122098222401576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-569-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 562,
       "slug": "realiza-la-marina-operativos-aereos-en-zonas-serranas-de-nayarit-562",
