@@ -4,9 +4,42 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-07T22:04:15+00:00"
+    "updatedAt": "2026-12-07T22:13:18+00:00"
   },
   "posts": [
+    {
+      "id": 573,
+      "slug": "despliegan-operativos-de-seguridad-con-saldo-de-detenidos-y-deco-573",
+      "title": "Despliegan operativos de seguridad con saldo de detenidos y decomisos en Nayarit",
+      "lead": "Elementos de corporaciones de seguridad llevaron a cabo diversas movilizaciones estratégicas en diferentes demarcaciones del territorio nayarita, logrando el aseguramiento de múltiples indicios y la captura de presunt...",
+      "paragraphs": [
+        "Elementos de corporaciones de seguridad llevaron a cabo diversas movilizaciones estratégicas en diferentes demarcaciones del territorio nayarita, logrando el aseguramiento de múltiples indicios y la captura de presuntos implicados en actividades ilícitas.",
+        "Las acciones implementadas por las fuerzas del orden se desarrollaron de manera simultánea en distintos puntos geográficos del estado, concretando la privación de la libertad de los involucrados conforme a los protocolos establecidos.",
+        "Todo lo incautado durante las intervenciones tácticas quedó a disposición de las instancias competentes, las cuales darán seguimiento al proceso legal correspondiente para determinar la situación jurídica de los arrestados."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-07T22:13:18+00:00",
+      "fbPostId": "1702980446226659_122098271811576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-573-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-573-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-573-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-573-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 570,
       "slug": "nota-informativa-570",
