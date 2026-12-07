@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-07T22:13:42+00:00"
+    "updatedAt": "2026-12-07T22:20:17+00:00"
   },
   "posts": [
+    {
+      "id": 575,
+      "slug": "santa-claus-interviene-para-auxiliar-a-mujeres-durante-protesta-575",
+      "title": "Santa Claus interviene para auxiliar a mujeres durante protesta en la avenida Colosio de Tepic",
+      "lead": "Un grupo de familias de la colonia Nuevo Amanecer realizó una manifestación en la avenida Colosio, donde se registraron momentos de tensión y alarma luego de que el conductor de un taxi blanco presuntamente intentara...",
+      "paragraphs": [
+        "Un grupo de familias de la colonia Nuevo Amanecer realizó una manifestación en la avenida Colosio, donde se registraron momentos de tensión y alarma luego de que el conductor de un taxi blanco presuntamente intentara avanzar con su unidad hacia las mujeres que participaban en la protesta, lo que desató una confrontación verbal y provocó que los inconformes rodearan el vehículo.",
+        "En medio del altercado, un ciudadano disfrazado de Santa Claus, quien se encontraba en el sitio, intervino de manera directa para brindar auxilio a las mujeres y ayudar a calmar los ánimos durante el conato de conflicto con el transportista.",
+        "La movilización social generó diversas complicaciones en la circulación vial de la zona, por lo que se emitieron llamados preventivos a los automovilistas para que transiten con precaución y busquen vías alternas para llegar a sus destinos."
+      ],
+      "category": "comunidad",
+      "publishedAt": "2026-12-07T22:20:17+00:00",
+      "fbPostId": "1702980446226659_122098274133576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-575-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 574,
       "slug": "jasmin-bugarin-encabeza-proyectos-de-transformacion-en-el-munici-574",
