@@ -78,14 +78,101 @@ const ADSENSE_DEFAULTS = {
  * Puede configurarse con variables de entorno o en `data/posts.json` bajo `site.youtube`.
  */
 const YOUTUBE_DEFAULTS = {
-  channelUrl: process.env.YOUTUBE_CHANNEL_URL || "",
+  channelId: process.env.YOUTUBE_CHANNEL_ID || "UCbnkjMskm7vJehh8aClHrnQ",
+  channelUrl: process.env.YOUTUBE_CHANNEL_URL || "https://www.youtube.com/channel/UCbnkjMskm7vJehh8aClHrnQ",
+  apiKey: process.env.YOUTUBE_API_KEY || "",
   liveVideoId: process.env.YOUTUBE_LIVE_VIDEO_ID || "",
   isLive: process.env.YOUTUBE_IS_LIVE === "true",
-  title: process.env.YOUTUBE_LIVE_TITLE || "Zumbido TV · Transmisión en Vivo",
+  title: process.env.YOUTUBE_LIVE_TITLE || "Zumbido TV · Canal de YouTube y Transmisión en Vivo",
   description:
     process.env.YOUTUBE_LIVE_DESC ||
-    "Espacio preparado para noticieros en directo, cápsulas especiales, entrevistas y cobertura desde Nayarit y México.",
+    "Noticieros, cápsulas informativas, entrevistas y cobertura en directo desde Nayarit y México.",
 };
+
+function decodeXmlEntities(value) {
+  return String(value ?? "")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/&amp;/g, "&");
+}
+
+function parseYouTubeAtomFeed(xml) {
+  const entries = [];
+  const entryRegex = /<entry>([\s\S]*?)<\/entry>/g;
+  let match;
+  while ((match = entryRegex.exec(xml)) !== null) {
+    const block = match[1];
+    const idMatch = block.match(/<yt:videoId>([^<]+)<\/yt:videoId>/);
+    const titleMatch = block.match(/<title>([\s\S]*?)<\/title>/);
+    const pubMatch = block.match(/<published>([^<]+)<\/published>/);
+    const descMatch = block.match(/<media:description>([\s\S]*?)<\/media:description>/);
+    const thumbMatch = block.match(/<media:thumbnail[^>]+url="([^"]+)"/);
+    if (!idMatch) continue;
+    const id = idMatch[1].trim();
+    entries.push({
+      id,
+      title: decodeXmlEntities(titleMatch ? titleMatch[1].trim() : "Video de Zumbido Informativo"),
+      publishedAt: pubMatch ? pubMatch[1].trim() : "",
+      description: decodeXmlEntities(descMatch ? descMatch[1].trim() : ""),
+      thumbnail: thumbMatch ? decodeXmlEntities(thumbMatch[1].trim()) : `https://i.ytimg.com/vi/${id}/hqdefault.jpg`,
+      url: `https://www.youtube.com/watch?v=${encodeURIComponent(id)}`,
+    });
+  }
+  return entries;
+}
+
+async function fetchYouTubeVideos(youtube) {
+  const channelId = String(youtube.channelId || "").trim();
+  if (!channelId) return [];
+
+  if (youtube.apiKey && /^UC/.test(channelId)) {
+    const uploadsPlaylistId = "UU" + channelId.slice(2);
+    const videos = [];
+    let pageToken = "";
+    try {
+      for (let page = 0; page < 10; page += 1) {
+        const apiUrl =
+          `https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&maxResults=50&playlistId=${encodeURIComponent(uploadsPlaylistId)}&key=${encodeURIComponent(youtube.apiKey)}` +
+          (pageToken ? `&pageToken=${encodeURIComponent(pageToken)}` : "");
+        const res = await fetch(apiUrl, { signal: AbortSignal.timeout(6000) });
+        if (!res.ok) break;
+        const json = await res.json();
+        for (const item of json.items || []) {
+          const sn = item.snippet || {};
+          const vid = sn.resourceId?.videoId;
+          if (!vid) continue;
+          const thumb =
+            sn.thumbnails?.high?.url ||
+            sn.thumbnails?.medium?.url ||
+            `https://i.ytimg.com/vi/${vid}/hqdefault.jpg`;
+          videos.push({
+            id: vid,
+            title: sn.title || "Video de Zumbido Informativo",
+            publishedAt: sn.publishedAt || "",
+            description: sn.description || "",
+            thumbnail: thumb,
+            url: `https://www.youtube.com/watch?v=${encodeURIComponent(vid)}`,
+          });
+        }
+        if (!json.nextPageToken) break;
+        pageToken = json.nextPageToken;
+      }
+      if (videos.length) return videos;
+    } catch {}
+  }
+
+  try {
+    const feedUrl = `https://www.youtube.com/feeds/videos.xml?channel_id=${encodeURIComponent(channelId)}`;
+    const res = await fetch(feedUrl, { signal: AbortSignal.timeout(6000) });
+    if (!res.ok) return [];
+    const xml = await res.text();
+    return parseYouTubeAtomFeed(xml);
+  } catch {
+    return [];
+  }
+}
 
 function extractYouTubeId(raw) {
   const val = String(raw || "").trim();
@@ -596,30 +683,30 @@ function renderStyles() {
     .nav-list {
       display: flex;
       align-items: center;
-      gap: 0.35rem;
+      gap: 0.22rem;
       list-style: none;
       margin: 0;
-      padding: 0.5rem 0;
+      padding: 0.48rem 0;
       min-width: max-content;
     }
     .nav-list a {
       display: inline-flex;
       align-items: center;
-      gap: 0.4rem;
-      min-block-size: 40px;
-      padding: 0.35rem 0.9rem;
+      gap: 0.34rem;
+      min-block-size: 38px;
+      padding: 0.3rem 0.68rem;
       border-radius: 999px;
       text-decoration: none;
       font-weight: 600;
-      font-size: 0.88rem;
+      font-size: 0.83rem;
       color: var(--ink);
       white-space: nowrap;
       transition: background 0.15s ease, color 0.15s ease;
     }
     .nav-count {
-      font-size: 0.74rem;
+      font-size: 0.72rem;
       font-weight: 700;
-      padding: 0.08rem 0.42rem;
+      padding: 0.06rem 0.38rem;
       border-radius: 999px;
       background: rgba(25, 30, 26, 0.08);
       color: var(--muted);
@@ -1335,6 +1422,218 @@ function renderStyles() {
       text-decoration: none;
     }
     .live-tv-secondary:hover { background: rgba(255, 255, 255, 0.16); }
+    .live-play-facade {
+      position: relative;
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: 0;
+      padding: 0;
+      background: #0b100d;
+      cursor: pointer;
+    }
+    .live-play-facade img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.25s ease, filter 0.25s ease;
+    }
+    .live-play-facade:hover img {
+      transform: scale(1.03);
+      filter: brightness(0.85);
+    }
+    .live-play-badge {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      background: radial-gradient(circle, rgba(12, 18, 14, 0.35), rgba(12, 18, 14, 0.7));
+      color: #fff;
+    }
+    .live-play-circle {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: #d93829;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      transition: transform 0.18s ease, background 0.18s ease;
+    }
+    .live-play-facade:hover .live-play-circle {
+      transform: scale(1.08);
+      background: #ef4434;
+    }
+    .live-play-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 0.18rem 0.6rem;
+      border-radius: 999px;
+      background: rgba(12, 18, 14, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    /* Página y tarjetas de Videos de YouTube */
+    .videos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(315px, 100%), 1fr));
+      gap: 1.25rem;
+      margin-block-end: 2rem;
+    }
+    .video-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+    .video-card[hidden] { display: none; }
+    .video-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--border-strong);
+    }
+    .video-thumb-btn {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      padding: 0;
+      border: 0;
+      background: #0b100d;
+      cursor: pointer;
+      overflow: hidden;
+    }
+    .video-thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .video-thumb-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(10, 15, 11, 0.65), transparent 55%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .video-card-body {
+      padding: 0.95rem 1.1rem 1.05rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      flex: 1;
+    }
+    .video-card-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      line-height: 1.28;
+      color: var(--ink-strong);
+    }
+    .video-card-desc {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .video-card-foot {
+      margin-top: auto;
+      padding-top: 0.65rem;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    .video-play-link {
+      font: inherit;
+      font-weight: 700;
+      color: #b12424;
+      background: none;
+      border: 0;
+      padding: 0;
+      cursor: pointer;
+    }
+    html[data-theme="dark"] .video-play-link { color: #ff7a70; }
+    .video-play-link:hover { text-decoration: underline; }
+    .video-playlist-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem 1.2rem;
+      margin-block-end: 2.25rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .video-playlist-box summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--ink-strong);
+      list-style-position: inside;
+    }
+    .video-playlist-frame {
+      margin-top: 0.9rem;
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #0b100d;
+      border: 1px solid var(--border);
+    }
+    .video-playlist-frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    dialog.video-dialog {
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      padding: 0.85rem;
+      background: #101612;
+      color: #f5efe2;
+      width: min(94vw, 960px);
+      max-height: 92dvh;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    }
+    dialog.video-dialog[open] {
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+    }
+    dialog.video-dialog::backdrop {
+      background: rgba(10, 14, 11, 0.86);
+      backdrop-filter: blur(5px);
+    }
+    .video-dialog-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .video-dialog-stage iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
     .hero-panel {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -2429,44 +2728,90 @@ function renderHeroCarouselScript() {
   </script>`;
 }
 
-function renderYouTubeLiveSection(site) {
+function renderYouTubeLiveSection(site, youtubeVideos = []) {
   const yt = site.youtube;
   const videoId = extractYouTubeId(yt.liveVideoId);
+  const latestVideo = youtubeVideos[0] || null;
   const hasChannel = Boolean(yt.channelUrl);
-  const badgeText = yt.isLive || videoId ? "EN VIVO · ZUMBIDO TV" : "EN VIVO · PRÓXIMAMENTE";
+  const badgeText = yt.isLive || videoId ? "EN VIVO · ZUMBIDO TV" : latestVideo ? "ZUMBIDO TV · YOUTUBE" : "EN VIVO · PRÓXIMAMENTE";
 
-  const mediaFrameHtml = videoId
-    ? `<div class="live-tv-frame">
+  let mediaFrameHtml = "";
+  if (videoId) {
+    mediaFrameHtml = `
+      <div class="live-tv-frame">
         <iframe
           src="https://www.youtube-nocookie.com/embed/${escapeHtml(videoId)}?rel=0"
           title="${escapeHtml(yt.title)}"
           loading="lazy"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
           allowfullscreen></iframe>
-      </div>`
-    : `<div class="live-tv-frame">
+      </div>`;
+  } else if (latestVideo) {
+    mediaFrameHtml = `
+      <div class="live-tv-frame" id="live-tv-player-frame" style="padding:0;">
+        <button type="button" class="live-play-facade" id="live-play-facade" data-yt-id="${escapeHtml(latestVideo.id)}" data-yt-title="${escapeHtml(latestVideo.title)}" aria-label="Reproducir video: ${escapeHtml(latestVideo.title)}">
+          <img src="${escapeHtml(latestVideo.thumbnail)}" alt="${escapeHtml(latestVideo.title)}" loading="lazy">
+          <span class="live-play-badge">
+            <span class="live-play-circle" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg>
+            </span>
+            <span class="live-play-label">Reproducir último video</span>
+          </span>
+        </button>
+      </div>`;
+  } else {
+    mediaFrameHtml = `
+      <div class="live-tv-frame">
         <img class="live-studio-logo" src="/brand/logo.jpg" alt="Logo ${escapeHtml(site.name)}" width="56" height="56" loading="lazy">
         <span class="live-pill"><span class="live-dot" aria-hidden="true"></span>${escapeHtml(badgeText)}</span>
         <span style="font-size:0.84rem;font-weight:700;color:#f8f4eb;">Canal de YouTube listo para transmitir</span>
       </div>`;
+  }
 
-  const primaryCta = hasChannel
-    ? `<a class="btn-live" href="${escapeHtml(yt.channelUrl)}" target="_blank" rel="noopener noreferrer"><span class="live-dot" aria-hidden="true"></span>Suscribirse en YouTube ↗</a>`
-    : `<a class="btn-live" href="${escapeHtml(site.facebookPageUrl)}" target="_blank" rel="noopener noreferrer"><span class="live-dot" aria-hidden="true"></span>Seguir en Facebook mientras iniciamos ↗</a>`;
+  const primaryCta = `<a class="btn-live" href="/videos"><span class="live-dot" aria-hidden="true"></span>Ver todos los videos (${youtubeVideos.length}) →</a>`;
+  const channelCta = hasChannel
+    ? `<a class="live-tv-secondary" href="${escapeHtml(yt.channelUrl)}" target="_blank" rel="noopener noreferrer">Suscribirse en YouTube ↗</a>`
+    : "";
+
+  const headingText = !videoId && latestVideo ? latestVideo.title : yt.title;
+  const descText = !videoId && latestVideo && latestVideo.description ? latestVideo.description : yt.description;
 
   return `
   <section id="zumbido-live" class="live-tv-section" aria-label="Canal de YouTube y transmisiones en vivo">
     ${mediaFrameHtml}
     <div class="live-tv-info">
       <span class="live-pill"><span class="live-dot" aria-hidden="true"></span>${escapeHtml(badgeText)}</span>
-      <h2>${escapeHtml(yt.title)}</h2>
-      <p>${escapeHtml(yt.description)}</p>
+      <h2>${escapeHtml(headingText)}</h2>
+      <p>${escapeHtml(descText)}</p>
       <div class="live-tv-actions">
         ${primaryCta}
-        <a class="live-tv-secondary" href="https://t.me/autofpost_bot?start=reporte" target="_blank" rel="noopener noreferrer">Enviar tema o reporte ciudadano</a>
+        ${channelCta}
+        <a class="live-tv-secondary" href="https://t.me/autofpost_bot?start=reporte" target="_blank" rel="noopener noreferrer">Enviar tema ciudadano</a>
       </div>
     </div>
   </section>`;
+}
+
+function renderYouTubeLiveScript() {
+  return `
+  <script>
+    (() => {
+      const btn = document.getElementById('live-play-facade');
+      const frame = document.getElementById('live-tv-player-frame');
+      if (!btn || !frame) return;
+      btn.addEventListener('click', () => {
+        const id = btn.dataset.ytId || '';
+        const title = btn.dataset.ytTitle || 'Video de Zumbido Informativo';
+        if (!id) return;
+        const iframe = document.createElement('iframe');
+        iframe.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0';
+        iframe.title = title;
+        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        iframe.allowFullscreen = true;
+        frame.replaceChildren(iframe);
+      });
+    })();
+  </script>`;
 }
 
 function renderAdRail(position, adsense) {
@@ -2816,6 +3161,7 @@ function renderLayout({
       const count = countsByCategory[c.slug] || 0;
       return `<li><a href="/categoria/${c.slug}"${currentCategory === c.slug ? ' aria-current="page"' : ""}>${escapeHtml(c.label)} <span class="nav-count">${count}</span></a></li>`;
     }),
+    `<li><a href="/videos"${currentCategory === "__videos__" ? ' aria-current="page"' : ""}>Videos <span class="nav-count">${site.youtubeVideosCount ?? 0}</span></a></li>`,
   ].join("");
 
   const updatedText = site.updatedAt ? formatShortDateEs(site.updatedAt) : "";
@@ -2986,6 +3332,7 @@ function renderLayout({
           <h2 class="footer-heading">Canales</h2>
           <ul class="footer-links">
             <li><a href="${escapeHtml(site.facebookPageUrl)}" target="_blank" rel="noopener noreferrer">Página oficial en Facebook</a></li>
+            <li><a href="/videos">Videos de YouTube</a></li>
             <li><a href="${escapeHtml(site.youtube.channelUrl || "/#zumbido-live")}"${site.youtube.channelUrl ? ' target="_blank" rel="noopener noreferrer"' : ""}>Zumbido TV · YouTube En Vivo</a></li>
             <li><a href="/rss">Suscripción RSS</a></li>
             <li><a href="/sitemap.xml">Mapa del sitio</a></li>
@@ -3229,7 +3576,7 @@ function writePage(relPath, html) {
   writeFileSync(fullPath, html, "utf-8");
 }
 
-function build() {
+async function build() {
   const payload = JSON.parse(readFileSync(DATA_PATH, "utf-8"));
   const adsenseClientId = String(payload.site?.adsense?.clientId || ADSENSE_DEFAULTS.clientId || "").trim();
   const adsenseEnabled = Boolean(payload.site?.adsense?.enabled ?? ADSENSE_DEFAULTS.enabled);
@@ -3242,12 +3589,16 @@ function build() {
   };
 
   const youtube = {
+    channelId: String(payload.site?.youtube?.channelId || YOUTUBE_DEFAULTS.channelId || "").trim(),
     channelUrl: String(payload.site?.youtube?.channelUrl || YOUTUBE_DEFAULTS.channelUrl || "").trim(),
+    apiKey: String(payload.site?.youtube?.apiKey || YOUTUBE_DEFAULTS.apiKey || "").trim(),
     liveVideoId: String(payload.site?.youtube?.liveVideoId || YOUTUBE_DEFAULTS.liveVideoId || "").trim(),
     isLive: Boolean(payload.site?.youtube?.isLive ?? YOUTUBE_DEFAULTS.isLive),
     title: String(payload.site?.youtube?.title || YOUTUBE_DEFAULTS.title).trim(),
     description: String(payload.site?.youtube?.description || YOUTUBE_DEFAULTS.description).trim(),
   };
+
+  const youtubeVideos = await fetchYouTubeVideos(youtube);
 
   const site = {
     name: payload.site?.name || "Zumbido Informativo",
@@ -3257,6 +3608,7 @@ function build() {
     updatedAt: payload.site?.updatedAt || "",
     adsense,
     youtube,
+    youtubeVideosCount: youtubeVideos.length,
   };
   const posts = [...(payload.posts || [])].sort(
     (a, b) => new Date(b.publishedAt || 0).getTime() - new Date(a.publishedAt || 0).getTime()
@@ -3301,7 +3653,7 @@ function build() {
     </section>
   `;
 
-  const liveTvSection = renderYouTubeLiveSection(site);
+  const liveTvSection = renderYouTubeLiveSection(site, youtubeVideos);
 
   const filterChipsHtml = activeCategories.length
     ? `
@@ -3371,7 +3723,7 @@ function build() {
       site,
       posts,
       contentHtml: homeContent,
-      extraScript: `${renderHeroCarouselScript()}${renderFilterScript()}`,
+      extraScript: `${renderHeroCarouselScript()}${renderYouTubeLiveScript()}${renderFilterScript()}`,
     })
   );
 
@@ -3774,8 +4126,174 @@ function build() {
     );
   }
 
+  // 6. Página de Videos de YouTube (/videos)
+  const uploadsPlaylistId = /^UC/.test(youtube.channelId) ? "UU" + youtube.channelId.slice(2) : "";
+  const videosCardsHtml = youtubeVideos.length
+    ? `<section class="videos-grid" id="videos-grid" aria-label="Videos publicados en YouTube">
+        ${youtubeVideos
+          .map((v, idx) => {
+            const searchTxt = escapeHtml(`${v.title} ${v.description}`.toLowerCase());
+            const dateLabel = v.publishedAt ? formatCardDateEs(v.publishedAt) : "";
+            return `
+            <article class="video-card" data-video-search="${searchTxt}">
+              <button type="button" class="video-thumb-btn" data-yt-open="${escapeHtml(v.id)}" data-yt-title="${escapeHtml(v.title)}" data-yt-url="${escapeHtml(v.url)}" aria-label="Reproducir ${escapeHtml(v.title)}">
+                <img src="${escapeHtml(v.thumbnail)}" alt="${escapeHtml(v.title)}"${idx > 2 ? ' loading="lazy"' : ""}>
+                <span class="video-thumb-overlay">
+                  <span class="live-play-circle" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg>
+                  </span>
+                </span>
+              </button>
+              <div class="video-card-body">
+                <span class="cat-pill" style="--cat-accent:#b12424;--cat-accent-dark:#ff6b6b;">YouTube</span>
+                <h2 class="video-card-title">${escapeHtml(v.title)}</h2>
+                ${v.description ? `<p class="video-card-desc">${escapeHtml(v.description)}</p>` : ""}
+                <div class="video-card-foot">
+                  <span>${escapeHtml(dateLabel || "Canal oficial")}</span>
+                  <button type="button" class="video-play-link" data-yt-open="${escapeHtml(v.id)}" data-yt-title="${escapeHtml(v.title)}" data-yt-url="${escapeHtml(v.url)}">Ver video ▶</button>
+                </div>
+              </div>
+            </article>`;
+          })
+          .join("")}
+      </section>`
+    : `<div class="empty-box">
+        <h2>Próximamente nuevos videos en Zumbido TV</h2>
+        <p>En cuanto subas videos al canal oficial de YouTube aparecerán aquí automáticamente.</p>
+        <a class="btn-live" href="${escapeHtml(youtube.channelUrl)}" target="_blank" rel="noopener noreferrer">Visitar canal de YouTube ↗</a>
+      </div>`;
+
+  const playlistSectionHtml = uploadsPlaylistId
+    ? `<details class="video-playlist-box" id="youtube-full-playlist">
+        <summary>Abrir lista de reproducción completa del canal (todos los videos subidos)</summary>
+        <div class="video-playlist-frame" id="youtube-playlist-frame" data-playlist-id="${escapeHtml(uploadsPlaylistId)}"></div>
+      </details>`
+    : "";
+
+  const videosPageBody = `
+    <nav class="breadcrumb" aria-label="Ruta de navegación">
+      <a href="/">Portada</a>
+      <span aria-hidden="true">›</span>
+      <span aria-current="page">Videos de YouTube</span>
+    </nav>
+    <section class="category-banner" style="--cat-accent:#b12424;--cat-accent-dark:#ff6b6b;">
+      <div>
+        <span class="cat-pill" style="--cat-accent:#b12424;--cat-accent-dark:#ff6b6b;">Zumbido TV · YouTube</span>
+        <h1>Videos y Transmisiones</h1>
+        <p>Todos los videos publicados en el canal oficial de ${escapeHtml(site.name)} en YouTube, listos para reproducirse sin salir del portal.</p>
+      </div>
+      <div class="category-banner-aside">
+        <div class="category-count">${youtubeVideos.length} video(s) recientes sincronizados</div>
+        <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+          <a class="btn-live" href="${escapeHtml(youtube.channelUrl)}" target="_blank" rel="noopener noreferrer"><span class="live-dot" aria-hidden="true"></span>Suscribirse en YouTube ↗</a>
+        </div>
+        ${
+          youtubeVideos.length > 1
+            ? `<search>
+                <form onsubmit="return false;">
+                  <label for="video-search-input" class="sr-only">Buscar videos</label>
+                  <div class="search-box">
+                    <input type="search" id="video-search-input" placeholder="Buscar video..." autocorrect="off">
+                  </div>
+                </form>
+              </search>`
+            : ""
+        }
+      </div>
+    </section>
+    ${videosCardsHtml}
+    ${playlistSectionHtml}
+    <dialog id="youtube-player-dialog" class="video-dialog" closedby="any" aria-labelledby="yt-dialog-title">
+      <div class="lightbox-top">
+        <h2 id="yt-dialog-title">Reproductor de video</h2>
+        <div style="display:flex;gap:0.45rem;align-items:center;">
+          <a id="yt-dialog-ext" class="lightbox-close" style="text-decoration:none;" href="${escapeHtml(youtube.channelUrl)}" target="_blank" rel="noopener noreferrer">Abrir en YouTube ↗</a>
+          <form method="dialog">
+            <button type="submit" class="lightbox-close" autofocus>Cerrar</button>
+          </form>
+        </div>
+      </div>
+      <div class="video-dialog-stage">
+        <iframe id="yt-dialog-iframe" src="" title="Reproductor de YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
+    </dialog>
+  `;
+
+  const videosPageScript = `
+  <script>
+    (() => {
+      const dialog = document.getElementById('youtube-player-dialog');
+      const iframe = document.getElementById('yt-dialog-iframe');
+      const titleEl = document.getElementById('yt-dialog-title');
+      const extLink = document.getElementById('yt-dialog-ext');
+
+      if (dialog && iframe) {
+        for (const btn of document.querySelectorAll('[data-yt-open]')) {
+          btn.addEventListener('click', () => {
+            const id = btn.dataset.ytOpen || '';
+            const title = btn.dataset.ytTitle || 'Video de Zumbido Informativo';
+            const url = btn.dataset.ytUrl || ('https://www.youtube.com/watch?v=' + encodeURIComponent(id));
+            if (!id) return;
+            iframe.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0';
+            if (titleEl) titleEl.textContent = title;
+            if (extLink) extLink.href = url;
+            dialog.showModal();
+          });
+        }
+        dialog.addEventListener('close', () => {
+          iframe.src = '';
+        });
+      }
+
+      const playlistBox = document.getElementById('youtube-full-playlist');
+      const playlistFrame = document.getElementById('youtube-playlist-frame');
+      if (playlistBox && playlistFrame) {
+        playlistBox.addEventListener('toggle', () => {
+          if (playlistBox.open && !playlistFrame.querySelector('iframe')) {
+            const listId = playlistFrame.dataset.playlistId || '';
+            if (!listId) return;
+            const plIframe = document.createElement('iframe');
+            plIframe.src = 'https://www.youtube-nocookie.com/embed/videoseries?list=' + encodeURIComponent(listId);
+            plIframe.title = 'Lista completa de videos del canal';
+            plIframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+            plIframe.allowFullscreen = true;
+            playlistFrame.appendChild(plIframe);
+          }
+        });
+      }
+
+      const vInput = document.getElementById('video-search-input');
+      const vCards = [...document.querySelectorAll('[data-video-search]')];
+      if (vInput && vCards.length) {
+        vInput.addEventListener('input', () => {
+          const q = vInput.value.trim().toLowerCase();
+          for (const c of vCards) {
+            c.hidden = Boolean(q && !c.dataset.videoSearch.includes(q));
+          }
+        });
+      }
+    })();
+  </script>`;
+
+  writePage(
+    join("videos", "index.html"),
+    renderLayout({
+      title: `Videos de YouTube · ${site.name}`,
+      description: `Todos los videos y transmisiones de ${site.name} en YouTube.`,
+      canonicalUrl: `${site.domain}/videos`,
+      ogImage: youtubeVideos[0]?.thumbnail || `${site.domain}/brand/portada.jpg`,
+      ogType: "website",
+      currentCategory: "__videos__",
+      site,
+      posts,
+      contentHtml: videosPageBody,
+      extraScript: videosPageScript,
+    })
+  );
+
   const urls = [
     `${site.domain}/`,
+    `${site.domain}/videos`,
     `${site.domain}/rss`,
     ...legalPages.map((p) => `${site.domain}/${p.slug}`),
     ...CATEGORIES.map((c) => `${site.domain}/categoria/${c.slug}`),
@@ -3796,7 +4314,7 @@ ${urls.map((u) => `  <url><loc>${escapeXml(u)}</loc></url>`).join("\n")}
     writePage("ads.txt", `google.com, ${pubMatch[1]}, DIRECT, f08c47fec0942fa0\n`);
   }
 
-  console.log(`Built zumbidoinformativo-web: ${posts.length} post(s) -> ${DIST_DIR}`);
+  console.log(`Built zumbidoinformativo-web: ${posts.length} post(s), ${youtubeVideos.length} youtube video(s) -> ${DIST_DIR}`);
 }
 
-build();
+await build();
