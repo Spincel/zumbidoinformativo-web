@@ -58,6 +58,13 @@ const CATEGORIES = [
     accent: "#9a5b13",
     accentDark: "#e6a84c",
   },
+  {
+    slug: "consejo",
+    label: "Consejos Virales",
+    description: "Recomendaciones prácticas, datos útiles, bienestar y consejos virales para tu día a día.",
+    accent: "#b45309",
+    accentDark: "#f59e0b",
+  },
 ];
 
 const CATEGORY_BY_SLUG = Object.fromEntries(CATEGORIES.map((c) => [c.slug, c]));
