@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-07T22:55:30+00:00"
+    "updatedAt": "2026-12-07T23:01:48+00:00"
   },
   "posts": [
+    {
+      "id": 579,
+      "slug": "jornada-legislativa-en-nayarit-informes-y-reformas-de-movilidad-579",
+      "title": "Jornada legislativa en Nayarit: Informes y reformas de movilidad",
+      "lead": "A través de sus canales oficiales, el H. Congreso del Estado de Nayarit informó: Durante la sesión celebrada este jueves 3 de diciembre de 2026, la XXXIV Legislatura recibió el Informe Anual presentado por el titular...",
+      "paragraphs": [
+        "A través de sus canales oficiales, el H. Congreso del Estado de Nayarit informó: Durante la sesión celebrada este jueves 3 de diciembre de 2026, la XXXIV Legislatura recibió el Informe Anual presentado por el titular de la Comisión de Defensa de los Derechos Humanos del Estado de Nayarit, Carlos Alberto Prieto Godoy. Asimismo, los legisladores evaluaron la iniciativa enviada por el Poder Ejecutivo enfocada en modificar la Ley de Movilidad estatal respecto a tarifas preferenciales y concesiones del transporte público.",
+        "En el desarrollo de las actividades parlamentarias, el Pleno avaló las Leyes de Ingresos correspondientes al ejercicio fiscal 2027 para los municipios de Amatlán de Cañas, Del Nayar, Rosamorada, La Yesca y Jala. Por su parte, la diputada María Magdalena García Robles, representante del Partido del Trabajo, externó su postura sobre la extracción en minas de jal, señalando que respalda el crecimiento económico siempre y cuando este no dañe a las localidades ni al medio ambiente."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-07T23:01:48+00:00",
+      "fbPostId": "1702980446226659_122098294215576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-579-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-579-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-579-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-579-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 578,
       "slug": "el-llanto-de-amor-que-dio-vida-a-la-laguna-encantada-578",
