@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T01:02:16+00:00"
+    "updatedAt": "2026-12-08T01:38:36+00:00"
   },
   "posts": [
+    {
+      "id": 596,
+      "slug": "renovacion-en-areas-clave-del-ayuntamiento-de-tepic-y-aplazamien-596",
+      "title": "Renovación en áreas clave del Ayuntamiento de Tepic y aplazamiento de obra vial",
+      "lead": "Durante un encuentro con medios de comunicación celebrado en Tepic, Nayarit, se dieron a conocer diversas modificaciones dentro de la estructura administrativa municipal, destacando la llegada del ingeniero Max García...",
+      "paragraphs": [
+        "Durante un encuentro con medios de comunicación celebrado en Tepic, Nayarit, se dieron a conocer diversas modificaciones dentro de la estructura administrativa municipal, destacando la llegada del ingeniero Max García a la Dirección de Obras Públicas y del comandante René González a la Dirección Operativa de Seguridad Pública.",
+        "En la misma conferencia se informó que Guillermo Espitia quedó al frente de la Dirección de Aseo, mientras que en el Instituto de la Mujer se registró la dimisión de la maestra Magali por asuntos de carácter personal, quedando pendiente la designación de su relevo para el mes de enero.",
+        "Adicionalmente, las autoridades notificaron que la restricción vehicular contemplada en la calle 21 de febrero, en el tramo comprendido entre Guadalajara y las vías del tren, fue aplazada con el propósito de llevar a cabo labores de mantenimiento y reparación ante las condiciones de tránsito y los peligros detectados en el sector."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-08T01:38:36+00:00",
+      "fbPostId": "1702980446226659_122098358625576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-596-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 592,
       "slug": "fgr-vincula-a-proceso-a-cuatro-personas-detenidas-con-armamento-592",
