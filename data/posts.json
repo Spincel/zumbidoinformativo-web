@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T16:57:50+00:00"
+    "updatedAt": "2026-12-08T16:58:07+00:00"
   },
   "posts": [
+    {
+      "id": 636,
+      "slug": "nayarit-destaca-entre-los-cinco-estados-con-mayor-crecimiento-ec-636",
+      "title": "Nayarit destaca entre los cinco estados con mayor crecimiento económico proyectado para 2025",
+      "lead": "Proyecciones recientes ubican al estado de Nayarit dentro del grupo de las cinco entidades federativas que registrarán el mayor dinamismo financiero a nivel nacional durante el transcurso del año 2025.",
+      "paragraphs": [
+        "Proyecciones recientes ubican al estado de Nayarit dentro del grupo de las cinco entidades federativas que registrarán el mayor dinamismo financiero a nivel nacional durante el transcurso del año 2025.",
+        "Este avance económico posiciona a la región en una situación favorable en comparación con el resto del país, reflejando un incremento sostenido en sus indicadores productivos para el periodo señalado."
+      ],
+      "category": "nacional",
+      "publishedAt": "2026-12-08T16:58:06+00:00",
+      "fbPostId": "1702980446226659_122098949499576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-636-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 634,
       "slug": "localizan-sin-vida-a-velador-de-la-tercera-edad-en-pleno-centro-634",
