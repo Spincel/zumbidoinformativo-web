@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T20:47:21+00:00"
+    "updatedAt": "2026-12-08T20:52:24+00:00"
   },
   "posts": [
+    {
+      "id": 679,
+      "slug": "camioneta-cae-a-zanja-en-la-carretera-federal-15-a-la-altura-de-679",
+      "title": "Camioneta cae a zanja en la carretera federal 15 a la altura de San Cayetano",
+      "lead": "Una camioneta de color gris salió de la cinta asfáltica y terminó dentro de una zanja sobre la carretera federal 15, en el kilómetro 217 y a la altura de la colonia Guadalupe, en la localidad de San Cayetano, municipi...",
+      "paragraphs": [
+        "Una camioneta de color gris salió de la cinta asfáltica y terminó dentro de una zanja sobre la carretera federal 15, en el kilómetro 217 y a la altura de la colonia Guadalupe, en la localidad de San Cayetano, municipio de Tepic. El vehículo circulaba con dirección a la capital nayarita cuando el conductor perdió el control y se desvió del camino, lo que dejó únicamente daños materiales.",
+        "Elementos de la Policía Estatal de Caminos acudieron al lugar para tomar conocimiento del percance vial, mientras que el personal de grúas se encargó de realizar las maniobras necesarias para el rescate de la unidad."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-08T20:52:23+00:00",
+      "fbPostId": "1702980446226659_122099101173576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-679-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-679-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-679-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-679-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 677,
       "slug": "niega-policia-de-tepic-proteger-camioneta-sospechosa-durante-blo-677",
