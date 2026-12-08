@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T04:43:56+00:00"
+    "updatedAt": "2026-12-08T04:44:06+00:00"
   },
   "posts": [
+    {
+      "id": 614,
+      "slug": "congelamiento-de-carreteras-en-colorado-genera-carambola-nocturn-614",
+      "title": "Congelamiento de carreteras en Colorado genera carambola nocturna",
+      "lead": "Un drástico descenso en la temperatura provocó el congelamiento de las vías rápidas en el estado de Colorado, desencadenando una serie de colisiones múltiples que involucraron a automóviles particulares y camiones de...",
+      "paragraphs": [
+        "Un drástico descenso en la temperatura provocó el congelamiento de las vías rápidas en el estado de Colorado, desencadenando una serie de colisiones múltiples que involucraron a automóviles particulares y camiones de carga durante la noche.",
+        "A través de grabaciones difundidas en plataformas digitales se evidenció la magnitud de los siniestros viales, mostrando el asfalto cubierto de restos vehiculares y columnas de humo, además de la presencia de personas desplazándose a pie a las orillas del camino tras los impactos.",
+        "¿Ya aplicabas este tip o conoces otro mejor? Cuéntanos en los comentarios."
+      ],
+      "category": "consejo",
+      "publishedAt": "2026-12-08T04:44:06+00:00",
+      "fbPostId": "1702980446226659_122098442481576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-614-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 612,
       "slug": "tragico-accidente-en-san-cayetano-motociclista-fallece-tras-derr-612",
