@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T19:13:23+00:00"
+    "updatedAt": "2026-12-08T19:34:56+00:00"
   },
   "posts": [
+    {
+      "id": 660,
+      "slug": "movilidad-nayarit-prepara-sistema-para-validar-credenciales-y-av-660",
+      "title": "Movilidad Nayarit prepara sistema para validar credenciales y avanzar al modelo ruta-empresa",
+      "lead": "Tras la reciente reforma aprobada, la Secretaría de Movilidad de Nayarit implementará un sistema de monitoreo y validación de credenciales para la tarifa especial del transporte público, según informó la titular de la...",
+      "paragraphs": [
+        "Tras la reciente reforma aprobada, la Secretaría de Movilidad de Nayarit implementará un sistema de monitoreo y validación de credenciales para la tarifa especial del transporte público, según informó la titular de la dependencia, Sistiel Karime Buhaya Lora. El objetivo es prevenir el uso de documentos irregulares y evitar que la validación dependa exclusivamente del criterio de los operadores.",
+        "La dependencia cuenta con un plazo de 90 días para presentar el modelo de operación, periodo durante el cual las credenciales estudiantiles actuales se mantendrán vigentes mientras se unifica el sistema. Asimismo, la estrategia contempla impulsar la transición del esquema tradicional \"hombre-camión\" al modelo ruta-empresa, manteniendo la coordinación con comités ciudadanos para optimizar la cobertura en las colonias de Tepic."
+      ],
+      "category": "comunidad",
+      "publishedAt": "2026-12-08T19:34:55+00:00",
+      "fbPostId": "1702980446226659_122099047581576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-660-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 659,
       "slug": "atienden-salud-y-procesos-legales-en-penales-de-nayarit-con-nuev-659",
