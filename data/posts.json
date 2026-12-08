@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T18:27:53+00:00"
+    "updatedAt": "2026-12-08T18:28:25+00:00"
   },
   "posts": [
     {
@@ -22,6 +22,27 @@
         {
           "type": "image",
           "url": "/media/post-651-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 648,
+      "slug": "exgobernador-de-guerrero-enfrenta-proceso-legal-por-explotacion-648",
+      "title": "Exgobernador de Guerrero enfrenta proceso legal por explotación laboral",
+      "lead": "Un juez determinó la vinculación a proceso en contra del exgobernador de Guerrero tras ser señalado por el delito de explotación laboral, un caso que ha generado atención a nivel nacional por la gravedad de las acusac...",
+      "paragraphs": [
+        "Un juez determinó la vinculación a proceso en contra del exgobernador de Guerrero tras ser señalado por el delito de explotación laboral, un caso que ha generado atención a nivel nacional por la gravedad de las acusaciones.",
+        "Tras dictarse la resolución judicial, se ordenó que el imputado permanezca recluido en el penal federal del Altiplano, ubicado en el Estado de México, mientras continúan las etapas legales correspondientes del proceso.",
+        "¿Ya aplicabas este tip o conoces otro mejor? Cuéntanos en los comentarios."
+      ],
+      "category": "consejo",
+      "publishedAt": "2026-12-08T18:28:25+00:00",
+      "fbPostId": "1702980446226659_122099005893576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-648-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
