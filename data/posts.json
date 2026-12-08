@@ -4,9 +4,37 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T00:04:40+00:00"
+    "updatedAt": "2026-12-08T00:37:37+00:00"
   },
   "posts": [
+    {
+      "id": 588,
+      "slug": "localizan-sin-vida-a-menor-de-cuatro-anos-en-canal-de-riego-de-n-588",
+      "title": "Localizan sin vida a menor de cuatro años en canal de riego de Nayarit",
+      "lead": "Un menor de cuatro años de edad fue encontrado sin vida al interior de un canal de riego ubicado en la parte posterior de la conocida Gasolinera Rodríguez.",
+      "paragraphs": [
+        "Un menor de cuatro años de edad fue encontrado sin vida al interior de un canal de riego ubicado en la parte posterior de la conocida Gasolinera Rodríguez.",
+        "Tras el hallazgo del cuerpo del infante en el afluente referido, los datos confirmados señalan la ubicación exacta del suceso en las inmediaciones del establecimiento mencionado, sin que hasta el momento se hayan detallado mayores circunstancias sobre cómo ocurrieron los hechos."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-08T00:37:37+00:00",
+      "fbPostId": "1702980446226659_122098331103576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-588-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-588-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-588-2.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 585,
       "slug": "tragica-muerte-enluta-al-municipio-de-santiago-ixcuintla-585",
