@@ -4,9 +4,33 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T19:54:11+00:00"
+    "updatedAt": "2026-12-08T20:11:06+00:00"
   },
   "posts": [
+    {
+      "id": 672,
+      "slug": "rescatan-a-hombre-de-la-cajuela-y-detienen-a-cuatro-personas-en-672",
+      "title": "Rescatan a hombre de la cajuela y detienen a cuatro personas en Bahía de Banderas",
+      "lead": "Una fuerte movilización policial en la localidad de San José del Valle, municipio de Bahía de Banderas, derivó en el rescate de un hombre que era transportado en la cajuela de un automóvil Volkswagen Jetta color gris,...",
+      "paragraphs": [
+        "Una fuerte movilización policial en la localidad de San José del Valle, municipio de Bahía de Banderas, derivó en el rescate de un hombre que era transportado en la cajuela de un automóvil Volkswagen Jetta color gris, y en la detención de cuatro personas. El operativo se activó tras una llamada al 911 que alertó sobre una presunta privación ilegal de la libertad.",
+        "Las corporaciones de seguridad interceptaron el vehículo con dos tripulantes y aseguraron a dos motociclistas que presuntamente escoltaban la unidad. Versiones preliminares señalan que la víctima, quien presentaba huellas de golpes y recibió atención médica en el lugar, habría sido agredida y obligada a subir al vehículo por el supuesto robo de una herramienta. Los cuatro detenidos y los vehículos quedaron a disposición de la autoridad competente para el esclarecimiento de los hechos."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-08T20:11:06+00:00",
+      "fbPostId": "1702980446226659_122099073579576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-672-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-672-1.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 667,
       "slug": "egresados-del-tecnologico-de-tepic-desarrollan-sistema-de-cobro-667",
