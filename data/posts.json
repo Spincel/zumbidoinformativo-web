@@ -4,9 +4,42 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T05:51:18+00:00"
+    "updatedAt": "2026-12-08T05:56:00+00:00"
   },
   "posts": [
+    {
+      "id": 627,
+      "slug": "senalan-casos-de-presunto-nepotismo-en-la-nomina-del-ayuntamient-627",
+      "title": "Señalan casos de presunto nepotismo en la nómina del Ayuntamiento de Tepic",
+      "lead": "Diversas denuncias públicas y señalamientos ciudadanos han colocado bajo la lupa la estructura laboral del Ayuntamiento de Tepic, donde figuran familiares de funcionarios municipales. Entre los casos documentados dest...",
+      "paragraphs": [
+        "Diversas denuncias públicas y señalamientos ciudadanos han colocado bajo la lupa la estructura laboral del Ayuntamiento de Tepic, donde figuran familiares de funcionarios municipales. Entre los casos documentados destacan la inclusión de la hermana del síndico municipal —cuyas funciones de vigilancia de la hacienda pública están estipuladas en los artículos 72 y 73 de la Ley Municipal para el Estado de Nayarit—, así como los nombramientos de tres hermanas en el aparato de gobierno, incluyendo a una exregidora que actualmente ocupa un cargo edilicio y a otra integrante vinculada con la titularidad de Transparencia.",
+        "Asimismo, el Observatorio Ciudadano Nayarit aclaró información difundida en plataformas digitales y confirmó la presencia de la hija de una exregidora y actual directora de área en la nómina municipal, aunque precisó que las percepciones económicas diferían de lo publicado originalmente. Paralelamente, se ha solicitado al Ayuntamiento de Xalisco información sobre los criterios de contratación de la madre de la alcaldesa con licencia de Tepic, Geraldine Ponce Méndez.",
+        "Los señalamientos enfatizan que el artículo 67 de la Ley de Responsabilidades Administrativas del Estado de Nayarit tipifica el nepotismo cuando existe intervención directa o indirecta de servidores públicos en la contratación de parientes."
+      ],
+      "category": "comunidad",
+      "publishedAt": "2026-12-08T05:56:00+00:00",
+      "fbPostId": "1702980446226659_122098478109576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-627-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-627-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-627-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-627-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 626,
       "slug": "tragedia-en-santiago-ixcuintla-mujer-pierde-la-vida-por-asfixia-626",
