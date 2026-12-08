@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T19:34:56+00:00"
+    "updatedAt": "2026-12-08T19:36:57+00:00"
   },
   "posts": [
+    {
+      "id": 664,
+      "slug": "obra-inconclusa-en-la-zona-centro-de-tepic-provoca-trafico-vehic-664",
+      "title": "Obra inconclusa en la zona centro de Tepic provoca tráfico vehicular",
+      "lead": "Una obra que permanece sin ser atendida y sin acordonamiento genera problemas viales en el cruce de la avenida Allende y la calle Puebla, en la zona centro de Tepic.",
+      "paragraphs": [
+        "Una obra que permanece sin ser atendida y sin acordonamiento genera problemas viales en el cruce de la avenida Allende y la calle Puebla, en la zona centro de Tepic.",
+        "La situación ha provocado congestionamiento vial y frenos repentinos por parte de automovilistas que se percatan de la excavación abierta en la vialidad, por lo que se recomienda extremar precauciones al transitar por el lugar."
+      ],
+      "category": "comunidad",
+      "publishedAt": "2026-12-08T19:36:56+00:00",
+      "fbPostId": "1702980446226659_122099048763576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-664-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 660,
       "slug": "movilidad-nayarit-prepara-sistema-para-validar-credenciales-y-av-660",
