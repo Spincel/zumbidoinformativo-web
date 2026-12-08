@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T04:50:54+00:00"
+    "updatedAt": "2026-12-08T05:06:38+00:00"
   },
   "posts": [
+    {
+      "id": 621,
+      "slug": "diputado-jaime-cervantes-lanza-advertencia-politica-durante-su-s-621",
+      "title": "Diputado Jaime Cervantes lanza advertencia política durante su segundo informe",
+      "lead": "Durante un evento político con simpatizantes donde rindió su segundo informe de actividades, el diputado del Partido del Trabajo (PT), Jaime Cervantes, emitió un mensaje sobre su permanencia y presencia de cara al pro...",
+      "paragraphs": [
+        "Durante un evento político con simpatizantes donde rindió su segundo informe de actividades, el diputado del Partido del Trabajo (PT), Jaime Cervantes, emitió un mensaje sobre su permanencia y presencia de cara al proceso electoral en el distrito 11.",
+        "En su intervención transmitida en video desde el estrado, el legislador exclamó consignas partidistas y afirmó ante sus seguidores que continuará activo en la política, señalando de manera textual que \"hay Jaime Cervantes y hay PT para rato\"."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-08T05:06:38+00:00",
+      "fbPostId": "1702980446226659_122098454871576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-621-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 618,
       "slug": "cuidado-con-los-falsos-stickers-con-sonido-que-roban-tu-whatsapp-618",
