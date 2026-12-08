@@ -4,9 +4,31 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T04:44:25+00:00"
+    "updatedAt": "2026-12-08T04:50:19+00:00"
   },
   "posts": [
+    {
+      "id": 618,
+      "slug": "cuidado-con-los-falsos-stickers-con-sonido-que-roban-tu-whatsapp-618",
+      "title": "Cuidado con los falsos stickers con sonido que roban tu WhatsApp",
+      "lead": "Ciberdelitos en auge: circulan en TikTok y Facebook anuncios que prometen paquetes exclusivos de stickers con audio para WhatsApp, pero es una trampa para instalar aplicaciones maliciosas fuera de la tienda oficial.",
+      "paragraphs": [
+        "Ciberdelitos en auge: circulan en TikTok y Facebook anuncios que prometen paquetes exclusivos de stickers con audio para WhatsApp, pero es una trampa para instalar aplicaciones maliciosas fuera de la tienda oficial.",
+        "Estos archivos ocultos pueden leer tus mensajes, robar tus fotos, clonar contraseñas y secuestrar tu cuenta para estafar a tus contactos pidiendo dinero prestado en tu nombre.",
+        "Para blindar tu celular hoy mismo, nunca descargues apps de enlaces externos, activa la verificación en dos pasos en los ajustes de WhatsApp y comparte esta alerta con tus seres queridos.",
+        "Guarda este consejo y compártelo con alguien a quien le pueda servir hoy."
+      ],
+      "category": "consejo",
+      "publishedAt": "2026-12-08T04:50:19+00:00",
+      "fbPostId": "1702980446226659_122098446195576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-618-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 615,
       "slug": "llaman-a-moderar-la-velocidad-en-vialidades-615",
