@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T18:29:00+00:00"
+    "updatedAt": "2026-12-08T18:45:37+00:00"
   },
   "posts": [
     {
@@ -24,6 +24,38 @@
         {
           "type": "image",
           "url": "/media/post-656-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 653,
+      "slug": "instalan-buzon-navideno-en-el-municipio-de-tuxpan-para-recibir-c-653",
+      "title": "Instalan Buzón Navideño en el municipio de Tuxpan para recibir cartas de niñas y niños",
+      "lead": "El municipio de Tuxpan se prepara para celebrar las festividades decembrinas mediante la colocación de un Buzón Navideño, diseñado para que la niñez local pueda entregar sus tradicionales peticiones dirigidas a Santa...",
+      "paragraphs": [
+        "El municipio de Tuxpan se prepara para celebrar las festividades decembrinas mediante la colocación de un Buzón Navideño, diseñado para que la niñez local pueda entregar sus tradicionales peticiones dirigidas a Santa Claus.",
+        "La actividad se llevará a cabo los días 22 y 23 de diciembre en las instalaciones del Jardín Municipal de Tuxpan, sitio donde los asistentes tendrán la oportunidad de depositar sus cartas y capturar una fotografía con Santa Claus en un ambiente familiar."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-08T18:45:37+00:00",
+      "fbPostId": "1702980446226659_122099020383576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-653-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-653-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-653-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-653-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
