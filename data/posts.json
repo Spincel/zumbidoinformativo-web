@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T00:37:49+00:00"
+    "updatedAt": "2026-12-08T01:02:16+00:00"
   },
   "posts": [
+    {
+      "id": 592,
+      "slug": "fgr-vincula-a-proceso-a-cuatro-personas-detenidas-con-armamento-592",
+      "title": "FGR vincula a proceso a cuatro personas detenidas con armamento y explosivos en Acaponeta",
+      "lead": "La Fiscalía General de la República obtuvo la vinculación a proceso en contra de cuatro individuos que fueron asegurados en posesión de armamento, cartuchos útiles y material explosivo dentro del municipio de Acaponeta.",
+      "paragraphs": [
+        "La Fiscalía General de la República obtuvo la vinculación a proceso en contra de cuatro individuos que fueron asegurados en posesión de armamento, cartuchos útiles y material explosivo dentro del municipio de Acaponeta.",
+        "Durante la acción operativa, las autoridades aseguraron los artefactos bélicos y las municiones que transportaban los imputados, quienes quedaron a disposición de la instancia federal correspondiente para enfrentar los cargos imputados conforme a derecho."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-08T01:02:16+00:00",
+      "fbPostId": "1702980446226659_122098343721576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-592-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-592-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-592-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-592-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 589,
       "slug": "fgr-vincula-a-proceso-a-cuatro-personas-con-armas-y-explosivos-e-589",
