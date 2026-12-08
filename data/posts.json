@@ -4,9 +4,40 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T01:38:36+00:00"
+    "updatedAt": "2026-12-08T02:04:07+00:00"
   },
   "posts": [
+    {
+      "id": 599,
+      "slug": "nota-informativa-599",
+      "title": "Nota informativa",
+      "lead": "Nota informativa",
+      "paragraphs": [
+        "Nota informativa"
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-08T02:04:07+00:00",
+      "fbPostId": "1702980446226659_122098367631576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-599-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-599-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-599-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-599-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 596,
       "slug": "renovacion-en-areas-clave-del-ayuntamiento-de-tepic-y-aplazamien-596",
