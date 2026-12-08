@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T20:11:06+00:00"
+    "updatedAt": "2026-12-08T20:47:21+00:00"
   },
   "posts": [
+    {
+      "id": 677,
+      "slug": "niega-policia-de-tepic-proteger-camioneta-sospechosa-durante-blo-677",
+      "title": "Niega Policía de Tepic proteger camioneta sospechosa durante bloqueos",
+      "lead": "El director de la Policía Municipal de Tepic, José de Jesús Ibarra, rechazó las acusaciones sobre una supuesta protección a una camioneta sospechosa que circuló frente a elementos de seguridad durante los recientes bl...",
+      "paragraphs": [
+        "El director de la Policía Municipal de Tepic, José de Jesús Ibarra, rechazó las acusaciones sobre una supuesta protección a una camioneta sospechosa que circuló frente a elementos de seguridad durante los recientes bloqueos registrados en el estado el pasado martes, asegurando que nunca supieron quién viajaba en el vehículo.",
+        "El funcionario explicó que la unidad transitaba a exceso de velocidad y que, al detectarla, se solicitó apoyo por radio a las patrullas desplegadas en la ciudad, priorizando la vigilancia de los accesos y la protección de la ciudadanía para evitar que los bloqueos llegaran a las calles de la capital.",
+        "Asimismo, Ibarra indicó que los elementos municipales intervinieron de inmediato para evitar que un intento de bloqueo en las inmediaciones de Plaza Forum se agravara. El funcionario reconoció que posteriormente la Policía Estatal y la Marina realizaron una intervención de mayor alcance, al tiempo que defendió el trabajo de su corporación y aseguró que se mantuvo alerta ante el riesgo para las familias de Tepic."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-08T20:47:21+00:00",
+      "fbPostId": "1702980446226659_122099097717576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-677-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 672,
       "slug": "rescatan-a-hombre-de-la-cajuela-y-detienen-a-cuatro-personas-en-672",
