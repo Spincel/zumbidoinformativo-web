@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-07T23:01:48+00:00"
+    "updatedAt": "2026-12-08T00:04:40+00:00"
   },
   "posts": [
+    {
+      "id": 585,
+      "slug": "tragica-muerte-enluta-al-municipio-de-santiago-ixcuintla-585",
+      "title": "Trágica muerte enluta al municipio de Santiago Ixcuintla",
+      "lead": "Un lamentable suceso se registró en el municipio de Santiago Ixcuintla, donde una persona perdió la vida en circunstancias que han generado consternación entre los habitantes de esta región del estado de Nayarit.",
+      "paragraphs": [
+        "Un lamentable suceso se registró en el municipio de Santiago Ixcuintla, donde una persona perdió la vida en circunstancias que han generado consternación entre los habitantes de esta región del estado de Nayarit.",
+        "Los detalles específicos sobre cómo ocurrieron los hechos fueron reportados tras el incidente, movilizando a los servicios de emergencia locales hacia el sitio del percance para atender la situación conforme a los protocolos establecidos."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-08T00:04:40+00:00",
+      "fbPostId": "1702980446226659_122098319643576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-585-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 579,
       "slug": "jornada-legislativa-en-nayarit-informes-y-reformas-de-movilidad-579",
