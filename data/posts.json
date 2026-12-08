@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T05:50:44+00:00"
+    "updatedAt": "2026-12-08T05:51:18+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,30 @@
         {
           "type": "image",
           "url": "/media/post-626-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 625,
+      "slug": "uso-de-pirotecnia-provoca-el-incendio-de-una-motocicleta-en-tuxp-625",
+      "title": "Uso de pirotecnia provoca el incendio de una motocicleta en Tuxpan",
+      "lead": "Un grupo de jóvenes detonó artefactos pirotécnicos en el municipio de Tuxpan, Nayarit, lo que derivó en un incidente donde una motocicleta quedó envuelta en llamas.",
+      "paragraphs": [
+        "Un grupo de jóvenes detonó artefactos pirotécnicos en el municipio de Tuxpan, Nayarit, lo que derivó en un incidente donde una motocicleta quedó envuelta en llamas.",
+        "El fuego se propagó rápidamente sobre el vehículo motorizado tras el lanzamiento de los cuetes, generando daños materiales significativos en la unidad."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-08T05:51:18+00:00",
+      "fbPostId": "1702980446226659_122098476105576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-625-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-625-1.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
