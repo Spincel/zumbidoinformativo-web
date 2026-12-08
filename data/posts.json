@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T04:44:06+00:00"
+    "updatedAt": "2026-12-08T04:44:14+00:00"
   },
   "posts": [
+    {
+      "id": 615,
+      "slug": "llaman-a-moderar-la-velocidad-en-vialidades-615",
+      "title": "Llaman a moderar la velocidad en vialidades",
+      "lead": "Ante los riesgos latentes de accidentes viales, surge un llamado urgente dirigido a los automovilistas para reducir los límites de velocidad mientras circulan por las distintas arterias de la región.",
+      "paragraphs": [
+        "Ante los riesgos latentes de accidentes viales, surge un llamado urgente dirigido a los automovilistas para reducir los límites de velocidad mientras circulan por las distintas arterias de la región.",
+        "La moderación al conducir es fundamental para salvaguardar la integridad física tanto de los conductores como de los peatones, previniendo así percances que pongan en riesgo la vida humana en el estado."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-08T04:44:14+00:00",
+      "fbPostId": "1702980446226659_122098442607576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-615-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 614,
       "slug": "congelamiento-de-carreteras-en-colorado-genera-carambola-nocturn-614",
