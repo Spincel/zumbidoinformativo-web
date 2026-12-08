@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T18:28:25+00:00"
+    "updatedAt": "2026-12-08T18:29:00+00:00"
   },
   "posts": [
+    {
+      "id": 656,
+      "slug": "incertidumbre-en-nayarit-ante-la-desaparicion-de-un-menor-656",
+      "title": "Incertidumbre en Nayarit ante la desaparición de un menor",
+      "lead": "Una ficha de búsqueda urgente fue emitida en el estado de Nayarit para dar con el paradero de un menor de edad, cuya ausencia mantiene en máxima preocupación a sus familiares.",
+      "paragraphs": [
+        "Una ficha de búsqueda urgente fue emitida en el estado de Nayarit para dar con el paradero de un menor de edad, cuya ausencia mantiene en máxima preocupación a sus familiares.",
+        "Las corporaciones encargadas de los protocolos de localización han difundido las características físicas y señas particulares del infante con el propósito de acelerar su hallazgo, solicitando la colaboración ciudadana para aportar cualquier información veraz.",
+        "Hasta el momento, los datos proporcionados corresponden exclusivamente a la ficha oficial de alertamiento, a la espera de que surjan nuevos reportes sobre las labores de búsqueda en la entidad."
+      ],
+      "category": "leyenda",
+      "publishedAt": "2026-12-08T18:29:00+00:00",
+      "fbPostId": "1702980446226659_122099006421576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-656-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 651,
       "slug": "nota-informativa-651",
