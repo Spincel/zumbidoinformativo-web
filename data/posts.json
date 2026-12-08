@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T16:58:07+00:00"
+    "updatedAt": "2026-12-08T17:15:17+00:00"
   },
   "posts": [
+    {
+      "id": 641,
+      "slug": "inician-transmisiones-informativas-desde-la-capital-nayarita-641",
+      "title": "Inician transmisiones informativas desde la capital nayarita",
+      "lead": "Desde la ciudad de Tepic, Nayarit, se llevó a cabo una transmisión en vivo para ofrecer los pormenores de una conferencia de prensa convocada este día.",
+      "paragraphs": [
+        "Desde la ciudad de Tepic, Nayarit, se llevó a cabo una transmisión en vivo para ofrecer los pormenores de una conferencia de prensa convocada este día.",
+        "El encuentro con los medios locales permitió dar a conocer diversos posicionamientos y anuncios relevantes directamente desde el territorio nayarita."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-08T17:15:17+00:00",
+      "fbPostId": "1702980446226659_122098961949576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-641-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 636,
       "slug": "nayarit-destaca-entre-los-cinco-estados-con-mayor-crecimiento-ec-636",
