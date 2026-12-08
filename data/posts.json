@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T20:52:24+00:00"
+    "updatedAt": "2026-12-08T21:32:03+00:00"
   },
   "posts": [
+    {
+      "id": 682,
+      "slug": "vecinania-de-tepic-somete-y-ata-a-un-poste-a-presunto-ladron-tra-682",
+      "title": "Vecinanía de Tepic somete y ata a un poste a presunto ladrón tras hartazgo por robos",
+      "lead": "Un individuo fue retenido y amarrado a un poste en Tepic, Nayarit, por vecinos de la zona que lo señalaron como presunto responsable de diversos robos, ante un supuesto cansancio por la situación de inseguridad.",
+      "paragraphs": [
+        "Un individuo fue retenido y amarrado a un poste en Tepic, Nayarit, por vecinos de la zona que lo señalaron como presunto responsable de diversos robos, ante un supuesto cansancio por la situación de inseguridad.",
+        "Los habitantes intervinieron para detenerlo y dieron aviso a las autoridades. Hasta el momento no se ha informado si el sujeto fue entregado formalmente o si existe una denuncia en su contra, por lo que corresponderá a las instancias correspondientes determinar su posible responsabilidad a partir de estos señalamientos."
+      ],
+      "category": "comunidad",
+      "publishedAt": "2026-12-08T21:32:03+00:00",
+      "fbPostId": "1702980446226659_122099124405576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-682-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 679,
       "slug": "camioneta-cae-a-zanja-en-la-carretera-federal-15-a-la-altura-de-679",
