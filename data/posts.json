@@ -4,9 +4,40 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T02:04:07+00:00"
+    "updatedAt": "2026-12-08T02:36:00+00:00"
   },
   "posts": [
+    {
+      "id": 600,
+      "slug": "mexico-y-estados-unidos-celebran-la-segunda-sesion-del-grupo-de-600",
+      "title": "MÉXICO Y ESTADOS UNIDOS CELEBRAN LA SEGUNDA SESIÓN DEL GRUPO DE IMPLEMENTACIÓN BILATERAL EN MATERIA DE SEGURIDAD",
+      "lead": "MÉXICO Y ESTADOS UNIDOS CELEBRAN LA SEGUNDA SESIÓN DEL GRUPO DE IMPLEMENTACIÓN BILATERAL EN MATERIA DE SEGURIDAD.… Ver más",
+      "paragraphs": [
+        "MÉXICO Y ESTADOS UNIDOS CELEBRAN LA SEGUNDA SESIÓN DEL GRUPO DE IMPLEMENTACIÓN BILATERAL EN MATERIA DE SEGURIDAD.… Ver más"
+      ],
+      "category": "nacional",
+      "publishedAt": "2026-12-08T02:36:00+00:00",
+      "fbPostId": "1702980446226659_122098379733576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-600-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-600-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-600-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-600-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 599,
       "slug": "nota-informativa-599",
