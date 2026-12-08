@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T04:44:14+00:00"
+    "updatedAt": "2026-12-08T04:44:25+00:00"
   },
   "posts": [
     {
@@ -65,6 +65,26 @@
         {
           "type": "image",
           "url": "/media/post-612-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 610,
+      "slug": "luto-en-santiago-ixcuintla-por-la-partida-de-rocio-610",
+      "title": "Luto en Santiago Ixcuintla por la partida de Rocío",
+      "lead": "El municipio nayarita de Santiago Ixcuintla se encuentra consternado tras el sensible fallecimiento de Rocío, un acontecimiento que ha generado numerosas muestras de dolor y solidaridad entre los habitantes de la dema...",
+      "paragraphs": [
+        "El municipio nayarita de Santiago Ixcuintla se encuentra consternado tras el sensible fallecimiento de Rocío, un acontecimiento que ha generado numerosas muestras de dolor y solidaridad entre los habitantes de la demarcación.",
+        "Familiares, amigos y miembros de la comunidad local se han unido en diversas expresiones de duelo para rendir homenaje a su memoria y acompañar a sus seres queridos en este difícil momento."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-08T04:44:25+00:00",
+      "fbPostId": "1702980446226659_122098442877576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-610-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
