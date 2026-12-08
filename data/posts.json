@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T05:56:00+00:00"
+    "updatedAt": "2026-12-08T14:27:41+00:00"
   },
   "posts": [
+    {
+      "id": 632,
+      "slug": "emiten-pronostico-meteorologico-con-probabilidad-de-precipitacio-632",
+      "title": "Emiten pronóstico meteorológico con probabilidad de precipitaciones para este 8 de diciembre",
+      "lead": "El Servicio Meteorológico ha dado a conocer el pronóstico oficial de precipitaciones correspondiente a este día 8 de diciembre de 2026, advirtiendo sobre las condiciones climatológicas previstas en las distintas regio...",
+      "paragraphs": [
+        "El Servicio Meteorológico ha dado a conocer el pronóstico oficial de precipitaciones correspondiente a este día 8 de diciembre de 2026, advirtiendo sobre las condiciones climatológicas previstas en las distintas regiones del país.",
+        "Las autoridades en la materia exhortan a la ciudadanía a mantenerse informada a través de los canales oficiales sobre el desarrollo de estos eventos atmosféricos y a tomar las precauciones necesarias ante cualquier cambio en el clima."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-08T14:27:41+00:00",
+      "fbPostId": "1702980446226659_122098837101576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-632-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 627,
       "slug": "senalan-casos-de-presunto-nepotismo-en-la-nomina-del-ayuntamient-627",
