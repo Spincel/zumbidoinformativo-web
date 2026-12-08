@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T21:32:17+00:00"
+    "updatedAt": "2026-12-08T22:25:34+00:00"
   },
   "posts": [
+    {
+      "id": 692,
+      "slug": "anuncian-mas-de-300-vehiculos-para-reforzar-la-seguridad-en-sina-692",
+      "title": "Anuncian más de 300 vehículos para reforzar la seguridad en Sinaloa con entrega inicial en Mazatlán",
+      "lead": "Se anunció la incorporación de más de 300 vehículos para reforzar la seguridad en la región, destacando la importancia de incrementar los patrullajes y mejorar el equipamiento policial en colonias y comunidades, tras...",
+      "paragraphs": [
+        "Se anunció la incorporación de más de 300 vehículos para reforzar la seguridad en la región, destacando la importancia de incrementar los patrullajes y mejorar el equipamiento policial en colonias y comunidades, tras concretarse la entrega de 147 unidades en Mazatlán.",
+        "Durante la transmisión se mostraron imágenes aéreas y a nivel de piso de decenas de unidades vehiculares y patrullas dispuestas para operaciones de seguridad, con la participación de personal de seguridad e instituciones de interpretación en lengua de señas mexicana."
+      ],
+      "category": "comunidad",
+      "publishedAt": "2026-12-08T22:25:34+00:00",
+      "fbPostId": "1702980446226659_122099151273576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-692-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 683,
       "slug": "motociclista-derrapa-y-es-auxiliado-en-el-boulevard-tepic-xalisc-683",
