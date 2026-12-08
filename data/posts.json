@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T19:53:44+00:00"
+    "updatedAt": "2026-12-08T19:54:01+00:00"
   },
   "posts": [
+    {
+      "id": 666,
+      "slug": "movimiento-ciudadano-y-levantate-nayarit-formalizan-alianza-y-an-666",
+      "title": "Movimiento Ciudadano y ¡Levántate Nayarit! formalizan alianza y anuncian precandidatura de Gustavo Ayón",
+      "lead": "Los partidos Movimiento Ciudadano (MC) y ¡Levántate Nayarit! (LN) concretaron una alianza política mediante la cual distribuirán de manera proporcional las candidaturas a presidencias municipales, diputaciones y regid...",
+      "paragraphs": [
+        "Los partidos Movimiento Ciudadano (MC) y ¡Levántate Nayarit! (LN) concretaron una alianza política mediante la cual distribuirán de manera proporcional las candidaturas a presidencias municipales, diputaciones y regidurías conforme a la ley.",
+        "Durante el anuncio, realizado en conferencia de prensa, se confirmó también que Gustavo Ayón se registrará la próxima semana como precandidato a gobernador de Nayarit."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-08T19:54:01+00:00",
+      "fbPostId": "1702980446226659_122099062653576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-666-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 664,
       "slug": "obra-inconclusa-en-la-zona-centro-de-tepic-provoca-trafico-vehic-664",
