@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T04:42:49+00:00"
+    "updatedAt": "2026-12-08T04:43:56+00:00"
   },
   "posts": [
+    {
+      "id": 612,
+      "slug": "tragico-accidente-en-san-cayetano-motociclista-fallece-tras-derr-612",
+      "title": "Trágico accidente en San Cayetano: motociclista fallece tras derrapar",
+      "lead": "Un conductor de motocicleta perdió la vida la noche anterior sobre la carretera federal 200, específicamente en la zona correspondiente a la localidad de San Cayetano, municipio de Tepic, Nayarit. El incidente ocurrió...",
+      "paragraphs": [
+        "Un conductor de motocicleta perdió la vida la noche anterior sobre la carretera federal 200, específicamente en la zona correspondiente a la localidad de San Cayetano, municipio de Tepic, Nayarit. El incidente ocurrió cuando el tripulante perdió el control de su unidad de dos ruedas, lo que provocó una aparatosa caída sobre la carpeta asfáltica.",
+        "Tras el reporte del percance, los servicios de emergencia acudieron al lugar de los hechos para brindar los primeros auxilios; sin embargo, los paramédicos confirmaron que la víctima ya no contaba con signos vitales debido a la gravedad de las lesiones sufridas durante el derrape.",
+        "Personal del Servicio Médico Forense y de la Fiscalía General del Estado arribaron al sitio para realizar el levantamiento del cuerpo e iniciar con los trámites legales correspondientes que permitan esclarecer oficialmente las circunstancias del incidente vial."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-08T04:43:56+00:00",
+      "fbPostId": "1702980446226659_122098442277576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-612-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 607,
       "slug": "poder-judicial-de-nayarit-impulsa-la-digitalizacion-de-sus-servi-607",
