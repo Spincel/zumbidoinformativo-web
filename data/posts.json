@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T18:45:37+00:00"
+    "updatedAt": "2026-12-08T19:13:16+00:00"
   },
   "posts": [
+    {
+      "id": 658,
+      "slug": "invitan-a-presentar-quejas-sobre-contenidos-de-radio-y-televisio-658",
+      "title": "Invitan a presentar quejas sobre contenidos de radio y televisión",
+      "lead": "Las audiencias que tengan alguna inconformidad sobre los contenidos transmitidos en la radio o la televisión ya pueden presentarla directamente ante la Persona Defensora de las Audiencias del medio correspondiente.",
+      "paragraphs": [
+        "Las audiencias que tengan alguna inconformidad sobre los contenidos transmitidos en la radio o la televisión ya pueden presentarla directamente ante la Persona Defensora de las Audiencias del medio correspondiente.",
+        "Para consultar los datos de contacto y hacer valer sus derechos, los interesados pueden ingresar al sitio web oficial portal.crt.gob.mx/derechos-audiencias, contribuyendo así a la mejora de la programación."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-08T19:13:16+00:00",
+      "fbPostId": "1702980446226659_122099034951576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-658-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 656,
       "slug": "incertidumbre-en-nayarit-ante-la-desaparicion-de-un-menor-656",
