@@ -4,9 +4,38 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T21:32:03+00:00"
+    "updatedAt": "2026-12-08T21:32:17+00:00"
   },
   "posts": [
+    {
+      "id": 683,
+      "slug": "motociclista-derrapa-y-es-auxiliado-en-el-boulevard-tepic-xalisc-683",
+      "title": "Motociclista derrapa y es auxiliado en el boulevard Tepic-Xalisco",
+      "lead": "Un motociclista recibió atención médica oportuna tras sufrir un derrape mientras circulaba por el boulevard Tepic-Xalisco, de acuerdo con la información emitida por la Secretaría de Seguridad y Protección Ciudadana de...",
+      "paragraphs": [
+        "Un motociclista recibió atención médica oportuna tras sufrir un derrape mientras circulaba por el boulevard Tepic-Xalisco, de acuerdo con la información emitida por la Secretaría de Seguridad y Protección Ciudadana de Nayarit.",
+        "En el sitio, personal del Grupo de Atención Médica Táctica (GAMT) se encargó de estabilizar y valorar al lesionado, labor que realizaron en coordinación con paramédicos de la Cruz Roja Mexicana, quienes finalmente concretaron su traslado a un hospital.",
+        "Un tema clave para el país. ¿Cuál es tu punto de vista?"
+      ],
+      "category": "nacional",
+      "publishedAt": "2026-12-08T21:32:17+00:00",
+      "fbPostId": "1702980446226659_122099124627576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-683-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-683-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-683-2.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 682,
       "slug": "vecinania-de-tepic-somete-y-ata-a-un-poste-a-presunto-ladron-tra-682",
