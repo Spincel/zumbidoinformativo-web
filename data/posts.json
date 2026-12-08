@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T19:36:57+00:00"
+    "updatedAt": "2026-12-08T19:53:14+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,26 @@
         {
           "type": "image",
           "url": "/media/post-664-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 662,
+      "slug": "ejecutan-segunda-orden-de-aprehension-contra-alcaldesa-de-valle-662",
+      "title": "Ejecutan segunda orden de aprehensión contra alcaldesa de Valle de Bravo por secuestro",
+      "lead": "La situación jurídica de Michelle Núñez Ponce, alcaldesa de Valle de Bravo, Estado de México, se complicó tras cumplimentarse una segunda orden de aprehensión en su contra, en esta ocasión por su presunta participació...",
+      "paragraphs": [
+        "La situación jurídica de Michelle Núñez Ponce, alcaldesa de Valle de Bravo, Estado de México, se complicó tras cumplimentarse una segunda orden de aprehensión en su contra, en esta ocasión por su presunta participación en el delito de s3cu3str0. Fuentes de la Fiscalía General de Justicia del Estado de México (FGJEM) informaron que el nuevo mandamiento judicial fue ejecutado mientras la funcionaria permanecía recluida en el penal de Santiaguito, en Almoloya de Juárez, luego de ser detenida el pasado 3 de diciembre durante el Operativo Enjambre.",
+        "Hasta el momento, la institución de procuración de justicia no ha dado a conocer la identidad de la presunta víctima ni las circunstancias específicas en las que se habría cometido el ilícito. Con esta nueva orden judicial, la presidenta municipal suma dos procesos penales en su contra mientras continúan las indagatorias."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-08T19:53:13+00:00",
+      "fbPostId": "1702980446226659_122099061771576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-662-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
