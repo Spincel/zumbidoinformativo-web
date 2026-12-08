@@ -4,9 +4,28 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T02:36:15+00:00"
+    "updatedAt": "2026-12-08T04:42:36+00:00"
   },
   "posts": [
+    {
+      "id": 606,
+      "slug": "garantiza-la-uan-pago-puntual-de-400-millones-en-aguinaldos-606",
+      "title": "GARANTIZA LA UAN PAGO PUNTUAL DE 400 MILLONES EN AGUINALDOS",
+      "lead": "GARANTIZA LA UAN PAGO PUNTUAL DE 400 MILLONES EN AGUINALDOS… Ver más",
+      "paragraphs": [
+        "GARANTIZA LA UAN PAGO PUNTUAL DE 400 MILLONES EN AGUINALDOS… Ver más"
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-08T04:42:36+00:00",
+      "fbPostId": "1702980446226659_122098440501576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-606-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 600,
       "slug": "mexico-y-estados-unidos-celebran-la-segunda-sesion-del-grupo-de-600",
