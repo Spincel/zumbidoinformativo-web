@@ -1106,17 +1106,19 @@ function renderStyles() {
     .hero-showcase {
       margin-block: 1.15rem 1.25rem;
       display: grid;
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
       gap: 1.15rem;
       align-items: stretch;
     }
     @media (min-width: 900px) {
       .hero-showcase {
-        grid-template-columns: 1.38fr 1fr;
+        grid-template-columns: minmax(0, 1.38fr) minmax(0, 1fr);
       }
     }
     .hero-stage {
       position: relative;
+      inline-size: 100%;
+      min-inline-size: 0;
       background: #101612;
       border: 1px solid var(--border);
       border-radius: var(--radius);
@@ -1642,6 +1644,7 @@ function renderStyles() {
       border: 0;
     }
     .hero-panel {
+      min-inline-size: 0;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
