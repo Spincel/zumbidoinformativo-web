@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T01:25:33+00:00"
+    "updatedAt": "2026-12-09T01:29:49+00:00"
   },
   "posts": [
+    {
+      "id": 706,
+      "slug": "corte-de-circulacion-en-avenida-insurgentes-deja-a-motociclista-706",
+      "title": "Corte de circulación en avenida Insurgentes deja a motociclista lesionado en Tepic",
+      "lead": "Un percance vial ocurrido en el cruce de la avenida Insurgentes y la calle Francisco I. Madero, en la colonia Burócrata Federal de Tepic, involucró a una camioneta de color rojo y a una motocicleta tipo scooter que ci...",
+      "paragraphs": [
+        "Un percance vial ocurrido en el cruce de la avenida Insurgentes y la calle Francisco I. Madero, en la colonia Burócrata Federal de Tepic, involucró a una camioneta de color rojo y a una motocicleta tipo scooter que circulaban en sentido de poniente a oriente con salida a Guadalajara.",
+        "De acuerdo con el reporte en el sitio, la maniobra realizada por el conductor de la camioneta para incorporarse provocó un corte de circulación al motociclista que transitaba por el carril izquierdo, lo que derivó en un impacto en la defensa posterior izquierda de la unidad. Personal de la unidad médica de la Policía Municipal atendió en el lugar al motociclista por una probable lesión en un brazo, sin que requiriera traslado hospitalario, haciéndose cargo la Policía Vial de Tepic."
+      ],
+      "category": "comunidad",
+      "publishedAt": "2026-12-09T01:29:49+00:00",
+      "fbPostId": "1702980446226659_122099241291576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-706-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 702,
       "slug": "carambola-en-la-avenida-de-los-insurgentes-de-tepic-deja-tres-le-702",
