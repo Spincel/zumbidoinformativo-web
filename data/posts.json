@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T14:06:15+00:00"
+    "updatedAt": "2026-12-09T14:06:24+00:00"
   },
   "posts": [
+    {
+      "id": 738,
+      "slug": "reportan-salida-de-camino-de-vehiculo-en-la-carretera-federal-20-738",
+      "title": "Reportan salida de camino de vehículo en la carretera federal 200",
+      "lead": "La noche de este martes se registró la salida de camino de un vehículo sobre la carretera federal 200, en el tramo comprendido entre San Pancho y La Loma. Tras el reporte, personal de la Comisión Nacional de Emergenci...",
+      "paragraphs": [
+        "La noche de este martes se registró la salida de camino de un vehículo sobre la carretera federal 200, en el tramo comprendido entre San Pancho y La Loma. Tras el reporte, personal de la Comisión Nacional de Emergencias, base San Pancho, se trasladó al lugar para atender la situación y revisar la zona del percance entre la maleza durante la oscuridad.",
+        "Hasta el momento se desconoce si hay personas lesionadas, por lo que se espera mayor información sobre lo ocurrido. Ante estos hechos, se recomienda a los automovilistas reducir la velocidad y conducir con precaución al transitar por la zona."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-09T14:06:24+00:00",
+      "fbPostId": "1702980446226659_122099728419576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-738-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 735,
       "slug": "volcadura-de-trailer-interrumpe-la-circulacion-en-la-carretera-f-735",
