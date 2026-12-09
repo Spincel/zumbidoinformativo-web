@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T16:15:48+00:00"
+    "updatedAt": "2026-12-09T16:15:55+00:00"
   },
   "posts": [
+    {
+      "id": 750,
+      "slug": "cierran-paso-vehicular-en-la-autopista-tepicpuerto-vallarta-por-750",
+      "title": "Cierran paso vehicular en la autopista Tepic–Puerto Vallarta por accidente en Bahía de Banderas",
+      "lead": "Se reporta el cierre total del paso vehicular en la carretera federal 200D (autopista Tepic–Puerto Vallarta), específicamente a la altura del kilómetro 115, en el tramo que comprende de El Monteón hacia Bucerías, dent...",
+      "paragraphs": [
+        "Se reporta el cierre total del paso vehicular en la carretera federal 200D (autopista Tepic–Puerto Vallarta), específicamente a la altura del kilómetro 115, en el tramo que comprende de El Monteón hacia Bucerías, dentro del municipio de Bahía de Banderas.",
+        "La interrupción de la circulación obedece a un accidente que invade ambos carriles de la vía. Las autoridades competentes se encuentran en el lugar para brindar la atención correspondiente, por lo que se exhorta a los automovilistas a extremar precauciones, respetar los señalamientos viales y no exceder los límites de velocidad."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-09T16:15:55+00:00",
+      "fbPostId": "1702980446226659_122099824953576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-750-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 749,
       "slug": "supervisan-construccion-de-nuevo-edificio-en-el-instituto-tecnol-749",
