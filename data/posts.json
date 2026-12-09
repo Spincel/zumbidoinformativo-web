@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T20:43:41+00:00"
+    "updatedAt": "2026-12-09T21:04:14+00:00"
   },
   "posts": [
     {
@@ -107,6 +107,30 @@
         {
           "type": "image",
           "url": "/media/post-794-2.png"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 793,
+      "slug": "inteligencia-artificial-en-tu-dia-a-dia-bendicion-o-dolor-de-cab-793",
+      "title": "🤖 INTELIGENCIA ARTIFICIAL EN TU DÍA A DÍA: ¿BENDICIÓN O DOLOR DE CABEZA? 💻⚡",
+      "lead": "Hoy en día la Inteligencia Artificial ya redacta correos, resume libros, edita fotos y hasta organiza tus finanzas en segundos. ¡Es como tener un asistente 24/7! 🚀✨",
+      "paragraphs": [
+        "Hoy en día la Inteligencia Artificial ya redacta correos, resume libros, edita fotos y hasta organiza tus finanzas en segundos. ¡Es como tener un asistente 24/7! 🚀✨",
+        "PERO OJO, NO TODO ES PERFECTO 👇",
+        "✅ LO BUENO: Ahorra horas de trabajo repetitivo, desbloquea ideas creativas y facilita tareas complejas a cualquier persona.",
+        "⚠️ LO DIFÍCIL: A veces \"alucina\" (inventa datos con total seguridad), puede generar dependencia si dejamos de pensar por cuenta propia y exige cuidar mucho qué datos privados compartimos. 🔐🧠",
+        "La clave no es temerle ni creerle a ciegas, sino usarla como copiloto manteniendo siempre nuestro criterio humano al volante. 🚗💡",
+        "Mantente al día con la tecnología en: zumbidoinformativo.online"
+      ],
+      "category": "consejo",
+      "publishedAt": "2026-12-09T21:04:14+00:00",
+      "fbPostId": "1702980446226659_122099990925576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-793-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
