@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T17:45:36+00:00"
+    "updatedAt": "2026-12-09T17:59:11+00:00"
   },
   "posts": [
+    {
+      "id": 771,
+      "slug": "jorge-munoz-el-capitan-nayarita-que-llevo-al-america-sub-17-al-c-771",
+      "title": "Jorge Muñoz, el capitán nayarita que llevó al América Sub-17 al campeonato",
+      "lead": "El lateral derecho Jorge Muñoz, portador del dorsal número 291 y originario de Nayarit, fue el capitán del equipo América Sub-17 que levantó el trofeo de la categoría.",
+      "paragraphs": [
+        "El lateral derecho Jorge Muñoz, portador del dorsal número 291 y originario de Nayarit, fue el capitán del equipo América Sub-17 que levantó el trofeo de la categoría.",
+        "Tras este logro en las divisiones inferiores del club en Coapa, el joven defensa buscará continuar con su desarrollo destacado en las fuerzas básicas para lograr dar el salto a la categoría Sub-19."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-09T17:59:11+00:00",
+      "fbPostId": "1702980446226659_122099888769576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-771-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 765,
       "slug": "comparten-el-standing-de-la-liga-real-camaronera-de-beisbol-765",
