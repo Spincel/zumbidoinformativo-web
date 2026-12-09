@@ -4,9 +4,33 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T05:58:41+00:00"
+    "updatedAt": "2026-12-09T14:06:15+00:00"
   },
   "posts": [
+    {
+      "id": 735,
+      "slug": "volcadura-de-trailer-interrumpe-la-circulacion-en-la-carretera-f-735",
+      "title": "Volcadura de tráiler interrumpe la circulación en la carretera federal 15",
+      "lead": "En el tramo Peñas–Puerta Colorada de la carretera federal 15 libre México–Nogales, pasando el crucero hacia Ruiz, se registró la salida de camino y volcadura de un tráiler que al parecer transportaba jitomate.",
+      "paragraphs": [
+        "En el tramo Peñas–Puerta Colorada de la carretera federal 15 libre México–Nogales, pasando el crucero hacia Ruiz, se registró la salida de camino y volcadura de un tráiler que al parecer transportaba jitomate.",
+        "El operador fue valorado en el sitio por cuerpos de emergencia sin requerir traslado hospitalario, en tanto que el tránsito vehicular permanece detenido mientras grúas realizan los trabajos de rescate, con presencia de la Policía Estatal y la Guardia Nacional."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-09T14:06:15+00:00",
+      "fbPostId": "1702980446226659_122099728143576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-735-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-735-1.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 734,
       "slug": "volcadura-de-trailer-interrumpe-la-circulacion-en-la-carretera-f-734",
