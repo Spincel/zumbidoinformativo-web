@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T14:06:31+00:00"
+    "updatedAt": "2026-12-09T14:06:39+00:00"
   },
   "posts": [
+    {
+      "id": 741,
+      "slug": "localizan-persona-sin-vida-en-vivienda-de-la-colonia-21-de-febre-741",
+      "title": "Localizan persona sin vida en vivienda de la colonia 21 de Febrero en Tepic",
+      "lead": "Agentes de la Policía Municipal acudieron la noche a un domicilio ubicado sobre la calle 21 de Febrero, número 104, en la ciudad de Tepic, Nayarit, tras recibir el reporte de olores fétidos provenientes del interior.",
+      "paragraphs": [
+        "Agentes de la Policía Municipal acudieron la noche a un domicilio ubicado sobre la calle 21 de Febrero, número 104, en la ciudad de Tepic, Nayarit, tras recibir el reporte de olores fétidos provenientes del interior.",
+        "Al arribar al sitio y corroborar el hallazgo de una persona sin vida dentro de la vivienda, los elementos de seguridad acordonaron la zona con cinta amarilla restrictiva a la espera de los peritos de campo de la Fiscalía General del Estado para las diligencias correspondientes."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-09T14:06:39+00:00",
+      "fbPostId": "1702980446226659_122099728959576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-741-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 739,
       "slug": "motociclista-queda-gravemente-herido-tras-impactarse-contra-un-c-739",
