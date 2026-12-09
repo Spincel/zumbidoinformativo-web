@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T03:56:36+00:00"
+    "updatedAt": "2026-12-09T03:58:34+00:00"
   },
   "posts": [
+    {
+      "id": 724,
+      "slug": "ratifican-sentencia-de-mas-de-38-anos-de-prision-contra-genaro-g-724",
+      "title": "Ratifican sentencia de más de 38 años de prisión contra Genaro García Luna en Estados Unidos",
+      "lead": "Nueva York, Estados Unidos, 7 de diciembre de 2026.– La justicia estadounidense confirmó la condena contra Genaro García Luna, exsecretario de Seguridad Pública durante el gobierno del expresidente Felipe Calderón.",
+      "paragraphs": [
+        "Nueva York, Estados Unidos, 7 de diciembre de 2026.– La justicia estadounidense confirmó la condena contra Genaro García Luna, exsecretario de Seguridad Pública durante el gobierno del expresidente Felipe Calderón.",
+        "La Corte de Apelaciones del Segundo Circuito rechazó los argumentos presentados por la defensa para intentar anular la sentencia y conseguir un nuevo juicio, manteniendo la pena de 38 años y cuatro meses de prisión, además de una multa de 2 millones de dólares, por sus vínculos y colaboración con el Cártel de Sinaloa a cambio de sobornos."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-09T03:58:34+00:00",
+      "fbPostId": "1702980446226659_122099334849576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-724-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-724-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-724-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-724-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 719,
       "slug": "estados-unidos-decomisa-mas-de-468-toneladas-de-precursores-quim-719",
