@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T19:13:39+00:00"
+    "updatedAt": "2026-12-09T19:34:31+00:00"
   },
   "posts": [
     {
@@ -76,6 +76,26 @@
         {
           "type": "image",
           "url": "/media/post-785-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 784,
+      "slug": "anuncian-en-nayarit-contenidos-anticorrupcion-en-escuelas-y-oper-784",
+      "title": "Anuncian en Nayarit contenidos anticorrupción en escuelas y operativos en ventanillas para enero",
+      "lead": "El secretario ejecutivo del Sistema Local Anticorrupción de Nayarit, Juan Carlos Alvarado, anunció la presentación de una propuesta educativa permanente en coordinación con SEPEN, SEP, universidades y escuelas particu...",
+      "paragraphs": [
+        "El secretario ejecutivo del Sistema Local Anticorrupción de Nayarit, Juan Carlos Alvarado, anunció la presentación de una propuesta educativa permanente en coordinación con SEPEN, SEP, universidades y escuelas particulares, además de un convenio con la UIPE para fortalecer la capacitación institucional.",
+        "Asimismo, advirtió que pese al avance en los indicadores del INEGI, persisten focos de atención en trámites de ventanilla y alcoholímetros en municipios como Tepic, Bahía de Banderas y Compostela, motivo por el cual en enero desplegarán una campaña preventiva y exhortaron a la población a denunciar o documentar intentos de extorsión."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-09T19:34:31+00:00",
+      "fbPostId": "1702980446226659_122099944773576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-784-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
