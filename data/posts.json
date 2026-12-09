@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T23:31:11+00:00"
+    "updatedAt": "2026-12-09T23:52:18+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,34 @@
         {
           "type": "image",
           "url": "/media/post-829-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 823,
+      "slug": "inauguran-c4-carretero-para-fortalecer-la-seguridad-en-vias-fede-823",
+      "title": "Inauguran C4 Carretero para fortalecer la seguridad en vías federales",
+      "lead": "La presidenta Claudia Sheinbaum Pardo inauguró el C4 Carretero en las instalaciones de la Secretaría de Seguridad y Protección Ciudadana, con el objetivo de fortalecer la seguridad en las vías federales del país, enfo...",
+      "paragraphs": [
+        "La presidenta Claudia Sheinbaum Pardo inauguró el C4 Carretero en las instalaciones de la Secretaría de Seguridad y Protección Ciudadana, con el objetivo de fortalecer la seguridad en las vías federales del país, enfocándose particularmente en los corredores prioritarios México-Puebla-Veracruz, México-Acapulco, México-Querétaro y Culiacán-Mazatlán-Durango.",
+        "Este centro está diseñado para atender emergencias y combatir el robo de autotransporte, operando con mil puntos de monitoreo inteligente, más de tres mil cámaras de videovigilancia y 120 arcos de identificación vehicular."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-09T23:52:18+00:00",
+      "fbPostId": "1702980446226659_122100092607576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-823-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-823-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-823-2.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4577,28 +4605,6 @@
         {
           "type": "image",
           "url": "/media/post-27-1.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 26,
-      "slug": "presentacion-oficial-zumbido-informativo-26",
-      "title": "Presentación Oficial · Zumbido Informativo",
-      "lead": "Iniciamos este espacio informativo dedicado a contar con seriedad, claridad y oportunidad lo que ocurre en todo Nayarit y en el país.",
-      "paragraphs": [
-        "Iniciamos este espacio informativo dedicado a contar con seriedad, claridad y oportunidad lo que ocurre en todo Nayarit y en el país.",
-        "Aquí encontrarás noticias relevantes, reportes de última hora, crónicas de nuestra tierra, historias, leyendas y cobertura deportiva con voz propia y cercana a la gente.",
-        "Te invitamos a seguir la página, activar las notificaciones y compartir este proyecto informativo con tu comunidad.",
-        "🐝 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-04T20:48:18+00:00",
-      "fbPostId": "1883407146194897",
-      "media": [
-        {
-          "type": "video",
-          "url": "/media/post-26-0.mp4"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
