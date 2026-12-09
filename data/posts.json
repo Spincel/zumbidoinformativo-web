@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T14:06:24+00:00"
+    "updatedAt": "2026-12-09T14:06:31+00:00"
   },
   "posts": [
+    {
+      "id": 739,
+      "slug": "motociclista-queda-gravemente-herido-tras-impactarse-contra-un-c-739",
+      "title": "Motociclista queda gravemente herido tras impactarse contra un camión y un automóvil en Xalisco",
+      "lead": "Un joven motociclista resultó gravemente lesionado tras protagonizar un aparatoso accidente sobre la avenida Morelia, en el centro de la ciudad de Xalisco. Los primeros reportes indican que el motociclista se impactó...",
+      "paragraphs": [
+        "Un joven motociclista resultó gravemente lesionado tras protagonizar un aparatoso accidente sobre la avenida Morelia, en el centro de la ciudad de Xalisco. Los primeros reportes indican que el motociclista se impactó contra la parte trasera de un camión de carga y, tras salir proyectado por el rebote, terminó estrellándose contra el costado izquierdo de un automóvil Nissan Sentra, color plata, con placas de circulación de Nayarit.",
+        "Elementos de Protección Civil de Xalisco le brindaron atención en el lugar y lo trasladaron de urgencia para recibir atención médica especializada, reportando su estado de salud como muy grave. Hasta el momento la identidad del joven no ha sido revelada, y será la autoridad correspondiente la encargada de determinar las circunstancias del percance y deslindar responsabilidades."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-09T14:06:31+00:00",
+      "fbPostId": "1702980446226659_122099728737576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-739-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 738,
       "slug": "reportan-salida-de-camino-de-vehiculo-en-la-carretera-federal-20-738",
