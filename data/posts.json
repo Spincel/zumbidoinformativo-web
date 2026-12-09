@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T20:10:36+00:00"
+    "updatedAt": "2026-12-09T20:31:15+00:00"
   },
   "posts": [
     {
@@ -67,6 +67,31 @@
         {
           "type": "image",
           "url": "/media/post-794-2.png"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 790,
+      "slug": "dato-curioso-sabias-que-la-miel-nunca-caduca-790",
+      "title": "🍯 DATO CURIOSO: ¿SABÍAS QUE LA MIEL NUNCA CADUCA? 🏺",
+      "lead": "Arqueólogos han encontrado vasijas con miel de más de 3,000 AÑOS de antigüedad en tumbas del Antiguo Egipto... ¡y todavía era completamente comestible! 😱✨",
+      "paragraphs": [
+        "Arqueólogos han encontrado vasijas con miel de más de 3,000 AÑOS de antigüedad en tumbas del Antiguo Egipto... ¡y todavía era completamente comestible! 😱✨",
+        "¿Por qué ocurre esto? 🤔",
+        "✅ Su contenido de humedad es sumamente bajo, lo que impide que crezcan bacterias o microorganismos.",
+        "✅ Es naturalmente ácida y las abejas le añaden una enzima que produce pequeñas cantidades de peróxido de hidrógeno.",
+        "Si tu miel se cristaliza y se pone dura, NO la tires: solo pon el frasco a baño María unos minutos y volverá a quedar líquida como el primer día. 🍯🔥",
+        "Y tú, ¿alguna vez tiraste un frasco de miel pensando que ya estaba echado a perder? ¡Cuéntanos en los comentarios! 👇💬",
+        "Más datos fascinantes en: zumbidoinformativo.online"
+      ],
+      "category": "consejo",
+      "publishedAt": "2026-12-09T20:31:15+00:00",
+      "fbPostId": "1702980446226659_122099973999576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-790-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
