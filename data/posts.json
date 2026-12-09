@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T20:31:15+00:00"
+    "updatedAt": "2026-12-09T20:40:09+00:00"
   },
   "posts": [
+    {
+      "id": 806,
+      "slug": "gobierno-federal-reconoce-vacio-legal-en-transparencia-tras-desa-806",
+      "title": "Gobierno federal reconoce vacío legal en transparencia tras desaparición del INAI",
+      "lead": "Durante la conferencia matutina, la presidenta Claudia Sheinbaum fue cuestionada sobre la falta de transparencia en los gastos de los viajes de los ministros de la Suprema Corte entre septiembre de 2025 y junio de 202...",
+      "paragraphs": [
+        "Durante la conferencia matutina, la presidenta Claudia Sheinbaum fue cuestionada sobre la falta de transparencia en los gastos de los viajes de los ministros de la Suprema Corte entre septiembre de 2025 y junio de 2026, señalando que dichos recursos deben transparentarse y solicitando a Raquel Buenrostro aclarar qué institución tiene facultades para atender las inconformidades ciudadanas.",
+        "En respuesta, la Secretaría Anticorrupción y Buen Gobierno reconoció mediante un comunicado que, antes de la desaparición del INAI, este organismo autónomo podía intervenir en asuntos de transparencia sobre los gastos de la Corte, facultad de la que ahora carece la dependencia Transparencia para el Pueblo. Ante la negativa del máximo tribunal de entregar información, las quejas de los ciudadanos serán resueltas por un comité integrado por tres ministros de la propia Suprema Corte: Sara Irene Herrerías, Arístides Guerrero e Irving Espinosa."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-09T20:40:09+00:00",
+      "fbPostId": "1702980446226659_122099979279576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-806-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 800,
       "slug": "anuncian-boletos-gratis-para-el-torneo-internacional-4-naciones-800",
