@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T19:01:49+00:00"
+    "updatedAt": "2026-12-09T19:06:25+00:00"
   },
   "posts": [
+    {
+      "id": 785,
+      "slug": "companias-artisticas-de-danza-de-paraguay-y-chile-se-presentan-e-785",
+      "title": "Compañías artísticas de danza de Paraguay y Chile se presentan en Santiago Ixcuintla",
+      "lead": "Las Compañías Artísticas de Danza de Paraguay y Chile realizan una visita al municipio de Santiago Ixcuintla.",
+      "paragraphs": [
+        "Las Compañías Artísticas de Danza de Paraguay y Chile realizan una visita al municipio de Santiago Ixcuintla.",
+        "El encuentro cultural contempla una presentación previa en el Teatro Ixcuintla, antes de su actuación estelar en la plaza principal programada para las 7:00 de la noche."
+      ],
+      "category": "cultura",
+      "publishedAt": "2026-12-09T19:06:25+00:00",
+      "fbPostId": "1702980446226659_122099928393576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-785-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 775,
       "slug": "vinculan-a-proceso-a-cesar-n-por-delito-contra-la-salud-en-tecua-775",
