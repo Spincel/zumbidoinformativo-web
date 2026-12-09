@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T04:36:40+00:00"
+    "updatedAt": "2026-12-09T05:23:55+00:00"
   },
   "posts": [
+    {
+      "id": 729,
+      "slug": "implementan-operativos-de-vigilancia-en-limites-de-nayarit-con-e-729",
+      "title": "Implementan operativos de vigilancia en límites de Nayarit con estados vecinos",
+      "lead": "La Secretaría de Seguridad y Protección Ciudadana (SSPC), a través de la Policía Estatal y en coordinación con la Secretaría de Marina (SEMAR), la Secretaría de la Defensa Nacional (SEDENA) y la Guardia Nacional, mant...",
+      "paragraphs": [
+        "La Secretaría de Seguridad y Protección Ciudadana (SSPC), a través de la Policía Estatal y en coordinación con la Secretaría de Marina (SEMAR), la Secretaría de la Defensa Nacional (SEDENA) y la Guardia Nacional, mantiene operativos de seguridad en distintos puntos de los límites de Nayarit con entidades vecinas mediante recorridos de vigilancia y presencia policial.",
+        "Estas labores buscan prevenir hechos delictivos, fortalecer la coordinación interinstitucional y contribuir a la seguridad y tranquilidad de la población. Con estas acciones, la SSPC mantiene el trabajo conjunto con las fuerzas de seguridad para proteger y servir a las familias nayaritas."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-09T05:23:55+00:00",
+      "fbPostId": "1702980446226659_122099381439576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-729-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-729-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-729-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-729-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 727,
       "slug": "mujer-resulta-lesionada-tras-derrapar-en-motocicleta-en-xalisco-727",
