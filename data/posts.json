@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T01:59:57+00:00"
+    "updatedAt": "2026-12-09T02:53:41+00:00"
   },
   "posts": [
+    {
+      "id": 714,
+      "slug": "infonavit-entrega-viviendas-del-bienestar-y-anuncia-inversion-en-714",
+      "title": "Infonavit entrega viviendas del Bienestar y anuncia inversión en Sinaloa",
+      "lead": "El director general del Infonavit, Octavio Romero Oropeza, acompañó a la Presidenta Claudia Sheinbaum Pardo en la entrega de viviendas en el fraccionamiento \"Infonavit Las Terrazas\", en Mazatlán, Sinaloa, proyecto que...",
+      "paragraphs": [
+        "El director general del Infonavit, Octavio Romero Oropeza, acompañó a la Presidenta Claudia Sheinbaum Pardo en la entrega de viviendas en el fraccionamiento \"Infonavit Las Terrazas\", en Mazatlán, Sinaloa, proyecto que contempla la construcción de 1 mil 480 hogares como parte del Programa de Vivienda para el Bienestar. Durante el evento, se informó que la meta de construcción en la entidad es de 37 mil viviendas con una inversión superior a los 23 mil millones de pesos, de las cuales ya se tienen contratadas más de 32 mil en los municipios de Ahome, Culiacán, Elota, Escuinapa, Guasave, Mazatlán, Navolato y Salvador Alvarado, y se sumarán otras 7 mil en los próximos meses para alcanzar 39 mil hogares.",
+        "Asimismo, se dio a conocer que a nivel nacional el Infonavit reestructuró 4 millones 856 mil créditos impagables mediante el programa Infonavit Solución Integral, de los cuales 164 mil corresponden a familias sinaloenses, además de la entrega de 124 mil liberaciones de hipoteca gratuitas en la entidad. La Presidenta Claudia Sheinbaum destacó que este programa se financia con recursos derivados del aumento al salario mínimo, mientras que la titular de la Sedatu, Edna Vega Rangel, y la gobernadora Graciela Domínguez Nava resaltaron el impacto social de la estrategia para brindar patrimonio, seguridad y atender las causas sociales de la v10l3nc14."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-09T02:53:41+00:00",
+      "fbPostId": "1702980446226659_122099288661576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-714-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-714-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-714-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-714-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 712,
       "slug": "celebran-peregrinacion-a-la-virgen-de-guadalupe-en-la-presa-naya-712",
