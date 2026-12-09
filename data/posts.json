@@ -4,9 +4,37 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T16:15:55+00:00"
+    "updatedAt": "2026-12-09T16:16:02+00:00"
   },
   "posts": [
+    {
+      "id": 751,
+      "slug": "una-nueva-masa-de-aire-intensificara-el-frio-con-lluvias-fuertes-751",
+      "title": "Una nueva masa de aire intensificará el frío con lluvias fuertes a intensas en diversas regiones de México",
+      "lead": "De acuerdo con un análisis meteorológico, hoy ingresará una nueva masa de aire frío al norte y noreste del país, reforzando las condiciones del #FrenteFrío11.",
+      "paragraphs": [
+        "De acuerdo con un análisis meteorológico, hoy ingresará una nueva masa de aire frío al norte y noreste del país, reforzando las condiciones del #FrenteFrío11.",
+        "Los principales efectos que impulsarán la masa de aire frío y el sistema frontal se concentrarán en el norte, noreste, oriente, bajío, centro y sureste del territorio nacional, resaltando:",
+        "- Lluvias fuertes a intensas",
+        "- Descenso de temperatura",
+        "- Rachas de viento",
+        "¿En qué estados se concentrarán dichos efectos?",
+        "El principal efecto será el descenso de temperatura, ya que la masa de aire frío abarcará una extensa región del norte, noreste, oriente, bajío y centro del país, favoreciendo amaneceres más fríos y tardes frescas; las temperaturas descenderán gradualmente conforme la masa de aire frío avance hacia el interior del territorio nacional.",
+        "No se prevén efectos en el occidente.",
+        "Por otra parte, las lluvias serán más puntuales. Estas se concentrarán principalmente entre #Veracruz, #Oaxaca (norte), #Tabasco, #Chiapas (norte) y el sur de #Campeche, estimando acumulados de 15 a 30 mm, sin descartar máximos aislados de 90 mm o superiores, especialmente en zonas montañosas, entre el 9 y 11 de diciembre.",
+        "Finalmente, conforme avance la masa de aire frío, se pronostica un evento de NORTE en el litoral del Golfo de México, con rachas de viento de 40 a 75 km/h, sin descartar superiores a los 85 km/h en el Istmo y Golfo de Tehuantepec."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-09T16:16:02+00:00",
+      "fbPostId": "1702980446226659_122099825181576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-751-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 750,
       "slug": "cierran-paso-vehicular-en-la-autopista-tepicpuerto-vallarta-por-750",
