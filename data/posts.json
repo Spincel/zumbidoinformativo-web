@@ -4,9 +4,42 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T23:07:14+00:00"
+    "updatedAt": "2026-12-09T23:28:20+00:00"
   },
   "posts": [
+    {
+      "id": 817,
+      "slug": "realizan-audiencia-publica-en-el-hospital-general-del-issste-en-817",
+      "title": "Realizan audiencia pública en el Hospital General del ISSSTE en Tepic",
+      "lead": "💡 Zumbido Consejos: En el Hospital General del ISSSTE en Tepic se llevó a cabo una audiencia pública con el objetivo de abrir un espacio para que la derechohabiencia pudiera acercarse, plantear sus peticiones y recibi...",
+      "paragraphs": [
+        "💡 Zumbido Consejos: En el Hospital General del ISSSTE en Tepic se llevó a cabo una audiencia pública con el objetivo de abrir un espacio para que la derechohabiencia pudiera acercarse, plantear sus peticiones y recibir orientación de manera directa.",
+        "Durante esta jornada, el Cuerpo de Gobierno delegacional y del hospital estuvo presente para atender las inquietudes de las personas que acudieron a las instalaciones.",
+        "¿Ya aplicabas este tip o conoces otro mejor? Cuéntanos en los comentarios."
+      ],
+      "category": "consejo",
+      "publishedAt": "2026-12-09T23:28:20+00:00",
+      "fbPostId": "1702980446226659_122100079773576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-817-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-817-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-817-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-817-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 816,
       "slug": "tension-y-gritos-en-reunion-politica-entre-levantate-para-nayari-816",
