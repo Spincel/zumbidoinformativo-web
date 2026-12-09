@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T19:34:31+00:00"
+    "updatedAt": "2026-12-09T19:55:20+00:00"
   },
   "posts": [
     {
@@ -56,6 +56,38 @@
         {
           "type": "image",
           "url": "/media/post-789-0.png"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 788,
+      "slug": "salon-de-la-fama-de-santiago-ixcuintla-devela-placa-en-honor-a-a-788",
+      "title": "Salón de la Fama de Santiago Ixcuintla devela placa en honor a Antonio Echevarría Domínguez",
+      "lead": "El Salón de la Fama de Santiago Ixcuintla recibió la visita del C.P. Antonio Echevarría Domínguez, evento en el cual el presidente y los miembros del comité directivo llevaron a cabo la develación de una placa de incl...",
+      "paragraphs": [
+        "El Salón de la Fama de Santiago Ixcuintla recibió la visita del C.P. Antonio Echevarría Domínguez, evento en el cual el presidente y los miembros del comité directivo llevaron a cabo la develación de una placa de inclusión en su honor, reconociendo su labor altruista y filantrópica en apoyo al deporte en el municipio.",
+        "En la ceremonia estuvieron presentes el presidente municipal, C. Sergio González García, y el exgobernador Antonio Echevarría García, quienes acompañaron a los integrantes del comité en la recepción y en este reconocimiento oficial."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-09T19:55:20+00:00",
+      "fbPostId": "1702980446226659_122099957631576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-788-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-788-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-788-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-788-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
