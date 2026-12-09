@@ -4,9 +4,34 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T16:36:19+00:00"
+    "updatedAt": "2026-12-09T16:57:22+00:00"
   },
   "posts": [
+    {
+      "id": 755,
+      "slug": "conductor-lesionado-tras-derribar-postes-y-chocar-en-la-colonia-755",
+      "title": "Conductor lesionado tras derribar postes y chocar en la colonia Los Fresnos",
+      "lead": "📣 La Audiencia Zumba",
+      "paragraphs": [
+        "📣 La Audiencia Zumba",
+        "Durante la madrugada, el conductor de una camioneta blanca que circulaba a velocidad inmoderada por la calle Brasil, entre río Papaloapan y boulevard Tepic–Xalisco, en la colonia Los Fresnos, perdió el control e impactó primero contra una luminaria metálica, derribó un poste de madera de Telmex y terminó chocando contra la jardinera de una vivienda.",
+        "El conductor sufrió heridas en el rostro y golpes en el cuerpo, quedando autoridades a cargo del reporte correspondiente, mientras en la calle Brasil persisten cables tirados y un poste con riesgo de caer."
+      ],
+      "category": "comunidad",
+      "publishedAt": "2026-12-09T16:57:22+00:00",
+      "fbPostId": "1702980446226659_122099855805576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-755-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-755-1.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 752,
       "slug": "a-14-anos-de-la-mu3rt3-de-jenni-rivera-su-legado-sigue-vivo-752",
