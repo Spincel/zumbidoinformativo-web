@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T22:04:19+00:00"
+    "updatedAt": "2026-12-09T22:25:14+00:00"
   },
   "posts": [
     {
@@ -63,6 +63,26 @@
         {
           "type": "image",
           "url": "/media/post-806-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 803,
+      "slug": "zumbido-sucesos-tesoro-de-ee-uu-exhibe-red-de-corrupcion-del-cjn-803",
+      "title": "🚨 Zumbido Sucesos: Tesoro de EE. UU. exhibe red de corrupción del CJNG en Nayarit y Jalisco",
+      "lead": "El Departamento del Tesoro de Estados Unidos, a través de la Oficina de Control de Activos Extranjeros (OFAC), sancionó este miércoles a 34 personas y empresas vinculadas con el Cártel Jalisco Nueva Generación (CJNG)...",
+      "paragraphs": [
+        "El Departamento del Tesoro de Estados Unidos, a través de la Oficina de Control de Activos Extranjeros (OFAC), sancionó este miércoles a 34 personas y empresas vinculadas con el Cártel Jalisco Nueva Generación (CJNG) en Jalisco y Nayarit. La red de corrupción expuesta incluye a policías que prestaban patrullas oficiales para el traslado de dr0g4, un ingeniero en activo del gobierno de Nayarit y exmandos policiales que operaban como enlaces de la organización criminal.",
+        "Entre los sancionados se encuentra Raúl Morín Flores, alias “El Fresa”, quien es señalado por asumir el control de las operaciones del cártel en el estado de Nayarit tras la caída de “El Jardinero”."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-09T22:25:14+00:00",
+      "fbPostId": "1702980446226659_122100046659576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-803-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
