@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-08T22:25:34+00:00"
+    "updatedAt": "2026-12-09T01:25:33+00:00"
   },
   "posts": [
+    {
+      "id": 702,
+      "slug": "carambola-en-la-avenida-de-los-insurgentes-de-tepic-deja-tres-le-702",
+      "title": "Carambola en la avenida De los Insurgentes de Tepic deja tres lesionados",
+      "lead": "Un aparatoso accidente vial de carambola que involucró a tres vehículos se registró sobre la avenida De los Insurgentes, casi esquina con la avenida Gobernadores, en la ciudad de Tepic, Nayarit. En el percance partici...",
+      "paragraphs": [
+        "Un aparatoso accidente vial de carambola que involucró a tres vehículos se registró sobre la avenida De los Insurgentes, casi esquina con la avenida Gobernadores, en la ciudad de Tepic, Nayarit. En el percance participaron un automóvil Nissan de color azul, una camioneta Volkswagen blanca y un camión repartidor de la empresa Coca-Cola, dejando como saldo tres personas lesionadas.",
+        "Tras el impacto múltiple, elementos de la Policía Estatal y de la Policía Vial acudieron al lugar para atender la emergencia, brindar auxilio a los afectados y efectuar el cierre temporal de la circulación en el sentido hacia el centro de la ciudad mientras se realizaban las labores de atención."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-09T01:25:33+00:00",
+      "fbPostId": "1702980446226659_122099239227576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-702-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 692,
       "slug": "anuncian-mas-de-300-vehiculos-para-reforzar-la-seguridad-en-sina-692",
