@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T18:40:49+00:00"
+    "updatedAt": "2026-12-09T19:01:49+00:00"
   },
   "posts": [
+    {
+      "id": 775,
+      "slug": "vinculan-a-proceso-a-cesar-n-por-delito-contra-la-salud-en-tecua-775",
+      "title": "Vinculan a proceso a César “N” por delito contra la salud en Tecuala",
+      "lead": "Tepic, Nayarit; 9 de diciembre de 2026.- La Fiscalía General del Estado informó que César “N” fue vinculado a proceso por su probable participación en el delito contra la salud en su modalidad de narcomenudeo, bajo la...",
+      "paragraphs": [
+        "Tepic, Nayarit; 9 de diciembre de 2026.- La Fiscalía General del Estado informó que César “N” fue vinculado a proceso por su probable participación en el delito contra la salud en su modalidad de narcomenudeo, bajo la hipótesis de posesión simple de metanfetaminas, con fines de comercio en su variante de venta.",
+        "Según la información oficial, los hechos ocurrieron el 17 de octubre de 2026, cuando elementos de la Agencia de Investigación Criminal detectaron al imputado a bordo de una motocicleta en la localidad de San Felipe Aztatán, municipio de Tecuala, presuntamente realizando un intercambio de objetos con una mujer. Al notar la presencia policial, intentó escapar, por lo que se le realizó una inspección en la que le aseguraron diversas bolsas con metanfetamina, un radio de comunicación, candados de mano metálicos y un teléfono celular.",
+        "En la audiencia correspondiente, el órgano jurisdiccional dictó la vinculación a proceso, impuso la medida cautelar de prisión preventiva justificada y fijó un plazo de un mes para el cierre de la investigación complementaria."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-09T19:01:49+00:00",
+      "fbPostId": "1702980446226659_122099926095576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-775-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 771,
       "slug": "jorge-munoz-el-capitan-nayarita-que-llevo-al-america-sub-17-al-c-771",
