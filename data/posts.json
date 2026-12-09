@@ -4,9 +4,31 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T19:06:25+00:00"
+    "updatedAt": "2026-12-09T19:10:58+00:00"
   },
   "posts": [
+    {
+      "id": 789,
+      "slug": "adios-a-las-contrasenas-tradicionales-789",
+      "title": "🔐 ¡ADIÓS A LAS CONTRASEÑAS TRADICIONALES! 🔐",
+      "lead": "¿Sigues anotando tus claves en una libreta o usando la misma para todo? Cuidado, porque la ciberseguridad acaba de dar un salto gigante.",
+      "paragraphs": [
+        "¿Sigues anotando tus claves en una libreta o usando la misma para todo? Cuidado, porque la ciberseguridad acaba de dar un salto gigante.",
+        "Las grandes plataformas tecnológicas están acelerando el uso de las LLAVES DE ACCESO (Passkeys) como el nuevo estándar de seguridad. Con esta tecnología ya no necesitas recordar combinaciones complicadas de letras y números: entras a tus cuentas usando únicamente tu huella dactilar, tu rostro o el PIN de tu celular.",
+        "✅ Ventaja clave: Son prácticamente imposibles de robar mediante correos falsos (phishing), ya que la llave vive encriptada dentro de tu propio dispositivo y nunca se envía por internet.",
+        "Entérate de más novedades y consejos tecnológicos en: zumbidoinformativo.online"
+      ],
+      "category": "tech",
+      "publishedAt": "2026-12-09T19:10:58+00:00",
+      "fbPostId": "1702980446226659_122099930769576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-789-0.png"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 785,
       "slug": "companias-artisticas-de-danza-de-paraguay-y-chile-se-presentan-e-785",
