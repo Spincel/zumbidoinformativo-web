@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T18:19:46+00:00"
+    "updatedAt": "2026-12-09T18:40:49+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,27 @@
         {
           "type": "image",
           "url": "/media/post-771-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 768,
+      "slug": "localizan-a-hombre-sin-vida-y-en-estado-de-descomposicion-en-tep-768",
+      "title": "Localizan a hombre sin vida y en estado de descomposición en Tepic",
+      "lead": "📣 La Audiencia Zumba",
+      "paragraphs": [
+        "📣 La Audiencia Zumba",
+        "Una movilización de corporaciones policiacas se registró durante la madrugada de este miércoles 9 de diciembre, luego de que vecinos reportaran fuertes olores provenientes de una vivienda ubicada sobre la calle 21 de Febrero, casi en su cruce con Manuel Lozada, en la colonia Lomas de la Laguna, en Tepic.",
+        "Elementos de la Policía Municipal ingresaron al domicilio y localizaron el cuerpo sin vida de un hombre de 36 años, identificado como Christian Ramón Navarro Santiago, el cual presentaba un avanzado estado de descomposición. Hasta el momento, las autoridades no han informado las causas del fallecimiento, por lo que serán las instancias correspondientes las encargadas de realizar las investigaciones."
+      ],
+      "category": "comunidad",
+      "publishedAt": "2026-12-09T18:40:49+00:00",
+      "fbPostId": "1702980446226659_122099913771576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-768-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
