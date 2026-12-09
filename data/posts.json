@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T22:25:14+00:00"
+    "updatedAt": "2026-12-09T22:46:14+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,26 @@
         {
           "type": "image",
           "url": "/media/post-816-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 808,
+      "slug": "ee-uu-senala-presuntos-vinculos-del-cjng-con-funcionarios-y-mand-808",
+      "title": "EE.UU. señala presuntos vínculos del CJNG con funcionarios y mandos policiales en Nayarit",
+      "lead": "Una investigación del Departamento del Tesoro de Estados Unidos puso bajo la lupa una presunta red de colaboración y corrupción vinculada al Cártel Jalisco Nueva Generación (CJNG), con operaciones señaladas en Nayarit...",
+      "paragraphs": [
+        "Una investigación del Departamento del Tesoro de Estados Unidos puso bajo la lupa una presunta red de colaboración y corrupción vinculada al Cártel Jalisco Nueva Generación (CJNG), con operaciones señaladas en Nayarit y Jalisco. Entre los señalamientos se encuentran presuntos policías que habrían facilitado patrullas oficiales para el traslado de dr0g4s, así como un ingeniero que estaría en activo dentro del Gobierno de Nayarit y antiguos mandos policiales que, según las autoridades estadounidenses, habrían fungido como enlaces de la organización criminal. Uno de los señalados estaría relacionado con la Dirección de Seguridad Pública de La Yesca, Nayarit, donde se desempeñaría como director de Seguridad, de acuerdo con la información referida.",
+        "La Oficina de Control de Activos Extranjeros (OFAC) anunció sanciones contra 34 personas y empresas relacionadas con esta presunta estructura criminal. En el caso de Nayarit, otro de los nombres mencionados es Raúl Morín Flores, alias “El Fresa”, a quien las autoridades estadounidenses señalan de haber asumido el control de las operaciones del grupo en la entidad tras la caída de “El Jardinero”. El anuncio vuelve a colocar a Nayarit en el centro de los señalamientos internacionales sobre presuntas redes de protección y colaboración que habrían permitido operar al crimen organizado, aunque las acusaciones corresponden a señalamientos de autoridades estadounidenses y no constituyen por sí mismas una sentencia judicial."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-09T22:46:14+00:00",
+      "fbPostId": "1702980446226659_122100056949576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-808-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
