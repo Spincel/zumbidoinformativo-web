@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T17:59:11+00:00"
+    "updatedAt": "2026-12-09T18:19:46+00:00"
   },
   "posts": [
     {
@@ -43,6 +43,26 @@
         {
           "type": "image",
           "url": "/media/post-765-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 758,
+      "slug": "detienen-en-ahuacatlan-a-carlos-n-alias-el-chino-vinculado-a-est-758",
+      "title": "Detienen en Ahuacatlán a Carlos \"N\", alias \"El Chino\", vinculado a estructura criminal",
+      "lead": "Durante la conferencia de prensa matutina encabezada por la presidenta de México, Claudia Sheinbaum Pardo, el secretario de Seguridad y Protección Ciudadana, Omar García Harfuch, informó sobre la detención de Carlos A...",
+      "paragraphs": [
+        "Durante la conferencia de prensa matutina encabezada por la presidenta de México, Claudia Sheinbaum Pardo, el secretario de Seguridad y Protección Ciudadana, Omar García Harfuch, informó sobre la detención de Carlos Alberto «N», alias «El Chino», en el municipio de Ahuacatlán, Nayarit, señalado como presunto integrante de un grupo delictivo con presencia en la región.",
+        "Este resultado forma parte del trabajo coordinado entre las instituciones federales y estatales, dentro de la estrategia nacional de seguridad. El Gobierno de Nayarit, que encabeza el gobernador Miguel Ángel Navarro Quintero, mantiene la colaboración con el Gobierno de México para combatir el delito y proteger a las familias nayaritas."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-09T18:19:46+00:00",
+      "fbPostId": "1702980446226659_122099902569576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-758-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
