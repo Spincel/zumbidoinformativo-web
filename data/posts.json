@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T01:29:49+00:00"
+    "updatedAt": "2026-12-09T01:54:27+00:00"
   },
   "posts": [
+    {
+      "id": 711,
+      "slug": "devuelven-mobiliario-del-balneario-el-salto-a-comuneros-de-puert-711",
+      "title": "Devuelven mobiliario del balneario El Salto a comuneros de Puerta de Platanares en Ruiz",
+      "lead": "La Fiscalía General del Estado de Nayarit hizo entrega formal de 250 mesas y 1,038 sillas de plástico a los comuneros de Puerta de Platanares, mobiliario perteneciente al balneario El Salto, ubicado en el municipio de...",
+      "paragraphs": [
+        "La Fiscalía General del Estado de Nayarit hizo entrega formal de 250 mesas y 1,038 sillas de plástico a los comuneros de Puerta de Platanares, mobiliario perteneciente al balneario El Salto, ubicado en el municipio de Ruiz, el cual se encontraba bajo resguardo oficial. La entrega se llevó a cabo el pasado 7 de diciembre y fue recibida por los comuneros junto con su mesa directiva, encabezada por Faustino Rodríguez Hernández, presidente del Comisariado de Bienes Comunales, derivado de una de las cuatro carpetas de investigación iniciadas por el presunto delito de robo calificado en agravio de la comunidad, existiendo además otros procesos pendientes ante el Juzgado Penal Acusatorio con sede en Santiago Ixcuintla.",
+        "Tras la restitución de los bienes, los representantes comunitarios expresaron su agradecimiento a la fiscal del estado, Elvia Lusmila Heredia, y al gobernador de Nayarit, Miguel Ángel Navarro Quintero, por su disposición para favorecer el diálogo y la concertación. Asimismo, la mesa directiva manifestó su confianza en que el balneario El Salto logre reabrir sus puertas para la próxima temporada vacacional de verano, al tiempo que reiteraron su exigencia de que se aplique el Estado de Derecho y se garantice justicia y respeto a los derechos de los comuneros."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-09T01:54:27+00:00",
+      "fbPostId": "1702980446226659_122099253627576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-711-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 706,
       "slug": "corte-de-circulacion-en-avenida-insurgentes-deja-a-motociclista-706",
