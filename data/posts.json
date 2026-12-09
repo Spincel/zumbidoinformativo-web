@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T17:44:48+00:00"
+    "updatedAt": "2026-12-09T17:45:36+00:00"
   },
   "posts": [
+    {
+      "id": 765,
+      "slug": "comparten-el-standing-de-la-liga-real-camaronera-de-beisbol-765",
+      "title": "Comparten el standing de la Liga Real Camaronera de Béisbol",
+      "lead": "El profesor Rey David Ponce hizo llegar el standing correspondiente a la Liga Real Camaronera de béisbol, destacada como una de las competencias más tradicionales y fuertes del municipio.",
+      "paragraphs": [
+        "El profesor Rey David Ponce hizo llegar el standing correspondiente a la Liga Real Camaronera de béisbol, destacada como una de las competencias más tradicionales y fuertes del municipio.",
+        "El circuito deportivo cuenta con la participación de excelentes peloteros de la región, además de la incorporación de sus respectivos refuerzos."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-09T17:45:36+00:00",
+      "fbPostId": "1702980446226659_122099883741576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-765-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 755,
       "slug": "conductor-lesionado-tras-derribar-postes-y-chocar-en-la-colonia-755",
