@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T03:58:34+00:00"
+    "updatedAt": "2026-12-09T04:36:40+00:00"
   },
   "posts": [
+    {
+      "id": 727,
+      "slug": "mujer-resulta-lesionada-tras-derrapar-en-motocicleta-en-xalisco-727",
+      "title": "Mujer resulta lesionada tras derrapar en motocicleta en Xalisco",
+      "lead": "Una mujer de 31 años, identificada como Amalia Guadalupe “N”, resultó lesionada tras sufrir una caída en motocicleta en la intersección de las calles Xalapa y José María Mercado, en la ciudad de Xalisco.",
+      "paragraphs": [
+        "Una mujer de 31 años, identificada como Amalia Guadalupe “N”, resultó lesionada tras sufrir una caída en motocicleta en la intersección de las calles Xalapa y José María Mercado, en la ciudad de Xalisco.",
+        "Paramédicos de Protección Civil Municipal acudieron al lugar para brindarle los primeros auxilios al presentar golpes contusos y una lesión en la muñeca izquierda, efectuando posteriormente su traslado a un hospital local, mientras que las autoridades correspondientes tomaron conocimiento del percance."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-09T04:36:40+00:00",
+      "fbPostId": "1702980446226659_122099358681576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-727-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 724,
       "slug": "ratifican-sentencia-de-mas-de-38-anos-de-prision-contra-genaro-g-724",
