@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T00:42:49+00:00"
+    "updatedAt": "2026-12-10T00:42:56+00:00"
   },
   "posts": [
+    {
+      "id": 838,
+      "slug": "aumento-salarial-provocara-alza-de-hasta-15-en-productos-basicos-838",
+      "title": "Aumento salarial provocará alza de hasta 15% en productos básicos, advierte CANACO",
+      "lead": "El aumento del diez por ciento al salario mínimo a partir de enero de 2027 provocará un alza generalizada en los productos de la canasta básica y en todo tipo de servicios para evitar la quiebra de los pequeños y medi...",
+      "paragraphs": [
+        "El aumento del diez por ciento al salario mínimo a partir de enero de 2027 provocará un alza generalizada en los productos de la canasta básica y en todo tipo de servicios para evitar la quiebra de los pequeños y medianos negocios, pronosticó el presidente de la Cámara Nacional de Comercio (CANACO), Ramón Padilla Mota, quien advirtió que antes de autorizar la medida las autoridades debieron analizar sus puntos buenos y malos.",
+        "Los comerciantes enfrentarán dificultades para cubrir los nuevos sueldos y subirán sus precios entre un 10 y un 15 por ciento para evitar el cierre definitivo. Padilla Mota calificó el incremento como una estrategia “fantasma” que no ayuda al bolsillo de los trabajadores, ya que al encarecerse la operación del negocio, la mercancía y los servicios suben de inmediato, dejando al empleado en la misma situación o peor al realizar sus compras diarias. Aunque aclaró que los patrones no se oponen a mejores sueldos, exigió al gobierno apoyos reales, mejores financiamientos, reducir el impuesto sobre nómina y eliminar trabas burocráticas para evitar un colapso económico a corto plazo en las micro, pequeñas y medianas empresas."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-10T00:42:56+00:00",
+      "fbPostId": "1702980446226659_122100116289576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-838-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 837,
       "slug": "realizan-marcha-en-tepic-para-exigir-justicia-por-personas-desap-837",
@@ -4595,33 +4615,6 @@
         {
           "type": "image",
           "url": "/media/post-93-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 92,
-      "slug": "oficial-92",
-      "title": "OFICIAL",
-      "lead": "CARAVANA COCA-COLA EN TEPIC",
-      "paragraphs": [
-        "CARAVANA COCA-COLA EN TEPIC",
-        "La Caravana Coca-Cola recorrerá las principales avenidas de la capital nayarita y este será el recorrido:",
-        "Av. Insurgentes, a la altura de Planta Tepic.",
-        "Av. Paseo de la Loma.",
-        "Av. México.",
-        "Av. Ignacio Allende.",
-        "Av. P. Sánchez.",
-        "Av. Insurgentes.",
-        "La cita será este domingo 6 de diciembre, a partir de las 6:30 de la tarde"
-      ],
-      "category": "cultura",
-      "publishedAt": "2026-12-04T22:36:50+00:00",
-      "fbPostId": "1511578112037084_122096302029575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-92-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
