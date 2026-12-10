@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T16:06:12+00:00"
+    "updatedAt": "2026-12-10T16:06:28+00:00"
   },
   "posts": [
+    {
+      "id": 900,
+      "slug": "fuerte-accidente-de-motocicleta-en-bucerias-genera-trafico-lento-900",
+      "title": "Fuerte accidente de motocicleta en Bucerías genera tráfico lento",
+      "lead": "Se registró un fuerte accidente en el que se vio involucrada una motocicleta de la marca KTM, a la altura de Telmex en la localidad de Bucerías.",
+      "paragraphs": [
+        "Se registró un fuerte accidente en el que se vio involucrada una motocicleta de la marca KTM, a la altura de Telmex en la localidad de Bucerías.",
+        "Derivado de estos hechos, se reporta tráfico lento en la zona con dirección hacia Mezcales, por lo que se recomienda a los automovilistas tomar precauciones."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-10T16:06:28+00:00",
+      "fbPostId": "1702980446226659_122100684381576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-900-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 897,
       "slug": "pronostico-del-clima-para-este-10-de-diciembre-de-2026-en-mexico-897",
@@ -4585,38 +4605,6 @@
         {
           "type": "image",
           "url": "/media/post-251-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 250,
-      "slug": "nayarit-consolida-su-posicion-nacional-en-materia-de-transparenc-250",
-      "title": "Nayarit consolida su posición nacional en materia de transparencia",
-      "lead": "El estado de Nayarit ha logrado destacar a nivel federal por sus resultados en las acciones implementadas para prevenir y erradicar la corrupción en la administración pública.",
-      "paragraphs": [
-        "El estado de Nayarit ha logrado destacar a nivel federal por sus resultados en las acciones implementadas para prevenir y erradicar la corrupción en la administración pública.",
-        "Este avance posiciona a la entidad como un referente dentro del territorio mexicano en el cumplimiento de los estándares de rendición de cuentas y vigilancia institucional."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T03:51:41+00:00",
-      "fbPostId": "1511578112037084_122096418147575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-250-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-250-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-250-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-250-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
