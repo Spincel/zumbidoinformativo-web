@@ -4,9 +4,37 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T14:07:30+00:00"
+    "updatedAt": "2026-12-10T14:59:35+00:00"
   },
   "posts": [
+    {
+      "id": 894,
+      "slug": "zumbido-deportes-impacto-del-frente-frio-11-y-lluvias-en-mexico-894",
+      "title": "⚽ Zumbido Deportes: Impacto del Frente Frío 11 y lluvias en México",
+      "lead": "Para este jueves 10 de diciembre se pronostica el potencial de precipitaciones en el oriente y sureste del país debido al avance del Frente Frío 11 hacia dicha región. Las lluvias más fuertes se registrarán durante la...",
+      "paragraphs": [
+        "Para este jueves 10 de diciembre se pronostica el potencial de precipitaciones en el oriente y sureste del país debido al avance del Frente Frío 11 hacia dicha región. Las lluvias más fuertes se registrarán durante las próximas 12 a 24 horas de manera dispersa en el sur de Veracruz, norte de Oaxaca, Tabasco, norte de Chiapas y el sur de Campeche, con acumulados estimados de 15 a 30 mm y máximos aislados de 75 mm o superiores. Asimismo, se prevén precipitaciones de forma más dispersa y aislada en San Luis Potosí, norte de Querétaro, zonas altas de Michoacán y Guerrero, sur del Estado de México, Ciudad de México, norte de Morelos, Hidalgo, norte de Puebla, el resto de Campeche, Yucatán y Quintana Roo.",
+        "En el transcurso de la tarde se esperan temperaturas frías a frescas de 10 a 20 °C en el norte, noreste, oriente, bajío y centro del territorio nacional a causa de la masa de aire polar que impulsa el sistema frontal, mientras que el noroeste, occidente, sur y sureste mantendrán registros de 27 a 35 °C. Por otra parte, continuará el evento de Norte a lo largo de la vertiente del Golfo de México con rachas de 45 a 80 km/h, las cuales podrán superar los 90 km/h en el Istmo y Golfo de Tehuantepec."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-10T14:59:35+00:00",
+      "fbPostId": "1702980446226659_122100633495576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-894-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-894-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-894-2.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 887,
       "slug": "choque-contra-arbol-en-avenida-de-los-insurgentes-deja-lesionado-887",
@@ -4601,26 +4629,6 @@
         {
           "type": "image",
           "url": "/media/post-247-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 246,
-      "slug": "desarrollan-labores-legislativas-en-el-congreso-de-nayarit-246",
-      "title": "Desarrollan labores legislativas en el Congreso de Nayarit",
-      "lead": "Las actividades al interior del Poder Legislativo del estado de Nayarit continúan su marcha mediante las dinámicas de trabajo habituales que competen a esta soberanía.",
-      "paragraphs": [
-        "Las actividades al interior del Poder Legislativo del estado de Nayarit continúan su marcha mediante las dinámicas de trabajo habituales que competen a esta soberanía.",
-        "Estas acciones forman parte de la agenda institucional que se lleva a cabo de manera regular en el recinto parlamentario ubicado en la entidad."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T03:25:52+00:00",
-      "fbPostId": "1511578112037084_122096404941575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-246-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
