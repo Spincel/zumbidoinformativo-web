@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T00:42:05+00:00"
+    "updatedAt": "2026-12-10T00:42:23+00:00"
   },
   "posts": [
+    {
+      "id": 833,
+      "slug": "gustavo-ayon-presenta-iniciativa-de-ley-de-ingresos-2027-de-comp-833",
+      "title": "Gustavo Ayón presenta iniciativa de Ley de Ingresos 2027 de Compostela ante el Congreso de Nayarit",
+      "lead": "El presidente municipal de Compostela, Gustavo Ayón, compareció ante la Comisión Legislativa de Hacienda, Cuenta Pública y Presupuesto del H. Congreso del Estado de Nayarit para presentar la iniciativa de Ley de Ingre...",
+      "paragraphs": [
+        "El presidente municipal de Compostela, Gustavo Ayón, compareció ante la Comisión Legislativa de Hacienda, Cuenta Pública y Presupuesto del H. Congreso del Estado de Nayarit para presentar la iniciativa de Ley de Ingresos del municipio correspondiente al ejercicio fiscal 2027.",
+        "Esta propuesta busca dar continuidad a los proyectos y atender las necesidades de las familias compostelenses mediante una planeación financiera basada en la responsabilidad, la transparencia y una visión de futuro para atender las prioridades locales."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-10T00:42:23+00:00",
+      "fbPostId": "1702980446226659_122100115485576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-833-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-833-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-833-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-833-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 832,
       "slug": "zumbido-noticias-advierten-sobre-extorsiones-y-corrupcion-de-ser-832",
@@ -4578,28 +4610,6 @@
         {
           "type": "image",
           "url": "/media/post-65-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 59,
-      "slug": "de-ultima-hora-59",
-      "title": "DE ÚLTIMA HORA…",
-      "lead": "Hombre m4t4 a su mamá esto en Lerdo de Tejada en Santiago Ixcuintla, presuntamente andaba bajo los flujos de sustancias le dio golpes hasta cansarse, dejándola desfigurada y mandándola a urgencias donde comentan no so...",
-      "paragraphs": [
-        "Hombre m4t4 a su mamá esto en Lerdo de Tejada en Santiago Ixcuintla, presuntamente andaba bajo los flujos de sustancias le dio golpes hasta cansarse, dejándola desfigurada y mandándola a urgencias donde comentan no soportó y muere en clínica de Rosamorada a donde había sido trasladada.",
-        "Que en paz descanse",
-        "EN UN MOMENTO MÁS INFORMACIÓN…",
-        "🐝 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-04T21:29:17+00:00",
-      "fbPostId": "1511578112037084_122096277957575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-59-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
