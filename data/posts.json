@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T01:09:33+00:00"
+    "updatedAt": "2026-12-10T01:30:16+00:00"
   },
   "posts": [
     {
@@ -196,6 +196,30 @@
         {
           "type": "image",
           "url": "/media/post-837-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 834,
+      "slug": "disminuye-superficie-afectada-por-incendios-forestales-en-nayari-834",
+      "title": "Disminuye superficie afectada por incendios forestales en Nayarit durante 2026",
+      "lead": "Durante la segunda reunión del Comité Estatal de Manejo del Fuego, la Comisión Forestal de Nayarit (COFONAY), en coordinación con la Comisión Nacional Forestal (CONAFOR), presentó el informe de cierre anual que report...",
+      "paragraphs": [
+        "Durante la segunda reunión del Comité Estatal de Manejo del Fuego, la Comisión Forestal de Nayarit (COFONAY), en coordinación con la Comisión Nacional Forestal (CONAFOR), presentó el informe de cierre anual que reportó 103 incendios forestales y 50 mil 942 hectáreas afectadas, lo que representa alrededor de 16 mil hectáreas menos en comparación con el año 2025.",
+        "En el encuentro participaron autoridades de los diferentes órdenes de gobierno y representantes de los sectores ambiental, forestal y de Protección Civil para evaluar los resultados de la temporada, identificar áreas de oportunidad y destacar que la coordinación interinstitucional y la participación ciudadana son fundamentales para proteger los recursos naturales y reducir riesgos para la población."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-10T01:30:16+00:00",
+      "fbPostId": "1702980446226659_122100143217576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-834-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-834-1.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4605,21 +4629,6 @@
       "category": "cultura",
       "publishedAt": "2026-12-05T00:55:39+00:00",
       "fbPostId": "1511578112037084_122096349579575904",
-      "media": [],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 132,
-      "slug": "incertidumbre-juridica-en-torno-a-los-tramites-obligatorios-132",
-      "title": "Incertidumbre jurídica en torno a los trámites obligatorios",
-      "lead": "La pertinencia de formalizar ciertos requerimientos administrativos ha generado un debate reciente entre los ciudadanos, quienes cuestionan si este paso resulta verdaderamente indispensable para completar sus gestiones.",
-      "paragraphs": [
-        "La pertinencia de formalizar ciertos requerimientos administrativos ha generado un debate reciente entre los ciudadanos, quienes cuestionan si este paso resulta verdaderamente indispensable para completar sus gestiones.",
-        "La discusión surge a raíz de la falta de claridad en los procedimientos actuales, lo que mantiene a los usuarios a la espera de definiciones precisas por parte de las instancias correspondientes sobre la obligatoriedad de la medida."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T00:55:09+00:00",
-      "fbPostId": "1511578112037084_122096349489575904",
       "media": [],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
     }
