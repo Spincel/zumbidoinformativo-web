@@ -4,9 +4,37 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T00:42:56+00:00"
+    "updatedAt": "2026-12-10T00:43:06+00:00"
   },
   "posts": [
+    {
+      "id": 839,
+      "slug": "joven-nayarita-recibe-el-premio-estatal-de-la-juventud-2026-en-c-839",
+      "title": "Joven nayarita recibe el Premio Estatal de la Juventud 2026 en cultura política",
+      "lead": "Francisco Martín Suárez Rojas, estudiante de la Escuela Secundaria Federal Leyes de Reforma, fue galardonado con el Premio Estatal de la Juventud 2026 en la Categoría A.",
+      "paragraphs": [
+        "Francisco Martín Suárez Rojas, estudiante de la Escuela Secundaria Federal Leyes de Reforma, fue galardonado con el Premio Estatal de la Juventud 2026 en la Categoría A.",
+        "El reconocimiento fue otorgado al joven bajo la distinción de aportaciones a la cultura política, a los derechos político-electorales y/o democracia, destacando su participación en la transformación de su entorno."
+      ],
+      "category": "cultura",
+      "publishedAt": "2026-12-10T00:43:06+00:00",
+      "fbPostId": "1702980446226659_122100116547576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-839-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-839-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-839-2.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 838,
       "slug": "aumento-salarial-provocara-alza-de-hasta-15-en-productos-basicos-838",
@@ -4596,25 +4624,6 @@
         {
           "type": "image",
           "url": "/media/post-98-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 93,
-      "slug": "ella-es-la-senora-rocio-zepeda-quien-lamentablemente-su-hijo-le-93",
-      "title": "Ella es la señora Rocio Zepeda quien lamentablemente su hijo le quitó la vida esta mañana...",
-      "lead": "Ella es la señora Rocio Zepeda quien lamentablemente su hijo le quitó la vida esta mañana, siempre será recordada en el municipio de Santiago Ixcuintla quien era muy conocida. Que en paz descanse",
-      "paragraphs": [
-        "Ella es la señora Rocio Zepeda quien lamentablemente su hijo le quitó la vida esta mañana, siempre será recordada en el municipio de Santiago Ixcuintla quien era muy conocida. Que en paz descanse"
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-04T22:48:50+00:00",
-      "fbPostId": "1511578112037084_122096308965575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-93-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
