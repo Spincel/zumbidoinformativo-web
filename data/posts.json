@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T19:23:09+00:00"
+    "updatedAt": "2026-12-10T19:23:19+00:00"
   },
   "posts": [
+    {
+      "id": 921,
+      "slug": "zumbido-sucesos-operativo-militar-deja-aseguramiento-millonario-921",
+      "title": "🚨 Zumbido Sucesos: Operativo militar deja aseguramiento millonario en Amatlán de Cañas",
+      "lead": "Elementos del Ejército mexicano, con el apoyo de la Fuerza Aérea Mexicana, llevaron a cabo un operativo en el municipio de Amatlán de Cañas, Nayarit.",
+      "paragraphs": [
+        "Elementos del Ejército mexicano, con el apoyo de la Fuerza Aérea Mexicana, llevaron a cabo un operativo en el municipio de Amatlán de Cañas, Nayarit.",
+        "Derivado de estas acciones, las autoridades militares informaron sobre un aseguramiento valuado en 20 millones de pesos."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-10T19:23:19+00:00",
+      "fbPostId": "1702980446226659_122100802185576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-921-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 918,
       "slug": "otorgan-libertad-al-ex-fiscal-anticorrupcion-jose-guadalupe-froy-918",
@@ -4553,27 +4573,6 @@
         {
           "type": "image",
           "url": "/media/post-263-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 262,
-      "slug": "cuauhtemoc-blanco-defiende-al-america-y-cuestiona-la-atencion-me-262",
-      "title": "Cuauhtémoc Blanco defiende al América y cuestiona la atención mediática",
-      "lead": "El exfutbolista histórico Cuauhtémoc Blanco expresó su inconformidad ante la atención mediática que recibe de manera constante el Club América, señalando de forma directa las críticas recientes dirigidas hacia el juga...",
-      "paragraphs": [
-        "El exfutbolista histórico Cuauhtémoc Blanco expresó su inconformidad ante la atención mediática que recibe de manera constante el Club América, señalando de forma directa las críticas recientes dirigidas hacia el jugador Israel Reyes.",
-        "Durante sus declaraciones, Blanco cuestionó el motivo por el cual se exige investigar específicamente a Reyes mientras se omite la situación que ocurre en el resto de los diecisiete equipos de la liga mexicana, evidenciando un trato diferenciado hacia la institución azulcrema.",
-        "¿Cuál es tu análisis tras este resultado? Déjalo en los comentarios."
-      ],
-      "category": "deportes",
-      "publishedAt": "2026-12-05T05:44:30+00:00",
-      "fbPostId": "1511578112037084_122096479461575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-262-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
