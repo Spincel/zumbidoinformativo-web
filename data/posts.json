@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T01:04:55+00:00"
+    "updatedAt": "2026-12-10T01:09:33+00:00"
   },
   "posts": [
+    {
+      "id": 845,
+      "slug": "duelo-verbal-en-el-senado-norona-responde-a-anaya-tras-senalamie-845",
+      "title": "Duelo verbal en el Senado: Noroña responde a Anaya tras señalamientos",
+      "lead": "Durante una sesión en el pleno del Senado de la República, se registró un intenso intercambio de señalamientos entre legisladores durante el debate sobre la reforma a los seguros de gastos médicos mayores, momento en...",
+      "paragraphs": [
+        "Durante una sesión en el pleno del Senado de la República, se registró un intenso intercambio de señalamientos entre legisladores durante el debate sobre la reforma a los seguros de gastos médicos mayores, momento en el cual uno de los participantes calificó de \"cobarde\" a su contraparte desde la tribuna.",
+        "En respuesta a las alusiones, el senador interpelado rechazó los calificativos y respondió de manera enérgica al manifestar que no aceptaba insultos, señalando textualmente: \"Te retaría a un duelo si estuviéramos en el siglo XIX\". La discusión continuó con interrupciones y reclamos mutuos sobre el uso de la voz en el recinto legislativo."
+      ],
+      "category": "nacional",
+      "publishedAt": "2026-12-10T01:09:33+00:00",
+      "fbPostId": "1702980446226659_122100129189576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-845-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 844,
       "slug": "zumbido-sucesos-tres-hombres-sobreviven-tras-caer-con-su-camione-844",
@@ -4600,21 +4620,6 @@
       "category": "noticia",
       "publishedAt": "2026-12-05T00:55:09+00:00",
       "fbPostId": "1511578112037084_122096349489575904",
-      "media": [],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 131,
-      "slug": "incertidumbre-sobre-el-destino-de-los-viajeros-rumbo-a-californi-131",
-      "title": "Incertidumbre sobre el destino de los viajeros rumbo a California",
-      "lead": "Surgen dudas respecto al trayecto programado hacia el estado de California, generando interrogantes entre los involucrados sobre la continuidad de su itinerario.",
-      "paragraphs": [
-        "Surgen dudas respecto al trayecto programado hacia el estado de California, generando interrogantes entre los involucrados sobre la continuidad de su itinerario.",
-        "Hasta el momento, no se han esclarecido los motivos que originaron este cuestionamiento sobre la ruta establecida originalmente hacia territorio estadounidense."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T00:32:13+00:00",
-      "fbPostId": "1511578112037084_122096339529575904",
       "media": [],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
     }
