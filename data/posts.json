@@ -4,9 +4,28 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T16:06:28+00:00"
+    "updatedAt": "2026-12-10T16:39:21+00:00"
   },
   "posts": [
+    {
+      "id": 905,
+      "slug": "zumbido-sucesos-detienen-en-nayarit-a-objetivo-prioritario-de-ch-905",
+      "title": "🚨 Zumbido Sucesos: Detienen en Nayarit a objetivo prioritario de Chiapas vinculado con ataque a comandancia",
+      "lead": "Un hombre considerado objetivo prioritario de las autoridades de Chiapas fue encontrado en el estado de Nayarit. Entre los hechos que se le atribuyen figura un ataque armado contra una comandancia de policía, así como...",
+      "paragraphs": [
+        "Un hombre considerado objetivo prioritario de las autoridades de Chiapas fue encontrado en el estado de Nayarit. Entre los hechos que se le atribuyen figura un ataque armado contra una comandancia de policía, así como otros casos de alto impacto."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-10T16:39:20+00:00",
+      "fbPostId": "1702980446226659_122100705027576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-905-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 900,
       "slug": "fuerte-accidente-de-motocicleta-en-bucerias-genera-trafico-lento-900",
@@ -4573,38 +4592,6 @@
         {
           "type": "image",
           "url": "/media/post-252-1.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 251,
-      "slug": "6-cosas-que-las-mesas-de-seguridad-no-han-podido-resolver-en-nay-251",
-      "title": "6 COSAS QUE LAS MESAS DE SEGURIDAD NO HAN PODIDO RESOLVER EN NAYARIT",
-      "lead": "La respuesta habitual por parte del gobierno del estado a una crisis de seguridad es la sesión de una mesa de seguridad en casa de gobierno. A dicha reunión se dan cita autoridades de todos los órdenes de gobierno y e...",
-      "paragraphs": [
-        "La respuesta habitual por parte del gobierno del estado a una crisis de seguridad es la sesión de una mesa de seguridad en casa de gobierno. A dicha reunión se dan cita autoridades de todos los órdenes de gobierno y el comunicado que emite el gobierno estatal suele asegurar que se trabaja en analizar y dar soluciones a la crisis que se enfrenta en la materia.",
-        "El boletín, además, va acompañado de un álbum fotográfico que, a juzgar por la seriedad de los funcionarios, nos haría pensar que de verdad están trabajando por nosotros. Aquí van seis datos que contradicen esta tesis:"
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T04:10:51+00:00",
-      "fbPostId": "1511578112037084_122096426619575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-251-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-251-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-251-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-251-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
