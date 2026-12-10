@@ -4,9 +4,43 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T19:23:49+00:00"
+    "updatedAt": "2026-12-10T20:30:29+00:00"
   },
   "posts": [
+    {
+      "id": 928,
+      "slug": "zumbido-sucesos-aseguran-mas-de-65-mil-dosis-de-droga-y-armament-928",
+      "title": "🚨 Zumbido Sucesos: Aseguran más de 65 mil dosis de droga y armamento en operativos en Nayarit",
+      "lead": "Como resultado de los operativos coordinados entre las instituciones de seguridad, la Secretaría de la Defensa Nacional informó el aseguramiento de 65 mil 200 dosis de dr0g4 en el municipio de Amatlán de Cañas, durant...",
+      "paragraphs": [
+        "Como resultado de los operativos coordinados entre las instituciones de seguridad, la Secretaría de la Defensa Nacional informó el aseguramiento de 65 mil 200 dosis de dr0g4 en el municipio de Amatlán de Cañas, durante una intervención realizada el 9 de diciembre. Este resultado fue presentado en la sesión de la Mesa Estatal de Construcción de Paz y Seguridad, presidida por el gobernador del estado, Miguel Ángel Navarro Quintero. Del total, 59 mil 600 dosis correspondían a cristal y 5 mil 600 a cocaína.",
+        "En otra intervención en el mismo municipio, personal de Defensa aseguró 50 kilogramos con 100 gramos de marihuana, 160 cargadores, 70 cartuchos y un vehículo. Mientras que, en Huajicori, el trabajo conjunto del Ejército Mexicano y la Policía Estatal permitió el aseguramiento de 70 cartuchos y una motocicleta.",
+        "Durante la sesión, la Secretaría de Seguridad y Protección Ciudadana de Nayarit informó la puesta a disposición de seis personas ante el Ministerio Público. Por su parte, la Fiscalía General del Estado reportó el cumplimiento de nueve órdenes de aprehensión y dos detenciones en flagrancia, mientras que la Secretaría de Marina informó de dos detenciones durante sus recorridos de vigilancia.",
+        "En materia de atención ciudadana, el C5 recibió mil 209 llamadas al 911. Por su parte, la Policía Estatal brindó 20 servicios viales y nueve atenciones prehospitalarias."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-10T20:30:29+00:00",
+      "fbPostId": "1702980446226659_122100834795576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-928-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-928-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-928-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-928-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 925,
       "slug": "zumbido-deportes-inauguran-el-centro-de-futbol-antonio-echevarri-925",
@@ -4557,27 +4591,6 @@
         {
           "type": "image",
           "url": "/media/post-273-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 270,
-      "slug": "vuelca-vehiculo-en-la-carretera-federal-200-en-nayarit-sin-dejar-270",
-      "title": "Vuelca vehículo en la carretera federal 200 en Nayarit sin dejar personas lesionadas",
-      "lead": "Un automóvil particular sufrió una volcadura este día sobre la carretera federal 200, en el tramo que conecta a Tepic con Puerto Vallarta, específicamente a la altura de la localidad de Monteón, en la franja costera d...",
-      "paragraphs": [
-        "Un automóvil particular sufrió una volcadura este día sobre la carretera federal 200, en el tramo que conecta a Tepic con Puerto Vallarta, específicamente a la altura de la localidad de Monteón, en la franja costera del estado de Nayarit. El incidente vial se registró en las inmediaciones del centro escolar de la zona, previo a los reductores de velocidad ubicados en el segundo acceso a dicha comunidad.",
-        "En el automóvil siniestrado viajaban dos ocupantes, los cuales salieron totalmente ilesos del percance y se reportan fuera de peligro, por lo que el saldo del incidente quedó limitado exclusivamente a daños materiales de consideración en la unidad.",
-        "Ante estos hechos, se emitió una recomendación para los conductores que circulan por este tramo carretero para que reduzcan la velocidad, guarden precauciones y presten atención a las labores necesarias para el retiro del vehículo accidentado."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-05T06:15:05+00:00",
-      "fbPostId": "1511578112037084_122096491677575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-270-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
