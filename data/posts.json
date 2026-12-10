@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T19:23:01+00:00"
+    "updatedAt": "2026-12-10T19:23:09+00:00"
   },
   "posts": [
+    {
+      "id": 918,
+      "slug": "otorgan-libertad-al-ex-fiscal-anticorrupcion-jose-guadalupe-froy-918",
+      "title": "Otorgan libertad al ex fiscal anticorrupción José Guadalupe Froylán Virgen Ceja tras un año en prisión",
+      "lead": "📰 Zumbido Noticias",
+      "paragraphs": [
+        "📰 Zumbido Noticias",
+        "El licenciado José Guadalupe Froylán Virgen Ceja, originario de Las Haciendas, municipio de Santiago Ixcuintla, obtuvo su libertad tras pasar un año en la cárcel, luego de que este domingo 29 de noviembre de 2026 se celebrara una audiencia presidida por el Juez de Control del Centro de Justicia Penal de Bucerías, Nayarit.",
+        "En cumplimiento a una sentencia de amparo indirecto, al ex fiscal anticorrupción se le cambiaron las medidas cautelares, consistiendo estas en presentarse cada 15 días ante el juez penal, la prohibición de salir del estado mientras dure el proceso y la restricción de comunicarse con los testigos. A Virgen Ceja se le sigue una causa penal junto con Enrique “N”, Notario Público No. 4 con cese en Ixtlán, y otra persona, como presuntos responsables de diversos delitos; en tanto, Enrique “N” continúa en prisión debido a que enfrenta cuatro causas penales en su contra."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-10T19:23:09+00:00",
+      "fbPostId": "1702980446226659_122100802005576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-918-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 915,
       "slug": "madres-bloquean-avenida-en-tepic-para-exigir-justicia-en-casos-d-915",
@@ -4553,28 +4574,6 @@
         {
           "type": "image",
           "url": "/media/post-262-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 261,
-      "slug": "cuestionan-a-claudia-sheinbaum-sobre-la-distribucion-de-la-inver-261",
-      "title": "Cuestionan a Claudia Sheinbaum sobre la distribución de la inversión extranjera en México",
-      "lead": "Durante la conferencia matutina de este viernes 4 de diciembre, el comunicador Carlos Pozos, identificado como Lord Molécula, planteó un cuestionamiento a la presidenta Claudia Sheinbaum en torno a la concentración de...",
-      "paragraphs": [
-        "Durante la conferencia matutina de este viernes 4 de diciembre, el comunicador Carlos Pozos, identificado como Lord Molécula, planteó un cuestionamiento a la presidenta Claudia Sheinbaum en torno a la concentración de capitales extranjeros en entidades administradas por fuerzas políticas de oposición.",
-        "El planteamiento se originó tras revelarse que el 52.9 por ciento de las nuevas inversiones extranjeras captadas en el país durante los primeros tres trimestres de 2026 se concentró en Baja California Sur, Nuevo León, Jalisco y Querétaro, de los cuales tres son gobernados por partidos diferentes a Morena.",
-        "Al respecto, la mandataria federal descartó que la filiación partidista de los gobiernos estatales sea el factor determinante para la atracción de recursos internacionales, señalando que las decisiones empresariales responden a elementos como la posición geográfica, la infraestructura disponible, la trayectoria industrial y las cadenas productivas regionales.",
-        "Un tema clave para el país. ¿Cuál es tu punto de vista?"
-      ],
-      "category": "nacional",
-      "publishedAt": "2026-12-05T05:38:15+00:00",
-      "fbPostId": "1511578112037084_122096476911575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-261-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
