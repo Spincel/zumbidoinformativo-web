@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T14:59:35+00:00"
+    "updatedAt": "2026-12-10T16:06:12+00:00"
   },
   "posts": [
+    {
+      "id": 897,
+      "slug": "pronostico-del-clima-para-este-10-de-diciembre-de-2026-en-mexico-897",
+      "title": "Pronóstico del clima para este 10 de diciembre de 2026 en México",
+      "lead": "Para este 10 de diciembre de 2026 se pronostican temperaturas máximas de 35 a 40 °C en las costas de Sinaloa, Nayarit, Jalisco, Colima, Michoacán, Guerrero, así como en las costas de Oaxaca y Chiapas. Asimismo, se pre...",
+      "paragraphs": [
+        "Para este 10 de diciembre de 2026 se pronostican temperaturas máximas de 35 a 40 °C en las costas de Sinaloa, Nayarit, Jalisco, Colima, Michoacán, Guerrero, así como en las costas de Oaxaca y Chiapas. Asimismo, se prevé viento de 10 a 20 km/h con rachas de 30 a 50 km/h en Sinaloa, Chihuahua, Coahuila, Nuevo León, Durango, Zacatecas, Aguascalientes, San Luis Potosí, Nayarit, Jalisco, Michoacán, Guanajuato, Querétaro, Hidalgo, Tlaxcala, Estado de México, Ciudad de México y Guerrero.",
+        "En la región Pacífico Centro prevalecerá cielo despejado a parcialmente nublado durante el día, sin probabilidad de lluvia en Nayarit, Jalisco, Colima y Michoacán. Por la mañana se espera ambiente fresco a templado en la mayor parte de la zona, además de ambiente frío con posibles heladas en zonas serranas de Jalisco y Michoacán. Por la tarde el ambiente será cálido en la mayor parte de la región y caluroso en las zonas costeras de Nayarit, Jalisco, Colima y Michoacán. Se registrará viento de dirección variable de 10 a 20 km/h, con rachas de 30 a 50 km/h en Nayarit, Jalisco y Michoacán, y rachas de hasta 30 km/h en Colima, donde también se prevé oleaje de 1.0 a 2.0 metros de altura en su costa."
+      ],
+      "category": "nacional",
+      "publishedAt": "2026-12-10T16:06:12+00:00",
+      "fbPostId": "1702980446226659_122100684201576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-897-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 894,
       "slug": "zumbido-deportes-impacto-del-frente-frio-11-y-lluvias-en-mexico-894",
@@ -4597,38 +4617,6 @@
         {
           "type": "image",
           "url": "/media/post-250-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 247,
-      "slug": "fuerte-percance-vial-en-el-libramiento-de-tepic-deja-dos-persona-247",
-      "title": "Fuerte percance vial en el Libramiento de Tepic deja dos personas heridas",
-      "lead": "Un aparatoso incidente de tránsito ocurrido en el kilómetro 5+700 del Libramiento de Tepic, específicamente en la zona conocida como Cerro Mocho con dirección hacia la salida a Guadalajara, dejó un saldo de dos indivi...",
-      "paragraphs": [
-        "Un aparatoso incidente de tránsito ocurrido en el kilómetro 5+700 del Libramiento de Tepic, específicamente en la zona conocida como Cerro Mocho con dirección hacia la salida a Guadalajara, dejó un saldo de dos individuos lesionados. El percance se originó cuando el operador de un automóvil Nissan negro perdió el control del volante, desviándose hacia el costado izquierdo para impactarse contra el muro de contención, lo que provocó que la unidad girara al reincorporarse a la carpeta asfáltica y colisionara contra una camioneta Mazda que transitaba por el lugar.",
-        "Tras el impacto, paramédicos a bordo de una unidad médica de la Policía Estatal brindaron los primeros auxilios a los afectados en el sitio. Por su parte, elementos de la Secretaría de Movilidad se encargaron de realizar el abanderamiento para resguardar la zona, mientras que la Policía Estatal de Caminos quedó a cargo de llevar a cabo el peritaje técnico para deslindar responsabilidades."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-05T03:30:18+00:00",
-      "fbPostId": "1511578112037084_122096407263575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-247-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-247-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-247-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-247-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
