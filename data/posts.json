@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T06:01:51+00:00"
+    "updatedAt": "2026-12-10T06:02:19+00:00"
   },
   "posts": [
+    {
+      "id": 880,
+      "slug": "seccion-49-confirma-pago-quincenal-pero-mantiene-protesta-880",
+      "title": "Sección 49 confirma pago quincenal pero mantiene protesta",
+      "lead": "📰 Zumbido Noticias",
+      "paragraphs": [
+        "📰 Zumbido Noticias",
+        "La Sección 49 confirmó el pago correspondiente a la primera quincena de diciembre, sin embargo, informó que se mantienen los “brazos caídos” programados para los días 10 y 11 de diciembre en las escuelas estatales."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-10T06:02:19+00:00",
+      "fbPostId": "1702980446226659_122100288435576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-880-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 878,
       "slug": "localizan-automovil-abandonado-y-danado-tras-reporte-de-accident-878",
@@ -4583,26 +4603,6 @@
         {
           "type": "image",
           "url": "/media/post-239-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 238,
-      "slug": "descartan-autoridades-disturbios-en-el-penal-de-tepic-tras-inten-238",
-      "title": "Descartan autoridades disturbios en el penal de Tepic tras intensa movilización",
-      "lead": "Representantes gubernamentales negaron de manera categórica que se haya registrado un amotinamiento al interior del centro penitenciario ubicado en la capital de Nayarit. La aclaración oficial surge a raíz de la prese...",
-      "paragraphs": [
-        "Representantes gubernamentales negaron de manera categórica que se haya registrado un amotinamiento al interior del centro penitenciario ubicado en la capital de Nayarit. La aclaración oficial surge a raíz de la presencia de un fuerte despliegue operativo en las inmediaciones del recinto carcelario.",
-        "Hasta el momento, las instancias correspondientes han brindado detalles sobre la situación real que impera en el complejo de reclusión, conteniendo los rumores generados por el movimiento extraordinario de corporaciones de seguridad."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-05T02:32:13+00:00",
-      "fbPostId": "1511578112037084_122096381373575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-238-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
