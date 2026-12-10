@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T00:47:50+00:00"
+    "updatedAt": "2026-12-10T00:53:20+00:00"
   },
   "posts": [
+    {
+      "id": 842,
+      "slug": "zumbido-sucesos-tesoro-de-ee-uu-pone-la-lupa-en-ixtlan-del-rio-y-842",
+      "title": "🚨 Zumbido Sucesos: Tesoro de EE. UU. pone la lupa en Ixtlán del Río y zona sur de Nayarit por red del CJNG",
+      "lead": "El Departamento del Tesoro de Estados Unidos, a través de la Oficina de Control de Activos Extranjeros (OFAC), amplió las sanciones contra la estructura del Cártel Jalisco Nueva Generación (CJNG) vinculada a Audias Fl...",
+      "paragraphs": [
+        "El Departamento del Tesoro de Estados Unidos, a través de la Oficina de Control de Activos Extranjeros (OFAC), amplió las sanciones contra la estructura del Cártel Jalisco Nueva Generación (CJNG) vinculada a Audias Flores Silva, alias «El Jardinero», y señaló que tras su detención, su colaborador Raúl Morín Flores, alias «Fresa», asumió el control de las operaciones criminales. Según el comunicado, aunque «El Jardinero» fue detenido por autoridades mexicanas el 27 de abril de 2026, su red continúa operando.",
+        "Entre los señalados destaca Fernando Antonio Olazaba Razo, alias «Peque», identificado como jefe de plaza del CJNG en Ixtlán del Río, Nayarit, lo que coloca a este municipio y a la zona sur del estado en el centro de las investigaciones estadounidenses. Además, la OFAC identificó a presuntos operadores financieros y logísticos: José Manuel Rojas García, encargado de la nómina; Virginio Conejo Chávez, alias «Don Viky», relacionado con el almacenamiento de combustible robado, y Salvador Ulises Parra Marmolejo, alias «Chavillo», señalado por producir metanfetamina en Ixtlán del Río. La medida representa una nueva ofensiva financiera contra la estructura de «El Jardinero» y pone bajo la lupa a presuntos operadores que mantienen activa la red criminal."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-10T00:53:20+00:00",
+      "fbPostId": "1702980446226659_122100121521576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-842-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 841,
       "slug": "desarrollador-crea-fieldwatch-aplicacion-de-codigo-abierto-para-841",
@@ -4579,35 +4599,6 @@
       "publishedAt": "2026-12-05T00:02:22+00:00",
       "fbPostId": "1511578112037084_122096329233575904",
       "media": [],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 116,
-      "slug": "hombre-asesina-a-golpes-a-su-madre-en-santiago-ixcuintla-116",
-      "title": "Hombre asesina a golpes a su madre en Santiago Ixcuintla",
-      "lead": "Un sujeto de 41 años fue asegurado por elementos de la Policía Municipal tras ser señalado como el presunto responsable de privar de la vida a su madre en el municipio de Santiago Ixcuintla. El reporte se recibió alre...",
-      "paragraphs": [
-        "Un sujeto de 41 años fue asegurado por elementos de la Policía Municipal tras ser señalado como el presunto responsable de privar de la vida a su madre en el municipio de Santiago Ixcuintla. El reporte se recibió alrededor de las 7:30 de la mañana, cuando las fuerzas de seguridad acudieron a un domicilio ubicado en la calle Guillermo Prieto, esquina con Lerdo de Tejada, en la colonia Juárez.",
-        "En el lugar fue detenido al interior de la vivienda Sergio “N”, quien residía con la víctima, identificada como María del Rocío Zepeda Arjona, de 66 años. De acuerdo con los datos recabados, vecinos escucharon gritos de auxilio y alertaron a las autoridades, permitiendo la captura del individuo en la escena para su puesta a disposición del Ministerio Público.",
-        "La afectada presentaba severas lesiones contundentes en el rostro y la cabeza, por lo que paramédicos de Protección Civil de Santiago Ixcuintla le brindaron los primeros auxilios y la trasladaron inicialmente al Hospital General de ese municipio. Posteriormente fue canalizada al Hospital de Rosamorada, donde lamentablemente perdió la vida a causa de la gravedad de sus heridas, mientras la carpeta de investigación quedó a cargo de la Fiscalía General del Estado."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-04T23:34:51+00:00",
-      "fbPostId": "1511578112037084_122096323383575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-116-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-116-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-116-2.jpg"
-        }
-      ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
     }
   ]
