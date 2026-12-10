@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T01:43:17+00:00"
+    "updatedAt": "2026-12-10T02:04:14+00:00"
   },
   "posts": [
+    {
+      "id": 850,
+      "slug": "realizan-peregrinacion-nocturna-y-desfile-de-carros-alegoricos-e-850",
+      "title": "Realizan peregrinación nocturna y desfile de carros alegóricos en La Presa",
+      "lead": "Durante la noche, se registró una peregrinación en la localidad denominada La Presa, donde un numeroso grupo de personas recorrió las calles en un ambiente festivo y tradicional.",
+      "paragraphs": [
+        "Durante la noche, se registró una peregrinación en la localidad denominada La Presa, donde un numeroso grupo de personas recorrió las calles en un ambiente festivo y tradicional.",
+        "Los participantes portaron diversos disfraces alusivos a festividades y personajes populares, integrándose al contingente que desfiló por la vía pública. Asimismo, la procesión incluyó carros alegóricos adornados con motivos religiosos y representaciones escénicas que reunieron a vecinos y asistentes durante el recorrido nocturno de la festividad comunitaria."
+      ],
+      "category": "comunidad",
+      "publishedAt": "2026-12-10T02:04:14+00:00",
+      "fbPostId": "1702980446226659_122100156903576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-850-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 848,
       "slug": "nayarit-refuerza-coordinacion-con-el-gobierno-de-mexico-en-segur-848",
@@ -4605,38 +4625,6 @@
         {
           "type": "image",
           "url": "/media/post-220-1.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 217,
-      "slug": "beatriz-estrada-impulsa-mejores-espacios-de-convivencia-para-adu-217",
-      "title": "Beatriz Estrada impulsa mejores espacios de convivencia para adultos mayores en Nayarit",
-      "lead": "La titular del DIF Nayarit, Beatriz Estrada, ha enfocado sus acciones en optimizar los lugares destinados al desarrollo y la socialización de las personas de la tercera edad en la entidad.",
-      "paragraphs": [
-        "La titular del DIF Nayarit, Beatriz Estrada, ha enfocado sus acciones en optimizar los lugares destinados al desarrollo y la socialización de las personas de la tercera edad en la entidad.",
-        "Estas acciones buscan garantizar entornos adecuados y dignos para que este sector de la población en Nayarit pueda realizar actividades recreativas y de integración comunitaria."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T01:21:04+00:00",
-      "fbPostId": "1511578112037084_122096359335575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-217-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-217-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-217-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-217-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
