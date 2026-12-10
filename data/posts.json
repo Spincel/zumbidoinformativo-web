@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T14:07:11+00:00"
+    "updatedAt": "2026-12-10T14:07:23+00:00"
   },
   "posts": [
+    {
+      "id": 886,
+      "slug": "suman-cuatro-muertos-por-accidente-de-taxi-en-santiago-ixcuintla-886",
+      "title": "Suman cuatro muertos por accidente de taxi en Santiago Ixcuintla",
+      "lead": "Yessy Inda falleció a consecuencia de un paro cardíaco tras sufrir graves fracturas de cadera y pierna en el accidente automovilístico del taxi de Los Corchos, con lo que la cifra de víctimas mortales por este hecho a...",
+      "paragraphs": [
+        "Yessy Inda falleció a consecuencia de un paro cardíaco tras sufrir graves fracturas de cadera y pierna en el accidente automovilístico del taxi de Los Corchos, con lo que la cifra de víctimas mortales por este hecho aumentó a cuatro. La mujer se dirigía a las 5:00 de la mañana a tomar el transporte para vender tamales en las comunidades y en la cabecera municipal de Santiago Ixcuintla cuando el taxi fue impactado en la parte trasera por un vehículo.",
+        "En el lugar del choque fallecieron de manera instantánea tres personas, mientras que Yessy luchó contra las lesiones y el dolor hasta sufrir el paro cardíaco que le causó la mu3rt3. De acuerdo con los datos del hecho, el conductor responsable circulaba presuntamente bajo los efectos del alcohol tras regresar de las fechas en Villa Juárez, descendió del automóvil sin poder sostenerse y posteriormente huyó del lugar."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-10T14:07:23+00:00",
+      "fbPostId": "1702980446226659_122100602097576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-886-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-886-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-886-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-886-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 884,
       "slug": "exigen-dar-con-responsable-de-choque-a-camioneta-estacionada-884",
@@ -4590,21 +4622,6 @@
           "url": "/media/post-245-0.jpg"
         }
       ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 240,
-      "slug": "fraudes-y-extorsiones-proliferan-en-facebook-bajo-el-pretexto-de-240",
-      "title": "Fraudes y extorsiones proliferan en Facebook bajo el pretexto de servicios de brujería",
-      "lead": "Usuarios de la red social Facebook han comenzado a ser blanco de redes de extorsión que operan mediante la oferta simulada de servicios esotéricos, específicamente trabajos de magia negra y amarres amorosos. Las perso...",
-      "paragraphs": [
-        "Usuarios de la red social Facebook han comenzado a ser blanco de redes de extorsión que operan mediante la oferta simulada de servicios esotéricos, específicamente trabajos de magia negra y amarres amorosos. Las personas interesadas en este tipo de prácticas son enganchadas en plataformas digitales para posteriormente ser amenazadas con la divulgación de su información personal si se niegan a realizar depósitos económicos adicionales.",
-        "El modus operandi consiste en captar a las víctimas ofreciendo rituales sentimentales a bajo costo, pero una vez iniciado el supuesto proceso, los extorsionadores exigen sumas de dinero cada vez más altas bajo intimidaciones. Este ilimitado uso de las redes sociales para cometer fraudes pone en evidencia los riesgos latentes al interactuar con perfiles anónimos que prometen soluciones mágicas en internet."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T03:24:57+00:00",
-      "fbPostId": "1511578112037084_122096404449575904",
-      "media": [],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
     }
   ]
