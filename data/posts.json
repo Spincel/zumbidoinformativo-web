@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T06:01:40+00:00"
+    "updatedAt": "2026-12-10T06:01:51+00:00"
   },
   "posts": [
+    {
+      "id": 878,
+      "slug": "localizan-automovil-abandonado-y-danado-tras-reporte-de-accident-878",
+      "title": "Localizan automóvil abandonado y dañado tras reporte de accidente en avenida México",
+      "lead": "Sobre la avenida México, a la altura de la curva del Conalep, se registró un reporte de accidente vial con lesionados tras la presunta salida de un vehículo hacia un barranco.",
+      "paragraphs": [
+        "Sobre la avenida México, a la altura de la curva del Conalep, se registró un reporte de accidente vial con lesionados tras la presunta salida de un vehículo hacia un barranco.",
+        "A su arribo al lugar, paramédicos de la policía municipal localzaron un automóvil Honda Civic de color rojo en aparente estado de abandono sobre los carriles centrales, el cual presentaba daños materiales y un neumático desprendido."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-10T06:01:51+00:00",
+      "fbPostId": "1702980446226659_122100288183576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-878-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 877,
       "slug": "captan-la-galaxia-de-andromeda-y-la-via-lactea-desde-yago-877",
@@ -4583,26 +4603,6 @@
         {
           "type": "image",
           "url": "/media/post-238-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 237,
-      "slug": "inician-preparativos-decembrinos-con-elementos-tradicionales-en-237",
-      "title": "Inician preparativos decembrinos con elementos tradicionales en Pinos",
-      "lead": "La temporada decembrina ha comenzado a manifestarse mediante la instalación de diversos elementos alusivos a las festividades de fin de año, destacando la presencia de árboles navideños, iluminación temática y esferas...",
-      "paragraphs": [
-        "La temporada decembrina ha comenzado a manifestarse mediante la instalación de diversos elementos alusivos a las festividades de fin de año, destacando la presencia de árboles navideños, iluminación temática y esferas decorativas.",
-        "Asimismo, el panorama se complementa con la exhibición de obsequios, moños de gran tamaño, juguetes variados y figuras inflables que forman parte del ornato característico de esta época en la demarcación."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T02:32:06+00:00",
-      "fbPostId": "1511578112037084_122096381151575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-237-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
