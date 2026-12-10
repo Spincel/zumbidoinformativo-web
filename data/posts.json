@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T06:02:19+00:00"
+    "updatedAt": "2026-12-10T14:07:11+00:00"
   },
   "posts": [
+    {
+      "id": 884,
+      "slug": "exigen-dar-con-responsable-de-choque-a-camioneta-estacionada-884",
+      "title": "Exigen dar con responsable de choque a camioneta estacionada",
+      "lead": "A través de un video difundido en redes sociales, una mujer denunció que su camioneta blanca marca Kia resultó con daños severos tras estar estacionada en la calle Cedro, entre Jacarandas y cerca de la esquina con Jac...",
+      "paragraphs": [
+        "A través de un video difundido en redes sociales, una mujer denunció que su camioneta blanca marca Kia resultó con daños severos tras estar estacionada en la calle Cedro, entre Jacarandas y cerca de la esquina con Jacarandas, en las inmediaciones de un establecimiento comercial.",
+        "La propietaria explicó que descubrió la unidad con daños en el costado al regresar de trabajar. Ante la ausencia de testigos presenciales y de datos sobre el responsable o el vehículo involucrado, hizo un llamado a la ciudadanía para compartir la grabación con el fin de localizar a la persona responsable y exigir que se haga cargo de los daños ocasionados."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-10T14:07:11+00:00",
+      "fbPostId": "1702980446226659_122100601767576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-884-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 880,
       "slug": "seccion-49-confirma-pago-quincenal-pero-mantiene-protesta-880",
@@ -4585,26 +4605,6 @@
       "publishedAt": "2026-12-05T03:24:57+00:00",
       "fbPostId": "1511578112037084_122096404449575904",
       "media": [],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 239,
-      "slug": "identifican-a-mujer-asesinada-por-su-hijo-en-santiago-ixcuintla-239",
-      "title": "Identifican a mujer asesinada por su hijo en Santiago Ixcuintla",
-      "lead": "Las diligencias ministeriales permitieron establecer la identidad de la persona del sexo femenino que perdió la vida tras ser agredida por su propio descendiente en el municipio de Santiago Ixcuintla, Nayarit.",
-      "paragraphs": [
-        "Las diligencias ministeriales permitieron establecer la identidad de la persona del sexo femenino que perdió la vida tras ser agredida por su propio descendiente en el municipio de Santiago Ixcuintla, Nayarit.",
-        "La víctima fue reconocida formalmente como Rocío Zepeda, cuyos lamentables hechos ocurrieron en esta demarcación de la entidad, donde su hijo atentó contra su vida en circunstancias que ya forman parte de los registros oficiales."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T02:32:30+00:00",
-      "fbPostId": "1511578112037084_122096381679575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-239-0.jpg"
-        }
-      ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
     }
   ]
