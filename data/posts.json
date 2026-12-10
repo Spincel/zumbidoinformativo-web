@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T20:30:29+00:00"
+    "updatedAt": "2026-12-10T20:30:36+00:00"
   },
   "posts": [
+    {
+      "id": 929,
+      "slug": "nayarit-fortalece-su-infraestructura-de-seguridad-con-arcos-carr-929",
+      "title": "Nayarit fortalece su infraestructura de seguridad con arcos carreteros y tecnología RFID",
+      "lead": "En concordancia con la Estrategia Nacional de Seguridad Pública 2024-2030 del Gobierno de México, el Gobierno de Nayarit fortaleció su inversión tecnológica y su infraestructura de seguridad mediante la instalación de...",
+      "paragraphs": [
+        "En concordancia con la Estrategia Nacional de Seguridad Pública 2024-2030 del Gobierno de México, el Gobierno de Nayarit fortaleció su inversión tecnológica y su infraestructura de seguridad mediante la instalación de nuevos arcos carreteros y puntos de monitoreo vehicular en la entidad.",
+        "Los equipos instalados cuentan con tecnología de radiofrecuencia (RFID) para detectar dispositivos electrónicos de identificación vehicular. El despliegue operativo en carreteras estatales incluye maniobras con grúas y equipo pesado para colocar las estructuras metálicas, generando información estratégica para labores de inteligencia, coordinación interinstitucional y la ubicación de unidades posiblemente relacionadas con hechos delictivos en protección del patrimonio de las familias nayaritas."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-10T20:30:36+00:00",
+      "fbPostId": "1702980446226659_122100835137576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-929-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 928,
       "slug": "zumbido-sucesos-aseguran-mas-de-65-mil-dosis-de-droga-y-armament-928",
@@ -4570,27 +4590,6 @@
         {
           "type": "image",
           "url": "/media/post-274-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 273,
-      "slug": "jugadores-del-toluca-piden-unidad-nacional-en-qatar-273",
-      "title": "Jugadores del Toluca piden unidad nacional en Qatar",
-      "lead": "Nueve integrantes del equipo Diablos Rojos arribaron a territorio qatarí para emitir un pronunciamiento dirigido a la afición nacional, solicitando dejar de lado las rivalidades de la liga local.",
-      "paragraphs": [
-        "Nueve integrantes del equipo Diablos Rojos arribaron a territorio qatarí para emitir un pronunciamiento dirigido a la afición nacional, solicitando dejar de lado las rivalidades de la liga local.",
-        "Mediante un mensaje difundido por los deportistas, se hizo un llamado a superar las diferencias de colores, escudos y preferencias por clubes específicos para respaldar al conjunto en su representación internacional.",
-        "Los futbolistas señalaron que, al competir en el extranjero, la participación trasciende el ámbito de los equipos particulares para enfocar el respaldo en la representación del país."
-      ],
-      "category": "deportes",
-      "publishedAt": "2026-12-05T06:18:33+00:00",
-      "fbPostId": "1511578112037084_122096493375575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-273-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
