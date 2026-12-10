@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T04:36:32+00:00"
+    "updatedAt": "2026-12-10T06:01:40+00:00"
   },
   "posts": [
+    {
+      "id": 877,
+      "slug": "captan-la-galaxia-de-andromeda-y-la-via-lactea-desde-yago-877",
+      "title": "Captan la galaxia de Andrómeda y la Vía Láctea desde Yago",
+      "lead": "El fotógrafo Emmanuel L.N captó una imagen de la galaxia de Andrómeda y la Vía Láctea desde la localidad de Yago.",
+      "paragraphs": [
+        "El fotógrafo Emmanuel L.N captó una imagen de la galaxia de Andrómeda y la Vía Láctea desde la localidad de Yago.",
+        "La captura astronómica muestra a ambos cuerpos celestes en el firmamento de esta región."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-10T06:01:40+00:00",
+      "fbPostId": "1702980446226659_122100287925576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-877-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 874,
       "slug": "bahia-de-banderas-fortalece-sus-playas-y-suma-tres-nuevos-galard-874",
@@ -4583,26 +4603,6 @@
         {
           "type": "image",
           "url": "/media/post-237-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 229,
-      "slug": "de-enero-a-septiembre-de-2026-nayarit-recibio-188-millones-de-do-229",
-      "title": "De enero a septiembre de 2026, Nayarit recibió 188 millones de dólares en nuevas inversiones...",
-      "lead": "De enero a septiembre de 2026, Nayarit recibió 188 millones de dólares en nuevas inversiones extranjeras directas y ocupó el noveno lugar nacional. Según cifras de la Secretaría de Economía publicadas por El Economist...",
-      "paragraphs": [
-        "De enero a septiembre de 2026, Nayarit recibió 188 millones de dólares en nuevas inversiones extranjeras directas y ocupó el noveno lugar nacional. Según cifras de la Secretaría de Economía publicadas por El Economista, casi cinco de cada 100 dólares que llegaron a México en este rubro se invirtieron en nuestro estado. Queremos que esa inversión se refleje en la vida de las familias nayaritas.",
-        "Para un negocio local, la oportunidad puede ser vender lo que produce a una empresa que llega al estado. Para quien busca trabajo, puede significar encontrar un empleo estable en su propia comunidad. Ese es el sentido de atraer inversiones a Nayarit."
-      ],
-      "category": "nacional",
-      "publishedAt": "2026-12-05T01:22:37+00:00",
-      "fbPostId": "1511578112037084_122096361309575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-229-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
