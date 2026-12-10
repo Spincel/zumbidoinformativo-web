@@ -4,9 +4,28 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T01:43:09+00:00"
+    "updatedAt": "2026-12-10T01:43:17+00:00"
   },
   "posts": [
+    {
+      "id": 848,
+      "slug": "nayarit-refuerza-coordinacion-con-el-gobierno-de-mexico-en-segur-848",
+      "title": "Nayarit refuerza coordinación con el Gobierno de México en seguridad y protección civil",
+      "lead": "El estado de Nayarit ha fortalecido las acciones de coordinación institucional con el Gobierno de México en materia de seguridad y protección civil, con el objetivo de optimizar la capacidad de respuesta y la salvagua...",
+      "paragraphs": [
+        "El estado de Nayarit ha fortalecido las acciones de coordinación institucional con el Gobierno de México en materia de seguridad y protección civil, con el objetivo de optimizar la capacidad de respuesta y la salvaguarda de la población en la entidad."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-10T01:43:17+00:00",
+      "fbPostId": "1702980446226659_122100149499576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-848-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 847,
       "slug": "captan-caida-de-motociclista-en-calle-de-yago-847",
@@ -4620,21 +4639,6 @@
           "url": "/media/post-217-3.jpg"
         }
       ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 134,
-      "slug": "tragico-accidente-vial-en-nayarit-deja-tres-personas-muertas-tra-134",
-      "title": "Trágico accidente vial en Nayarit deja tres personas muertas tras fuerte impacto provocado por conductor en estado de ebriedad",
-      "lead": "Un trágico percance registrado en el estado de Nayarit cobró la vida de tres personas, luego de que un automovilista que manejaba bajo los influjos del alcohol provocara el fatal incidente.",
-      "paragraphs": [
-        "Un trágico percance registrado en el estado de Nayarit cobró la vida de tres personas, luego de que un automovilista que manejaba bajo los influjos del alcohol provocara el fatal incidente.",
-        "Las primeras indagatorias sobre el suceso señalan la responsabilidad directa del conductor intoxicado en la pérdida de las tres víctimas fatales, un hecho que ha generado consternación en la región."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T00:55:57+00:00",
-      "fbPostId": "1511578112037084_122096349633575904",
-      "media": [],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
     }
   ]
