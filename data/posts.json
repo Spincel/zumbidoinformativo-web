@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-09T23:52:18+00:00"
+    "updatedAt": "2026-12-10T00:42:05+00:00"
   },
   "posts": [
+    {
+      "id": 832,
+      "slug": "zumbido-noticias-advierten-sobre-extorsiones-y-corrupcion-de-ser-832",
+      "title": "📰 Zumbido Noticias: Advierten sobre extorsiones y corrupción de servidores públicos al cierre de administraciones en Nayarit",
+      "lead": "Ante el cierre de administraciones estatales y municipales en Nayarit, el Sistema Local Anticorrupción (SESLAN) reforzará la vigilancia para evitar abusos vinculados con el llamado «año de Hidalgo». Juan Carlos Alvara...",
+      "paragraphs": [
+        "Ante el cierre de administraciones estatales y municipales en Nayarit, el Sistema Local Anticorrupción (SESLAN) reforzará la vigilancia para evitar abusos vinculados con el llamado «año de Hidalgo». Juan Carlos Alvarado, secretario ejecutivo del organismo, lanzó una advertencia a la ciudadanía para que no permita cobros ilegales, extorsiones ni abusos por parte de servidores públicos que busquen obtener beneficios antes de dejar sus cargos, recordando además que tanto dar como recibir sobornos constituye un delito.",
+        "Como medida de presión y prevención, en el mes de enero se realizarán recorridos por diversas oficinas municipales con el objetivo de detectar cobros indebidos, irregularidades y posibles actos de corrupción."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-10T00:42:05+00:00",
+      "fbPostId": "1702980446226659_122100115149576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-832-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 829,
       "slug": "ejecutan-orden-de-aprehension-en-tepic-por-el-delito-de-violenci-829",
@@ -4580,31 +4600,6 @@
         {
           "type": "image",
           "url": "/media/post-59-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 27,
-      "slug": "imagen-oficial-zumbido-informativo-27",
-      "title": "Imagen Oficial · Zumbido Informativo",
-      "lead": "Nayarit y todo México tienen desde hoy un nuevo punto de encuentro para la noticia oportuna, las historias que perduran y el pulso diario de nuestra sociedad.",
-      "paragraphs": [
-        "Nayarit y todo México tienen desde hoy un nuevo punto de encuentro para la noticia oportuna, las historias que perduran y el pulso diario de nuestra sociedad.",
-        "Gracias por acompañarnos desde el primer día en esta cobertura.",
-        "🐝 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-04T20:48:32+00:00",
-      "fbPostId": "1511578112037084_122096262003575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-27-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-27-1.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
