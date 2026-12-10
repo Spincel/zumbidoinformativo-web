@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T19:23:31+00:00"
+    "updatedAt": "2026-12-10T19:23:38+00:00"
   },
   "posts": [
+    {
+      "id": 924,
+      "slug": "jasmin-bugarin-refrenda-compromiso-con-los-derechos-humanos-en-n-924",
+      "title": "Jasmín Bugarín refrenda compromiso con los derechos humanos en Nayarit",
+      "lead": "💡 Zumbido Consejos: En el marco del Día de los Derechos Humanos, Jasmín Bugarín, coordinadora estatal de la Defensa de la Transformación y la Soberanía Nacional en Nayarit, destacó la importancia de colocar la dignida...",
+      "paragraphs": [
+        "💡 Zumbido Consejos: En el marco del Día de los Derechos Humanos, Jasmín Bugarín, coordinadora estatal de la Defensa de la Transformación y la Soberanía Nacional en Nayarit, destacó la importancia de colocar la dignidad de las personas en el centro del trabajo político y social.",
+        "Para garantizar una vida digna, con justicia, igualdad y bienestar, es necesario actuar con honestidad, responsabilidad y sensibilidad ante las necesidades de la población.",
+        "Guarda este consejo y compártelo con alguien a quien le pueda servir hoy."
+      ],
+      "category": "consejo",
+      "publishedAt": "2026-12-10T19:23:38+00:00",
+      "fbPostId": "1702980446226659_122100802641576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-924-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 923,
       "slug": "zumbido-sucesos-pipa-de-agua-sofoca-incendio-de-camioneta-en-san-923",
@@ -4553,27 +4574,6 @@
         {
           "type": "image",
           "url": "/media/post-268-2.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 267,
-      "slug": "aseguran-a-presunto-implicado-con-drogas-sinteticas-en-tepic-267",
-      "title": "Aseguran a presunto implicado con drogas sintéticas en Tepic",
-      "lead": "Elementos de seguridad concretaron la detención de un individuo en la ciudad de Tepic, capital del estado de Nayarit, tras detectarlo en posesión de sustancias catalogadas como psicotrópicas y diversas dosis de metanf...",
-      "paragraphs": [
-        "Elementos de seguridad concretaron la detención de un individuo en la ciudad de Tepic, capital del estado de Nayarit, tras detectarlo en posesión de sustancias catalogadas como psicotrópicas y diversas dosis de metanfetaminas.",
-        "El operativo se llevó a cabo conforme a los protocolos establecidos, logrando el aseguramiento tanto del implicado como de los narcóticos decomisados durante la acción policial en territorio nayarita.",
-        "Posteriormente, la persona detenida y los indicios materiales fueron puestos a disposición de las instancias correspondientes para determinar su situación legal conforme a derecho."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-05T06:10:29+00:00",
-      "fbPostId": "1511578112037084_122096488311575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-267-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
