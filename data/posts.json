@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T17:48:27+00:00"
+    "updatedAt": "2026-12-10T19:23:01+00:00"
   },
   "posts": [
+    {
+      "id": 915,
+      "slug": "madres-bloquean-avenida-en-tepic-para-exigir-justicia-en-casos-d-915",
+      "title": "Madres bloquean avenida en Tepic para exigir justicia en casos de custodia",
+      "lead": "Un grupo de personas mantiene bloqueada la avenida México, a la altura de las calles Abasolo, Mina y Miñón, frente a los juzgados familiares, mercantiles y civiles de Tepic, para exigir la intervención del juez Guille...",
+      "paragraphs": [
+        "Un grupo de personas mantiene bloqueada la avenida México, a la altura de las calles Abasolo, Mina y Miñón, frente a los juzgados familiares, mercantiles y civiles de Tepic, para exigir la intervención del juez Guillermo Romero en un conflicto legal por la custodia de una menor. Durante la manifestación, la madre acusó presuntas irregularidades e injusticias en el proceso que, asegura, permitieron que le retiraran a su hija, por lo que solicitó que las autoridades judiciales revisen el caso y atiendan su demanda.",
+        "Los participantes portaron pancartas con consignas dirigidas al juez y exigieron mayor transparencia en las resoluciones judiciales, afectando la circulación en la zona. Ante esta situación, se recomienda a los automovilistas tomar precauciones y utilizar vías alternas."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-10T19:23:01+00:00",
+      "fbPostId": "1702980446226659_122100801891576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-915-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 914,
       "slug": "sheinbaum-rechaza-senalamientos-de-marco-rubio-sobre-control-de-914",
@@ -4555,26 +4575,6 @@
         {
           "type": "image",
           "url": "/media/post-261-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 260,
-      "slug": "circulo-visual-recuperado-mas-de-medio-millar-accederan-a-cirugi-260",
-      "title": "Círculo visual recuperado: más de medio millar accederán a cirugías gratuitas de cataratas",
-      "lead": "Un total superior a quinientas personas tendrán la oportunidad de restablecer su salud visual, logrando distinguir nuevamente con precisión las formas y tonalidades del entorno. Esto será posible mediante la realizaci...",
-      "paragraphs": [
-        "Un total superior a quinientas personas tendrán la oportunidad de restablecer su salud visual, logrando distinguir nuevamente con precisión las formas y tonalidades del entorno. Esto será posible mediante la realización de intervenciones quirúrgicas sin costo enfocadas en la atención de cataratas.",
-        "La iniciativa social busca beneficiar directamente a este sector de la población que padece dicha afección ocular, facilitando el acceso a procedimientos médicos especializados para devolverles nitidez y calidad en su visión."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T05:36:32+00:00",
-      "fbPostId": "1511578112037084_122096476227575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-260-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
