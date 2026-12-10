@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T02:28:58+00:00"
+    "updatedAt": "2026-12-10T04:00:43+00:00"
   },
   "posts": [
+    {
+      "id": 869,
+      "slug": "zumbido-sucesos-camioneta-volcada-e-incrustada-en-arbol-sobre-la-869",
+      "title": "🚨 Zumbido Sucesos: Camioneta volcada e incrustada en árbol sobre la carretera Federal 200 en Compostela",
+      "lead": "Un aparatoso accidente se registró sobre la carretera Federal 200, a la altura del kilómetro 25, en el tramo comprendido entre López Mateos y el poblado de El Refilión, en el municipio de Compostela, donde una camione...",
+      "paragraphs": [
+        "Un aparatoso accidente se registró sobre la carretera Federal 200, a la altura del kilómetro 25, en el tramo comprendido entre López Mateos y el poblado de El Refilión, en el municipio de Compostela, donde una camioneta salió de la cinta asfáltica y terminó estrellándose contra un árbol, quedando completamente volcada con las cuatro ruedas hacia arriba y prácticamente incrustada en el tronco.",
+        "Al lugar acudieron elementos de la Guardia Nacional, División Caminos, así como personal de Protección Civil, quienes realizaron las maniobras correspondientes para atender la emergencia y llevar a cabo las labores de rescate. Hasta el momento, se desconoce cuántas personas viajaban en la unidad, el número de lesionados y los hospitales a los que pudieron haber sido trasladados, mientras que las autoridades se encargarán de determinar las causas del percance."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-10T04:00:43+00:00",
+      "fbPostId": "1702980446226659_122100213573576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-869-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 861,
       "slug": "sirve-o-puro-cuento-poner-una-cuchara-de-metal-para-que-no-se-ox-861",
@@ -4596,38 +4616,6 @@
         {
           "type": "image",
           "url": "/media/post-228-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 224,
-      "slug": "hoy-recibi-en-nuevo-nayarit-municipio-de-bahia-de-banderas-a-gob-224",
-      "title": "Hoy recibí en Nuevo Nayarit, municipio de Bahía de Banderas, a gobernadoras, gobernadores y...",
-      "lead": "Hoy recibí en Nuevo Nayarit, municipio de Bahía de Banderas, a gobernadoras, gobernadores y representantes de Aguascalientes, Colima, Guanajuato, Jalisco, Michoacán y Zacatecas para la Décima Reunión de Seguridad Regi...",
-      "paragraphs": [
-        "Hoy recibí en Nuevo Nayarit, municipio de Bahía de Banderas, a gobernadoras, gobernadores y representantes de Aguascalientes, Colima, Guanajuato, Jalisco, Michoacán y Zacatecas para la Décima Reunión de Seguridad Regional de la Zona Occidente. Nos acompañaron mandos del Ejército Mexicano, la Guardia Nacional y la Secretaría de Marina, así como otras autoridades federales. Revisamos los avances en el cumplimiento de los compromisos asumidos en encuentros anteriores y formalizamos nuevos acuerdos para coordinar mejor el trabajo de nuestras corporaciones en la prevención y el combate al delito.",
-        "Este esfuerzo forma parte de la estrategia de seguridad que encabeza nuestra presidenta, la doctora Claudia Sheinbaum Pardo. Agradezco a mis compañeras y compañeros su disposición para trabajar con Nayarit. Los siete estados compartimos con el Gobierno de México la responsabilidad de proteger a todas las familias de la región, con especial atención a las comunidades cercanas a los límites estatales y a quienes transitan por las carreteras que nos unen."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T01:19:59+00:00",
-      "fbPostId": "1511578112037084_122096358309575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-224-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-224-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-224-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-224-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
