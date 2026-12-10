@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T01:30:16+00:00"
+    "updatedAt": "2026-12-10T01:43:09+00:00"
   },
   "posts": [
+    {
+      "id": 847,
+      "slug": "captan-caida-de-motociclista-en-calle-de-yago-847",
+      "title": "Captan caída de motociclista en calle de Yago",
+      "lead": "En la localidad de Yago, una cámara de seguridad captó el momento en el que un motociclista que transitaba por una calle pavimentada sufre una repentina caída mientras maneja.",
+      "paragraphs": [
+        "En la localidad de Yago, una cámara de seguridad captó el momento en el que un motociclista que transitaba por una calle pavimentada sufre una repentina caída mientras maneja.",
+        "Tras el incidente, el conductor se levanta rápidamente junto con su unidad y se dirige hacia la banqueta frente a una finca para revisar el estado del vehículo."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-10T01:43:09+00:00",
+      "fbPostId": "1702980446226659_122100149397576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-847-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 845,
       "slug": "duelo-verbal-en-el-senado-norona-responde-a-anaya-tras-senalamie-845",
@@ -4614,21 +4634,6 @@
       "category": "noticia",
       "publishedAt": "2026-12-05T00:55:57+00:00",
       "fbPostId": "1511578112037084_122096349633575904",
-      "media": [],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 133,
-      "slug": "llamado-a-la-figura-de-morty-malvado-en-el-escenario-digital-133",
-      "title": "Llamado a la figura de Morty Malvado en el escenario digital",
-      "lead": "En fechas recientes, la atención de diversos usuarios en las plataformas digitales se ha dirigido hacia la reconocida figura animada conocida como Morty Malvado.",
-      "paragraphs": [
-        "En fechas recientes, la atención de diversos usuarios en las plataformas digitales se ha dirigido hacia la reconocida figura animada conocida como Morty Malvado.",
-        "El fenómeno ha generado diversas reacciones y menciones dentro de las comunidades virtuales, reflejando el impacto continuo de este personaje en las tendencias actuales de internet."
-      ],
-      "category": "cultura",
-      "publishedAt": "2026-12-05T00:55:39+00:00",
-      "fbPostId": "1511578112037084_122096349579575904",
       "media": [],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
     }
