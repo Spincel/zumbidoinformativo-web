@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T00:43:16+00:00"
+    "updatedAt": "2026-12-10T00:47:50+00:00"
   },
   "posts": [
+    {
+      "id": 841,
+      "slug": "desarrollador-crea-fieldwatch-aplicacion-de-codigo-abierto-para-841",
+      "title": "Desarrollador crea Fieldwatch, aplicación de código abierto para detectar dispositivos de rastreo y vigilancia",
+      "lead": "Un desarrollador ha creado una aplicación de código abierto llamada Fieldwatch, diseñada para detectar hasta 242 dispositivos de rastreo diferentes mediante el análisis de señales Wi-Fi y Bluetooth en el sistema opera...",
+      "paragraphs": [
+        "Un desarrollador ha creado una aplicación de código abierto llamada Fieldwatch, diseñada para detectar hasta 242 dispositivos de rastreo diferentes mediante el análisis de señales Wi-Fi y Bluetooth en el sistema operativo Android.",
+        "Entre los equipos que la herramienta es capaz de identificar se encuentran rastreadores escondidos, cámaras corporales de policía, drones junto con su piloto, gafas inteligentes y micrófonos.",
+        "¿Ya probaste esta herramienta o tienes dudas? Cuéntanos en Zumbido Tecnológico."
+      ],
+      "category": "tech",
+      "publishedAt": "2026-12-10T00:47:50+00:00",
+      "fbPostId": "1702980446226659_122100119205576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-841-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 840,
       "slug": "programas-sociales-de-claudia-sheinbaum-alcanzan-81-de-aprobacio-840",
@@ -4587,21 +4608,6 @@
           "url": "/media/post-116-2.jpg"
         }
       ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 103,
-      "slug": "exigen-justicia-en-redes-sociales-tras-aparatoso-choque-vial-103",
-      "title": "Exigen justicia en redes sociales tras aparatoso choque vial",
-      "lead": "Un fuerte percance vehicular ha generado indignación pública luego de que los familiares de las víctimas señalaran directamente a los presuntos responsables del incidente. A través de plataformas digitales, los afecta...",
-      "paragraphs": [
-        "Un fuerte percance vehicular ha generado indignación pública luego de que los familiares de las víctimas señalaran directamente a los presuntos responsables del incidente. A través de plataformas digitales, los afectados denunciaron que un individuo identificado como Brandon Parra conducía el automóvil involucrado en el choque donde viajaban sus tíos.",
-        "En la misma denuncia ciudadana se señaló a una joven llamada Yoselin por presuntamente haber auxiliado a Parra tras el impacto. Los denunciantes hicieron un llamado masivo a la ciudadanía para compartir la información con el objetivo de localizar a los involucrados y exigir que respondan legalmente por sus actos."
-      ],
-      "category": "comunidad",
-      "publishedAt": "2026-12-04T23:09:26+00:00",
-      "fbPostId": "1511578112037084_122096317119575904",
-      "media": [],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
     }
   ]
