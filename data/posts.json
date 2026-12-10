@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T19:23:19+00:00"
+    "updatedAt": "2026-12-10T19:23:31+00:00"
   },
   "posts": [
+    {
+      "id": 923,
+      "slug": "zumbido-sucesos-pipa-de-agua-sofoca-incendio-de-camioneta-en-san-923",
+      "title": "🚨 Zumbido Sucesos: Pipa de agua sofoca incendio de camioneta en San José del Valle",
+      "lead": "Una camioneta comenzó a incendiarse en el cruce de las calles México y Michoacán, frente a la secundaria Hermanos Serdán, en la localidad de San José del Valle, municipio de Bahía de Banderas. Las llamas fueron sofoca...",
+      "paragraphs": [
+        "Una camioneta comenzó a incendiarse en el cruce de las calles México y Michoacán, frente a la secundaria Hermanos Serdán, en la localidad de San José del Valle, municipio de Bahía de Banderas. Las llamas fueron sofocadas oportunamente gracias a la intervención del conductor de una pipa repartidora de agua que circulaba por el lugar y se detuvo de inmediato para apagar el fuego.",
+        "Posteriormente arribaron al sitio elementos de Bomberos de Bahía de Banderas para atender el reporte. De manera preliminar se presume que el siniestro pudo originarse por un cortocircuito en el motor, sin que hasta el momento se conozcan las causas exactas."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-10T19:23:31+00:00",
+      "fbPostId": "1702980446226659_122100802347576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-923-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 921,
       "slug": "zumbido-sucesos-operativo-militar-deja-aseguramiento-millonario-921",
@@ -4554,25 +4574,6 @@
         {
           "type": "image",
           "url": "/media/post-267-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 263,
-      "slug": "por-18-dias-cerraran-la-21-de-febrero-para-reparaciones-de-la-ca-263",
-      "title": "Por 18 días cerrarán la 21 de febrero para reparaciones de la calle",
-      "lead": "La principal y Metates serán las únicas vialidades para conectar. *Aunque la publicación no dice a partir de qué día",
-      "paragraphs": [
-        "La principal y Metates serán las únicas vialidades para conectar. *Aunque la publicación no dice a partir de qué día"
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T05:59:30+00:00",
-      "fbPostId": "1511578112037084_122096483637575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-263-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
