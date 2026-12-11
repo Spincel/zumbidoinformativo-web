@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-11T15:42:25+00:00"
+    "updatedAt": "2026-12-11T16:51:38+00:00"
   },
   "posts": [
+    {
+      "id": 1015,
+      "slug": "choque-por-alcance-en-la-autopista-jalacompostela-deja-un-fallec-1015",
+      "title": "Choque por alcance en la autopista Jala–Compostela deja un fallecido",
+      "lead": "Un choque por alcance registrado este viernes 11 de diciembre a las 8:14 a. m. (hora de Tepic) en el kilómetro 52 de la autopista Jala–Compostela, con rumbo a Puerto Vallarta, dejó como saldo una persona fallecida.",
+      "paragraphs": [
+        "Un choque por alcance registrado este viernes 11 de diciembre a las 8:14 a. m. (hora de Tepic) en el kilómetro 52 de la autopista Jala–Compostela, con rumbo a Puerto Vallarta, dejó como saldo una persona fallecida.",
+        "Personal de AMEC de la autopista acudió al lugar de los hechos, donde se espera el arribo de peritos y del Servicio Médico Forense (SEMEFO). Las autoridades recomendaron reducir la velocidad, mantener la distancia y seguir las indicaciones en el tramo, sin que hasta el momento se haya confirmado el estado de la circulación."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-11T16:51:38+00:00",
+      "fbPostId": "1702980446226659_122101668447576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1015-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1012,
       "slug": "galeria-artesanal-nayarte-ofrece-decoracion-navidena-elaborada-p-1012",
@@ -4565,27 +4585,6 @@
         {
           "type": "image",
           "url": "/media/post-355-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 353,
-      "slug": "alianza-ambiental-entre-california-y-mexico-se-consolida-ante-el-353",
-      "title": "Alianza ambiental entre California y México se consolida ante el escenario político",
-      "lead": "El gobernador Gavin Newsom dio a conocer una serie de convenios bilaterales enfocados en la protección ecológica, los cuales se establecen en un contexto marcado por discrepancias políticas con la administración de Do...",
-      "paragraphs": [
-        "El gobernador Gavin Newsom dio a conocer una serie de convenios bilaterales enfocados en la protección ecológica, los cuales se establecen en un contexto marcado por discrepancias políticas con la administración de Donald Trump.",
-        "Esta colaboración binacional busca impulsar acciones concretas para el cuidado del medio ambiente, priorizando temas de interés común para ambas regiones geográficas y reafirmando los vínculos de cooperación transfronteriza.",
-        "Un tema clave para el país. ¿Cuál es tu punto de vista?"
-      ],
-      "category": "nacional",
-      "publishedAt": "2026-12-05T22:54:00+00:00",
-      "fbPostId": "1511578112037084_122097014625575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-353-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
