@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-11T03:28:09+00:00"
+    "updatedAt": "2026-12-11T03:28:31+00:00"
   },
   "posts": [
+    {
+      "id": 959,
+      "slug": "zumbido-consejos-transmision-del-partido-el-salvador-vs-cuba-en-959",
+      "title": "💡 Zumbido Consejos: Transmisión del partido El Salvador vs Cuba en Xalisco",
+      "lead": "Sigue la cobertura del encuentro de fútbol entre El Salvador y Cuba desde el Centro de Fútbol \"Antonio Echevarría Domínguez\", ubicado en Xalisco frente a la Universidad Tecnológica (UT).",
+      "paragraphs": [
+        "Sigue la cobertura del encuentro de fútbol entre El Salvador y Cuba desde el Centro de Fútbol \"Antonio Echevarría Domínguez\", ubicado en Xalisco frente a la Universidad Tecnológica (UT).",
+        "La transmisión de este evento deportivo está disponible a través de la multiplataforma de 8NTV.",
+        "Guarda este consejo y compártelo con alguien a quien le pueda servir hoy."
+      ],
+      "category": "consejo",
+      "publishedAt": "2026-12-11T03:28:31+00:00",
+      "fbPostId": "1702980446226659_122101074783576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-959-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 955,
       "slug": "aprobar-reforma-a-la-ley-de-movilidad-del-estado-de-nayarit-955",
@@ -4562,34 +4583,6 @@
         {
           "type": "image",
           "url": "/media/post-291-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 290,
-      "slug": "ingreso-de-sistema-frontal-provoca-precipitaciones-dispersas-en-290",
-      "title": "Ingreso de sistema frontal provoca precipitaciones dispersas en territorio nacional",
-      "lead": "Durante este sábado, el ingreso de un nuevo sistema frontal al país generó condiciones de tiempo inestable, caracterizado por la presencia de lluvias dispersas y aisladas en diversas regiones.",
-      "paragraphs": [
-        "Durante este sábado, el ingreso de un nuevo sistema frontal al país generó condiciones de tiempo inestable, caracterizado por la presencia de lluvias dispersas y aisladas en diversas regiones.",
-        "El fenómeno meteorológico afecta la atmósfera nacional con precipitaciones de intensidad variable, por lo que se recomienda a la ciudadanía mantenerse informada sobre los avisos climáticos oficiales y tomar precauciones ante los cambios en las condiciones atmosféricas."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T15:26:07+00:00",
-      "fbPostId": "1511578112037084_122096774607575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-290-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-290-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-290-2.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
