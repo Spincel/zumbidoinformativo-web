@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-11T06:15:15+00:00"
+    "updatedAt": "2026-12-11T06:15:21+00:00"
   },
   "posts": [
+    {
+      "id": 995,
+      "slug": "liberan-la-carretera-federal-200-en-la-penita-de-jaltemba-tras-c-995",
+      "title": "Liberan la carretera federal 200 en La Peñita de Jaltemba tras cinco horas de bloqueo",
+      "lead": "Luego de cinco horas de tensión y afectaciones a cientos de automovilistas, la carretera federal 200 Tepic–Puerto Vallarta fue liberada pasadas las 21:00 horas de este jueves 10 de diciembre, tras el bloqueo realizado...",
+      "paragraphs": [
+        "Luego de cinco horas de tensión y afectaciones a cientos de automovilistas, la carretera federal 200 Tepic–Puerto Vallarta fue liberada pasadas las 21:00 horas de este jueves 10 de diciembre, tras el bloqueo realizado por repartidores y trabajadores de mandados en La Peñita de Jaltemba, municipio de Compostela. La apertura de la vialidad ocurrió después de que los manifestantes permitieran el traslado de Manuel Castillo, conocido como \"El Flaco\", un joven repartidor lesionado en un accidente de motocicleta el pasado martes frente al CONALEP, quien fue llevado desde el Hospital La Joya hacia Guadalajara para recibir atención médica especializada.",
+        "La movilización fue encabezada por compañeros del lesionado para exigir que los presuntos responsables del accidente respondieran por los gastos médicos, debido a que la familia ya no contaba con recursos suficientes para cubrir la atención en un hospital particular. El cierre total de la vía federal provocó un severo caos vial y la saturación de la autopista 200D como ruta alterna. La carretera fue liberada únicamente por el traslado del joven y no por un acuerdo económico, por lo que la exigencia de que se responda por las consecuencias del accidente continúa."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-11T06:15:21+00:00",
+      "fbPostId": "1702980446226659_122101186251576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-995-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 994,
       "slug": "gabriel-fernandez-y-nicolas-ibanez-guian-remontada-en-el-estadio-994",
@@ -4538,37 +4558,6 @@
       "publishedAt": "2026-12-05T20:04:35+00:00",
       "fbPostId": "1511578112037084_122096928357575904",
       "media": [],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 317,
-      "slug": "nota-informativa-317",
-      "title": "Nota informativa",
-      "lead": "Nota informativa",
-      "paragraphs": [
-        "Nota informativa"
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-06T02:31:09+00:00",
-      "fbPostId": "1511578112037084_122097111291575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-317-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-317-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-317-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-317-3.jpg"
-        }
-      ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
     }
   ]
