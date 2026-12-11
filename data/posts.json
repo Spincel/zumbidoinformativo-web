@@ -4,9 +4,28 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-11T03:30:27+00:00"
+    "updatedAt": "2026-12-11T03:30:41+00:00"
   },
   "posts": [
+    {
+      "id": 971,
+      "slug": "encuentro-en-bahia-de-banderas-enfocado-en-economia-familiar-971",
+      "title": "Encuentro en Bahía de Banderas enfocado en economía familiar",
+      "lead": "Durante un encuentro realizado en Bahía de Banderas, se dialogó sobre la importancia de impulsar la economía y lograr que el crecimiento beneficie a las familias.",
+      "paragraphs": [
+        "Durante un encuentro realizado en Bahía de Banderas, se dialogó sobre la importancia de impulsar la economía y lograr que el crecimiento beneficie a las familias."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-11T03:30:41+00:00",
+      "fbPostId": "1702980446226659_122101076703576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-971-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 967,
       "slug": "zumbido-sucesos-policia-de-tepic-auxilia-y-traslada-a-mujer-pica-967",
@@ -4549,31 +4568,6 @@
         {
           "type": "image",
           "url": "/media/post-295-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 294,
-      "slug": "baja-convocatoria-de-candidatos-del-pipiripao-en-yago-refleja-re-294",
-      "title": "Baja convocatoria de candidatos del Pipiripao en Yago refleja rechazo ciudadano",
-      "lead": "Durante un acto proselitista realizado en la localidad de Yago, perteneciente al municipio de Santiago Ixcuintla y donde radica una de las aspirantes, las postulaciones respaldadas por el grupo político conocido como...",
-      "paragraphs": [
-        "Durante un acto proselitista realizado en la localidad de Yago, perteneciente al municipio de Santiago Ixcuintla y donde radica una de las aspirantes, las postulaciones respaldadas por el grupo político conocido como el Pipiripao registraron una asistencia reducida, evidenciando un escaso respaldo popular reflejado en múltiples espacios vacíos durante el encuentro.",
-        "El panorama en dicha comunidad pone de manifiesto el descontento social existente en el municipio hacia este sector político y sus representantes, quienes buscan mantener la influencia local mediante eventos públicos que contrastan con la apatía de los habitantes.",
-        "La falta de concurrencia en la propia zona de residencia de una de las candidaturas evidencia la magnitud de la negativa ciudadana hacia los actores políticos que integran este grupo, evidenciando los obstáculos que enfrentan en su campaña proselitista."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T15:57:11+00:00",
-      "fbPostId": "1511578112037084_122096798049575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-294-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-294-1.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
