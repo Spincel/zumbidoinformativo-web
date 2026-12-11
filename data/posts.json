@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-11T16:51:38+00:00"
+    "updatedAt": "2026-12-11T17:12:15+00:00"
   },
   "posts": [
+    {
+      "id": 1020,
+      "slug": "emiten-recomendaciones-preventivas-por-operativo-pichon-2026-1020",
+      "title": "Emiten recomendaciones preventivas por Operativo Pichón 2026",
+      "lead": "💡 Zumbido Consejos: Si vas a acudir al Santuario de El Pichón o transitarás cerca de las rutas de peregrinación, toma en cuenta las recomendaciones preventivas emitidas por las autoridades de seguridad en el marco del...",
+      "paragraphs": [
+        "💡 Zumbido Consejos: Si vas a acudir al Santuario de El Pichón o transitarás cerca de las rutas de peregrinación, toma en cuenta las recomendaciones preventivas emitidas por las autoridades de seguridad en el marco del Operativo Pichón 2026.",
+        "Guarda este consejo y compártelo con alguien a quien le pueda servir hoy."
+      ],
+      "category": "consejo",
+      "publishedAt": "2026-12-11T17:12:15+00:00",
+      "fbPostId": "1702980446226659_122101681983576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1020-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1015,
       "slug": "choque-por-alcance-en-la-autopista-jalacompostela-deja-un-fallec-1015",
@@ -4553,38 +4573,6 @@
         {
           "type": "image",
           "url": "/media/post-363-2.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 355,
-      "slug": "bugarin-acude-al-segundo-informe-del-mandatario-chiapaneco-eduar-355",
-      "title": "Bugarin acude al segundo informe del mandatario chiapaneco Eduardo Ramírez",
-      "lead": "La representante política Jasmin Bugarin estuvo presente en el acto protocolario correspondiente al segundo informe de gobierno del titular del poder ejecutivo de Chiapas, Eduardo Ramírez.",
-      "paragraphs": [
-        "La representante política Jasmin Bugarin estuvo presente en el acto protocolario correspondiente al segundo informe de gobierno del titular del poder ejecutivo de Chiapas, Eduardo Ramírez.",
-        "Durante este ejercicio de rendición de cuentas, se expusieron los avances y acciones llevadas a parta de la administración estatal chiapaneca ante los asistentes al evento."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T22:54:33+00:00",
-      "fbPostId": "1511578112037084_122097015117575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-355-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-355-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-355-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-355-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
