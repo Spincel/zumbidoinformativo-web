@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-11T03:31:23+00:00"
+    "updatedAt": "2026-12-11T03:31:35+00:00"
   },
   "posts": [
+    {
+      "id": 979,
+      "slug": "jovenes-de-las-higueras-reciben-respaldo-de-sergio-castillo-alfa-979",
+      "title": "Jóvenes de Las Higueras reciben respaldo de Sergio Castillo Alfaro 'Masecas' para fiestas del 12 de diciembre",
+      "lead": "Los jóvenes de Las Higueras, en la Región de las Haciendas, contaron con el respaldo de Sergio Castillo Alfaro, conocido como \"Masecas\", ante la necesidad de cumplir con la actividad anual que realizan con motivo de s...",
+      "paragraphs": [
+        "Los jóvenes de Las Higueras, en la Región de las Haciendas, contaron con el respaldo de Sergio Castillo Alfaro, conocido como \"Masecas\", ante la necesidad de cumplir con la actividad anual que realizan con motivo de sus máximas fiestas del 12 de diciembre.",
+        "Ante la situación para llevar a cabo esta tradición que impulsan con fe, solicitaron el apoyo ciudadano de \"Masecas\", quien se unió a la causa mediante la gestión de Elías Virgen para asegurar la realización de la actividad."
+      ],
+      "category": "cultura",
+      "publishedAt": "2026-12-11T03:31:35+00:00",
+      "fbPostId": "1702980446226659_122101077849576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-979-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-979-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-979-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-979-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 978,
       "slug": "registra-el-peso-mexicano-depreciacion-de-1-32-tras-alza-de-tasa-978",
@@ -4535,26 +4567,6 @@
         {
           "type": "image",
           "url": "/media/post-304-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 301,
-      "slug": "llaman-a-extremar-precauciones-durante-la-temporada-vacacional-301",
-      "title": "Llaman a extremar precauciones durante la temporada vacacional",
-      "lead": "Ante el inicio del periodo de descanso, diversas instancias han emitido recomendaciones urgentes para prevenir incidentes que puedan afectar la tranquilidad de los hogares y de los paseantes durante su estancia fuera...",
-      "paragraphs": [
-        "Ante el inicio del periodo de descanso, diversas instancias han emitido recomendaciones urgentes para prevenir incidentes que puedan afectar la tranquilidad de los hogares y de los paseantes durante su estancia fuera de casa.",
-        "Las medidas preventivas buscan evitar que las familias enfrenten situaciones imprevistas, exhortando a la ciudadanía a planificar con cuidado sus traslados y a resguardar adecuadamente sus bienes antes de emprender cualquier viaje."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T16:20:14+00:00",
-      "fbPostId": "1511578112037084_122096809527575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-301-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
