@@ -4,9 +4,37 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-11T06:14:26+00:00"
+    "updatedAt": "2026-12-11T06:14:37+00:00"
   },
   "posts": [
+    {
+      "id": 984,
+      "slug": "localizan-a-dos-adolescentes-victimas-de-presunta-extorsion-en-a-984",
+      "title": "Localizan a dos adolescentes víctimas de presunta extorsión en Ahuacatlán",
+      "lead": "Elementos de la Policía Estatal, adscritos a la Secretaría de Seguridad y Protección Ciudadana de Nayarit, localizaron sanos y salvos a dos menores de edad que habrían sido víctimas de una llamada de extorsión en el m...",
+      "paragraphs": [
+        "Elementos de la Policía Estatal, adscritos a la Secretaría de Seguridad y Protección Ciudadana de Nayarit, localizaron sanos y salvos a dos menores de edad que habrían sido víctimas de una llamada de extorsión en el municipio de Ahuacatlán.",
+        "Tras el aviso de sus familias ante mensajes preocupantes sobre su ubicación, las fuerzas estatales desplegaron la búsqueda en la carretera federal 15 libre, hallando el autobús donde se trasladaban y restituyéndolos con sus respectivos padres."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-11T06:14:37+00:00",
+      "fbPostId": "1702980446226659_122101184511576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-984-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-984-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-984-2.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 983,
       "slug": "exdirector-de-la-policia-estatal-de-nayarit-fue-separado-del-car-983",
@@ -4535,26 +4563,6 @@
         {
           "type": "image",
           "url": "/media/post-309-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 308,
-      "slug": "aprehenden-a-exdirectivo-de-tim-hortons-mexico-por-presunto-frau-308",
-      "title": "Aprehenden a exdirectivo de Tim Hortons México por presunto fraude",
-      "lead": "Un exfuncionario de la directiva de Tim Hortons México fue detenido tras ser señalado por su probable responsabilidad en un fraude millonario cometido en perjuicio de los socios de la empresa.",
-      "paragraphs": [
-        "Un exfuncionario de la directiva de Tim Hortons México fue detenido tras ser señalado por su probable responsabilidad en un fraude millonario cometido en perjuicio de los socios de la empresa.",
-        "La captura de este personaje se llevó a cabo luego de que las acusaciones de los inversionistas escalaran legalmente, derivando en las acciones judiciales correspondientes por el manejo financiero irregular denunciado al interior de la firma."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-05T17:59:53+00:00",
-      "fbPostId": "1511578112037084_122096859927575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-308-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
