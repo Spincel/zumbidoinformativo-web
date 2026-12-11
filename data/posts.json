@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-10T20:30:49+00:00"
+    "updatedAt": "2026-12-11T03:27:05+00:00"
   },
   "posts": [
+    {
+      "id": 942,
+      "slug": "celebran-comerciantes-reactivacion-economica-tras-rehabilitacion-942",
+      "title": "Celebran comerciantes reactivación económica tras rehabilitación de la avenida Jacarandas en Tepic",
+      "lead": "Comerciantes y restauranteros de la avenida Jacarandas, en Tepic, Nayarit, celebran la reactivación de sus negocios tras la reciente rehabilitación de esta vialidad. La intervención gubernamental permitió solucionar p...",
+      "paragraphs": [
+        "Comerciantes y restauranteros de la avenida Jacarandas, en Tepic, Nayarit, celebran la reactivación de sus negocios tras la reciente rehabilitación de esta vialidad. La intervención gubernamental permitió solucionar problemáticas históricas como socavones y fallas en el drenaje que generaban malos olores y afectaban la llegada de clientes, resolviendo además problemas que durante años afectaron a quienes viven y trabajan en la zona.",
+        "Locatarios como el restaurante \"La U Sabor a Mar\" destacan que la renovación urbana ha devuelto la confianza a los consumidores al mejorar las condiciones de acceso, tránsito y limpieza. Por su parte, el Gobierno del Estado invita a disfrutar de la gastronomía de esta avenida, así como a comprar en sus negocios locales para respaldar a las familias que encuentran en esta actividad su sustento diario."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-11T03:27:05+00:00",
+      "fbPostId": "1702980446226659_122101072725576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-942-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 930,
       "slug": "mexico-vence-a-guatemala-en-el-inicio-del-torneo-internacional-4-930",
@@ -4577,21 +4597,6 @@
           "url": "/media/post-279-2.jpg"
         }
       ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 276,
-      "slug": "trasladan-bajo-fuerte-dispositivo-de-seguridad-a-12-detenidos-ha-276",
-      "title": "Trasladan bajo fuerte dispositivo de seguridad a 12 detenidos hacia el CERESO de Tepic",
-      "lead": "Un total de doce personas que habían sido aprehendidas el 2 de diciembre en la demarcación de Jala fueron ingresadas al Centro de Reinserción Social situado en la ciudad de Tepic. La operación logística estuvo a cargo...",
-      "paragraphs": [
-        "Un total de doce personas que habían sido aprehendidas el 2 de diciembre en la demarcación de Jala fueron ingresadas al Centro de Reinserción Social situado en la ciudad de Tepic. La operación logística estuvo a cargo de la Agencia de Investigación Criminal, con el respaldo operativo del Ejército Mexicano, la Guardia Nacional y la Policía Estatal.",
-        "La movilización de los imputados se ejecutó mediante protocolos rigurosos de vigilancia y resguardo, tomando en cuenta el grado de riesgo atribuido a los detenidos. De acuerdo con el reporte oficial, toda la trayectoria transcurrió conforme a la normatividad vigente y concluyó sin registrarse ningún tipo de contratiempo."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-05T06:33:06+00:00",
-      "fbPostId": "1511578112037084_122096506863575904",
-      "media": [],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
     }
   ]
