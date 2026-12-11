@@ -4,9 +4,42 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-11T06:15:28+00:00"
+    "updatedAt": "2026-12-11T06:15:40+00:00"
   },
   "posts": [
+    {
+      "id": 1000,
+      "slug": "jasmin-bugarin-se-reune-con-empresarios-de-bahia-de-banderas-par-1000",
+      "title": "Jasmín Bugarín se reúne con empresarios de Bahía de Banderas para impulsar el desarrollo económico",
+      "lead": "💡 Zumbido Consejos: Jasmín Bugarín, coordinadora estatal de la Defensa de la Transformación y la Soberanía Nacional en Nayarit, sostuvo un encuentro con representantes de cámaras de comercio, desarrolladores y empresa...",
+      "paragraphs": [
+        "💡 Zumbido Consejos: Jasmín Bugarín, coordinadora estatal de la Defensa de la Transformación y la Soberanía Nacional en Nayarit, sostuvo un encuentro con representantes de cámaras de comercio, desarrolladores y empresarios de Bahía de Banderas, estableciendo como ejes de trabajo territorial la honestidad, la responsabilidad y el conocimiento de los problemas que enfrenta la entidad.",
+        "Durante la reunión, la coordinadora destacó la importancia de sumar esfuerzos para impulsar el desarrollo económico y la generación de empleos, en concordancia con el principio de prosperidad compartida que promueve la presidenta de México, doctora Claudia Sheinbaum Pardo, para que el crecimiento económico se traduzca en bienestar para la población.",
+        "¿Ya aplicabas este tip o conoces otro mejor? Cuéntanos en los comentarios."
+      ],
+      "category": "consejo",
+      "publishedAt": "2026-12-11T06:15:40+00:00",
+      "fbPostId": "1702980446226659_122101186809576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1000-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1000-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1000-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1000-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 996,
       "slug": "camioneta-derriba-poste-de-madera-sobre-vivienda-en-ixtlan-del-r-996",
@@ -4541,26 +4574,6 @@
         {
           "type": "image",
           "url": "/media/post-332-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 329,
-      "slug": "gobierno-estadounidense-externa-reconocimiento-a-mexico-por-cont-329",
-      "title": "Gobierno estadounidense externa reconocimiento a México por contención de flujos migratorios",
-      "lead": "El gobierno de los Estados Unidos expresó una felicitación formal dirigida a la administración mexicana, destacando las medidas implementadas para frenar el avance de las caravanas de migrantes que se desplazan hacia...",
-      "paragraphs": [
-        "El gobierno de los Estados Unidos expresó una felicitación formal dirigida a la administración mexicana, destacando las medidas implementadas para frenar el avance de las caravanas de migrantes que se desplazan hacia territorio norteamericano.",
-        "El pronunciamiento oficial subraya la efectividad de las acciones operativas desplegadas en territorio nacional para contener el tránsito de estas agrupaciones humanas con destino a la frontera norte."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-05T20:04:54+00:00",
-      "fbPostId": "1511578112037084_122096928561575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-329-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
