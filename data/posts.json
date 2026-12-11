@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-11T03:31:42+00:00"
+    "updatedAt": "2026-12-11T06:14:26+00:00"
   },
   "posts": [
+    {
+      "id": 983,
+      "slug": "exdirector-de-la-policia-estatal-de-nayarit-fue-separado-del-car-983",
+      "title": "Exdirector de la Policía Estatal de Nayarit fue separado del cargo en abril tras señalamientos de EE. UU.",
+      "lead": "El exdirector de la Policía Estatal de Nayarit, Nicolás Rivera Navarro, dejó su cargo y salió de la corporación desde el pasado mes de abril, confirmó el secretario de Seguridad y Protección Ciudadana del estado, Mana...",
+      "paragraphs": [
+        "El exdirector de la Policía Estatal de Nayarit, Nicolás Rivera Navarro, dejó su cargo y salió de la corporación desde el pasado mes de abril, confirmó el secretario de Seguridad y Protección Ciudadana del estado, Manasés Langarica, tras los recientes señalamientos del Departamento del Tesoro de Estados Unidos por presuntos nexos de este personaje con la delincuencia organizada. El funcionario explicó que se dio de baja al exmando desde hace meses como parte de un relevo en la estructura operativa para colocar a un nuevo titular, y señaló que durante el tiempo en que estuvo en funciones, la corporación no recibió reportes ni alertas sobre posibles vínculos ilícitos.",
+        "Ante la difusión del informe estadounidense, Langarica expresó respeto hacia las declaraciones y manifestó total apertura ante cualquier investigación, detallando que la instrucción directa del gobernador consiste en colaborar con la Fiscalía General de la República, la Fiscalía General del Estado o cualquier otra instancia nacional competente. Asimismo, indicó que su corporación no tiene facultades para abrir carpetas de investigación contra el exjefe policiaco, por lo que serán las fiscalías las encargadas de realizarlas, y subrayó que las instituciones de seguridad en Nayarit mantienen filtros de reclutamiento y depuración interna.",
+        "Por otro lado, para fortalecer la seguridad en las vías de comunicación, el secretario indicó que se instalaron arcos carreteros de monitoreo vehicular."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-11T06:14:26+00:00",
+      "fbPostId": "1702980446226659_122101184283576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-983-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 980,
       "slug": "arranca-el-torneo-internacional-de-futbol-4-naciones-antonio-ech-980",
@@ -4534,27 +4555,6 @@
         {
           "type": "image",
           "url": "/media/post-308-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 307,
-      "slug": "crean-un-kit-para-transformar-la-consola-de-lego-en-una-platafor-307",
-      "title": "Crean un kit para transformar la consola de LEGO en una plataforma funcional de PlayStation",
-      "lead": "Un nuevo proyecto denominado BrickStation ha logrado superar con éxito su financiamiento inicial en la plataforma Kickstarter, con el objetivo de convertir el conocido modelo de PlayStation fabricado con bloques en un...",
-      "paragraphs": [
-        "Un nuevo proyecto denominado BrickStation ha logrado superar con éxito su financiamiento inicial en la plataforma Kickstarter, con el objetivo de convertir el conocido modelo de PlayStation fabricado con bloques en un sistema operativo real capaz de ejecutar títulos clásicos de PS1.",
-        "El sistema integra una placa Raspberry Pi que sustituye el diorama original inspirado en Ape Escape, manteniendo la total funcionalidad tanto del botón de encendido del juguete como de los puertos destinados a los mandos y las tarjetas de memoria tradicionales.",
-        "De acuerdo con la planeación del proyecto, la distribución de las primeras unidades fabricadas para los patrocinadores está programada para dar inicio oficialmente durante el transcurso del año 2027."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-05T17:34:10+00:00",
-      "fbPostId": "1511578112037084_122096846751575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-307-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
