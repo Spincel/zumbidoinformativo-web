@@ -4,9 +4,28 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-11T03:31:02+00:00"
+    "updatedAt": "2026-12-11T03:31:23+00:00"
   },
   "posts": [
+    {
+      "id": 978,
+      "slug": "registra-el-peso-mexicano-depreciacion-de-1-32-tras-alza-de-tasa-978",
+      "title": "Registra el peso mexicano depreciación de 1.32% tras alza de tasas de interés en EE. UU.",
+      "lead": "La moneda mexicana registró una depreciación de 1.32% luego del incremento de tasas de interés anunciado en Estados Unidos.",
+      "paragraphs": [
+        "La moneda mexicana registró una depreciación de 1.32% luego del incremento de tasas de interés anunciado en Estados Unidos."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-11T03:31:23+00:00",
+      "fbPostId": "1702980446226659_122101077447576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-978-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 974,
       "slug": "reportan-agresion-a-un-joven-por-sujetos-armados-en-la-colonia-l-974",
@@ -4536,26 +4555,6 @@
         {
           "type": "image",
           "url": "/media/post-301-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 299,
-      "slug": "falta-de-informacion-en-el-reporte-original-299",
-      "title": "Falta de información en el reporte original",
-      "lead": "El texto proporcionado por la fuente carece de contenido informativo suficiente para redactar una noticia completa, ya que únicamente incluye una frase incompleta relacionada con la acción de tocar el claxon.",
-      "paragraphs": [
-        "El texto proporcionado por la fuente carece de contenido informativo suficiente para redactar una noticia completa, ya que únicamente incluye una frase incompleta relacionada con la acción de tocar el claxon.",
-        "Ante la ausencia de datos sobre hechos, ubicaciones, cifras o protagonistas en Nayarit o México, no es posible desarrollar una cobertura periodística formal bajo los estándares editoriales establecidos."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T16:19:57+00:00",
-      "fbPostId": "1511578112037084_122096809347575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-299-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
