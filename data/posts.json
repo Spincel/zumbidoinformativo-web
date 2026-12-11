@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-11T17:33:20+00:00"
+    "updatedAt": "2026-12-11T18:14:35+00:00"
   },
   "posts": [
+    {
+      "id": 1032,
+      "slug": "tragedia-en-el-rodeo-maquina-pesada-arrolla-y-mata-a-un-trabajad-1032",
+      "title": "Tragedia en El Rodeo: Máquina pesada arrolla y mata a un trabajador en Tepic",
+      "lead": "Una tragedia se registró la mañana de este viernes en la colonia El Rodeo, en Tepic, luego de que una máquina pesada presuntamente sufriera una falla mecánica mientras se realizaban trabajos de reparación vial sobre l...",
+      "paragraphs": [
+        "Una tragedia se registró la mañana de este viernes en la colonia El Rodeo, en Tepic, luego de que una máquina pesada presuntamente sufriera una falla mecánica mientras se realizaban trabajos de reparación vial sobre la calle Abasolo, entre las calles Ocho y Alaska, dejando como saldo un trabajador sin vida y otro hombre lesionado. Las labores de mantenimiento eran llevadas a cabo por personal que presuntamente pertenece al área de Obras Públicas del Ayuntamiento de Tepic.",
+        "De acuerdo con las primeras versiones, la maquinaria presentó la falla cuando realizaba maniobras para incorporarse a la zona de trabajo y arrolló a uno de los trabajadores, quien perdió la vida en el lugar, mientras que otro hombre identificado como Francisco resultó lesionado y fue trasladado a un hospital. Tras el incidente, la unidad terminó impactada contra la barda perimetral de un plantel educativo ubicado en el cruce. Elementos de la Policía Municipal y Estatal acudieron como primeros respondientes para acordonar el área en espera del personal de Servicios Periciales y del Servicio Médico Forense (SEMEFO), mientras que la identidad del fallecido no ha sido confirmada oficialmente."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-11T18:14:35+00:00",
+      "fbPostId": "1702980446226659_122101719363576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1032-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1032-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1032-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1032-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1021,
       "slug": "zumbido-sucesos-miguel-angel-navarro-encabeza-revision-de-seguri-1021",
@@ -4557,26 +4589,6 @@
         {
           "type": "image",
           "url": "/media/post-373-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 369,
-      "slug": "anuncian-jornada-dominical-de-la-via-recreativa-para-las-familia-369",
-      "title": "Anuncian jornada dominical de la Vía Recreativa para las familias",
-      "lead": "Este fin de semana, la ciudadanía tendrá la oportunidad de disfrutar de una nueva edición de la Vía Recreativa, un espacio diseñado para la convivencia familiar y la recreación al aire libre.",
-      "paragraphs": [
-        "Este fin de semana, la ciudadanía tendrá la oportunidad de disfrutar de una nueva edición de la Vía Recreativa, un espacio diseñado para la convivencia familiar y la recreación al aire libre.",
-        "El evento se llevará a cabo durante el transcurso del próximo domingo, ofreciendo a los asistentes la posibilidad de realizar diversas actividades en un ambiente seguro y familiar."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-06T01:17:26+00:00",
-      "fbPostId": "1511578112037084_122097077169575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-369-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
