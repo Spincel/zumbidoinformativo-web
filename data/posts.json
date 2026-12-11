@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-11T15:19:13+00:00"
+    "updatedAt": "2026-12-11T15:40:14+00:00"
   },
   "posts": [
+    {
+      "id": 1008,
+      "slug": "sentencian-a-57-anos-de-prision-por-hechos-ocurridos-en-tepic-y-1008",
+      "title": "Sentencian a 57 años de prisión por hechos ocurridos en Tepic y San Blas",
+      "lead": "La Fiscalía General del Estado de Nayarit dio a conocer una sentencia condenatoria de 57 años de prisión en contra de una mujer, derivada de hechos que involucraron el traslado de un vehículo desde el municipio de Tep...",
+      "paragraphs": [
+        "La Fiscalía General del Estado de Nayarit dio a conocer una sentencia condenatoria de 57 años de prisión en contra de una mujer, derivada de hechos que involucraron el traslado de un vehículo desde el municipio de Tepic hasta San Blas.",
+        "La resolución judicial fue informada por la dependencia estatal tras concluir los procedimientos legales correspondientes sobre el caso."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-11T15:40:14+00:00",
+      "fbPostId": "1702980446226659_122101592559576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1008-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1007,
       "slug": "camioneta-derriba-poste-de-madera-sobre-vivienda-en-ixtlan-del-r-1007",
@@ -4554,26 +4574,6 @@
         {
           "type": "image",
           "url": "/media/post-348-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 345,
-      "slug": "alerta-en-carreteras-evite-caer-en-fraudes-viales-345",
-      "title": "Alerta en carreteras: evite caer en fraudes viales",
-      "lead": "Usuarios de las vías de comunicación han sido advertidos sobre la presencia de diversas modalidades de engaño dirigidas a los automovilistas mientras transitan por las carreteras del país.",
-      "paragraphs": [
-        "Usuarios de las vías de comunicación han sido advertidos sobre la presencia de diversas modalidades de engaño dirigidas a los automovilistas mientras transitan por las carreteras del país.",
-        "Las denuncias señalan que los infractores emplean diferentes tácticas para sorprender a los conductores, por lo que se exhorta a la población a mantener la precaución y no atender situaciones sospechosas durante sus trayectos."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T21:06:37+00:00",
-      "fbPostId": "1511578112037084_122096957979575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-345-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
