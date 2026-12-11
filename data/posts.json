@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-11T14:37:16+00:00"
+    "updatedAt": "2026-12-11T14:58:14+00:00"
   },
   "posts": [
+    {
+      "id": 1006,
+      "slug": "reciben-en-su-pueblo-natal-a-yessi-inda-entre-exigencias-de-just-1006",
+      "title": "Reciben en su pueblo natal a Yessi Inda entre exigencias de justicia",
+      "lead": "Pobladores y familiares recibieron en su comunidad natal de Puerta de Mangos el cuerpo de Yessi Inda, quien falleció tras sufrir un aparatoso accidente vial. Durante la noche, decenas de personas se congregaron con ap...",
+      "paragraphs": [
+        "Pobladores y familiares recibieron en su comunidad natal de Puerta de Mangos el cuerpo de Yessi Inda, quien falleció tras sufrir un aparatoso accidente vial. Durante la noche, decenas de personas se congregaron con aplausos, carpas y muestras de cariño para despedir a la joven.",
+        "Tras enfrentar una dura batalla por su vida a consecuencia del percance, los asistentes mantuvieron viva su memoria y exigieron a las autoridades que el caso no quede en el olvido, se esclarezcan los hechos y se actúe conforme a la ley."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-11T14:58:14+00:00",
+      "fbPostId": "1702980446226659_122101563261576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1006-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1004,
       "slug": "diputado-jorge-alvarez-lopez-pide-garantizar-la-defensa-de-docen-1004",
@@ -4553,26 +4573,6 @@
         {
           "type": "image",
           "url": "/media/post-341-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 337,
-      "slug": "llaman-a-denunciar-la-extorsion-en-nayarit-337",
-      "title": "Llaman a denunciar la extorsión en Nayarit",
-      "lead": "Ante la presencia constante de delitos patrimoniales, diversas instancias han reiterado el llamado urgente a la ciudadanía para reportar cualquier intento de extorsión a través de los canales oficiales establecidos en...",
-      "paragraphs": [
-        "Ante la presencia constante de delitos patrimoniales, diversas instancias han reiterado el llamado urgente a la ciudadanía para reportar cualquier intento de extorsión a través de los canales oficiales establecidos en la entidad.",
-        "Las denuncias oportunas permiten a las instancias correspondientes tomar conocimiento de estas prácticas ilícitas que afectan la tranquilidad de los habitantes en el estado de Nayarit y el territorio nacional."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T20:35:53+00:00",
-      "fbPostId": "1511578112037084_122096941809575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-337-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
