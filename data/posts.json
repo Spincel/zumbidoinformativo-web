@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-11T06:15:40+00:00"
+    "updatedAt": "2026-12-11T14:37:07+00:00"
   },
   "posts": [
+    {
+      "id": 1003,
+      "slug": "zumbido-sucesos-fuerte-choque-entre-dos-motocicletas-en-la-carre-1003",
+      "title": "🚨 Zumbido Sucesos: Fuerte choque entre dos motocicletas en la carretera a Amapa deja dos heridos",
+      "lead": "Un fuerte accidente vial ocurrido en la carretera que conduce a Amapa, en el tramo de la curva de Los Tulipanes hacia Amapa a pocos metros de la báscula, involucró a dos motocicletas tipo doble propósito, presuntament...",
+      "paragraphs": [
+        "Un fuerte accidente vial ocurrido en la carretera que conduce a Amapa, en el tramo de la curva de Los Tulipanes hacia Amapa a pocos metros de la báscula, involucró a dos motocicletas tipo doble propósito, presuntamente Italika DM250 y otra de similares características.",
+        "El percance dejó a dos personas lesionadas que sufrieron fuertes golpes en la cabeza, debido a que viajaban sin casco al momento del impacto; uno de los heridos quedó gravemente herido y tirado sobre la orilla de la carretera. Elementos de cuerpos de emergencia y paramédicos de la Cruz Roja acudieron al lugar para brindar los primeros auxilios a los jóvenes afectados y trasladarlos en ambulancia para su atención médica, mientras que autoridades policiacas y de vialidad abanderaron la zona."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-11T14:37:07+00:00",
+      "fbPostId": "1702980446226659_122101545993576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1003-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1000,
       "slug": "jasmin-bugarin-se-reune-con-empresarios-de-bahia-de-banderas-par-1000",
@@ -4553,27 +4573,6 @@
         {
           "type": "image",
           "url": "/media/post-336-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 332,
-      "slug": "demandan-en-plataformas-digitales-que-funcionarios-inscriban-a-s-332",
-      "title": "Demandan en plataformas digitales que funcionarios inscriban a sus hijos en escuelas públicas",
-      "lead": "Una iniciativa difundida en internet plantea que los servidores públicos, abarcando desde alcaldes hasta legisladores federales y la titularidad de la Presidencia de la República, tengan la imposición legal de matricu...",
-      "paragraphs": [
-        "Una iniciativa difundida en internet plantea que los servidores públicos, abarcando desde alcaldes hasta legisladores federales y la titularidad de la Presidencia de la República, tengan la imposición legal de matricular a sus descendientes en el sistema educativo público del país.",
-        "El argumento central de la propuesta señala que, al experimentar directamente las condiciones imperantes en los planteles oficiales, los tomadores de decisiones contarían con un motivo directo para procurar mejores instalaciones, suficiencia docente, recursos didácticos, seguridad y servicios adecuados para el estudiantado mexicano.",
-        "Asimismo, los defensores de esta postura indican que el planteamiento busca estimular el debate en torno a la equidad en el acceso a oportunidades y la rendición de cuentas de las personas que detentan puestos de poder en la estructura gubernamental."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T20:07:19+00:00",
-      "fbPostId": "1511578112037084_122096929725575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-332-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
