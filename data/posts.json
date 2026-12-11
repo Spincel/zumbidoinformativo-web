@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-11T06:15:21+00:00"
+    "updatedAt": "2026-12-11T06:15:28+00:00"
   },
   "posts": [
+    {
+      "id": 996,
+      "slug": "camioneta-derriba-poste-de-madera-sobre-vivienda-en-ixtlan-del-r-996",
+      "title": "Camioneta derriba poste de madera sobre vivienda en Ixtlán del Río",
+      "lead": "La noche de este jueves se registró un accidente vial sobre la avenida Emilio M. González, en el municipio de Ixtlán del Río, cuando el conductor de una camioneta perdió el control de la unidad, chocó contra un poste...",
+      "paragraphs": [
+        "La noche de este jueves se registró un accidente vial sobre la avenida Emilio M. González, en el municipio de Ixtlán del Río, cuando el conductor de una camioneta perdió el control de la unidad, chocó contra un poste de madera y lo derribó, provocando que la estructura cayera sobre una vivienda.",
+        "Tras el incidente, unidades de emergencia y elementos policiales acudieron al lugar para tomar conocimiento de los hechos. Las autoridades confirmaron que, hasta el momento, no se reportan personas lesionadas."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-11T06:15:28+00:00",
+      "fbPostId": "1702980446226659_122101186437576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-996-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 995,
       "slug": "liberan-la-carretera-federal-200-en-la-penita-de-jaltemba-tras-c-995",
@@ -4543,21 +4563,6 @@
           "url": "/media/post-329-0.jpg"
         }
       ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 324,
-      "slug": "alerta-en-canada-del-tabaco-habitantes-denuncian-situacion-de-ri-324",
-      "title": "Alerta en Cañada del Tabaco: habitantes denuncian situación de riesgo",
-      "lead": "Pobladores de la localidad de Cañada del Tabaco han hecho pública una situación de peligro que afecta directamente a su comunidad, manifestando su preocupación ante las condiciones actuales que prevalecen en la zona.",
-      "paragraphs": [
-        "Pobladores de la localidad de Cañada del Tabaco han hecho pública una situación de peligro que afecta directamente a su comunidad, manifestando su preocupación ante las condiciones actuales que prevalecen en la zona.",
-        "Los afectados solicitan la atención inmediata a este problema que vulnera la tranquilidad del lugar, mientras los residentes continúan a la espera de que se tomen medidas pertinentes para salvaguardar la integridad de las familias."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T20:04:35+00:00",
-      "fbPostId": "1511578112037084_122096928357575904",
-      "media": [],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
     }
   ]
