@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-11T03:30:51+00:00"
+    "updatedAt": "2026-12-11T03:31:02+00:00"
   },
   "posts": [
+    {
+      "id": 974,
+      "slug": "reportan-agresion-a-un-joven-por-sujetos-armados-en-la-colonia-l-974",
+      "title": "Reportan agresión a un joven por sujetos armados en la colonia Lomas de Cortés en Tepic",
+      "lead": "Elementos de la policía estatal y una unidad de ambulancia acudieron durante la noche a una calle de la colonia Lomas de Cortés, en Tepic, Nayarit, tras recibirse reportes de emergencia en la línea 911.",
+      "paragraphs": [
+        "Elementos de la policía estatal y una unidad de ambulancia acudieron durante la noche a una calle de la colonia Lomas de Cortés, en Tepic, Nayarit, tras recibirse reportes de emergencia en la línea 911.",
+        "En el lugar se reportó la agresión a un joven que fue interceptado por sujetos armados a bordo de dos camionetas, quienes presuntamente lo golpearon antes de retirarse. Las autoridades policiacas y de auxilio realizaron las diligencias correspondientes en la zona de los hechos para recabar indicios y atender el reporte ciudadano."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-11T03:31:02+00:00",
+      "fbPostId": "1702980446226659_122101077183576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-974-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 973,
       "slug": "claudia-sheinbaum-entra-al-top-5-del-ranking-de-forbes-como-la-c-973",
@@ -4536,27 +4556,6 @@
         {
           "type": "image",
           "url": "/media/post-299-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 298,
-      "slug": "abren-periodo-de-inscripciones-en-nayarit-298",
-      "title": "Abren periodo de inscripciones en Nayarit",
-      "lead": "El medio digital Zumbido Informativo ha dado a conocer que se encuentran oficialmente abiertas las inscripciones para los interesados en participar en las actividades programadas.",
-      "paragraphs": [
-        "El medio digital Zumbido Informativo ha dado a conocer que se encuentran oficialmente abiertas las inscripciones para los interesados en participar en las actividades programadas.",
-        "La convocatoria está dirigida a la población general que cumpla con los requisitos establecidos, con el propósito de sumar participantes en esta nueva etapa.",
-        "Las personas interesadas pueden acudir a realizar su registro dentro de los plazos establecidos para asegurar su lugar en el proceso."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T16:19:43+00:00",
-      "fbPostId": "1511578112037084_122096809149575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-298-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
