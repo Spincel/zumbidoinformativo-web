@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-11T03:27:44+00:00"
+    "updatedAt": "2026-12-11T03:27:51+00:00"
   },
   "posts": [
+    {
+      "id": 950,
+      "slug": "trump-asegura-que-mexico-ya-pago-el-muro-fronterizo-muchas-veces-950",
+      "title": "Trump asegura que México ya pagó el muro fronterizo \"muchas veces\"",
+      "lead": "El presidente de Estados Unidos, Donald Trump, aseguró que México ya ha pagado el muro fronterizo \"muchas, muchas veces\". Durante un discurso en la ceremonia de graduación de la Academia Nacional del FBI, en Quantico,...",
+      "paragraphs": [
+        "El presidente de Estados Unidos, Donald Trump, aseguró que México ya ha pagado el muro fronterizo \"muchas, muchas veces\". Durante un discurso en la ceremonia de graduación de la Academia Nacional del FBI, en Quantico, Virginia, el mandatario estadounidense sostuvo que los ingresos que recibe su país procedentes de México mediante impuestos, aranceles e indemnizaciones superan ampliamente el costo de la construcción de la barrera.",
+        "Trump rememoró su promesa de campaña de que México terminaría pagando por la obra e insistió en su consigna de construir el muro. Estas declaraciones reavivan el debate en torno a su propuesta y a la relación económica y migratoria entre ambas naciones."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-11T03:27:51+00:00",
+      "fbPostId": "1702980446226659_122101073877576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-950-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 948,
       "slug": "entregan-certificados-de-competencias-laborales-a-bomberos-y-pol-948",
@@ -4578,26 +4598,6 @@
         {
           "type": "image",
           "url": "/media/post-283-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 282,
-      "slug": "gobierno-ucraniano-senala-a-rusia-por-reclutar-con-enganos-a-ciu-282",
-      "title": "Gobierno ucraniano señala a Rusia por reclutar con engaños a ciudadanos mexicanos para el frente de batalla",
-      "lead": "El gobierno de Ucrania ha emitido acusaciones formales en contra de la Federación Rusa, a la que señala de utilizar métodos engañosos para captar a ciudadanos de nacionalidad mexicana con el propósito de incorporarlos...",
-      "paragraphs": [
-        "El gobierno de Ucrania ha emitido acusaciones formales en contra de la Federación Rusa, a la que señala de utilizar métodos engañosos para captar a ciudadanos de nacionalidad mexicana con el propósito de incorporarlos a sus filas en el conflicto bélico.",
-        "De acuerdo con la información difundida por las autoridades ucranianas, esta estrategia de reclutamiento opera mediante falsas promesas o información distorsionada, logrando así que personas provenientes de México sean trasladadas hacia las zonas de combate."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T07:19:16+00:00",
-      "fbPostId": "1511578112037084_122096528373575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-282-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
