@@ -4,9 +4,28 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-11T06:15:08+00:00"
+    "updatedAt": "2026-12-11T06:15:15+00:00"
   },
   "posts": [
+    {
+      "id": 994,
+      "slug": "gabriel-fernandez-y-nicolas-ibanez-guian-remontada-en-el-estadio-994",
+      "title": "Gabriel Fernández y Nicolás Ibáñez guían remontada en el Estadio Banorte",
+      "lead": "Gabriel Fernández y Nicolás Ibáñez firmaron los goles con los que los cementeros remontaron el marcador en el Estadio Banorte.",
+      "paragraphs": [
+        "Gabriel Fernández y Nicolás Ibáñez firmaron los goles con los que los cementeros remontaron el marcador en el Estadio Banorte."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-11T06:15:15+00:00",
+      "fbPostId": "1702980446226659_122101186065576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-994-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 993,
       "slug": "antonio-tello-ntv-on-reels-993",
@@ -4548,26 +4567,6 @@
         {
           "type": "image",
           "url": "/media/post-317-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 312,
-      "slug": "operativo-enjambre-en-edomex-deja-15-nuevos-detenidos-entre-poli-312",
-      "title": "Operativo Enjambre en Edomex deja 15 nuevos detenidos entre policías y funcionarios",
-      "lead": "Las acciones coordinadas de seguridad en el Estado de México continuaron con la captura de quince servidores públicos y elementos policiales adicionales, alcanzando un total de veintiocho aprehensiones vinculadas a es...",
-      "paragraphs": [
-        "Las acciones coordinadas de seguridad en el Estado de México continuaron con la captura de quince servidores públicos y elementos policiales adicionales, alcanzando un total de veintiocho aprehensiones vinculadas a estas diligencias en la entidad.",
-        "Los aseguramientos se llevaron a cabo como parte de las acciones institucionales desplegadas bajo la estrategia de intervención en distintos puntos del territorio mexiquense, consolidando el avance de las aprehensiones anunciadas por las instancias correspondientes."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-05T20:03:23+00:00",
-      "fbPostId": "1511578112037084_122096927679575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-312-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
