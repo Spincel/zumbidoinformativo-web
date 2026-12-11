@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-11T14:58:14+00:00"
+    "updatedAt": "2026-12-11T15:19:13+00:00"
   },
   "posts": [
+    {
+      "id": 1007,
+      "slug": "camioneta-derriba-poste-de-madera-sobre-vivienda-en-ixtlan-del-r-1007",
+      "title": "Camioneta derriba poste de madera sobre vivienda en Ixtlán del Río",
+      "lead": "La noche de este jueves se registró un accidente vial sobre la avenida Emilio M. González, en el municipio de Ixtlán del Río, cuando el conductor de una camioneta perdió el control de la unidad, chocó contra un poste...",
+      "paragraphs": [
+        "La noche de este jueves se registró un accidente vial sobre la avenida Emilio M. González, en el municipio de Ixtlán del Río, cuando el conductor de una camioneta perdió el control de la unidad, chocó contra un poste de madera y lo derribó, provocando que la estructura cayera sobre una vivienda.",
+        "Tras el incidente, unidades de emergencia y elementos de la policía acudieron al lugar para tomar conocimiento de los hechos. Las autoridades confirmaron que hasta el momento no se reportan personas lesionadas."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-11T15:19:13+00:00",
+      "fbPostId": "1702980446226659_122101579587576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1007-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1006,
       "slug": "reciben-en-su-pueblo-natal-a-yessi-inda-entre-exigencias-de-just-1006",
@@ -4554,25 +4574,6 @@
         {
           "type": "image",
           "url": "/media/post-345-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 341,
-      "slug": "nota-informativa-341",
-      "title": "Nota informativa",
-      "lead": "Nota informativa",
-      "paragraphs": [
-        "Nota informativa"
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T20:46:28+00:00",
-      "fbPostId": "1511578112037084_122096948079575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-341-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
