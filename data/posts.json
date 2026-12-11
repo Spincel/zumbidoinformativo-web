@@ -4,9 +4,33 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-11T03:27:51+00:00"
+    "updatedAt": "2026-12-11T03:28:00+00:00"
   },
   "posts": [
+    {
+      "id": 954,
+      "slug": "zumbido-noticias-caida-de-ramas-de-arbol-seco-obstruye-la-carret-954",
+      "title": "📰 Zumbido Noticias: Caída de ramas de árbol seco obstruye la carretera federal 15 en Valle Lerma",
+      "lead": "Ramas de un árbol seco cayeron sobre la carretera federal 15 libre, a la altura de la localidad de Valle Lerma, provocando la obstrucción de la vía hasta el momento.",
+      "paragraphs": [
+        "Ramas de un árbol seco cayeron sobre la carretera federal 15 libre, a la altura de la localidad de Valle Lerma, provocando la obstrucción de la vía hasta el momento.",
+        "El árbol afectado ya había sido reportado previamente por la ciudadanía. Afortunadamente, las ramas no cayeron sobre ningún vehículo que transitaba por el lugar."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-11T03:28:00+00:00",
+      "fbPostId": "1702980446226659_122101074165576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-954-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-954-1.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 950,
       "slug": "trump-asegura-que-mexico-ya-pago-el-muro-fronterizo-muchas-veces-950",
@@ -4566,38 +4590,6 @@
         {
           "type": "image",
           "url": "/media/post-288-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 283,
-      "slug": "luto-en-el-firmamento-artistico-tras-partida-irreparable-283",
-      "title": "Luto en el firmamento artístico tras partida irreparable",
-      "lead": "El gremio cultural y la sociedad lamentan la pérdida de un referente cuyo legado deja una huella imborrable en la memoria colectiva, marcando un antes y un después en su ámbito de trayectoria.",
-      "paragraphs": [
-        "El gremio cultural y la sociedad lamentan la pérdida de un referente cuyo legado deja una huella imborrable en la memoria colectiva, marcando un antes y un después en su ámbito de trayectoria.",
-        "Familiares, colegas y seguidores han expresado su pesar por este acontecimiento que enluta al sector, recordando la dedicación y el impacto perdurable de su obra en las generaciones actuales y futuras."
-      ],
-      "category": "cultura",
-      "publishedAt": "2026-12-05T14:56:11+00:00",
-      "fbPostId": "1511578112037084_122096756985575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-283-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-283-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-283-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-283-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
