@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-11T03:30:41+00:00"
+    "updatedAt": "2026-12-11T03:30:51+00:00"
   },
   "posts": [
+    {
+      "id": 973,
+      "slug": "claudia-sheinbaum-entra-al-top-5-del-ranking-de-forbes-como-la-c-973",
+      "title": "Claudia Sheinbaum entra al Top 5 del ranking de Forbes como la cuarta mujer más poderosa del mundo",
+      "lead": "La presidenta de México, Claudia Sheinbaum Pardo, fue ubicada en el cuarto lugar del listado anual de la revista Forbes correspondiente a 2026, consolidándose entre las cinco mujeres más poderosas del planeta y como l...",
+      "paragraphs": [
+        "La presidenta de México, Claudia Sheinbaum Pardo, fue ubicada en el cuarto lugar del listado anual de la revista Forbes correspondiente a 2026, consolidándose entre las cinco mujeres más poderosas del planeta y como la única representante de América Latina dentro de los primeros 15 puestos del ranking internacional que evalúa la influencia en política, negocios, finanzas y tecnología.",
+        "La vigésima tercera edición de esta clasificación sitúa a Sanae Takaichi, primera ministra de Japón, en el primer puesto; a Ursula von der Leyen, presidenta de la Comisión Europea, en el segundo; y a Giorgia Meloni, primera ministra de Italia, en el tercero. El listado de Forbes se elabora a partir de cuatro factores principales —dinero, presencia en medios de comunicación, impacto y esferas de influencia—, además de considerar indicadores específicos para líderes políticos, como el tamaño de la economía y la población de las naciones que gobiernan.",
+        "Comparte este dato tecnológico con quien le pueda servir."
+      ],
+      "category": "tech",
+      "publishedAt": "2026-12-11T03:30:51+00:00",
+      "fbPostId": "1702980446226659_122101076931576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-973-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 971,
       "slug": "encuentro-en-bahia-de-banderas-enfocado-en-economia-familiar-971",
@@ -4536,38 +4557,6 @@
         {
           "type": "image",
           "url": "/media/post-298-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 295,
-      "slug": "continua-abierta-la-convocatoria-para-el-concurso-estatal-de-ora-295",
-      "title": "Continúa abierta la convocatoria para el Concurso Estatal de Oratoria",
-      "lead": "El proceso de registro sigue disponible para quienes deseen participar en el Concurso Estatal de Oratoria, un certamen enfocado en impulsar la elocuencia y la expresión verbal entre los interesados.",
-      "paragraphs": [
-        "El proceso de registro sigue disponible para quienes deseen participar en el Concurso Estatal de Oratoria, un certamen enfocado en impulsar la elocuencia y la expresión verbal entre los interesados.",
-        "La invitación permanece activa conforme a los lineamientos establecidos, brindando la oportunidad a los convocados de sumarse a esta competencia de carácter estatal."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T16:19:05+00:00",
-      "fbPostId": "1511578112037084_122096808123575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-295-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-295-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-295-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-295-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
