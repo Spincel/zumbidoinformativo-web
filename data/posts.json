@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-11T03:28:00+00:00"
+    "updatedAt": "2026-12-11T03:28:09+00:00"
   },
   "posts": [
+    {
+      "id": 955,
+      "slug": "aprobar-reforma-a-la-ley-de-movilidad-del-estado-de-nayarit-955",
+      "title": "Aprobar reforma a la Ley de Movilidad del Estado de Nayarit",
+      "lead": "Con 30 votos a favor, se aprobó el Proyecto de Decreto que reforma el primer párrafo del artículo 285 y se deroga la fracción séptima del artículo 343 de la Ley de Movilidad del Estado de Nayarit.",
+      "paragraphs": [
+        "Con 30 votos a favor, se aprobó el Proyecto de Decreto que reforma el primer párrafo del artículo 285 y se deroga la fracción séptima del artículo 343 de la Ley de Movilidad del Estado de Nayarit.",
+        "La decisión legislativa modifica los aspectos señalados de la normativa estatal en materia de movilidad."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-11T03:28:09+00:00",
+      "fbPostId": "1702980446226659_122101074537576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-955-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 954,
       "slug": "zumbido-noticias-caida-de-ramas-de-arbol-seco-obstruye-la-carret-954",
@@ -4570,26 +4590,6 @@
         {
           "type": "image",
           "url": "/media/post-290-2.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 288,
-      "slug": "llaman-a-evitar-cobros-excesivos-en-nayarit-288",
-      "title": "Llaman a evitar cobros excesivos en Nayarit",
-      "lead": "El medio digital Zumbido Informativo informa sobre un llamado urgente a la ciudadanía en el estado de Nayarit para prevenir pagos excedentes en diversos trámites y servicios cotidianos.",
-      "paragraphs": [
-        "El medio digital Zumbido Informativo informa sobre un llamado urgente a la ciudadanía en el estado de Nayarit para prevenir pagos excedentes en diversos trámites y servicios cotidianos.",
-        "Se recomienda a los habitantes revisar detalladamente los montos solicitados y mantenerse informados para proteger su economía familiar ante posibles abusos detectados en la región."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T15:25:23+00:00",
-      "fbPostId": "1511578112037084_122096774079575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-288-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
