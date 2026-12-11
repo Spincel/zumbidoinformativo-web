@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-11T17:12:15+00:00"
+    "updatedAt": "2026-12-11T17:33:20+00:00"
   },
   "posts": [
+    {
+      "id": 1021,
+      "slug": "zumbido-sucesos-miguel-angel-navarro-encabeza-revision-de-seguri-1021",
+      "title": "Zumbido Sucesos: Miguel Ángel Navarro encabeza revisión de seguridad para vacaciones de fin de año en Nayarit",
+      "lead": "El gobernador de Nayarit, Miguel Ángel Navarro Quintero, encabezó la Mesa Estatal de Construcción de la Paz y la Seguridad para poner especial atención en las medidas de prevención y vigilancia correspondientes a la t...",
+      "paragraphs": [
+        "El gobernador de Nayarit, Miguel Ángel Navarro Quintero, encabezó la Mesa Estatal de Construcción de la Paz y la Seguridad para poner especial atención en las medidas de prevención y vigilancia correspondientes a la temporada de fin de año. En la sesión con las instituciones participantes, se evaluaron los resultados de los operativos y los aseguramientos reportados por las corporaciones, con el propósito de definir las acciones que deberán reforzarse en cada municipio.",
+        "El mandatario estatal subrayó que durante estas fechas se registra un incremento en el flujo de familias que salen de viaje o regresan a casa para reunirse con sus seres queridos. Asimismo, enfatizó que la responsabilidad institucional es garantizar un tránsito seguro por las carreteras de la entidad, asegurando que tanto los visitantes nacionales como los extranjeros que elijan Nayarit gocen de una estancia tranquila durante su periodo vacacional."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-11T17:33:20+00:00",
+      "fbPostId": "1702980446226659_122101695447576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1021-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1021-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1021-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1021-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1020,
       "slug": "emiten-recomendaciones-preventivas-por-operativo-pichon-2026-1020",
@@ -4545,34 +4577,6 @@
         {
           "type": "image",
           "url": "/media/post-369-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 363,
-      "slug": "avanza-la-estructuracion-territorial-de-morena-rumbo-a-la-design-363",
-      "title": "Avanza la estructuración territorial de Morena rumbo a la designación de coordinadores",
-      "lead": "El partido Movimiento Regeneración Nacional continúa consolidando sus trabajos de organización territorial en diversas regiones del país, un proceso interno que acerca el momento de definir a sus próximos representantes.",
-      "paragraphs": [
-        "El partido Movimiento Regeneración Nacional continúa consolidando sus trabajos de organización territorial en diversas regiones del país, un proceso interno que acerca el momento de definir a sus próximos representantes.",
-        "En el caso específico de Nayarit, la militancia y los simpatizantes de este instituto político se encuentran a la expectativa de que se den a conocer los nombres de quienes asumirán las coordinaciones estatales, consolidando así la estructura de cara a los siguientes compromisos políticos."
-      ],
-      "category": "deportes",
-      "publishedAt": "2026-12-06T00:13:29+00:00",
-      "fbPostId": "1511578112037084_122097048159575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-363-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-363-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-363-2.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
