@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-11T15:40:14+00:00"
+    "updatedAt": "2026-12-11T15:42:25+00:00"
   },
   "posts": [
+    {
+      "id": 1012,
+      "slug": "galeria-artesanal-nayarte-ofrece-decoracion-navidena-elaborada-p-1012",
+      "title": "Galería Artesanal Nayarte ofrece decoración navideña elaborada por manos nayaritas",
+      "lead": "La Galería Artesanal Nayarte cuenta con una selección de termos, adornos y artículos de decoración navideña elaborados de manera 100% artesanal. Con la adquisición de estas piezas, los compradores respaldan la labor,...",
+      "paragraphs": [
+        "La Galería Artesanal Nayarte cuenta con una selección de termos, adornos y artículos de decoración navideña elaborados de manera 100% artesanal. Con la adquisición de estas piezas, los compradores respaldan la labor, el talento y la creatividad de las artesanas y artesanos de la entidad, fomentando la preservación de las tradiciones y la riqueza cultural de Nayarit.",
+        "El espacio se encuentra ubicado en el Paseo de La Loma número 269, a un costado del Lienzo Charro, en la ciudad de Tepic, Nayarit."
+      ],
+      "category": "cultura",
+      "publishedAt": "2026-12-11T15:42:25+00:00",
+      "fbPostId": "1702980446226659_122101594197576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1012-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1012-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1012-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1012-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1008,
       "slug": "sentencian-a-57-anos-de-prision-por-hechos-ocurridos-en-tepic-y-1008",
@@ -4554,26 +4586,6 @@
         {
           "type": "image",
           "url": "/media/post-353-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 348,
-      "slug": "exhiben-en-video-a-automovilistas-circulando-de-manera-imprudent-348",
-      "title": "Exhiben en video a automovilistas circulando de manera imprudente en Santiago Ixcuintla",
-      "lead": "Un registro audiovisual difundido recientemente muestra a conductores realizando maniobras riesgosas mientras transitaban por el bulevar del municipio de Santiago Ixcuintla, en el estado de Nayarit.",
-      "paragraphs": [
-        "Un registro audiovisual difundido recientemente muestra a conductores realizando maniobras riesgosas mientras transitaban por el bulevar del municipio de Santiago Ixcuintla, en el estado de Nayarit.",
-        "La grabación generó diversas reacciones entre la ciudadanía respecto a la falta de precaución al volante y los peligros potenciales que este tipo de conductas representan para la seguridad vial en la zona."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-05T21:49:01+00:00",
-      "fbPostId": "1511578112037084_122096977263575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-348-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
