@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T05:04:26+00:00"
+    "updatedAt": "2026-12-12T05:25:14+00:00"
   },
   "posts": [
     {
@@ -252,6 +252,26 @@
         {
           "type": "image",
           "url": "/media/post-1044-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1041,
+      "slug": "tepic-y-bahia-de-banderas-quedan-fuera-de-la-guia-nacional-de-tu-1041",
+      "title": "Tepic y Bahía de Banderas quedan fuera de la guía nacional de turismo comunitario",
+      "lead": "Los municipios de Tepic y Bahía de Banderas no aparecen en la edición definitiva de la guía nacional de turismo comunitario, mientras que Compostela concentra el mayor número de experiencias.",
+      "paragraphs": [
+        "Los municipios de Tepic y Bahía de Banderas no aparecen en la edición definitiva de la guía nacional de turismo comunitario, mientras que Compostela concentra el mayor número de experiencias.",
+        "Se presenta el comparativo completo sobre la inclusión de los municipios en esta publicación especializada."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-12T05:25:14+00:00",
+      "fbPostId": "1702980446226659_122102159433576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1041-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4590,27 +4610,6 @@
         {
           "type": "image",
           "url": "/media/post-445-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 442,
-      "slug": "exalcalde-recupera-su-libertad-tras-dos-anos-de-prision-preventi-442",
-      "title": "Exalcalde recupera su libertad tras dos años de prisión preventiva",
-      "lead": "Un tribunal determinó la absolución de un exalcalde, quien cumplió un periodo de dos años recluido bajo la medida cautelar de prisión preventiva sin que se dictara una sentencia condenatoria previa.",
-      "paragraphs": [
-        "Un tribunal determinó la absolución de un exalcalde, quien cumplió un periodo de dos años recluido bajo la medida cautelar de prisión preventiva sin que se dictara una sentencia condenatoria previa.",
-        "Tras el fallo judicial que decretó su inocencia o el cierre del proceso a su favor, el exfuncionario abandonó el centro penitenciario donde permanecía confinado desde el inicio de las indagatorias en su contra.",
-        "Un tema clave para el país. ¿Cuál es tu punto de vista?"
-      ],
-      "category": "nacional",
-      "publishedAt": "2026-12-06T18:49:46+00:00",
-      "fbPostId": "1511578112037084_122097679233575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-442-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
