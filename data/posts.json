@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T00:12:47+00:00"
+    "updatedAt": "2026-12-12T03:07:06+00:00"
   },
   "posts": [
     {
@@ -67,6 +67,26 @@
         {
           "type": "image",
           "url": "/media/post-1032-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1024,
+      "slug": "hugo-camberos-jugador-de-chivas-hospitalizado-tras-fuerte-golpe-1024",
+      "title": "Hugo Camberos, jugador de Chivas, hospitalizado tras fuerte golpe en la final",
+      "lead": "Momentos de angustia se vivieron en los últimos minutos de la final de ida del Apertura 2026 entre Cruz Azul y Chivas, cuando el futbolista rojiblanco Hugo Camberos sufrió un fuerte golpe en el rostro tras un contacto...",
+      "paragraphs": [
+        "Momentos de angustia se vivieron en los últimos minutos de la final de ida del Apertura 2026 entre Cruz Azul y Chivas, cuando el futbolista rojiblanco Hugo Camberos sufrió un fuerte golpe en el rostro tras un contacto con Omar Campos, lo que lo dejó tendido sobre el terreno de juego y obligó a su traslado de emergencia en el carrito de asistencia a un hospital privado al sur de la Ciudad de México.",
+        "Durante las primeras horas de este viernes 11 de diciembre, el club Guadalajara informó mediante un comunicado que Camberos sufrió un traumatismo craneoencefálico, pero los estudios de imagen descartaron daños severos; el jugador se encuentra consciente y estable, aunque bajo observación médica. Su participación está en duda para el partido definitivo que se jugará este domingo 13 de diciembre, a las 20:07 horas, en el Estadio Akron, donde Chivas recibirá a Cruz Azul para definir al campeón del torneo."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-12T03:07:06+00:00",
+      "fbPostId": "1702980446226659_122102077587576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1024-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4589,21 +4609,6 @@
           "url": "/media/post-383-0.jpg"
         }
       ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 378,
-      "slug": "violento-choque-deja-dos-automoviles-severamente-danados-en-naya-378",
-      "title": "Violento choque deja dos automóviles severamente dañados en Nayarit",
-      "lead": "Un fuerte percance vial registrado en el estado provocó cuantiosos daños materiales en dos unidades de transporte, las cuales terminaron completamente destrozadas tras la colisión.",
-      "paragraphs": [
-        "Un fuerte percance vial registrado en el estado provocó cuantiosos daños materiales en dos unidades de transporte, las cuales terminaron completamente destrozadas tras la colisión.",
-        "Tras el impacto, los conductores presuntamente involucrados en el incidente optaron por abandonar el lugar de los hechos antes de la llegada de los cuerpos de auxilio, evadiendo su responsabilidad."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-06T02:17:04+00:00",
-      "fbPostId": "1511578112037084_122097103317575904",
-      "media": [],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
     }
   ]
