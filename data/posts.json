@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T07:12:33+00:00"
+    "updatedAt": "2026-12-12T07:12:40+00:00"
   },
   "posts": [
+    {
+      "id": 1119,
+      "slug": "la-audiencia-zumba-menores-queman-pirotecnia-en-calles-durante-f-1119",
+      "title": "📣 La Audiencia Zumba: Menores queman pirotecnia en calles durante fiestas patronales de La Presa",
+      "lead": "Durante los festejos patronales en honor a la Virgen de Guadalupe en la comunidad de La Presa, municipio de Santiago Ixcuintla, Nayarit, un grupo de niños y jóvenes participan en la quema de pirotecnia en la vía pública.",
+      "paragraphs": [
+        "Durante los festejos patronales en honor a la Virgen de Guadalupe en la comunidad de La Presa, municipio de Santiago Ixcuintla, Nayarit, un grupo de niños y jóvenes participan en la quema de pirotecnia en la vía pública.",
+        "En las grabaciones compartidas en redes sociales se observa a varios menores jugando y corriendo entre chispas y humo generados por artefactos pirotécnicos encendidos directamente en la calle, cerca de motocicletas estacionadas y viviendas decoradas con banderines festivos. Durante la dinámica de juego, uno de los participantes sufre una caída en el suelo pavimentado mientras los demás continúan riendo y lanzando cohetes, en un ambiente nocturno con asistencia de vecinos y familias de la localidad."
+      ],
+      "category": "comunidad",
+      "publishedAt": "2026-12-12T07:12:40+00:00",
+      "fbPostId": "1702980446226659_122102241363576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1119-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1118,
       "slug": "retiran-delimitaciones-que-impedian-el-libre-transito-en-playa-v-1118",
@@ -4592,38 +4612,6 @@
         {
           "type": "image",
           "url": "/media/post-494-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 473,
-      "slug": "tragico-deceso-por-falta-de-atencion-medica-especializada-473",
-      "title": "Trágico deceso por falta de atención médica especializada",
-      "lead": "Una persona perdió la vida tras un proceso prolongado de deterioro físico, debido a la carencia de servicios médicos especializados que requería su condición de salud de manera urgente.",
-      "paragraphs": [
-        "Una persona perdió la vida tras un proceso prolongado de deterioro físico, debido a la carencia de servicios médicos especializados que requería su condición de salud de manera urgente.",
-        "El lamentable hecho fue dado a conocer públicamente mediante un reporte que evidenció las graves deficiencias en la cobertura y acceso a tratamientos médicos oportunos para pacientes en situación crítica."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-06T23:20:04+00:00",
-      "fbPostId": "1511578112037084_122097786687575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-473-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-473-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-473-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-473-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
