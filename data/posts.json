@@ -4,9 +4,28 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T16:59:11+00:00"
+    "updatedAt": "2026-12-12T16:59:44+00:00"
   },
   "posts": [
+    {
+      "id": 1141,
+      "slug": "amanece-la-basilica-en-honor-a-la-virgen-de-guadalupe-1141",
+      "title": "Amanece la Basílica en honor a la Virgen de Guadalupe",
+      "lead": "Así amanece la Basílica a la Virgen de Guadalupe, en medio de muestras de devoción donde los fieles expresan su veneración.",
+      "paragraphs": [
+        "Así amanece la Basílica a la Virgen de Guadalupe, en medio de muestras de devoción donde los fieles expresan su veneración."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-12T16:59:44+00:00",
+      "fbPostId": "1702980446226659_122102689677576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1141-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1139,
       "slug": "zumbido-noticias-oferta-de-productos-basicos-en-super-fruteria-r-1139",
@@ -4517,39 +4536,6 @@
         {
           "type": "image",
           "url": "/media/post-610-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 607,
-      "slug": "poder-judicial-de-nayarit-impulsa-la-digitalizacion-de-sus-servi-607",
-      "title": "Poder Judicial de Nayarit impulsa la digitalización de sus servicios",
-      "lead": "El sistema de impartición de justicia en la entidad nayarita implementó diversas acciones orientadas a la actualización de su infraestructura tecnológica, con el propósito de optimizar las herramientas digitales dispo...",
-      "paragraphs": [
-        "El sistema de impartición de justicia en la entidad nayarita implementó diversas acciones orientadas a la actualización de su infraestructura tecnológica, con el propósito de optimizar las herramientas digitales disponibles para los usuarios.",
-        "Esta serie de adecuaciones busca facilitar la conectividad y el uso de plataformas electrónicas dentro de las dependencias judiciales, permitiendo que la ciudadanía y los profesionales del derecho realicen trámites con mayor eficiencia.",
-        "Con estas modificaciones técnicas, el órgano de justicia estatal pretende agilizar los procesos internos y ofrecer un servicio adaptado a las demandas tecnológicas actuales en el territorio."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-08T04:42:49+00:00",
-      "fbPostId": "1702980446226659_122098440957576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-607-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-607-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-607-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-607-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
