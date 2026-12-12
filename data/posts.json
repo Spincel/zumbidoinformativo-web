@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T08:15:14+00:00"
+    "updatedAt": "2026-12-12T08:36:14+00:00"
   },
   "posts": [
     {
@@ -306,6 +306,25 @@
         {
           "type": "image",
           "url": "/media/post-1081-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1066,
+      "slug": "antonio-tello-ntv-on-reels-1066",
+      "title": "Antonio Tello - NTV+ on Reels",
+      "lead": "Antonio Tello - NTV+ on Reels",
+      "paragraphs": [
+        "Antonio Tello - NTV+ on Reels"
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-12T08:36:14+00:00",
+      "fbPostId": "1702980446226659_122102296899576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1066-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4595,26 +4614,6 @@
         {
           "type": "image",
           "url": "/media/post-549-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 546,
-      "slug": "despliegue-aereo-de-la-marina-en-zonas-rurales-de-nayarit-546",
-      "title": "Despliegue aéreo de la Marina en zonas rurales de Nayarit",
-      "lead": "Unidades aerotransportadas de la Secretaría de Marina realizaron diversos sobrevuelos en las inmediaciones de las comunidades El Jicote, Nanchi y La Bolsa, ubicadas en la región de la Sierra de Yago.",
-      "paragraphs": [
-        "Unidades aerotransportadas de la Secretaría de Marina realizaron diversos sobrevuelos en las inmediaciones de las comunidades El Jicote, Nanchi y La Bolsa, ubicadas en la región de la Sierra de Yago.",
-        "Las acciones de vigilancia se concentraron en estos puntos específicos del territorio nayarita, generando la atención de los habitantes locales ante la presencia constante de las aeronaves oficiales durante las operaciones."
-      ],
-      "category": "nacional",
-      "publishedAt": "2026-12-07T19:55:10+00:00",
-      "fbPostId": "web_only_546",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-546-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
