@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T05:03:52+00:00"
+    "updatedAt": "2026-12-12T05:04:05+00:00"
   },
   "posts": [
+    {
+      "id": 1108,
+      "slug": "gobierno-de-nayarit-conmemora-el-37-o-aniversario-de-bahia-de-ba-1108",
+      "title": "Gobierno de Nayarit conmemora el 37.º aniversario de Bahía de Banderas",
+      "lead": "En representación del gobernador Miguel Ángel Navarro Quintero, la secretaria general de Gobierno, Rocío Esther González García, asistió a la Sexta Sesión Solemne del XII Ayuntamiento de Bahía de Banderas en la plaza...",
+      "paragraphs": [
+        "En representación del gobernador Miguel Ángel Navarro Quintero, la secretaria general de Gobierno, Rocío Esther González García, asistió a la Sexta Sesión Solemne del XII Ayuntamiento de Bahía de Banderas en la plaza pública de Valle de Banderas, con motivo del 37.º aniversario de la creación del municipio. Durante su mensaje, transmitió la felicitación del mandatario estatal a las familias, reconoció a los fundadores por preservar las tradiciones y dar la bienvenida a nuevos habitantes, y destacó la labor del sector agropecuario y la iniciativa de la juventud.",
+        "González García subrayó que el crecimiento del municipio debe reflejarse en mejores servicios locales y en oportunidades de desarrollo para las y los jóvenes, reiterando el respaldo del Gobierno del Estado al Ayuntamiento y a las comunidades. Como parte de la sesión solemne, se entregaron reconocimientos al gobernador Miguel Ángel Navarro Quintero, al primer presidente municipal de Bahía de Banderas, Crescenciano Flores Alvarado, y al exgobernador de Nayarit, Celso Humberto Delgado Ramírez."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-12T05:04:05+00:00",
+      "fbPostId": "1702980446226659_122102145945576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1108-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1108-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1108-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1108-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1107,
       "slug": "zumbido-sucesos-asaltan-tienda-oxxo-en-la-colonia-los-fresnos-de-1107",
@@ -4583,26 +4615,6 @@
         {
           "type": "image",
           "url": "/media/post-437-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 436,
-      "slug": "analizan-prohibicion-de-corridas-de-toros-en-nayarit-mientras-su-436",
-      "title": "Analizan prohibición de corridas de toros en Nayarit mientras surge la duda sobre el futuro de los jaripeos",
-      "lead": "El mandatario estatal Miguel Ángel Navarro Quintero ha emprendido acciones legales y políticas con el propósito de frenar la realización de corridas de toros en el territorio de Nayarit. Esta iniciativa ha generado un...",
-      "paragraphs": [
-        "El mandatario estatal Miguel Ángel Navarro Quintero ha emprendido acciones legales y políticas con el propósito de frenar la realización de corridas de toros en el territorio de Nayarit. Esta iniciativa ha generado un debate inmediato entre diversos sectores de la población respecto a la permanencia de estas prácticas taurinas en la entidad.",
-        "Ante esta medida impulsada por el Ejecutivo estatal, la ciudadanía y los aficionados a las tradiciones locales han comenzado a cuestionar si la prohibición podría extenderse próximamente hacia los jaripeos y otros eventos similares que involucran animales. Hasta el momento, el análisis se centra específicamente en el espectáculo de los toros, sin que se haya emitido una resolución oficial sobre el resto de las festividades equinas y bovinas."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-06T18:18:37+00:00",
-      "fbPostId": "1511578112037084_122097661539575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-436-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
