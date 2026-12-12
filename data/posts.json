@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T14:58:46+00:00"
+    "updatedAt": "2026-12-12T14:58:53+00:00"
   },
   "posts": [
+    {
+      "id": 1128,
+      "slug": "implementan-operativo-de-seguridad-y-centro-de-mando-en-evento-n-1128",
+      "title": "Implementan operativo de seguridad y centro de mando en evento nocturno en Tepic",
+      "lead": "Durante un evento nocturno con gran afluencia de personas en Tepic, Nayarit, las autoridades implementaron un operativo de seguridad y vigilancia con la participación de corporaciones policiales municipales y estatale...",
+      "paragraphs": [
+        "Durante un evento nocturno con gran afluencia de personas en Tepic, Nayarit, las autoridades implementaron un operativo de seguridad y vigilancia con la participación de corporaciones policiales municipales y estatales. En la zona se instaló un centro de mando para coordinar las acciones preventivas y garantizar el orden ante la concentración masiva de asistentes.",
+        "Asimismo, en las inmediaciones del sitio se desplegaron unidades de apoyo y vehículos de emergencia, incluyendo patrullas de tránsito y ambulancias, para atender cualquier eventualidad y salvaguardar la integridad de la ciudadanía durante el desarrollo de las actividades festivas."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-12T14:58:53+00:00",
+      "fbPostId": "1702980446226659_122102602113576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1128-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1127,
       "slug": "celebran-peregrinacion-y-mananitas-a-la-virgen-de-guadalupe-en-l-1127",
@@ -4552,38 +4572,6 @@
         {
           "type": "image",
           "url": "/media/post-592-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 589,
-      "slug": "fgr-vincula-a-proceso-a-cuatro-personas-con-armas-y-explosivos-e-589",
-      "title": "FGR vincula a proceso a cuatro personas con armas y explosivos en Acaponeta",
-      "lead": "La Fiscalía General de la República obtuvo la vinculación a proceso en contra de cuatro individuos que fueron detenidos en posesión de diversos artefactos bélicos en el municipio nayarita de Acaponeta.",
-      "paragraphs": [
-        "La Fiscalía General de la República obtuvo la vinculación a proceso en contra de cuatro individuos que fueron detenidos en posesión de diversos artefactos bélicos en el municipio nayarita de Acaponeta.",
-        "A los imputados se les aseguraron 4rm4s de fuego, cartuchos útiles y material explosivo durante la intervención de las autoridades federales en la mencionada demarcación del estado de Nayarit."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-08T00:37:49+00:00",
-      "fbPostId": "1702980446226659_122098331511576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-589-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-589-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-589-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-589-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
