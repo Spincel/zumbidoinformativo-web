@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T15:20:19+00:00"
+    "updatedAt": "2026-12-12T15:52:35+00:00"
   },
   "posts": [
+    {
+      "id": 1131,
+      "slug": "zumbido-sucesos-detienen-a-exalcalde-de-zumpango-por-presunta-ex-1131",
+      "title": "🚨 Zumbido Sucesos: Detienen a exalcalde de Zumpango por presunta extorsión a comerciantes",
+      "lead": "Un exalcalde de Zumpango, identificado como Miguel Ángel “N”, enfrenta una orden de aprehensión por su presunta participación en una red de extorsión contra comerciantes, a quienes presuntamente se les exigían cuotas...",
+      "paragraphs": [
+        "Un exalcalde de Zumpango, identificado como Miguel Ángel “N”, enfrenta una orden de aprehensión por su presunta participación en una red de extorsión contra comerciantes, a quienes presuntamente se les exigían cuotas mensuales de hasta 5 mil pesos a través de la organización \"Comercio Digno\" para permitirles laborar.",
+        "Derivado de las investigaciones de la Fiscalía del Estado de México, en el marco del Operativo Enjambre, las autoridades señalan que el exfuncionario presuntamente mantenía vínculos con Guillermo “N”, dirigente de la Unión de Sindicatos y Organizaciones Nacionales (USON), así como con David “N”, alias “Ocra”, señalado como presunto generador de v10l3nc14 e integrante del Cártel Jalisco Nueva Generación (CJNG) e recluido en un penal por 4s3s1n4t0."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-12T15:52:35+00:00",
+      "fbPostId": "1702980446226659_122102647653576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1131-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1129,
       "slug": "basilica-de-guadalupe-recibe-a-miles-de-fieles-para-cantar-las-m-1129",
@@ -4551,26 +4571,6 @@
         {
           "type": "image",
           "url": "/media/post-599-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 598,
-      "slug": "tragica-muerte-de-menor-en-canal-de-riego-de-nayarit-598",
-      "title": "Trágica muerte de menor en canal de riego de Nayarit",
-      "lead": "Un menor de edad identificado como Alexis Adrián Francisco de la Cruz perdió la vida tras sufrir un accidente por ahogamiento en las inmediaciones de un canal de riego.",
-      "paragraphs": [
-        "Un menor de edad identificado como Alexis Adrián Francisco de la Cruz perdió la vida tras sufrir un accidente por ahogamiento en las inmediaciones de un canal de riego.",
-        "Los hechos ocurrieron específicamente en la zona correspondiente a la salida hacia la localidad de Amapa, donde el infante quedó atrapado en el cuerpo de agua sin que se pudiera evitar el fatal desenlace."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-08T02:36:15+00:00",
-      "fbPostId": "1702980446226659_122098380009576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-598-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
