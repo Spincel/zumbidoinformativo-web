@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T03:08:12+00:00"
+    "updatedAt": "2026-12-12T03:20:49+00:00"
   },
   "posts": [
+    {
+      "id": 1097,
+      "slug": "acerca-congreso-de-nayarit-a-jovenes-a-la-construccion-de-su-pro-1097",
+      "title": "Acerca Congreso de Nayarit a jóvenes a la construcción de su proyecto de vida",
+      "lead": "Tepic, 11 de diciembre de 2026.- Estudiantes de la Escuela Secundaria Técnica número 2, Benito Juárez del municipio de Xalisco, participaron en la primera visita guiada por las instalaciones del Poder Legislativo dent...",
+      "paragraphs": [
+        "Tepic, 11 de diciembre de 2026.- Estudiantes de la Escuela Secundaria Técnica número 2, Benito Juárez del municipio de Xalisco, participaron en la primera visita guiada por las instalaciones del Poder Legislativo dentro del programa estatal Tu Vida, Tu Proyecto, Tus Metas Cuentan, hagamos equipo para alcanzarlas, donde conocieron de cerca el trabajo legislativo, la función de las y los representantes populares y las diferentes áreas del Congreso del Estado.",
+        "Durante el encuentro, el presidente del Congreso, diputado Salvador Castañeda Rangel, llamó a las y los jóvenes a vivir con libertad de conciencia, tomar decisiones responsables y mantenerse alejados de las adicciones. La iniciativa busca promover entre las juventudes la orientación, la prevención y el autocuidado a través del acercamiento a las instituciones públicas."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-12T03:20:49+00:00",
+      "fbPostId": "1702980446226659_122102084949576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1097-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1097-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1097-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1097-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1081,
       "slug": "zumbido-noticias-gobierno-de-nayarit-pone-en-marcha-el-operativo-1081",
@@ -4575,39 +4607,6 @@
         {
           "type": "image",
           "url": "/media/post-410-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 407,
-      "slug": "choque-multiple-en-la-via-tepic-puerto-vallarta-deja-prensados-y-407",
-      "title": "Choque múltiple en la vía Tepic-Puerto Vallarta deja prensados y heridos graves",
-      "lead": "Un par de colisiones consecutivas sobre la carretera federal 200, en el tramo Tepic-Puerto Vallarta y a la altura de la Universidad Tecnológica de Nayarit, movilizaron a corporaciones de auxilio la noche de este incid...",
-      "paragraphs": [
-        "Un par de colisiones consecutivas sobre la carretera federal 200, en el tramo Tepic-Puerto Vallarta y a la altura de la Universidad Tecnológica de Nayarit, movilizaron a corporaciones de auxilio la noche de este incidente. Primeramente se registró un choque contra un camión de carga; posteriormente, debido a la falta de iluminación en el tramo, una camioneta se estrelló en la parte posterior de la misma unidad pesada, dejando a dos personas atrapadas en el habitáculo.",
-        "Efectivos de Bomberos del Estado, paramédicos de la Cruz Roja Mexicana, personal de Protección Civil de Xalisco y de la Comisión Nacional de Emergencias acudieron al sitio para realizar las maniobras de extracción y trasladar de urgencia a las víctimas hacia un nosocomio en la capital del estado.",
-        "Los operadores de los vehículos involucrados quedaron a disposición de las autoridades para cumplir con los procedimientos legales correspondientes y determinar responsabilidades, mientras el perímetro permaneció bajo resguardo policial para el desarrollo de las diligencias ministeriales."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-06T05:58:56+00:00",
-      "fbPostId": "1511578112037084_122097220953575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-407-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-407-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-407-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-407-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
