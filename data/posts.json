@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T06:28:18+00:00"
+    "updatedAt": "2026-12-12T06:49:22+00:00"
   },
   "posts": [
     {
@@ -212,6 +212,38 @@
         {
           "type": "image",
           "url": "/media/post-1081-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1049,
+      "slug": "zumbido-sucesos-fgr-incinera-mas-de-dos-toneladas-y-media-de-nar-1049",
+      "title": "🚨 Zumbido Sucesos: FGR incinera más de dos toneladas y media de narcóticos y destruye máquinas tragamonedas en Nayarit",
+      "lead": "La Fiscalía General de la República (FGR), a través de la Fiscalía Federal en el estado de Nayarit y en coordinación con la Fiscalía Especializada en Materia de Delincuencia Organizada (FEMDO), llevó a cabo la ceremon...",
+      "paragraphs": [
+        "La Fiscalía General de la República (FGR), a través de la Fiscalía Federal en el estado de Nayarit y en coordinación con la Fiscalía Especializada en Materia de Delincuencia Organizada (FEMDO), llevó a cabo la ceremonia de incineración de dos toneladas 637 kilos 696 gramos 910 miligramos de narcóticos, además de la destrucción de 171 máquinas tragamonedas y 370 objetos constitutivos de distintos delitos.",
+        "En total, el material destruido incluyó dos toneladas 167 kilos 115 gramos 400 miligramos de marihuana, 49 kilos 667 gramos 420 miligramos de clorhidrato de metanfetamina, dos kilos 472 gramos de semillas de marihuana, 429 gramos 850 miligramos de clorhidrato de cocaína, 12 gramos 240 miligramos de sustancia negativa, 16 unidades de LSD, ocho unidades de clonazepam, los 171 dispositivos de juego y 370 objetos relacionados con la probable comisión de delitos federales, sumando también 418 kilos de clorhidrato de cocaína incinerados por parte de la FEMDO."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-12T06:49:22+00:00",
+      "fbPostId": "1702980446226659_122102223951576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1049-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1049-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1049-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1049-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4580,26 +4612,6 @@
         {
           "type": "image",
           "url": "/media/post-466-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 465,
-      "slug": "la-gran-atajada-de-hugo-gonzalez-ante-disparo-lejano-de-gonzalo-465",
-      "title": "La gran atajada de Hugo González ante disparo lejano de Gonzalo Piovi",
-      "lead": "Durante el partido de Vuelta de las Semifinales del Apertura 2026 en el Estadio Azteca, el zaguero de Cruz Azul, Gonzalo Piovi, protagonizó una jugada de peligro al ejecutar un tiro desde media cancha, aprovechando la...",
-      "paragraphs": [
-        "Durante el partido de Vuelta de las Semifinales del Apertura 2026 en el Estadio Azteca, el zaguero de Cruz Azul, Gonzalo Piovi, protagonizó una jugada de peligro al ejecutar un tiro desde media cancha, aprovechando la posición adelantada del guardameta rival tras una recuperación en el sector central del terreno de juego.",
-        "El esférico lanzado por el jugador celeste llevaba dirección de anotación, obligando al arquero de los Diablos Rojos, Hugo González, a realizar un rápido retroceso y un vuelo espectacular para desviar la pelota con una mano, evitando así que los locales abrieran el marcador en este duelo de la Liga BBVA MX."
-      ],
-      "category": "deportes",
-      "publishedAt": "2026-12-06T21:27:40+00:00",
-      "fbPostId": "1511578112037084_122097747717575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-465-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
