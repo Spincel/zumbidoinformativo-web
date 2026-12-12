@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T07:12:40+00:00"
+    "updatedAt": "2026-12-12T07:12:52+00:00"
   },
   "posts": [
+    {
+      "id": 1120,
+      "slug": "mariachi-ofrece-interpretacion-en-vivo-a-la-virgen-de-guadalupe-1120",
+      "title": "Mariachi ofrece interpretación en vivo a la Virgen de Guadalupe en La Presa",
+      "lead": "En la víspera de la celebración a la Virgen de Guadalupe, un grupo de mariachi interpretó canciones en vivo dentro de un templo religioso ubicado en la localidad de La Presa.",
+      "paragraphs": [
+        "En la víspera de la celebración a la Virgen de Guadalupe, un grupo de mariachi interpretó canciones en vivo dentro de un templo religioso ubicado en la localidad de La Presa.",
+        "Durante la presentación musical, los integrantes del mariachi, vestidos con trajes típicos en tono naranja y negro, se ubicaron cerca del altar adornado con flores y una imagen de la Virgen, mientras los feligreses participaban en la ceremonia."
+      ],
+      "category": "cultura",
+      "publishedAt": "2026-12-12T07:12:52+00:00",
+      "fbPostId": "1702980446226659_122102241687576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1120-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1119,
       "slug": "la-audiencia-zumba-menores-queman-pirotecnia-en-calles-durante-f-1119",
@@ -4592,26 +4612,6 @@
         {
           "type": "image",
           "url": "/media/post-504-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 494,
-      "slug": "localizan-a-hombre-lesionado-en-la-rua-colonias-ibarra-494",
-      "title": "Localizan a hombre lesionado en la rúa Colonias-Ibarra",
-      "lead": "Un transeúnte que transitaba por la carretera que conecta las comunidades de Colonias e Ibarra fue localizado tendido sobre la carpeta asfáltica, presentando diversas lesiones tras haber sufrido un percance vial. El h...",
-      "paragraphs": [
-        "Un transeúnte que transitaba por la carretera que conecta las comunidades de Colonias e Ibarra fue localizado tendido sobre la carpeta asfáltica, presentando diversas lesiones tras haber sufrido un percance vial. El hallazgo ocurrió a corta distancia del punto conocido como El Puente.",
-        "Vecinos y automovilistas que pasaban por el sitio reportaron la presencia de la persona afectada en la mencionada vía de comunicación, quedando a la espera de los cuerpos de emergencia para su valoración médica."
-      ],
-      "category": "comunidad",
-      "publishedAt": "2026-12-07T18:14:24+00:00",
-      "fbPostId": "web_only_494",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-494-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
