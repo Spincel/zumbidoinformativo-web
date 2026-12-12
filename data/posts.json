@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T17:20:20+00:00"
+    "updatedAt": "2026-12-12T18:18:01+00:00"
   },
   "posts": [
+    {
+      "id": 1145,
+      "slug": "realizan-en-nayarit-ceremonia-de-incineracion-de-narcoticos-y-de-1145",
+      "title": "Realizan en Nayarit ceremonia de incineración de narcóticos y destrucción de tragamonedas",
+      "lead": "Tepic, Nayarit; 12 de diciembre de 2026.- El Director General de Investigación Ministerial y Procesos Judiciales, Lic. Pedro Ortega Ulloa, asistió en representación de esta institución a la ceremonia de incineración d...",
+      "paragraphs": [
+        "Tepic, Nayarit; 12 de diciembre de 2026.- El Director General de Investigación Ministerial y Procesos Judiciales, Lic. Pedro Ortega Ulloa, asistió en representación de esta institución a la ceremonia de incineración de narcóticos y destrucción de máquinas tragamonedas. La actividad fue organizada por la Fiscalía General de la República (FGR), a través de la Fiscalía Federal en Nayarit y en coordinación con la Fiscalía Especializada en Materia de Delincuencia Organizada (FEMDO).",
+        "Durante la diligencia se contó con la participación de autoridades de los tres órdenes de gobierno, así como de representantes de instituciones de seguridad y procuración de justicia. Con su participación, la Fiscalía de Nayarit refrenda su compromiso con la coordinación interinstitucional y la colaboración en acciones encaminadas al combate de los delitos, en el ámbito de sus atribuciones legales."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-12T18:18:01+00:00",
+      "fbPostId": "1702980446226659_122102728443576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1145-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1141,
       "slug": "amanece-la-basilica-en-honor-a-la-virgen-de-guadalupe-1141",
@@ -4527,27 +4547,6 @@
         {
           "type": "image",
           "url": "/media/post-614-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 612,
-      "slug": "tragico-accidente-en-san-cayetano-motociclista-fallece-tras-derr-612",
-      "title": "Trágico accidente en San Cayetano: motociclista fallece tras derrapar",
-      "lead": "Un conductor de motocicleta perdió la vida la noche anterior sobre la carretera federal 200, específicamente en la zona correspondiente a la localidad de San Cayetano, municipio de Tepic, Nayarit. El incidente ocurrió...",
-      "paragraphs": [
-        "Un conductor de motocicleta perdió la vida la noche anterior sobre la carretera federal 200, específicamente en la zona correspondiente a la localidad de San Cayetano, municipio de Tepic, Nayarit. El incidente ocurrió cuando el tripulante perdió el control de su unidad de dos ruedas, lo que provocó una aparatosa caída sobre la carpeta asfáltica.",
-        "Tras el reporte del percance, los servicios de emergencia acudieron al lugar de los hechos para brindar los primeros auxilios; sin embargo, los paramédicos confirmaron que la víctima ya no contaba con signos vitales debido a la gravedad de las lesiones sufridas durante el derrape.",
-        "Personal del Servicio Médico Forense y de la Fiscalía General del Estado arribaron al sitio para realizar el levantamiento del cuerpo e iniciar con los trámites legales correspondientes que permitan esclarecer oficialmente las circunstancias del incidente vial."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-08T04:43:56+00:00",
-      "fbPostId": "1702980446226659_122098442277576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-612-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
