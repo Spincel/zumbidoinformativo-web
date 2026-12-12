@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T05:04:05+00:00"
+    "updatedAt": "2026-12-12T05:04:12+00:00"
   },
   "posts": [
+    {
+      "id": 1109,
+      "slug": "registran-largas-filas-y-congestionamiento-en-la-carretera-feder-1109",
+      "title": "Registran largas filas y congestionamiento en la Carretera Federal 15 por paso de peregrinos",
+      "lead": "Se registra un fuerte congestionamiento vehicular y largas filas en la Carretera Federal 15, a la altura de la localidad de Peñas, debido al paso de peregrinos por dicha zona.",
+      "paragraphs": [
+        "Se registra un fuerte congestionamiento vehicular y largas filas en la Carretera Federal 15, a la altura de la localidad de Peñas, debido al paso de peregrinos por dicha zona.",
+        "Ante esta situación, se recomienda a los automovilistas extremar precauciones, disminuir la velocidad y respetar a las personas que realizan su recorrido a pie por la vialidad para prevenir accidentes."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-12T05:04:12+00:00",
+      "fbPostId": "1702980446226659_122102146155576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1109-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1108,
       "slug": "gobierno-de-nayarit-conmemora-el-37-o-aniversario-de-bahia-de-ba-1108",
@@ -4595,26 +4615,6 @@
         {
           "type": "image",
           "url": "/media/post-438-1.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 437,
-      "slug": "ejecutan-a-lider-regional-de-catem-y-a-su-socio-en-veracruz-437",
-      "title": "Ejecutan a líder regional de CATEM y a su socio en Veracruz",
-      "lead": "Un violento ataque armado registrado en el estado de Veracruz cobró la vida de un dirigente regional de la Confederación Autónoma de Trabajadores y Empleados de México (CATEM), así como de su socio, quienes fueron ase...",
-      "paragraphs": [
-        "Un violento ataque armado registrado en el estado de Veracruz cobró la vida de un dirigente regional de la Confederación Autónoma de Trabajadores y Empleados de México (CATEM), así como de su socio, quienes fueron asesinados en circunstancias que ya son analizadas por las instancias correspondientes.",
-        "Los reportes iniciales confirman que ambas víctimas perdieron la vida a consecuencia de las agresiones con 4rm4s de fuego perpetradas en la zona, sin que hasta el momento se hayan dado a conocer mayores detalles sobre la mecánica exacta de los hechos o la identidad de los agresores."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-06T18:18:41+00:00",
-      "fbPostId": "1511578112037084_122097661683575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-437-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
