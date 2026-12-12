@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T05:25:14+00:00"
+    "updatedAt": "2026-12-12T05:46:14+00:00"
   },
   "posts": [
     {
@@ -252,6 +252,26 @@
         {
           "type": "image",
           "url": "/media/post-1044-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1043,
+      "slug": "reportan-robo-de-camioneta-propiedad-de-la-alcaldesa-de-tepic-1043",
+      "title": "Reportan robo de camioneta propiedad de la alcaldesa de Tepic",
+      "lead": "Durante la madrugada de este viernes se registró el robo total de una camioneta Honda CR-V de color blanco en el cruce de la calle 7 y Abasolo, en la colonia El Rodeo, en Tepic.",
+      "paragraphs": [
+        "Durante la madrugada de este viernes se registró el robo total de una camioneta Honda CR-V de color blanco en el cruce de la calle 7 y Abasolo, en la colonia El Rodeo, en Tepic.",
+        "Al lugar acudieron elementos de la Policía Municipal, Policía Estatal y de la Agencia de Investigación Criminal (AIC), tras confirmarse que la unidad es propiedad de la presidenta municipal de Tepic, Blanca Simancas. Hasta el momento se desconoce la ubicación del vehículo, mientras las corporaciones policiacas mantienen activas las investigaciones para dar con su paradero."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-12T05:46:14+00:00",
+      "fbPostId": "1702980446226659_122102173671576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1043-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4590,26 +4610,6 @@
         {
           "type": "image",
           "url": "/media/post-448-1.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 445,
-      "slug": "impulsan-el-bienestar-infantil-y-la-salud-materna-en-nayarit-445",
-      "title": "Impulsan el bienestar infantil y la salud materna en Nayarit",
-      "lead": "El programa El Corazón de Nayarit implementa acciones orientadas a garantizar el desarrollo integral de la primera infancia, ofreciendo apoyos sustanciales para el cuidado y la salud de las madres, así como de sus hij...",
-      "paragraphs": [
-        "El programa El Corazón de Nayarit implementa acciones orientadas a garantizar el desarrollo integral de la primera infancia, ofreciendo apoyos sustanciales para el cuidado y la salud de las madres, así como de sus hijas e hijos.",
-        "Estas iniciativas buscan dotar a las familias de los recursos necesarios para mejorar su calidad de vida, enfocándose en la prevención y en la atención directa a los sectores más vulnerables de la población infantil en la entidad."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-06T20:22:54+00:00",
-      "fbPostId": "1511578112037084_122097720117575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-445-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
