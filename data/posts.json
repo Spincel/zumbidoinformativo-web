@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T22:54:14+00:00"
+    "updatedAt": "2026-12-12T23:15:13+00:00"
   },
   "posts": [
+    {
+      "id": 1158,
+      "slug": "zumbido-noticias-denuncian-a-gasolinera-valero-tras-error-de-des-1158",
+      "title": "📰 Zumbido Noticias: Denuncian a gasolinera Valero tras error de despachador que dañó vehículo",
+      "lead": "Un ciudadano acudió a cargar 500 pesos de diésel en la estación Valero ubicada en Segundo Anillo y Gabriela Mistral, pero el despachador se equivocó y le llenó el tanque con gasolina. Metros adelante, a la altura de W...",
+      "paragraphs": [
+        "Un ciudadano acudió a cargar 500 pesos de diésel en la estación Valero ubicada en Segundo Anillo y Gabriela Mistral, pero el despachador se equivocó y le llenó el tanque con gasolina. Metros adelante, a la altura de Walmart en Ejido Ojocaliente, el vehículo sufrió una falla mecánica y quedó varado, dejándolo sin su herramienta de trabajo.",
+        "El error quedó registrado en las cámaras de seguridad. Aunque la gerente vio la grabación, aceptó la culpa y prometió pagar los daños, posteriormente se retractó y ofreció únicamente 2,500 pesos \"de buena fe\", cantidad menor a los daños reales. Ante esta situación, el afectado solicita la intervención de la Profeco para exigir el pago completo."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-12T23:15:13+00:00",
+      "fbPostId": "1702980446226659_122102888877576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1158-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1157,
       "slug": "guatemala-vence-a-cuba-en-el-torneo-internacional-4-naciones-en-1157",
@@ -4521,26 +4541,6 @@
         {
           "type": "image",
           "url": "/media/post-627-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 626,
-      "slug": "tragedia-en-santiago-ixcuintla-mujer-pierde-la-vida-por-asfixia-626",
-      "title": "Tragedia en Santiago Ixcuintla: mujer pierde la vida por asfixia",
-      "lead": "Un lamentable incidente se registró en la colonia Los Pinos, ubicada en el municipio de Santiago Ixcuintla, donde una mujer perdió la vida de manera repentina tras sufrir un atragantamiento mientras consumía alimento.",
-      "paragraphs": [
-        "Un lamentable incidente se registró en la colonia Los Pinos, ubicada en el municipio de Santiago Ixcuintla, donde una mujer perdió la vida de manera repentina tras sufrir un atragantamiento mientras consumía alimento.",
-        "Los hechos ocurrieron cuando la víctima se encontraba ingiriendo un pan, momento en el cual se obstruyeron sus vías respiratorias sin que fuera posible evitar el fatal desenlace en el lugar."
-      ],
-      "category": "comunidad",
-      "publishedAt": "2026-12-08T05:50:44+00:00",
-      "fbPostId": "1702980446226659_122098475559576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-626-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
