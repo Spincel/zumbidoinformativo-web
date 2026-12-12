@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T04:57:13+00:00"
+    "updatedAt": "2026-12-12T05:03:52+00:00"
   },
   "posts": [
+    {
+      "id": 1107,
+      "slug": "zumbido-sucesos-asaltan-tienda-oxxo-en-la-colonia-los-fresnos-de-1107",
+      "title": "🚨 Zumbido Sucesos: Asaltan tienda OXXO en la colonia Los Fresnos de Tepic",
+      "lead": "Un asalto armado se registró en una tienda de conveniencia OXXO ubicada en la colonia Los Fresnos, en Tepic, Nayarit. Un individuo armado con un 4rm4 blanca ingresó al establecimiento para amenazar a los empleados y s...",
+      "paragraphs": [
+        "Un asalto armado se registró en una tienda de conveniencia OXXO ubicada en la colonia Los Fresnos, en Tepic, Nayarit. Un individuo armado con un 4rm4 blanca ingresó al establecimiento para amenazar a los empleados y sustraer la caja registradora con dinero en efectivo.",
+        "Tras el asalto, el responsable huyó del lugar. Elementos de la policía estatal y municipal desplegaron un operativo de búsqueda y localización en la zona, sobre el bulevar Tepic-Xalisco, a la espera de peritos de la Fiscalía General del Estado y de la Agencia de Investigación Criminal."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-12T05:03:52+00:00",
+      "fbPostId": "1702980446226659_122102145573576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1107-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1106,
       "slug": "inician-peregrinaciones-rumbo-a-la-barranca-de-el-pichon-en-visp-1106",
@@ -4583,26 +4603,6 @@
         {
           "type": "image",
           "url": "/media/post-436-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 435,
-      "slug": "a-tres-decadas-del-cambio-monetario-el-dia-que-los-nuevos-pesos-435",
-      "title": "A tres décadas del cambio monetario: el día que los nuevos pesos transformaron la economía de México",
-      "lead": "El primero de enero de 1993 entró en vigor la unidad monetaria conocida como 'nuevos pesos', un cambio radical en la economía nacional que eliminó tres ceros a la denominación anterior, de modo que cada nueva unidad e...",
-      "paragraphs": [
-        "El primero de enero de 1993 entró en vigor la unidad monetaria conocida como 'nuevos pesos', un cambio radical en la economía nacional que eliminó tres ceros a la denominación anterior, de modo que cada nueva unidad equivalía a mil pesos del cono monetario previo.",
-        "Para facilitar la transición y asegurar la comprensión de este ajuste por parte de la población, el Banco de México instrumentó una estrategia informativa que incluyó la distribución de un folleto explicativo detallando el funcionamiento de la medida."
-      ],
-      "category": "nacional",
-      "publishedAt": "2026-12-06T17:28:48+00:00",
-      "fbPostId": "1511578112037084_122097633645575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-435-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
