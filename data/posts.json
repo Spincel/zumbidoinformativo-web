@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T07:54:14+00:00"
+    "updatedAt": "2026-12-12T08:15:14+00:00"
   },
   "posts": [
     {
@@ -306,6 +306,26 @@
         {
           "type": "image",
           "url": "/media/post-1081-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1058,
+      "slug": "zumbido-sucesos-dan-banderazo-de-salida-al-operativo-vacacional-1058",
+      "title": "🚨 Zumbido Sucesos: Dan banderazo de salida al Operativo Vacacional en Nayarit",
+      "lead": "Autoridades y funcionarios estatales realizaron el banderazo de arranque del Operativo Vacacional en una vialidad principal, ondeando banderas blancas con la leyenda oficial del programa mientras desfilaban unidades d...",
+      "paragraphs": [
+        "Autoridades y funcionarios estatales realizaron el banderazo de arranque del Operativo Vacacional en una vialidad principal, ondeando banderas blancas con la leyenda oficial del programa mientras desfilaban unidades de seguridad pública, tránsito, motocicletas de patrullaje y ambulancias de emergencia.",
+        "El evento protocolario contó con la presencia de representantes gubernamentales ubicados sobre el paso elevado, quienes despidieron formalmente a los contingentes motorizados encargados de vigilar y brindar asistencia durante la temporada vacacional en la entidad."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-12T08:15:14+00:00",
+      "fbPostId": "1702980446226659_122102282037576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1058-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4595,25 +4615,6 @@
         {
           "type": "image",
           "url": "/media/post-546-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 540,
-      "slug": "asegura-sspc-a-una-persona-en-labores-de-prevencion-en-acaponeta-540",
-      "title": "Asegura SSPC a una persona en labores de prevención en Acaponeta",
-      "lead": "Asegura SSPC a una persona en labores de prevención en Acaponeta … Ver más",
-      "paragraphs": [
-        "Asegura SSPC a una persona en labores de prevención en Acaponeta … Ver más"
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-07T19:55:30+00:00",
-      "fbPostId": "web_only_540",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-540-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
