@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T03:07:59+00:00"
+    "updatedAt": "2026-12-12T03:08:12+00:00"
   },
   "posts": [
     {
@@ -35,6 +35,26 @@
         {
           "type": "image",
           "url": "/media/post-1081-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1047,
+      "slug": "sheinbaum-respalda-a-nueva-alcaldesa-de-valle-de-bravo-no-hay-el-1047",
+      "title": "Sheinbaum respalda a nueva alcaldesa de Valle de Bravo: No hay elementos que la impliquen en delitos",
+      "lead": "La presidenta Claudia Sheinbaum aseguró que, hasta el momento, no existen elementos que relacionen a Marian Yunuén Jaimes Hernández con algún delito, tras ser designada como nueva alcaldesa interina de Valle de Bravo,...",
+      "paragraphs": [
+        "La presidenta Claudia Sheinbaum aseguró que, hasta el momento, no existen elementos que relacionen a Marian Yunuén Jaimes Hernández con algún delito, tras ser designada como nueva alcaldesa interina de Valle de Bravo, Estado de México. Durante su conferencia matutina del viernes 11 de diciembre, la mandataria explicó que la Unidad de Inteligencia Financiera (UIF) realizó indagatorias sobre las personas consideradas para el cargo, a petición del Gobierno estatal y del Congreso local.",
+        "Marian Yunuén Jaimes Hernández fue nombrada por el Cabildo el jueves 10 de diciembre para encabezar el Ayuntamiento hasta el 31 de diciembre de 2027. Previamente se desempeñaba como directora de Bienestar Municipal y participó como testigo de descargo de Michelle Núñez en una audiencia judicial. Su llegada al gobierno municipal se da en medio de una auditoría al Ayuntamiento e investigaciones por presuntos casos de extorsión, mientras el Gobierno federal reitera que no hay indicios que la involucren en ilícitos."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-12T03:08:12+00:00",
+      "fbPostId": "1702980446226659_122102078373576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1047-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4588,25 +4608,6 @@
         {
           "type": "image",
           "url": "/media/post-407-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 401,
-      "slug": "nota-informativa-401",
-      "title": "Nota informativa",
-      "lead": "Nota informativa",
-      "paragraphs": [
-        "Nota informativa"
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-06T15:15:52+00:00",
-      "fbPostId": "1511578112037084_122097566505575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-401-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
