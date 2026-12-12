@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T14:58:53+00:00"
+    "updatedAt": "2026-12-12T14:59:10+00:00"
   },
   "posts": [
     {
@@ -43,6 +43,26 @@
         {
           "type": "image",
           "url": "/media/post-1127-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1126,
+      "slug": "choque-entre-auto-y-motocicleta-deja-un-lesionado-en-la-carreter-1126",
+      "title": "Choque entre auto y motocicleta deja un lesionado en la carretera Federal 15",
+      "lead": "Un accidente vial entre un vehículo y una motocicleta se registró sobre la carretera Federal 15, a la altura de la localidad de Capomal, ubicada en el municipio de Santiago Ixcuintla, Nayarit.",
+      "paragraphs": [
+        "Un accidente vial entre un vehículo y una motocicleta se registró sobre la carretera Federal 15, a la altura de la localidad de Capomal, ubicada en el municipio de Santiago Ixcuintla, Nayarit.",
+        "De manera preliminar, las corporaciones reportaron una persona lesionada que presentó fractura expuesta en el pie derecho. En tanto, el conductor del vehículo fue puesto a disposición de las autoridades correspondientes, trascendiendo que es originario de Estación Yago."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-12T14:59:10+00:00",
+      "fbPostId": "1702980446226659_122102602407576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1126-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4540,38 +4560,6 @@
         {
           "type": "image",
           "url": "/media/post-596-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 592,
-      "slug": "fgr-vincula-a-proceso-a-cuatro-personas-detenidas-con-armamento-592",
-      "title": "FGR vincula a proceso a cuatro personas detenidas con armamento y explosivos en Acaponeta",
-      "lead": "La Fiscalía General de la República obtuvo la vinculación a proceso en contra de cuatro individuos que fueron asegurados en posesión de armamento, cartuchos útiles y material explosivo dentro del municipio de Acaponeta.",
-      "paragraphs": [
-        "La Fiscalía General de la República obtuvo la vinculación a proceso en contra de cuatro individuos que fueron asegurados en posesión de armamento, cartuchos útiles y material explosivo dentro del municipio de Acaponeta.",
-        "Durante la acción operativa, las autoridades aseguraron los artefactos bélicos y las municiones que transportaban los imputados, quienes quedaron a disposición de la instancia federal correspondiente para enfrentar los cargos imputados conforme a derecho."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-08T01:02:16+00:00",
-      "fbPostId": "1702980446226659_122098343721576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-592-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-592-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-592-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-592-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
