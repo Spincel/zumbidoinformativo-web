@@ -4,9 +4,42 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T03:20:49+00:00"
+    "updatedAt": "2026-12-12T03:28:29+00:00"
   },
   "posts": [
+    {
+      "id": 1100,
+      "slug": "zumbido-sucesos-reportan-aseguramientos-y-destruccion-de-droga-e-1100",
+      "title": "🚨 Zumbido Sucesos: Reportan aseguramientos y destrucción de droga en operativos coordinados en Nayarit",
+      "lead": "Como resultado de operativos coordinados de seguridad en distintos municipios de Nayarit, el Ejército Mexicano y la Secretaría de Marina localizaron tres secaderos en el municipio de La Yesca, donde destruyeron aproxi...",
+      "paragraphs": [
+        "Como resultado de operativos coordinados de seguridad en distintos municipios de Nayarit, el Ejército Mexicano y la Secretaría de Marina localizaron tres secaderos en el municipio de La Yesca, donde destruyeron aproximadamente 800 kilogramos de marihuana. En otra acción realizada en Ixtlán del Río, el Ejército y la Guardia Nacional recuperaron un vehículo con reporte de robo y aseguraron 190 bolsas con marihuana.",
+        "Estos resultados fueron dados a conocer durante la sesión de la Mesa Estatal de Construcción de Paz y Seguridad, presidida por el gobernador Miguel Ángel Navarro Quintero. En Bahía de Banderas, elementos del Ejército, la Guardia Nacional y la Policía Municipal detuvieron a una persona, asegurando 22 dosis de cristal y 10 envoltorios con marihuana, mientras que la Secretaría de Seguridad y Protección Ciudadana estatal reportó siete detenciones por presuntos delitos contra la salud.",
+        "Finalmente, en la jornada de incineración y destrucción llevada a cabo en Tepic, el balance de cierre reportó la destrucción de 2 toneladas con 220 kilogramos de sustancias ilícitas, así como 171 máquinas tragamonedas y 380 objetos del delito."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-12T03:28:29+00:00",
+      "fbPostId": "1702980446226659_122102089515576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1100-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1100-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1100-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1100-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1097,
       "slug": "acerca-congreso-de-nayarit-a-jovenes-a-la-construccion-de-su-pro-1097",
@@ -4587,26 +4620,6 @@
         {
           "type": "image",
           "url": "/media/post-415-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 410,
-      "slug": "incidente-con-camion-recolector-en-tuxpan-410",
-      "title": "Incidente con camión recolector en Tuxpan",
-      "lead": "Un vehículo destinado a las labores de recolección de desechos sólidos sufrió un imprevisto en el municipio de Tuxpan, Nayarit, según los reportes compartidos desde la localidad.",
-      "paragraphs": [
-        "Un vehículo destinado a las labores de recolección de desechos sólidos sufrió un imprevisto en el municipio de Tuxpan, Nayarit, según los reportes compartidos desde la localidad.",
-        "La unidad vehicular quedó detenida de manera inusual en la vía pública, un hecho que llamó la atención de los transeúntes y habitantes de la zona mientras se realizaban las labores correspondientes en el sitio."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-06T15:25:48+00:00",
-      "fbPostId": "1511578112037084_122097572445575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-410-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
