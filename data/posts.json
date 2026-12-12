@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-11T18:14:35+00:00"
+    "updatedAt": "2026-12-12T00:12:47+00:00"
   },
   "posts": [
+    {
+      "id": 1081,
+      "slug": "zumbido-noticias-gobierno-de-nayarit-pone-en-marcha-el-operativo-1081",
+      "title": "📰 Zumbido Noticias: Gobierno de Nayarit pone en marcha el Operativo Vacacional de Invierno 2026",
+      "lead": "Para reforzar la seguridad y la atención a las familias y visitantes durante las vacaciones, el Gobierno de Nayarit puso en marcha el Operativo Vacacional de Invierno 2026. En representación del gobernador del estado,...",
+      "paragraphs": [
+        "Para reforzar la seguridad y la atención a las familias y visitantes durante las vacaciones, el Gobierno de Nayarit puso en marcha el Operativo Vacacional de Invierno 2026. En representación del gobernador del estado, Miguel Ángel Navarro Quintero, la secretaria general de Gobierno, Rocío Esther González García, dio el banderazo de arranque en la explanada de la Secretaría de Turismo, ubicada en el exconvento de la Cruz de Zacate, en Tepic. Instituciones estatales y federales coordinarán las labores de prevención, atención de incidentes y apoyo en carreteras y destinos turísticos de la entidad.",
+        "Por su parte, el secretario de Turismo, Juan Enrique Suárez del Real Tostado, informó que durante esta temporada se espera la llegada de más de un millón de turistas, una ocupación máxima superior al 90 por ciento en algunas localidades y una derrama económica de más de 10 mil millones de pesos, beneficiando tanto a quienes se hospedan como a los excursionistas."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-12T00:12:47+00:00",
+      "fbPostId": "1702980446226659_122101995129576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1081-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1081-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1081-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1081-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1032,
       "slug": "tragedia-en-el-rodeo-maquina-pesada-arrolla-y-mata-a-un-trabajad-1032",
@@ -4572,25 +4604,6 @@
       "publishedAt": "2026-12-06T02:17:04+00:00",
       "fbPostId": "1511578112037084_122097103317575904",
       "media": [],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 373,
-      "slug": "nota-informativa-373",
-      "title": "Nota informativa",
-      "lead": "Nota informativa",
-      "paragraphs": [
-        "Nota informativa"
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-06T02:01:12+00:00",
-      "fbPostId": "1511578112037084_122097094449575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-373-0.jpg"
-        }
-      ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
     }
   ]
