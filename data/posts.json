@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T11:03:14+00:00"
+    "updatedAt": "2026-12-12T11:24:16+00:00"
   },
   "posts": [
     {
@@ -274,6 +274,30 @@
         {
           "type": "image",
           "url": "/media/post-1097-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1090,
+      "slug": "reconocen-atencion-a-denuncias-ciudadanas-en-villa-hidalgo-y-san-1090",
+      "title": "Reconocen atención a denuncias ciudadanas en Villa Hidalgo y Santiago Ixcuintla",
+      "lead": "📰 Zumbido Noticias",
+      "paragraphs": [
+        "📰 Zumbido Noticias",
+        "Ciudadanos reconocieron la labor del delegado de Villa Hidalgo, ToNy Fuentes, y del profesor Ernesto Virgen, representante de Ooamapas Santiago Ixcuintla, por atender las denuncias públicas y resolver las problemáticas de la comunidad. Se destacó que la atención a las demandas sociales es una obligación de los funcionarios públicos y un derecho de la ciudadanía, exhortándoles a mantener el trabajo ante las diversas necesidades existentes."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-12T11:24:16+00:00",
+      "fbPostId": "1702980446226659_122102432163576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1090-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1090-1.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4574,39 +4598,6 @@
         {
           "type": "image",
           "url": "/media/post-575-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 574,
-      "slug": "jasmin-bugarin-encabeza-proyectos-de-transformacion-en-el-munici-574",
-      "title": "Jasmín Bugarin encabeza proyectos de transformación en el municipio de Jala",
-      "lead": "La representante política Jasmín Bugarin asumió la tarea de impulsar el proceso de cambio y desarrollo social en la demarcación territorial de Jala, Nayarit. Durante sus recientes actividades públicas, delineó los eje...",
-      "paragraphs": [
-        "La representante política Jasmín Bugarin asumió la tarea de impulsar el proceso de cambio y desarrollo social en la demarcación territorial de Jala, Nayarit. Durante sus recientes actividades públicas, delineó los ejes fundamentales de su labor orientada a mejorar las condiciones de vida de la población local.",
-        "Los habitantes de Jala recibieron las propuestas presentadas, las cuales buscan fortalecer el bienestar colectivo mediante acciones concretas en la región. Con este paso, Bugarin reafirma su compromiso de continuar trabajando de cerca con las comunidades nayaritas para consolidar los objetivos planteados.",
-        "¿Ya aplicabas este tip o conoces otro mejor? Cuéntanos en los comentarios."
-      ],
-      "category": "consejo",
-      "publishedAt": "2026-12-07T22:13:42+00:00",
-      "fbPostId": "1702980446226659_122098272459576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-574-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-574-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-574-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-574-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
