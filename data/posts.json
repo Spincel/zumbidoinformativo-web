@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T04:10:14+00:00"
+    "updatedAt": "2026-12-12T04:15:26+00:00"
   },
   "posts": [
+    {
+      "id": 1106,
+      "slug": "inician-peregrinaciones-rumbo-a-la-barranca-de-el-pichon-en-visp-1106",
+      "title": "Inician peregrinaciones rumbo a la barranca de El Pichón en vísperas guadalupanas",
+      "lead": "Durante la noche, a pocas horas de que comience la celebración del día de la Virgen de Guadalupe, decenas de personas se congregan sobre la avenida Insurgentes, en Tepic, en el punto donde inicia el camino del peregri...",
+      "paragraphs": [
+        "Durante la noche, a pocas horas de que comience la celebración del día de la Virgen de Guadalupe, decenas de personas se congregan sobre la avenida Insurgentes, en Tepic, en el punto donde inicia el camino del peregrino rumbo a la barranca de El Pichón.",
+        "En las inmediaciones del cruce hacia la carretera a Miramar y Puerto Vallarta, ciudadanos y familias enteras caminan a pie por la banqueta y la zona habilitada con señalamientos viales, resguardados por patrullas y vehículos de apoyo vial que controlan el tráfico nocturno ante un flujo constante de feligreses que avanzan hacia el santuario para participar en las tradicionales mañanitas y festividades."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-12T04:15:26+00:00",
+      "fbPostId": "1702980446226659_122102110161576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1106-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1100,
       "slug": "zumbido-sucesos-reportan-aseguramientos-y-destruccion-de-droga-e-1100",
@@ -4585,27 +4605,6 @@
         {
           "type": "image",
           "url": "/media/post-428-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 417,
-      "slug": "christian-martinoli-senala-la-falta-de-interes-sin-el-america-en-417",
-      "title": "Christian Martinoli señala la falta de interés sin el América en la Liguilla",
-      "lead": "Durante una conversación en el programa Farsantes Gloria, el cronista deportivo Christian Martinoli reconoció que la actual fase final del torneo mexicano ha perdido atractivo debido a la ausencia del Club América, ad...",
-      "paragraphs": [
-        "Durante una conversación en el programa Farsantes Gloria, el cronista deportivo Christian Martinoli reconoció que la actual fase final del torneo mexicano ha perdido atractivo debido a la ausencia del Club América, admitiendo que el equipo aporta un factor de interés indispensable para la competencia.",
-        "El analista expresó que, a pesar de la eliminación de la escuadra azulcrema, su presencia genera un impacto mediático superior al de los cuatro conjuntos instalados en las Semifinales, overshadowing incluso los resultados deportivos de la fase actual.",
-        "Ante esta declaración, su compañero conocido como El Doctor reaccionó con incredulidad y bromas ante el comentario, cuestionando la postura del narrador sobre la relevancia del club en la antesala de la final."
-      ],
-      "category": "deportes",
-      "publishedAt": "2026-12-06T15:44:53+00:00",
-      "fbPostId": "1511578112037084_122097584169575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-417-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
