@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T15:52:35+00:00"
+    "updatedAt": "2026-12-12T15:58:37+00:00"
   },
   "posts": [
+    {
+      "id": 1133,
+      "slug": "reportan-saldo-blanco-y-afluencia-de-peregrinos-en-el-pichon-1133",
+      "title": "Reportan saldo blanco y afluencia de peregrinos en El Pichón",
+      "lead": "Durante los días 11 y 12 de diciembre, las autoridades reportaron saldo blanco en el marco de las festividades guadalupanas, registrándose la llegada constante de peregrinos a la barranca de El Pichón para visitar a N...",
+      "paragraphs": [
+        "Durante los días 11 y 12 de diciembre, las autoridades reportaron saldo blanco en el marco de las festividades guadalupanas, registrándose la llegada constante de peregrinos a la barranca de El Pichón para visitar a Nuestra Señora de Guadalupe y mantener presencia de fieles en el interior del templo.",
+        "Elementos de distintas corporaciones que participan en el operativo se mantienen listos y preparados para actuar ante cualquier emergencia, por lo que se recomienda a los asistentes seguir las indicaciones de las autoridades y atender las medidas de seguridad para prevenir accidentes."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-12T15:58:37+00:00",
+      "fbPostId": "1702980446226659_122102651421576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1133-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1131,
       "slug": "zumbido-sucesos-detienen-a-exalcalde-de-zumpango-por-presunta-ex-1131",
@@ -4540,37 +4560,6 @@
         {
           "type": "image",
           "url": "/media/post-600-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 599,
-      "slug": "nota-informativa-599",
-      "title": "Nota informativa",
-      "lead": "Nota informativa",
-      "paragraphs": [
-        "Nota informativa"
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-08T02:04:07+00:00",
-      "fbPostId": "1702980446226659_122098367631576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-599-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-599-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-599-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-599-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
