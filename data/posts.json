@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T06:49:22+00:00"
+    "updatedAt": "2026-12-12T07:10:15+00:00"
   },
   "posts": [
     {
@@ -212,6 +212,26 @@
         {
           "type": "image",
           "url": "/media/post-1081-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1050,
+      "slug": "adelantan-pago-de-quincena-a-burocratas-de-nayarit-1050",
+      "title": "Adelantan pago de quincena a burócratas de Nayarit",
+      "lead": "Por instrucciones del gobernador Miguel Ángel Navarro, desde este mediodía comenzó la dispersión salarial para los trabajadores al servicio del estado en Nayarit, con un monto reportado superior a los 300 millones de...",
+      "paragraphs": [
+        "Por instrucciones del gobernador Miguel Ángel Navarro, desde este mediodía comenzó la dispersión salarial para los trabajadores al servicio del estado en Nayarit, con un monto reportado superior a los 300 millones de pesos.",
+        "El pago de esta quincena fue realizado cuatro días antes de la fecha habitual establecida para su entrega."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-12T07:10:14+00:00",
+      "fbPostId": "1702980446226659_122102239059576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1050-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4591,27 +4611,6 @@
         {
           "type": "image",
           "url": "/media/post-469-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 466,
-      "slug": "localizan-cuerpo-en-avanzado-estado-de-descomposicion-en-canal-d-466",
-      "title": "Localizan cuerpo en avanzado estado de descomposición en canal de riego de San Vicente",
-      "lead": "Vecinos de la localidad de San Vicente reportaron el hallazgo de un c4d4v3r flotando boca abajo en un canal de riego situado a un costado del fraccionamiento La Misión, cerca del vado que conecta con la brecha hacia V...",
-      "paragraphs": [
-        "Vecinos de la localidad de San Vicente reportaron el hallazgo de un c4d4v3r flotando boca abajo en un canal de riego situado a un costado del fraccionamiento La Misión, cerca del vado que conecta con la brecha hacia Valle de Banderas. El cuerpo presentaba un avanzado estado de descomposición y fue descubierto debido a los intensos olores percibidos en las inmediaciones.",
-        "Elementos de la Policía Municipal acudieron al punto tras recibir el aviso y corroboraron el suceso, notificando de inmediato a las instancias ministeriales. Posteriormente, agentes de la Agencia de Investigación Criminal y peritos de la Fiscalía General del Estado procesaron la escena para recabar evidencias.",
-        "Personal del Servicio Médico Forense se encargó de extraer y trasladar los restos humanos a sus instalaciones para aplicar la necropsia reglamentaria y esclarecer la causa de mu3rt3. Las autoridades informaron que hasta el momento el fallecido permanece sin identificar."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-06T21:33:17+00:00",
-      "fbPostId": "1511578112037084_122097749505575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-466-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
