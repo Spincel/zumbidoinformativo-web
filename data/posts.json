@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T14:59:10+00:00"
+    "updatedAt": "2026-12-12T15:20:19+00:00"
   },
   "posts": [
+    {
+      "id": 1129,
+      "slug": "basilica-de-guadalupe-recibe-a-miles-de-fieles-para-cantar-las-m-1129",
+      "title": "Basílica de Guadalupe recibe a miles de fieles para cantar las Mañanitas",
+      "lead": "La Basílica de Guadalupe, ubicada en la Ciudad de México, reúne esta madrugada a miles de fieles que acuden a cantar las mañanitas a la Virgen. Esta celebración se da en el marco de una masiva afluencia que, hasta la...",
+      "paragraphs": [
+        "La Basílica de Guadalupe, ubicada en la Ciudad de México, reúne esta madrugada a miles de fieles que acuden a cantar las mañanitas a la Virgen. Esta celebración se da en el marco de una masiva afluencia que, hasta la noche previa, acumulaba más de 8.5 millones de peregrinos en el recinto.",
+        "Un tema clave para el país. ¿Cuál es tu punto de vista?"
+      ],
+      "category": "nacional",
+      "publishedAt": "2026-12-12T15:20:19+00:00",
+      "fbPostId": "1702980446226659_122102619693576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1129-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1129-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1129-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1129-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1128,
       "slug": "implementan-operativo-de-seguridad-y-centro-de-mando-en-evento-n-1128",
@@ -4539,27 +4571,6 @@
         {
           "type": "image",
           "url": "/media/post-598-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 596,
-      "slug": "renovacion-en-areas-clave-del-ayuntamiento-de-tepic-y-aplazamien-596",
-      "title": "Renovación en áreas clave del Ayuntamiento de Tepic y aplazamiento de obra vial",
-      "lead": "Durante un encuentro con medios de comunicación celebrado en Tepic, Nayarit, se dieron a conocer diversas modificaciones dentro de la estructura administrativa municipal, destacando la llegada del ingeniero Max García...",
-      "paragraphs": [
-        "Durante un encuentro con medios de comunicación celebrado en Tepic, Nayarit, se dieron a conocer diversas modificaciones dentro de la estructura administrativa municipal, destacando la llegada del ingeniero Max García a la Dirección de Obras Públicas y del comandante René González a la Dirección Operativa de Seguridad Pública.",
-        "En la misma conferencia se informó que Guillermo Espitia quedó al frente de la Dirección de Aseo, mientras que en el Instituto de la Mujer se registró la dimisión de la maestra Magali por asuntos de carácter personal, quedando pendiente la designación de su relevo para el mes de enero.",
-        "Adicionalmente, las autoridades notificaron que la restricción vehicular contemplada en la calle 21 de febrero, en el tramo comprendido entre Guadalajara y las vías del tren, fue aplazada con el propósito de llevar a cabo labores de mantenimiento y reparación ante las condiciones de tránsito y los peligros detectados en el sector."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-08T01:38:36+00:00",
-      "fbPostId": "1702980446226659_122098358625576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-596-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
