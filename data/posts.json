@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T05:04:12+00:00"
+    "updatedAt": "2026-12-12T05:04:26+00:00"
   },
   "posts": [
+    {
+      "id": 1111,
+      "slug": "llaman-a-evitar-conducir-bajo-los-efectos-del-alcohol-en-nayarit-1111",
+      "title": "Llaman a evitar conducir bajo los efectos del alcohol en Nayarit",
+      "lead": "Conducir bajo los efectos del alcohol pone en riesgo la vida de quien maneja y la de quienes le rodean, advierte la Fiscalía de Nayarit, señalando que una decisión irresponsable puede tener consecuencias irreversibles.",
+      "paragraphs": [
+        "Conducir bajo los efectos del alcohol pone en riesgo la vida de quien maneja y la de quienes le rodean, advierte la Fiscalía de Nayarit, señalando que una decisión irresponsable puede tener consecuencias irreversibles.",
+        "Ante ello, se exhorta a la ciudadanía a que, en caso de consumir bebidas alcohólicas, no conduzcan, designen a un conductor responsable o utilicen un medio de transporte seguro, recordando que la vida propia y la de los demás valen más que cualquier viaje."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-12T05:04:26+00:00",
+      "fbPostId": "1702980446226659_122102146413576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1111-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1109,
       "slug": "registran-largas-filas-y-congestionamiento-en-la-carretera-feder-1109",
@@ -4591,30 +4611,6 @@
         {
           "type": "image",
           "url": "/media/post-442-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 438,
-      "slug": "fatal-volcadura-sobre-la-carretera-federal-15-deja-un-hombre-sin-438",
-      "title": "Fatal volcadura sobre la carretera Federal 15 deja un hombre sin vida y una mujer grave",
-      "lead": "Un trágico percance vial registrado en la rúa federal provocó la mu3rt3 de una persona del sexo masculino y dejó a una mujer con lesiones de gravedad, luego de que el vehículo en el que viajaban sufriera un aparatoso...",
-      "paragraphs": [
-        "Un trágico percance vial registrado en la rúa federal provocó la mu3rt3 de una persona del sexo masculino y dejó a una mujer con lesiones de gravedad, luego de que el vehículo en el que viajaban sufriera un aparatoso accidente.",
-        "Los equipos de emergencia acudieron al lugar del siniestro para brindar los primeros auxilios a la sobreviviente, quien fue trasladada de urgencia a un hospital cercano para recibir atención médica especializada debido a su delicado estado de salud."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-06T18:18:50+00:00",
-      "fbPostId": "1511578112037084_122097661881575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-438-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-438-1.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
