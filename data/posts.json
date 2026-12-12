@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T12:06:14+00:00"
+    "updatedAt": "2026-12-12T12:27:16+00:00"
   },
   "posts": [
     {
@@ -209,6 +209,30 @@
         {
           "type": "image",
           "url": "/media/post-1106-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1104,
+      "slug": "accidente-en-la-autopista-tepic-guadalajara-deja-cinco-militares-1104",
+      "title": "Accidente en la autopista Tepic-Guadalajara deja cinco militares gravemente heridos",
+      "lead": "Un aparatoso accidente registrado sobre la autopista Tepic–Guadalajara dejó, de manera preliminar, al menos cinco elementos del Ejército Mexicano gravemente heridos.",
+      "paragraphs": [
+        "Un aparatoso accidente registrado sobre la autopista Tepic–Guadalajara dejó, de manera preliminar, al menos cinco elementos del Ejército Mexicano gravemente heridos.",
+        "Tras el impacto, varios militares habrían salido proyectados, por lo que fue necesaria la intervención de los cuerpos de emergencia. Hasta el momento, se espera información oficial sobre su estado de salud."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-12T12:27:16+00:00",
+      "fbPostId": "1702980446226659_122102482119576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1104-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1104-1.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4575,27 +4599,6 @@
         {
           "type": "image",
           "url": "/media/post-579-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 578,
-      "slug": "el-llanto-de-amor-que-dio-vida-a-la-laguna-encantada-578",
-      "title": "El llanto de amor que dio vida a la Laguna Encantada",
-      "lead": "En las faldas del cráter volcánico de Santa María del Oro, Nayarit, el tiempo parece detenerse ante un espejo de agua que guarda una dolorosa historia. Cuentan los abuelos que este paraíso nació del romance prohibido...",
-      "paragraphs": [
-        "En las faldas del cráter volcánico de Santa María del Oro, Nayarit, el tiempo parece detenerse ante un espejo de agua que guarda una dolorosa historia. Cuentan los abuelos que este paraíso nació del romance prohibido entre dos jóvenes de linajes enfrentados, cuyo amor desató la furia ciega del padre de la princesa. Condenados a la separación eterna a la orilla del abismo seco, los amantes no soportaron la pena y lloraron amargamente sin consuelo.",
-        "Tanto y tan puro fue su llanto durante días y noches que el fondo del cráter terminó por inundarse por completo, dando origen a la misteriosa laguna que hoy cautiva a propios y extraños. La leyenda sigue más viva que nunca entre los lugareños, quienes aseguran que el agua cambia de color —del azul más sereno al verde esmeralda— según el estado de ánimo de aquellos eternos enamorados.",
-        "¿Te has detenido a contemplar este tesoro natural nayarita y notas su caprichoso cambio de tonalidad? Visita nuestra web zumbidoinformativo.online para descubrir más relatos fascinantes sobre los secretos ancestrales de nuestra hermosa tierra."
-      ],
-      "category": "leyenda",
-      "publishedAt": "2026-12-07T22:55:30+00:00",
-      "fbPostId": "1702980446226659_122098291203576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-578-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
