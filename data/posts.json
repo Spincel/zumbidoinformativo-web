@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T14:58:22+00:00"
+    "updatedAt": "2026-12-12T14:58:46+00:00"
   },
   "posts": [
+    {
+      "id": 1127,
+      "slug": "celebran-peregrinacion-y-mananitas-a-la-virgen-de-guadalupe-en-l-1127",
+      "title": "Celebran peregrinación y mañanitas a la Virgen de Guadalupe en La Presa",
+      "lead": "La comunidad de La Presa celebró las festividades en honor a la Virgen de Guadalupe con una peregrinación nocturna, donde los devotos y participantes arribaron al templo portando arreglos florales, estandartes y ofren...",
+      "paragraphs": [
+        "La comunidad de La Presa celebró las festividades en honor a la Virgen de Guadalupe con una peregrinación nocturna, donde los devotos y participantes arribaron al templo portando arreglos florales, estandartes y ofrendas.",
+        "Durante la procesión y el ingreso al recinto religioso, la multitud estuvo acompañada por música de banda y mariachi para entonar las tradicionales mañanitas a la Santa Patrona en un ambiente de devoción y fervor católico."
+      ],
+      "category": "cultura",
+      "publishedAt": "2026-12-12T14:58:46+00:00",
+      "fbPostId": "1702980446226659_122102601921576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1127-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1125,
       "slug": "celebran-las-mananitas-a-la-virgen-de-guadalupe-en-el-pichon-1125",
@@ -4564,34 +4584,6 @@
         {
           "type": "image",
           "url": "/media/post-589-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 588,
-      "slug": "localizan-sin-vida-a-menor-de-cuatro-anos-en-canal-de-riego-de-n-588",
-      "title": "Localizan sin vida a menor de cuatro años en canal de riego de Nayarit",
-      "lead": "Un menor de cuatro años de edad fue encontrado sin vida al interior de un canal de riego ubicado en la parte posterior de la conocida Gasolinera Rodríguez.",
-      "paragraphs": [
-        "Un menor de cuatro años de edad fue encontrado sin vida al interior de un canal de riego ubicado en la parte posterior de la conocida Gasolinera Rodríguez.",
-        "Tras el hallazgo del cuerpo del infante en el afluente referido, los datos confirmados señalan la ubicación exacta del suceso en las inmediaciones del establecimiento mencionado, sin que hasta el momento se hayan detallado mayores circunstancias sobre cómo ocurrieron los hechos."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-08T00:37:37+00:00",
-      "fbPostId": "1702980446226659_122098331103576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-588-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-588-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-588-2.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
