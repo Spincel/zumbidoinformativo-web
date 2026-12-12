@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T07:12:52+00:00"
+    "updatedAt": "2026-12-12T07:33:14+00:00"
   },
   "posts": [
     {
@@ -306,6 +306,26 @@
         {
           "type": "image",
           "url": "/media/post-1081-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1051,
+      "slug": "fuerte-accidente-de-motocicleta-en-bucerias-genera-trafico-lento-1051",
+      "title": "Fuerte accidente de motocicleta en Bucerías genera tráfico lento",
+      "lead": "Se registró un fuerte accidente en el que se vio involucrada una motocicleta de la marca KTM, a la altura de Telmex en la localidad de Bucerías.",
+      "paragraphs": [
+        "Se registró un fuerte accidente en el que se vio involucrada una motocicleta de la marca KTM, a la altura de Telmex en la localidad de Bucerías.",
+        "Derivado de estos hechos, se reporta tráfico lento en la zona que se extiende hasta Mezcales, por lo que se recomienda a los automovilistas tomar precauciones."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-12T07:33:14+00:00",
+      "fbPostId": "1702980446226659_122102254959576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1051-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4593,25 +4613,6 @@
         {
           "type": "image",
           "url": "/media/post-514-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 504,
-      "slug": "nota-informativa-504",
-      "title": "Nota informativa",
-      "lead": "Nota informativa",
-      "paragraphs": [
-        "Nota informativa"
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-07T18:23:10+00:00",
-      "fbPostId": "web_only_504",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-504-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
