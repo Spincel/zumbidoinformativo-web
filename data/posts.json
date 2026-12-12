@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T18:18:08+00:00"
+    "updatedAt": "2026-12-12T19:14:09+00:00"
   },
   "posts": [
+    {
+      "id": 1152,
+      "slug": "invitan-al-festival-navideno-2026-en-el-parque-la-loma-de-tepic-1152",
+      "title": "Invitan al Festival Navideño 2026 en el parque La Loma de Tepic",
+      "lead": "Este 16 de diciembre, el gobernador del estado, Miguel Ángel Navarro Quintero, y la presidenta del Sistema DIF Nayarit, Beatriz Estrada Martínez, invitan a las familias nayaritas a la inauguración del Festival Navideñ...",
+      "paragraphs": [
+        "Este 16 de diciembre, el gobernador del estado, Miguel Ángel Navarro Quintero, y la presidenta del Sistema DIF Nayarit, Beatriz Estrada Martínez, invitan a las familias nayaritas a la inauguración del Festival Navideño 2026, que se llevará a cabo a las 6:00 de la tarde en el parque La Loma, en Tepic.",
+        "Durante el evento, los asistentes podrán disfrutar de una tarde llena de magia, juegos y sorpresas, que incluirá el encendido de un árbol navideño de 15 metros de altura, la presentación de un nuevo trenecito del DIF Nayarit, una pista de hielo ecológica, fuentes danzarinas, cine al aire libre y un carrusel para compartir el espíritu de unión de la temporada."
+      ],
+      "category": "cultura",
+      "publishedAt": "2026-12-12T19:14:09+00:00",
+      "fbPostId": "1702980446226659_122102762703576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1152-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1150,
       "slug": "choque-entre-motocicleta-y-camioneta-moviliza-a-cuerpos-de-emerg-1150",
@@ -4526,26 +4546,6 @@
         {
           "type": "image",
           "url": "/media/post-618-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 615,
-      "slug": "llaman-a-moderar-la-velocidad-en-vialidades-615",
-      "title": "Llaman a moderar la velocidad en vialidades",
-      "lead": "Ante los riesgos latentes de accidentes viales, surge un llamado urgente dirigido a los automovilistas para reducir los límites de velocidad mientras circulan por las distintas arterias de la región.",
-      "paragraphs": [
-        "Ante los riesgos latentes de accidentes viales, surge un llamado urgente dirigido a los automovilistas para reducir los límites de velocidad mientras circulan por las distintas arterias de la región.",
-        "La moderación al conducir es fundamental para salvaguardar la integridad física tanto de los conductores como de los peatones, previniendo así percances que pongan en riesgo la vida humana en el estado."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-08T04:44:14+00:00",
-      "fbPostId": "1702980446226659_122098442607576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-615-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
