@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T09:18:14+00:00"
+    "updatedAt": "2026-12-12T09:39:19+00:00"
   },
   "posts": [
     {
@@ -306,6 +306,38 @@
         {
           "type": "image",
           "url": "/media/post-1081-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1073,
+      "slug": "zumbido-sucesos-motociclista-muere-tras-chocar-contra-trailer-en-1073",
+      "title": "🚨 Zumbido Sucesos: Motociclista muere tras chocar contra tráiler en el bulevar Pantanal",
+      "lead": "Un motociclista identificado como Luis Ángel perdió la vida la tarde de este viernes tras chocar contra un tráiler sobre el bulevar Pantanal, en el municipio de Xalisco, Nayarit. El fatal percance ocurrió a unos metro...",
+      "paragraphs": [
+        "Un motociclista identificado como Luis Ángel perdió la vida la tarde de este viernes tras chocar contra un tráiler sobre el bulevar Pantanal, en el municipio de Xalisco, Nayarit. El fatal percance ocurrió a unos metros de la carretera que conecta a Pantanal con la cabecera municipal, cuando el conductor de una motocicleta Kawasaki Ninja negra se impactó por alcance contra el remolque de un tráiler que realizaba una maniobra para ingresar a un camino saca cosechas.",
+        "En el lugar quedó una huella de frenado de varios metros, aparentemente de la motocicleta, y el conductor terminó golpeándose contra el estribo del remolque. Elementos policiacos acordonaron el área, mientras personal de Servicios Periciales levantó los indicios y el Servicio Médico Forense realizó el traslado del cuerpo; en tanto, el chofer del tráiler fue asegurado y puesto a disposición de las autoridades para determinar su situación jurídica y deslindar responsabilidades."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-12T09:39:19+00:00",
+      "fbPostId": "1702980446226659_122102362731576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1073-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1073-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1073-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1073-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4593,27 +4625,6 @@
         {
           "type": "image",
           "url": "/media/post-562-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 553,
-      "slug": "advierten-por-proliferacion-de-registros-urbanos-danados-en-naya-553",
-      "title": "Advierten por proliferación de registros urbanos dañados en Nayarit",
-      "lead": "El director de Protección Civil advirtió sobre un aumento en los reportes de registros en malas condiciones, tanto en el centro de la ciudad como en diversas áreas urbanas del estado. La alerta fue emitida durante un...",
-      "paragraphs": [
-        "El director de Protección Civil advirtió sobre un aumento en los reportes de registros en malas condiciones, tanto en el centro de la ciudad como en diversas áreas urbanas del estado. La alerta fue emitida durante un encuentro con medios de comunicación llevado a cabo en las instalaciones de la Ciudad de las Artes Indígenas.",
-        "El funcionario municipal indicó que gran parte de estos desperfectos provienen del periodo reciente de precipitaciones pluviales, por lo que enfatizó que las entidades responsables tienen la obligación de implementar revisiones y labores de mantenimiento.",
-        "En la zona urbana se pueden observar múltiples coladeras y registros abiertos o deteriorados sobre vialidades y banquetas, lo que constituye un riesgo permanente para las personas que caminan diariamente por esos sectores."
-      ],
-      "category": "comunidad",
-      "publishedAt": "2026-12-07T21:03:39+00:00",
-      "fbPostId": "1702980446226659_122098205091576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-553-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
