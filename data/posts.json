@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T06:07:14+00:00"
+    "updatedAt": "2026-12-12T06:28:18+00:00"
   },
   "posts": [
     {
@@ -232,6 +232,34 @@
         {
           "type": "image",
           "url": "/media/post-1047-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1046,
+      "slug": "confirman-hallazgo-sin-vida-de-las-hermanas-alexa-y-karla-en-ciu-1046",
+      "title": "Confirman hallazgo sin vida de las hermanas Alexa y Karla en Ciudad Juárez",
+      "lead": "La Fiscalía Especializada de la Mujer confirmó la localización sin vida de Alexa Guadalupe y Karla Jissel Hernández Talavera, de 26 y 19 años respectivamente, quienes se encontraban desaparecidas desde el pasado 4 de...",
+      "paragraphs": [
+        "La Fiscalía Especializada de la Mujer confirmó la localización sin vida de Alexa Guadalupe y Karla Jissel Hernández Talavera, de 26 y 19 años respectivamente, quienes se encontraban desaparecidas desde el pasado 4 de diciembre tras ser vistas por última vez en el sector de Los Arenales a bordo de un vehículo todoterreno tipo RZR.",
+        "Los cuerpos de ambas mujeres fueron encontrados durante la madrugada de este viernes en un arroyo cercano a Ciudad Universitaria en Ciudad Juárez, presentando huellas de v10l3nc14. Por este caso permanece detenido Jorge Luis “N”, identificado como pareja sentimental de una de las jóvenes y señalado por su probable participación en la desaparición, quien confesó el lugar donde se encontraban los cuerpos cerca de un predio de su propiedad, mientras las autoridades investigan versiones sobre la desaparición para esclarecer los hechos."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-12T06:28:18+00:00",
+      "fbPostId": "1702980446226659_122102206095576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1046-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1046-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1046-2.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4572,40 +4600,6 @@
         {
           "type": "image",
           "url": "/media/post-465-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 458,
-      "slug": "registran-baja-asistencia-en-marcha-convocada-por-pri-y-pan-sobr-458",
-      "title": "Registran baja asistencia en marcha convocada por PRI y PAN sobre Paseo de la Reforma",
-      "lead": "Imágenes capturadas desde el aire muestran una afluencia limitada durante la movilización en defensa del Instituto Nacional Electoral (INE) sobre Paseo de la Reforma, en la Ciudad de México.",
-      "paragraphs": [
-        "Imágenes capturadas desde el aire muestran una afluencia limitada durante la movilización en defensa del Instituto Nacional Electoral (INE) sobre Paseo de la Reforma, en la Ciudad de México.",
-        "La convocatoria para esta concentración corrió a cargo de diversos liderazgos pertenecientes al Partido Revolucionario Institucional (PRI) y al Partido Acción Nacional (PAN).",
-        "Mientras que las perspectivas a nivel de suelo sugerían una mayor concentración de personas, las tomas panorámicas aéreas revelaron una perspectiva distinta sobre el volumen real de los asistentes.",
-        "¿Cuál es tu análisis tras este resultado? Déjalo en los comentarios."
-      ],
-      "category": "deportes",
-      "publishedAt": "2026-12-06T21:03:35+00:00",
-      "fbPostId": "1511578112037084_122097737919575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-458-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-458-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-458-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-458-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
