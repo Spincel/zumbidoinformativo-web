@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T05:46:14+00:00"
+    "updatedAt": "2026-12-12T06:07:14+00:00"
   },
   "posts": [
     {
@@ -232,6 +232,26 @@
         {
           "type": "image",
           "url": "/media/post-1047-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1045,
+      "slug": "gobierno-de-tepic-lamenta-el-fallecimiento-de-eusebio-rivas-reye-1045",
+      "title": "Gobierno de Tepic lamenta el fallecimiento de Eusebio Rivas Reyes",
+      "lead": "El Gobierno de Tepic expresó su profundo pesar por el fallecimiento del compañero Eusebio Rivas Reyes.",
+      "paragraphs": [
+        "El Gobierno de Tepic expresó su profundo pesar por el fallecimiento del compañero Eusebio Rivas Reyes.",
+        "Asimismo, la administración municipal manifestó su solidaridad con la familia del difunto, reiterando su compromiso de acompañarla y atender con responsabilidad la lamentable situación."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-12T06:07:14+00:00",
+      "fbPostId": "1702980446226659_122102186157576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1045-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4586,30 +4606,6 @@
         {
           "type": "image",
           "url": "/media/post-458-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 448,
-      "slug": "tragico-choque-sobre-la-carretera-tepic-mazatlan-deja-un-falleci-448",
-      "title": "Trágico choque sobre la carretera Tepic-Mazatlán deja un fallecido y una lesionada",
-      "lead": "Un fuerte percance vial registrado en la rúa federal que conecta a la capital nayarita con el puerto sinaloense cobró la vida de una persona del sexo masculino, mientras que una mujer resultó con diversas lesiones tra...",
-      "paragraphs": [
-        "Un fuerte percance vial registrado en la rúa federal que conecta a la capital nayarita con el puerto sinaloense cobró la vida de una persona del sexo masculino, mientras que una mujer resultó con diversas lesiones tras el impacto.",
-        "Los equipos de emergencia acudieron al sitio del siniestro para brindar los primeros auxilios a la sobreviviente y realizar las labores correspondientes en la zona del trágico suceso."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-06T19:16:12+00:00",
-      "fbPostId": "1511578112037084_122097693513575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-448-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-448-1.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
