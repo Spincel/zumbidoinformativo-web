@@ -4,9 +4,34 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T07:10:15+00:00"
+    "updatedAt": "2026-12-12T07:12:06+00:00"
   },
   "posts": [
+    {
+      "id": 1117,
+      "slug": "superan-los-4-3-millones-de-peregrinos-en-la-basilica-de-guadalu-1117",
+      "title": "Superan los 4.3 millones de peregrinos en la Basílica de Guadalupe",
+      "lead": "La Basílica de Guadalupe registra una importante afluencia de visitantes con motivo de las celebraciones del 12 de diciembre. De acuerdo con el último corte oficial de la noche de este viernes 11 de diciembre, más de...",
+      "paragraphs": [
+        "La Basílica de Guadalupe registra una importante afluencia de visitantes con motivo de las celebraciones del 12 de diciembre. De acuerdo con el último corte oficial de la noche de este viernes 11 de diciembre, más de 4.3 millones de peregrinos han arribado al recinto religioso, mientras que cerca de un millón más continúa llegando para participar en las tradicionales celebraciones guadalupanas.",
+        "Las autoridades mantienen operativos de seguridad, vialidad y atención a visitantes ante la concentración multitudinaria que se registra en las inmediaciones del recinto. La movilización de millones de personas convierte esta fecha en una de las concentraciones religiosas y de mayor convocatoria en México.",
+        "Un tema clave para el país. ¿Cuál es tu punto de vista?"
+      ],
+      "category": "nacional",
+      "publishedAt": "2026-12-12T07:12:06+00:00",
+      "fbPostId": "1702980446226659_122102240325576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1117-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1117-1.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1111,
       "slug": "llaman-a-evitar-conducir-bajo-los-efectos-del-alcohol-en-nayarit-1111",
@@ -4591,26 +4616,6 @@
         {
           "type": "image",
           "url": "/media/post-470-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 469,
-      "slug": "motociclista-resulta-lesionado-tras-fuerte-choque-en-nayarit-469",
-      "title": "Motociclista resulta lesionado tras fuerte choque en Nayarit",
-      "lead": "Un automóvil y una motocicleta protagonizaron un fuerte impacto sobre la carpeta asfáltica, lo que dejó al conductor de la unidad de dos ruedas con diversas lesiones de consideración tras quedar tendido sobre la vía p...",
-      "paragraphs": [
-        "Un automóvil y una motocicleta protagonizaron un fuerte impacto sobre la carpeta asfáltica, lo que dejó al conductor de la unidad de dos ruedas con diversas lesiones de consideración tras quedar tendido sobre la vía pública.",
-        "Los automovilistas que transitaban por la zona detuvieron su marcha para abanderar el sitio y solicitar el apoyo de los cuerpos de emergencia, mientras se esperaba la llegada del personal médico para brindar los primeros auxilios al afectado."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-06T22:13:15+00:00",
-      "fbPostId": "1511578112037084_122097764061575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-469-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
