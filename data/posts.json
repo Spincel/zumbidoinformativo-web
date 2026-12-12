@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T08:57:14+00:00"
+    "updatedAt": "2026-12-12T09:18:14+00:00"
   },
   "posts": [
     {
@@ -306,6 +306,26 @@
         {
           "type": "image",
           "url": "/media/post-1081-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1068,
+      "slug": "motociclista-muere-tras-chocar-contra-trailer-en-el-bulevar-pant-1068",
+      "title": "Motociclista muere tras chocar contra tráiler en el bulevar Pantanal, Xalisco",
+      "lead": "Un motociclista perdió la vida tras impactarse contra la parte posterior de un tráiler en el bulevar Pantanal, ubicado en el municipio de Xalisco, Nayarit, poco antes de llegar al entronque con la carretera hacia Pant...",
+      "paragraphs": [
+        "Un motociclista perdió la vida tras impactarse contra la parte posterior de un tráiler en el bulevar Pantanal, ubicado en el municipio de Xalisco, Nayarit, poco antes de llegar al entronque con la carretera hacia Pantanal.",
+        "El lugar del accidente fue asegurado por elementos de la Secretaría de Movilidad, la policía municipal y tránsito de Jalisco, quienes realizaron el cierre de la circulación en sentido hacia Jalisco a la espera de la llegada de los servicios periciales y forenses."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-12T09:18:14+00:00",
+      "fbPostId": "1702980446226659_122102347953576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1068-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4594,26 +4614,6 @@
         {
           "type": "image",
           "url": "/media/post-553-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 550,
-      "slug": "jaguares-pierde-la-serie-como-local-en-cerrado-encuentro-550",
-      "title": "Jaguares pierde la serie como local en cerrado encuentro",
-      "lead": "El equipo de Jaguares no logró mantener la ventaja en su propio terreno y terminó por ceder el triunfo en la serie, en un compromiso deportivo que mantuvo la tensión hasta el último momento.",
-      "paragraphs": [
-        "El equipo de Jaguares no logró mantener la ventaja en su propio terreno y terminó por ceder el triunfo en la serie, en un compromiso deportivo que mantuvo la tensión hasta el último momento.",
-        "Pese al esfuerzo mostrado en el terreno de juego, el conjunto local dejó ir la oportunidad de quedarse con la victoria ante su afición, consumando un resultado adverso que define el rumbo de este enfrentamiento."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-07T19:54:30+00:00",
-      "fbPostId": "web_only_550",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-550-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
