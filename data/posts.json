@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T10:42:14+00:00"
+    "updatedAt": "2026-12-12T11:03:14+00:00"
   },
   "posts": [
     {
@@ -274,6 +274,26 @@
         {
           "type": "image",
           "url": "/media/post-1097-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1089,
+      "slug": "diputada-federal-any-porras-anuncia-dinamica-navidena-con-entreg-1089",
+      "title": "Diputada federal Any Porras anuncia dinámica navideña con entrega de bicicletas en Nayarit",
+      "lead": "La diputada federal Any Porras envió un mensaje navideño dirigido a la población del estado de Nayarit, con especial énfasis en el municipio de Santiago Ixcuintla, en el que deseó armonía y felicidad para estas fechas...",
+      "paragraphs": [
+        "La diputada federal Any Porras envió un mensaje navideño dirigido a la población del estado de Nayarit, con especial énfasis en el municipio de Santiago Ixcuintla, en el que deseó armonía y felicidad para estas fechas decembrinas.",
+        "Asimismo, anunció que en los próximos días se llevará a cabo una dinámica especial en su perfil oficial para consentir a los pequeños del hogar, la cual consistirá en la entrega de dos bicicletas, una para niña y otra para niño, cuyos detalles e instrucciones para participar serán publicados próximamente."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-12T11:03:14+00:00",
+      "fbPostId": "1702980446226659_122102417199576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1089-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4587,39 +4607,6 @@
         {
           "type": "image",
           "url": "/media/post-574-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 573,
-      "slug": "despliegan-operativos-de-seguridad-con-saldo-de-detenidos-y-deco-573",
-      "title": "Despliegan operativos de seguridad con saldo de detenidos y decomisos en Nayarit",
-      "lead": "Elementos de corporaciones de seguridad llevaron a cabo diversas movilizaciones estratégicas en diferentes demarcaciones del territorio nayarita, logrando el aseguramiento de múltiples indicios y la captura de presunt...",
-      "paragraphs": [
-        "Elementos de corporaciones de seguridad llevaron a cabo diversas movilizaciones estratégicas en diferentes demarcaciones del territorio nayarita, logrando el aseguramiento de múltiples indicios y la captura de presuntos implicados en actividades ilícitas.",
-        "Las acciones implementadas por las fuerzas del orden se desarrollaron de manera simultánea en distintos puntos geográficos del estado, concretando la privación de la libertad de los involucrados conforme a los protocolos establecidos.",
-        "Todo lo incautado durante las intervenciones tácticas quedó a disposición de las instancias competentes, las cuales darán seguimiento al proceso legal correspondiente para determinar la situación jurídica de los arrestados."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-07T22:13:18+00:00",
-      "fbPostId": "1702980446226659_122098271811576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-573-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-573-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-573-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-573-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
