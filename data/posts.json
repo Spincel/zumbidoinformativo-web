@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T08:36:14+00:00"
+    "updatedAt": "2026-12-12T08:57:14+00:00"
   },
   "posts": [
     {
@@ -306,6 +306,26 @@
         {
           "type": "image",
           "url": "/media/post-1081-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1067,
+      "slug": "zumbido-noticias-registran-trafico-pesado-en-la-carretera-200-po-1067",
+      "title": "📰 Zumbido Noticias: Registran tráfico pesado en la carretera 200 por peregrinación",
+      "lead": "Se registra gran tráfico vehicular a la altura de Bucerías Flamingos hacia Mezcales, sobre la carretera 200, debido a una peregrinación en la zona.",
+      "paragraphs": [
+        "Se registra gran tráfico vehicular a la altura de Bucerías Flamingos hacia Mezcales, sobre la carretera 200, debido a una peregrinación en la zona.",
+        "Se recomienda a los automovilistas y ciudadanía en general tomar sus precauciones al circular por este tramo carretero."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-12T08:57:14+00:00",
+      "fbPostId": "1702980446226659_122102313525576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1067-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4594,26 +4614,6 @@
         {
           "type": "image",
           "url": "/media/post-550-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 549,
-      "slug": "protesta-ciudadana-colapsa-la-circulacion-en-el-boulevard-colosi-549",
-      "title": "Protesta ciudadana colapsa la circulación en el boulevard Colosio",
-      "lead": "Habitantes de la colonia Nuevo Amanecer decidieron cerrar la vialidad en el boulevard Colosio como medida de presión, generando afectaciones significativas en el tránsito vehicular de la zona.",
-      "paragraphs": [
-        "Habitantes de la colonia Nuevo Amanecer decidieron cerrar la vialidad en el boulevard Colosio como medida de presión, generando afectaciones significativas en el tránsito vehicular de la zona.",
-        "Los manifestantes colocaron diversos obstáculos sobre los carriles para impedir el paso de los automóviles, exigiendo atención inmediata a sus demandas vecinales mediante esta acción de protesta."
-      ],
-      "category": "comunidad",
-      "publishedAt": "2026-12-07T19:54:50+00:00",
-      "fbPostId": "web_only_549",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-549-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
