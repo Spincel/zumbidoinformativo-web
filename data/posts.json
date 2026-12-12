@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T07:33:14+00:00"
+    "updatedAt": "2026-12-12T07:54:14+00:00"
   },
   "posts": [
     {
@@ -306,6 +306,26 @@
         {
           "type": "image",
           "url": "/media/post-1081-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1056,
+      "slug": "arranca-operativo-vacacional-de-invierno-en-nayarit-con-particip-1056",
+      "title": "Arranca operativo vacacional de invierno en Nayarit con participación de corporaciones de seguridad",
+      "lead": "Inició en Nayarit el operativo vacacional de invierno con la participación de diversas corporaciones de seguridad y rescate, las cuales se encuentran coordinadas a nivel estatal y federal.",
+      "paragraphs": [
+        "Inició en Nayarit el operativo vacacional de invierno con la participación de diversas corporaciones de seguridad y rescate, las cuales se encuentran coordinadas a nivel estatal y federal.",
+        "Durante el despliegue inicial se observa la circulación de unidades policiales, patrullas de movilidad y vehículos oficiales por una vialidad urbana, lo que marca el comienzo de las labores de vigilancia y auxilio vial. Asimismo, las autoridades reiteran el llamado a la población a extremar precauciones durante la temporada vacacional, mientras los cuerpos de seguridad mantienen presencia en puntos estratégicos del estado."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-12T07:54:14+00:00",
+      "fbPostId": "1702980446226659_122102268723576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1056-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4594,25 +4614,6 @@
         {
           "type": "image",
           "url": "/media/post-540-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 514,
-      "slug": "nota-informativa-514",
-      "title": "Nota informativa",
-      "lead": "Nota informativa",
-      "paragraphs": [
-        "Nota informativa"
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-07T21:25:46+00:00",
-      "fbPostId": "1702980446226659_122098217751576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-514-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
