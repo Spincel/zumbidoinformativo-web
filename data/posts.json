@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T15:58:37+00:00"
+    "updatedAt": "2026-12-12T16:51:45+00:00"
   },
   "posts": [
+    {
+      "id": 1137,
+      "slug": "zumbido-sucesos-capturan-en-guatemala-a-yosef-rosner-miembro-de-1137",
+      "title": "🚨 Zumbido Sucesos: Capturan en Guatemala a Yosef Rosner, miembro de Lev Tahor buscado en México",
+      "lead": "Guatemala.– Autoridades capturaron en la aldea Oratorio, departamento de Santa Rosa, a Yosef Rosner, de 54 años e integrante de la secta ultraortodoxa judía Lev Tahor, quien era buscado por la justicia mexicana por su...",
+      "paragraphs": [
+        "Guatemala.– Autoridades capturaron en la aldea Oratorio, departamento de Santa Rosa, a Yosef Rosner, de 54 años e integrante de la secta ultraortodoxa judía Lev Tahor, quien era buscado por la justicia mexicana por su presunta participación en delincuencia organizada y trata de personas. La detención fue realizada en un operativo por agentes de la División de Información Policial de la Policía Nacional Civil de Guatemala.",
+        "Rosner, de nacionalidad estadounidense, contaba con una orden de aprehensión emitida por un juzgado de control de Tapachula, Chiapas, convirtiéndose en el extraditable número 51 detenido en Guatemala durante 2026. Al momento de su arresto portaba un dispositivo electrónico de geolocalización debido a procesos judiciales previos en México y Guatemala. Las investigaciones lo vinculan con presuntos abusos físicos a menores y matrimonios forzados en la comunidad que encabezaba, recordando antecedentes como el operativo de septiembre de 2022 en Unión Juárez, Chiapas, donde fue detenido junto a Menachem Enden Alter y tras el cual alrededor de 20 menores resguardados por el DIF se trasladaron a Guatemala."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-12T16:51:45+00:00",
+      "fbPostId": "1702980446226659_122102685507576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1137-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1133,
       "slug": "reportan-saldo-blanco-y-afluencia-de-peregrinos-en-el-pichon-1133",
@@ -4529,37 +4549,6 @@
         {
           "type": "image",
           "url": "/media/post-606-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 600,
-      "slug": "mexico-y-estados-unidos-celebran-la-segunda-sesion-del-grupo-de-600",
-      "title": "MÉXICO Y ESTADOS UNIDOS CELEBRAN LA SEGUNDA SESIÓN DEL GRUPO DE IMPLEMENTACIÓN BILATERAL EN MATERIA DE SEGURIDAD",
-      "lead": "MÉXICO Y ESTADOS UNIDOS CELEBRAN LA SEGUNDA SESIÓN DEL GRUPO DE IMPLEMENTACIÓN BILATERAL EN MATERIA DE SEGURIDAD.… Ver más",
-      "paragraphs": [
-        "MÉXICO Y ESTADOS UNIDOS CELEBRAN LA SEGUNDA SESIÓN DEL GRUPO DE IMPLEMENTACIÓN BILATERAL EN MATERIA DE SEGURIDAD.… Ver más"
-      ],
-      "category": "nacional",
-      "publishedAt": "2026-12-08T02:36:00+00:00",
-      "fbPostId": "1702980446226659_122098379733576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-600-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-600-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-600-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-600-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
