@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T22:33:14+00:00"
+    "updatedAt": "2026-12-12T22:54:14+00:00"
   },
   "posts": [
+    {
+      "id": 1157,
+      "slug": "guatemala-vence-a-cuba-en-el-torneo-internacional-4-naciones-en-1157",
+      "title": "Guatemala vence a Cuba en el Torneo Internacional 4 Naciones en Nayarit",
+      "lead": "La selección de Guatemala se despidió del Torneo Internacional 4 Naciones, que se disputa en el estado de Nayarit, tras derrotar por la mínima diferencia de 1-0 a su similar de Cuba.",
+      "paragraphs": [
+        "La selección de Guatemala se despidió del Torneo Internacional 4 Naciones, que se disputa en el estado de Nayarit, tras derrotar por la mínima diferencia de 1-0 a su similar de Cuba.",
+        "Posteriormente, las representaciones de México y El Salvador se enfrentaron a las 15:00 horas para disputar el encuentro que definiría al campeón del certamen.",
+        "¿Cuál es tu análisis tras este resultado? Déjalo en los comentarios."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-12T22:54:14+00:00",
+      "fbPostId": "1702980446226659_122102878719576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1157-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1156,
       "slug": "dif-nayarit-mantiene-entrega-de-juguetes-en-comunidades-para-la-1156",
@@ -4520,30 +4541,6 @@
         {
           "type": "image",
           "url": "/media/post-626-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 625,
-      "slug": "uso-de-pirotecnia-provoca-el-incendio-de-una-motocicleta-en-tuxp-625",
-      "title": "Uso de pirotecnia provoca el incendio de una motocicleta en Tuxpan",
-      "lead": "Un grupo de jóvenes detonó artefactos pirotécnicos en el municipio de Tuxpan, Nayarit, lo que derivó en un incidente donde una motocicleta quedó envuelta en llamas.",
-      "paragraphs": [
-        "Un grupo de jóvenes detonó artefactos pirotécnicos en el municipio de Tuxpan, Nayarit, lo que derivó en un incidente donde una motocicleta quedó envuelta en llamas.",
-        "El fuego se propagó rápidamente sobre el vehículo motorizado tras el lanzamiento de los cuetes, generando daños materiales significativos en la unidad."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-08T05:51:18+00:00",
-      "fbPostId": "1702980446226659_122098476105576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-625-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-625-1.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
