@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T04:36:14+00:00"
+    "updatedAt": "2026-12-12T04:57:13+00:00"
   },
   "posts": [
     {
@@ -160,6 +160,26 @@
         {
           "type": "image",
           "url": "/media/post-1044-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1039,
+      "slug": "concluyen-rehabilitacion-integral-del-jardin-de-ninos-francisco-1039",
+      "title": "Concluyen rehabilitación integral del jardín de niños Francisco Gabilondo Soler en Tepic",
+      "lead": "El gobernador del estado, Miguel Ángel Navarro Quintero, y la presidenta del Sistema DIF Nayarit, Beatriz Estrada Martínez, encabezaron la conclusión de la rehabilitación integral del jardín de niños Francisco Gabilon...",
+      "paragraphs": [
+        "El gobernador del estado, Miguel Ángel Navarro Quintero, y la presidenta del Sistema DIF Nayarit, Beatriz Estrada Martínez, encabezaron la conclusión de la rehabilitación integral del jardín de niños Francisco Gabilondo Soler “Cri-Cri”, ubicado en Tepic. La intervención en el plantel incluyó mejoras en los espacios educativos, áreas de recreación y convivencia, con el objetivo de brindar mejores instalaciones para el aprendizaje de las niñas y los niños, así como respaldar la labor del cuerpo docente y la participación de madres y padres de familia.",
+        "Durante el encuentro, alumnos, docentes y representantes de los comités de padres expresaron su agradecimiento por la modernización de las instalaciones. Por su parte, el mandatario estatal agradeció las muestras de cariño y señaló que el propósito de estas acciones es que las y los pequeños acudan cada mañana a su escuela con ilusión y en espacios adecuados para su desarrollo."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-12T04:57:13+00:00",
+      "fbPostId": "1702980446226659_122102141073576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1039-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4583,26 +4603,6 @@
         {
           "type": "image",
           "url": "/media/post-435-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 430,
-      "slug": "exfuncionario-de-la-dea-demanda-la-captura-del-gobernador-ruben-430",
-      "title": "Exfuncionario de la DEA demanda la captura del gobernador Rubén Rocha Moya",
-      "lead": "Un exmando de la agencia antidrogas estadounidense emitió un pronunciamiento público a través de plataformas digitales en el que exigió al gobierno mexicano la aprehensión del mandatario estatal Rubén Rocha Moya.",
-      "paragraphs": [
-        "Un exmando de la agencia antidrogas estadounidense emitió un pronunciamiento público a través de plataformas digitales en el que exigió al gobierno mexicano la aprehensión del mandatario estatal Rubén Rocha Moya.",
-        "La petición, difundida ampliamente en internet, coloca nuevamente bajo la mira pública la situación política del titular del Ejecutivo en el estado de Sinaloa y genera debate en el ámbito nacional."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-06T16:54:31+00:00",
-      "fbPostId": "1511578112037084_122097619173575904",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-430-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
