@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T09:39:19+00:00"
+    "updatedAt": "2026-12-12T10:00:15+00:00"
   },
   "posts": [
     {
@@ -306,6 +306,26 @@
         {
           "type": "image",
           "url": "/media/post-1081-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1075,
+      "slug": "zumbido-noticias-dif-nayarit-e-iniciativa-estatal-entregan-jugue-1075",
+      "title": "📰 Zumbido Noticias: DIF Nayarit e iniciativa estatal entregan juguetes a niñez de la zona serrana",
+      "lead": "Niñas y niños de la zona serrana del estado recibirán un juguete esta Navidad, gracias a una iniciativa impulsada por el Gobierno del Estado y el Sistema DIF Nayarit para llevar alegría a la niñez que enfrenta condici...",
+      "paragraphs": [
+        "Niñas y niños de la zona serrana del estado recibirán un juguete esta Navidad, gracias a una iniciativa impulsada por el Gobierno del Estado y el Sistema DIF Nayarit para llevar alegría a la niñez que enfrenta condiciones vulnerables y limitaciones económicas.",
+        "El gobernador Miguel Ángel Navarro Quintero y la doctora Beatriz Estrada Martínez encabezaron un evento donde se formalizó la entrega y el apoyo para las familias serranas, refrendando su compromiso con la felicidad y el bienestar de la niñez nayarita sin importar las distancias."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-12T10:00:15+00:00",
+      "fbPostId": "1702980446226659_122102376279576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1075-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4605,26 +4625,6 @@
         {
           "type": "image",
           "url": "/media/post-569-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 562,
-      "slug": "realiza-la-marina-operativos-aereos-en-zonas-serranas-de-nayarit-562",
-      "title": "Realiza la Marina operativos aéreos en zonas serranas de Nayarit",
-      "lead": "Elementos de la Secretaría de Marina llevaron a cabo distintas maniobras de patrullaje por aire en diferentes puntos del territorio nayarita, específicamente sobre las poblaciones de El Jicote, Nanchi y La Bolsa.",
-      "paragraphs": [
-        "Elementos de la Secretaría de Marina llevaron a cabo distintas maniobras de patrullaje por aire en diferentes puntos del territorio nayarita, específicamente sobre las poblaciones de El Jicote, Nanchi y La Bolsa.",
-        "Las acciones operativas de las unidades aerotransportadas se concentraron de manera puntual en los alrededores de la región correspondiente a la Sierra de Yago, dentro de la entidad federativa."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-07T21:04:45+00:00",
-      "fbPostId": "1702980446226659_122098205481576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-562-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
