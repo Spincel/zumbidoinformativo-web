@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T19:14:09+00:00"
+    "updatedAt": "2026-12-12T22:12:14+00:00"
   },
   "posts": [
+    {
+      "id": 1154,
+      "slug": "saquean-sistema-de-agua-potable-en-la-presa-tras-robar-cableado-1154",
+      "title": "Saquean sistema de agua potable en La Presa tras robar cableado y cloradora",
+      "lead": "Pobladores de La Presa reportan un saqueo sistemático en la infraestructura del sistema de agua potable de la localidad. Tras un primer robo de cableado eléctrico, los responsables regresaron a las instalaciones para...",
+      "paragraphs": [
+        "Pobladores de La Presa reportan un saqueo sistemático en la infraestructura del sistema de agua potable de la localidad. Tras un primer robo de cableado eléctrico, los responsables regresaron a las instalaciones para sustraer más equipo, incluyendo el aparato clorador encargado de la potabilización del agua.",
+        "La administración local del agua potable denunció públicamente que las instalaciones quedaron severamente comprometidas ante la pérdida total de los componentes esenciales para su operación. Los habitantes exigen atención ante la vulnerabilidad y el abandono en que se encuentra el suministro hídrico del poblado."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-12T22:12:14+00:00",
+      "fbPostId": "1702980446226659_122102855415576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1154-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1152,
       "slug": "invitan-al-festival-navideno-2026-en-el-parque-la-loma-de-tepic-1152",
@@ -4524,28 +4544,6 @@
         {
           "type": "image",
           "url": "/media/post-621-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 618,
-      "slug": "cuidado-con-los-falsos-stickers-con-sonido-que-roban-tu-whatsapp-618",
-      "title": "Cuidado con los falsos stickers con sonido que roban tu WhatsApp",
-      "lead": "Ciberdelitos en auge: circulan en TikTok y Facebook anuncios que prometen paquetes exclusivos de stickers con audio para WhatsApp, pero es una trampa para instalar aplicaciones maliciosas fuera de la tienda oficial.",
-      "paragraphs": [
-        "Ciberdelitos en auge: circulan en TikTok y Facebook anuncios que prometen paquetes exclusivos de stickers con audio para WhatsApp, pero es una trampa para instalar aplicaciones maliciosas fuera de la tienda oficial.",
-        "Estos archivos ocultos pueden leer tus mensajes, robar tus fotos, clonar contraseñas y secuestrar tu cuenta para estafar a tus contactos pidiendo dinero prestado en tu nombre.",
-        "Para blindar tu celular hoy mismo, nunca descargues apps de enlaces externos, activa la verificación en dos pasos en los ajustes de WhatsApp y comparte esta alerta con tus seres queridos.",
-        "Guarda este consejo y compártelo con alguien a quien le pueda servir hoy."
-      ],
-      "category": "consejo",
-      "publishedAt": "2026-12-08T04:50:54+00:00",
-      "fbPostId": "1702980446226659_122098446453576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-618-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
