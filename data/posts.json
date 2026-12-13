@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-13T20:34:14+00:00"
+    "updatedAt": "2026-12-13T20:55:14+00:00"
   },
   "posts": [
     {
@@ -84,6 +84,26 @@
         {
           "type": "image",
           "url": "/media/post-1229-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1224,
+      "slug": "fgr-y-marina-catean-residencia-de-exalcaldesa-de-valle-de-bravo-1224",
+      "title": "FGR y Marina catean residencia de exalcaldesa de Valle de Bravo",
+      "lead": "Durante la madrugada del sábado 12 de diciembre, personal de la Fiscalía Especializada en Materia de Combate a la Corrupción (FEMCC) de la Fiscalía General de la República (FGR) ejecutó una orden de cateo en la reside...",
+      "paragraphs": [
+        "Durante la madrugada del sábado 12 de diciembre, personal de la Fiscalía Especializada en Materia de Combate a la Corrupción (FEMCC) de la Fiscalía General de la República (FGR) ejecutó una orden de cateo en la residencia de Michelle Núñez Ponce, exalcaldesa de Valle de Bravo. La diligencia forma parte de la carpeta de investigación federal FED/FEMCC-MEX/0000454/2026.",
+        "En el operativo participó también la Secretaría de Marina (Semar) para establecer un perímetro de seguridad y resguardar el inmueble. Hasta el momento no se han dado a conocer detalles sobre los resultados de la intervención ni se ha reportado oficialmente sobre detenciones."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-13T20:55:14+00:00",
+      "fbPostId": "1702980446226659_122103781095576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1224-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4459,30 +4479,6 @@
         {
           "type": "image",
           "url": "/media/post-754-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 752,
-      "slug": "a-14-anos-de-la-mu3rt3-de-jenni-rivera-su-legado-sigue-vivo-752",
-      "title": "A 14 AÑOS DE LA mu3rt3 DE JENNI RIVERA, SU LEGADO SIGUE VIVO",
-      "lead": "Este 9 de diciembre se cumplen 14 años de la mu3rt3 de Jenni Rivera, conocida como La Diva de la Banda, una de las voces más representativas de la música regional mexicana.",
-      "paragraphs": [
-        "Este 9 de diciembre se cumplen 14 años de la mu3rt3 de Jenni Rivera, conocida como La Diva de la Banda, una de las voces más representativas de la música regional mexicana.",
-        "La cantante perdió la vida el 9 de diciembre de 2012, en un accidente aéreo ocurrido después de una presentación en Monterrey, Nuevo León, cuando viajaba rumbo a Toluca, Estado de México.",
-        "Su partida conmocionó al mundo del espectáculo y dejó un profundo vacío entre sus familiares, amigos y millones de seguidores.",
-        "A más de una década de su fallecimiento, canciones como Inolvidable, La Gran Señora y Basta Ya siguen siendo recordadas por sus admiradores.",
-        "14 años sin Jenni Rivera, pero su voz y su historia permanecen en la memoria de sus seguidores.",
-        "#JenniRivera #LaDivaDeLaBanda #AniversarioLuctuoso Ver menos"
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-09T16:36:19+00:00",
-      "fbPostId": "1702980446226659_122099838009576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-752-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
