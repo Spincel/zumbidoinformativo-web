@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-13T12:09:14+00:00"
+    "updatedAt": "2026-12-13T12:30:14+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,26 @@
         {
           "type": "image",
           "url": "/media/post-1210-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1208,
+      "slug": "anuncian-gran-final-de-concurso-de-canto-en-la-colonia-nuevo-mex-1208",
+      "title": "Anuncian gran final de concurso de canto en la colonia Nuevo México de Santiago Ixcuintla",
+      "lead": "Todo está listo para la gran final del concurso de canto que se llevará a cabo desde el Santuario de la Virgen de Guadalupe, ubicado en la colonia Nuevo México.",
+      "paragraphs": [
+        "Todo está listo para la gran final del concurso de canto que se llevará a cabo desde el Santuario de la Virgen de Guadalupe, ubicado en la colonia Nuevo México.",
+        "El evento contará con regalos especiales gracias a la suma de patrocinadores como Happy Cell de Irma Andrade, Alex Reparaciones de Alexis Andrade —ubicados frente al KFC— y la Cenaduría “La Jarocha” de María Del Carmen Peña Bravo, en la Presa Nayarit, además de una premiación en efectivo otorgada por el comité Guadalupano para los tres primeros lugares."
+      ],
+      "category": "comunidad",
+      "publishedAt": "2026-12-13T12:30:14+00:00",
+      "fbPostId": "1702980446226659_122103353223576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1208-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4479,38 +4499,6 @@
         {
           "type": "image",
           "url": "/media/post-719-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 716,
-      "slug": "aprueban-reformas-a-la-ley-de-movilidad-y-15-leyes-de-ingresos-m-716",
-      "title": "Aprueban reformas a la Ley de Movilidad y 15 Leyes de Ingresos municipales en Nayarit",
-      "lead": "En reunión de la Comisión de Obras, Comunicaciones y Transportes, las y los diputados aprobaron la reforma a la Ley de Movilidad del Estado de Nayarit, la cual contempla modificaciones a los artículos 285 y 343 refere...",
-      "paragraphs": [
-        "En reunión de la Comisión de Obras, Comunicaciones y Transportes, las y los diputados aprobaron la reforma a la Ley de Movilidad del Estado de Nayarit, la cual contempla modificaciones a los artículos 285 y 343 referentes a las identificaciones para acceder a la tarifa preferencial y al límite de concesiones de transporte por persona física o moral. Durante la misma actividad legislativa, se aprobaron las Leyes de Ingresos para el ejercicio fiscal 2027 de los municipios de San Blas, Tepic y Compostela, tras un diálogo con autoridades municipales para alcanzar acuerdos que prioricen el bienestar de la población.",
-        "Asimismo, se avalaron diversas modificaciones a la Ley de Hacienda Municipal del Estado de Nayarit y a la Ley Municipal para el Estado de Nayarit en materia de medios electrónicos para la recaudación de ingresos. Con estos actos, la Trigésima Cuarta Legislatura suma 15 Leyes de Ingresos municipales aprobadas para 2027 correspondientes a Amatlán de Cañas, Rosamorada, San Pedro Lagunillas, Bahía de Banderas, Ahuacatlán, Ixtlán del Río, Ruiz, Tuxpan, Del Nayar, Huajicori, La Yesca, Jala, San Blas, Tepic y Compostela. En los próximos días, los dictámenes serán analizados, discutidos y votados por los 30 representantes populares en Sesión Pública Ordinaria."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-09T03:04:50+00:00",
-      "fbPostId": "1702980446226659_122099296701576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-716-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-716-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-716-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-716-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
