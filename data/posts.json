@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-13T09:21:14+00:00"
+    "updatedAt": "2026-12-13T09:42:14+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,26 @@
         {
           "type": "image",
           "url": "/media/post-1210-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1195,
+      "slug": "zumbido-sucesos-detienen-en-flagrancia-a-zayra-mireya-n-por-deli-1195",
+      "title": "🚨 Zumbido Sucesos: Detienen en flagrancia a Zayra Mireya “N” por delitos contra la salud en Nayarit",
+      "lead": "La Fiscalía General del Estado de Nayarit, a través de elementos de la Agencia de Investigación Criminal, realizó la detención en flagrancia de Zayra Mireya “N” por su probable participación en hechos señalados como d...",
+      "paragraphs": [
+        "La Fiscalía General del Estado de Nayarit, a través de elementos de la Agencia de Investigación Criminal, realizó la detención en flagrancia de Zayra Mireya “N” por su probable participación en hechos señalados como delito contra la salud, en su modalidad de narcomenudeo con fines de venta. Durante labores de investigación, los agentes la ubicaron en posesión de diversas bolsas de plástico tipo ziploc con una sustancia cristalina y granulada con características similares al cristal.",
+        "En el operativo también fueron asegurados un teléfono celular, un monedero y dinero en efectivo, los cuales quedaron bajo resguardo de la autoridad ministerial. La detenida fue puesta a disposición del Ministerio Público para determinar su situación jurídica conforme a los principios de legalidad, presunción de inocencia y debido proceso. De enero a la fecha se ha detenido en flagrancia a 1,893 personas por este delito."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-13T09:42:14+00:00",
+      "fbPostId": "1702980446226659_122103233517576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1195-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4510,26 +4530,6 @@
         {
           "type": "image",
           "url": "/media/post-683-2.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 682,
-      "slug": "vecinania-de-tepic-somete-y-ata-a-un-poste-a-presunto-ladron-tra-682",
-      "title": "Vecinanía de Tepic somete y ata a un poste a presunto ladrón tras hartazgo por robos",
-      "lead": "Un individuo fue retenido y amarrado a un poste en Tepic, Nayarit, por vecinos de la zona que lo señalaron como presunto responsable de diversos robos, ante un supuesto cansancio por la situación de inseguridad.",
-      "paragraphs": [
-        "Un individuo fue retenido y amarrado a un poste en Tepic, Nayarit, por vecinos de la zona que lo señalaron como presunto responsable de diversos robos, ante un supuesto cansancio por la situación de inseguridad.",
-        "Los habitantes intervinieron para detenerlo y dieron aviso a las autoridades. Hasta el momento no se ha informado si el sujeto fue entregado formalmente o si existe una denuncia en su contra, por lo que corresponderá a las instancias correspondientes determinar su posible responsabilidad a partir de estos señalamientos."
-      ],
-      "category": "comunidad",
-      "publishedAt": "2026-12-08T21:32:03+00:00",
-      "fbPostId": "1702980446226659_122099124405576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-682-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
