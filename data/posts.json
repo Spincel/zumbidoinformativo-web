@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-13T18:39:19+00:00"
+    "updatedAt": "2026-12-13T19:00:14+00:00"
   },
   "posts": [
     {
@@ -63,6 +63,26 @@
         {
           "type": "image",
           "url": "/media/post-1229-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1214,
+      "slug": "zumbido-noticias-preven-lluvias-y-descenso-de-temperatura-en-nay-1214",
+      "title": "📰 Zumbido Noticias: Prevén lluvias y descenso de temperatura en Nayarit por temporal invernal",
+      "lead": "Nayarit se mantiene bajo vigilancia debido a un nuevo temporal invernal en México que prevalecerá del jueves 17 al lunes 21, generando efectos importantes sobre la entidad.",
+      "paragraphs": [
+        "Nayarit se mantiene bajo vigilancia debido a un nuevo temporal invernal en México que prevalecerá del jueves 17 al lunes 21, generando efectos importantes sobre la entidad.",
+        "Para el estado de Nayarit se prevén lluvias moderadas a fuertes acompañadas de un descenso en la temperatura, por lo que se recomienda a la población continuar consultando los avisos actualizados."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-13T19:00:14+00:00",
+      "fbPostId": "1702980446226659_122103696849576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1214-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4463,26 +4483,6 @@
         {
           "type": "image",
           "url": "/media/post-741-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 739,
-      "slug": "motociclista-queda-gravemente-herido-tras-impactarse-contra-un-c-739",
-      "title": "Motociclista queda gravemente herido tras impactarse contra un camión y un automóvil en Xalisco",
-      "lead": "Un joven motociclista resultó gravemente lesionado tras protagonizar un aparatoso accidente sobre la avenida Morelia, en el centro de la ciudad de Xalisco. Los primeros reportes indican que el motociclista se impactó...",
-      "paragraphs": [
-        "Un joven motociclista resultó gravemente lesionado tras protagonizar un aparatoso accidente sobre la avenida Morelia, en el centro de la ciudad de Xalisco. Los primeros reportes indican que el motociclista se impactó contra la parte trasera de un camión de carga y, tras salir proyectado por el rebote, terminó estrellándose contra el costado izquierdo de un automóvil Nissan Sentra, color plata, con placas de circulación de Nayarit.",
-        "Elementos de Protección Civil de Xalisco le brindaron atención en el lugar y lo trasladaron de urgencia para recibir atención médica especializada, reportando su estado de salud como muy grave. Hasta el momento la identidad del joven no ha sido revelada, y será la autoridad correspondiente la encargada de determinar las circunstancias del percance y deslindar responsabilidades."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-09T14:06:31+00:00",
-      "fbPostId": "1702980446226659_122099728737576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-739-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
