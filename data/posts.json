@@ -4,9 +4,37 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-13T01:42:16+00:00"
+    "updatedAt": "2026-12-13T05:21:46+00:00"
   },
   "posts": [
+    {
+      "id": 1176,
+      "slug": "zumbido-sucesos-menor-de-13-anos-resulta-lesionada-tras-caer-de-1176",
+      "title": "🚨 Zumbido Sucesos: Menor de 13 años resulta lesionada tras caer de escalera en la colonia Las Islas",
+      "lead": "Una menor de 13 años de edad, identificada como Jenifer Esmeralda \"N\", resultó lesionada tras sufrir una caída de espaldas desde una escalera metálica cuando intentaba bajar de un segundo piso.",
+      "paragraphs": [
+        "Una menor de 13 años de edad, identificada como Jenifer Esmeralda \"N\", resultó lesionada tras sufrir una caída de espaldas desde una escalera metálica cuando intentaba bajar de un segundo piso.",
+        "Los hechos se registraron en el cruce de las calles Nueva Guinea y Cuba, en la colonia Las Islas. Tras el accidente, su madre solicitó el apoyo de los servicios de emergencia, por lo que paramédicos de la Cruz Roja Mexicana acudieron al lugar para brindarle atención médica, siendo encontrados por elementos de la Policía Municipal quienes constataron la valoración de la menor."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-13T05:21:46+00:00",
+      "fbPostId": "1702980446226659_122103058923576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1176-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1176-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1176-2.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1172,
       "slug": "mexico-y-el-salvador-disputaran-el-trofeo-del-torneo-internacion-1172",
@@ -4506,38 +4534,6 @@
         {
           "type": "image",
           "url": "/media/post-656-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 653,
-      "slug": "instalan-buzon-navideno-en-el-municipio-de-tuxpan-para-recibir-c-653",
-      "title": "Instalan Buzón Navideño en el municipio de Tuxpan para recibir cartas de niñas y niños",
-      "lead": "El municipio de Tuxpan se prepara para celebrar las festividades decembrinas mediante la colocación de un Buzón Navideño, diseñado para que la niñez local pueda entregar sus tradicionales peticiones dirigidas a Santa...",
-      "paragraphs": [
-        "El municipio de Tuxpan se prepara para celebrar las festividades decembrinas mediante la colocación de un Buzón Navideño, diseñado para que la niñez local pueda entregar sus tradicionales peticiones dirigidas a Santa Claus.",
-        "La actividad se llevará a cabo los días 22 y 23 de diciembre en las instalaciones del Jardín Municipal de Tuxpan, sitio donde los asistentes tendrán la oportunidad de depositar sus cartas y capturar una fotografía con Santa Claus en un ambiente familiar."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-08T18:45:37+00:00",
-      "fbPostId": "1702980446226659_122099020383576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-653-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-653-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-653-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-653-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
