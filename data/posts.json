@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-13T18:15:53+00:00"
+    "updatedAt": "2026-12-13T18:18:40+00:00"
   },
   "posts": [
+    {
+      "id": 1231,
+      "slug": "incierta-la-permanencia-de-los-jaguares-en-tepic-ante-malos-resu-1231",
+      "title": "Incierta la permanencia de los Jaguares en Tepic ante malos resultados deportivos",
+      "lead": "El equipo de los Jaguares se encuentra en el último lugar de la competencia con 7.5 puntos y 31 derrotas, lo que descarta su pase a los playoffs y genera incertidumbre sobre su continuidad en Tepic para la próxima tem...",
+      "paragraphs": [
+        "El equipo de los Jaguares se encuentra en el último lugar de la competencia con 7.5 puntos y 31 derrotas, lo que descarta su pase a los playoffs y genera incertidumbre sobre su continuidad en Tepic para la próxima temporada. La falta de inversión para armar un equipo competitivo contrasta con los altos costos de los boletos, una situación que se complica ante el cambio de gobierno en puerta y la falta de certeza sobre el respaldo al proyecto.",
+        "Los días del equipo en la capital nayarita parecen contados ante este escenario. Hasta el momento, la directiva no ha emitido posturas ni aclaraciones públicas sobre las acciones a tomar para garantizar que la franquicia permanezca en la ciudad."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-13T18:18:40+00:00",
+      "fbPostId": "1702980446226659_122103661005576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1231-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1230,
       "slug": "tragedia-en-el-nayar-accidente-de-autobus-deja-7-personas-sin-vi-1230",
@@ -4451,30 +4471,6 @@
         {
           "type": "image",
           "url": "/media/post-738-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 735,
-      "slug": "volcadura-de-trailer-interrumpe-la-circulacion-en-la-carretera-f-735",
-      "title": "Volcadura de tráiler interrumpe la circulación en la carretera federal 15",
-      "lead": "En el tramo Peñas–Puerta Colorada de la carretera federal 15 libre México–Nogales, pasando el crucero hacia Ruiz, se registró la salida de camino y volcadura de un tráiler que al parecer transportaba jitomate.",
-      "paragraphs": [
-        "En el tramo Peñas–Puerta Colorada de la carretera federal 15 libre México–Nogales, pasando el crucero hacia Ruiz, se registró la salida de camino y volcadura de un tráiler que al parecer transportaba jitomate.",
-        "El operador fue valorado en el sitio por cuerpos de emergencia sin requerir traslado hospitalario, en tanto que el tránsito vehicular permanece detenido mientras grúas realizan los trabajos de rescate, con presencia de la Policía Estatal y la Guardia Nacional."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-09T14:06:15+00:00",
-      "fbPostId": "1702980446226659_122099728143576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-735-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-735-1.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
