@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-13T06:12:14+00:00"
+    "updatedAt": "2026-12-13T06:33:16+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,30 @@
         {
           "type": "image",
           "url": "/media/post-1210-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1181,
+      "slug": "joven-de-19-anos-es-localizada-sin-vida-en-vivienda-de-el-jicote-1181",
+      "title": "Joven de 19 años es localizada sin vida en vivienda de El Jicote, Tepic",
+      "lead": "Una joven de 19 años, identificada como Rosa María García López, fue localizada sin vida la mañana del sábado 12 de diciembre al interior de una vivienda ubicada a un costado de la carretera federal 15 Tepic-Mazatlán,...",
+      "paragraphs": [
+        "Una joven de 19 años, identificada como Rosa María García López, fue localizada sin vida la mañana del sábado 12 de diciembre al interior de una vivienda ubicada a un costado de la carretera federal 15 Tepic-Mazatlán, a la altura del poblado El Jicote, en el municipio de Tepic. Elementos de la Policía Municipal acudieron al sitio alrededor de las 09:31 horas tras un reporte al número de emergencias 911 sobre una persona inconsciente.",
+        "La pareja sentimental de la joven indicó que desde el día anterior presentaba fiebre, tos y, por la mañana, fuertes dolores en el cuerpo y la espalda. Según su testimonio, salió un momento y al volver su hijo de cuatro años le avisó que su madre se había desmayado, percatándose de que ya no respondía al intentar auxiliarla. Paramédicos del Grupo Operativo de Emergencias Médicas (GOEM) confirmaron el deceso, mientras que personal de la Fiscalía General del Estado y un médico legista realizaron las diligencias, estableciendo como probable causa de mu3rt3 un paro cardiorrespiratorio de origen natural."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-13T06:33:16+00:00",
+      "fbPostId": "1702980446226659_122103097899576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1181-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1181-1.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4512,26 +4536,6 @@
         {
           "type": "image",
           "url": "/media/post-662-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 660,
-      "slug": "movilidad-nayarit-prepara-sistema-para-validar-credenciales-y-av-660",
-      "title": "Movilidad Nayarit prepara sistema para validar credenciales y avanzar al modelo ruta-empresa",
-      "lead": "Tras la reciente reforma aprobada, la Secretaría de Movilidad de Nayarit implementará un sistema de monitoreo y validación de credenciales para la tarifa especial del transporte público, según informó la titular de la...",
-      "paragraphs": [
-        "Tras la reciente reforma aprobada, la Secretaría de Movilidad de Nayarit implementará un sistema de monitoreo y validación de credenciales para la tarifa especial del transporte público, según informó la titular de la dependencia, Sistiel Karime Buhaya Lora. El objetivo es prevenir el uso de documentos irregulares y evitar que la validación dependa exclusivamente del criterio de los operadores.",
-        "La dependencia cuenta con un plazo de 90 días para presentar el modelo de operación, periodo durante el cual las credenciales estudiantiles actuales se mantendrán vigentes mientras se unifica el sistema. Asimismo, la estrategia contempla impulsar la transición del esquema tradicional \"hombre-camión\" al modelo ruta-empresa, manteniendo la coordinación con comités ciudadanos para optimizar la cobertura en las colonias de Tepic."
-      ],
-      "category": "comunidad",
-      "publishedAt": "2026-12-08T19:34:55+00:00",
-      "fbPostId": "1702980446226659_122099047581576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-660-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
