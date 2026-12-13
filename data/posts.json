@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-13T10:24:14+00:00"
+    "updatedAt": "2026-12-13T10:45:14+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,26 @@
         {
           "type": "image",
           "url": "/media/post-1210-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1200,
+      "slug": "villa-hidalgo-conmemora-peregrinacion-guadalupana-dentro-de-su-f-1200",
+      "title": "Villa Hidalgo conmemora peregrinación guadalupana dentro de su feria patronal",
+      "lead": "En la localidad de Villa Hidalgo, ubicada en el municipio de Santiago Ixcuintla, Nayarit, se llevó a cabo una peregrinación nocturna en honor a la Santísima Virgen de Guadalupe como parte de las celebraciones por el 6...",
+      "paragraphs": [
+        "En la localidad de Villa Hidalgo, ubicada en el municipio de Santiago Ixcuintla, Nayarit, se llevó a cabo una peregrinación nocturna en honor a la Santísima Virgen de Guadalupe como parte de las celebraciones por el 60 aniversario de la feria local, reuniendo a numerosos habitantes y fieles a lo largo de las calles para presenciar el recorrido y las danzas tradicionales.",
+        "El contingente, integrado por grupos de danzantes con indumentaria típica y elementos religiosos, avanzó escoltado por unidades de tránsito municipal hasta llegar a la parroquia de la comunidad."
+      ],
+      "category": "cultura",
+      "publishedAt": "2026-12-13T10:45:14+00:00",
+      "fbPostId": "1702980446226659_122103274881576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1200-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4501,26 +4521,6 @@
         {
           "type": "image",
           "url": "/media/post-706-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 702,
-      "slug": "carambola-en-la-avenida-de-los-insurgentes-de-tepic-deja-tres-le-702",
-      "title": "Carambola en la avenida De los Insurgentes de Tepic deja tres lesionados",
-      "lead": "Un aparatoso accidente vial de carambola que involucró a tres vehículos se registró sobre la avenida De los Insurgentes, casi esquina con la avenida Gobernadores, en la ciudad de Tepic, Nayarit. En el percance partici...",
-      "paragraphs": [
-        "Un aparatoso accidente vial de carambola que involucró a tres vehículos se registró sobre la avenida De los Insurgentes, casi esquina con la avenida Gobernadores, en la ciudad de Tepic, Nayarit. En el percance participaron un automóvil Nissan de color azul, una camioneta Volkswagen blanca y un camión repartidor de la empresa Coca-Cola, dejando como saldo tres personas lesionadas.",
-        "Tras el impacto múltiple, elementos de la Policía Estatal y de la Policía Vial acudieron al lugar para atender la emergencia, brindar auxilio a los afectados y efectuar el cierre temporal de la circulación en el sentido hacia el centro de la ciudad mientras se realizaban las labores de atención."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-09T01:25:33+00:00",
-      "fbPostId": "1702980446226659_122099239227576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-702-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
