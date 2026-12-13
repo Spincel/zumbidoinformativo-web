@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-13T09:00:15+00:00"
+    "updatedAt": "2026-12-13T09:21:14+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,26 @@
         {
           "type": "image",
           "url": "/media/post-1210-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1194,
+      "slug": "en-las-proximas-horas-ingresara-un-sistema-frontal-y-su-masa-de-1194",
+      "title": "En las próximas horas ingresará un sistema frontal y su masa de aire polar...",
+      "lead": "IMPORTANTE | En las próximas horas ingresará un sistema frontal y su masa de aire polar; provocará lluvias y rachas de viento. De acuerdo con un análisis meteorológico, a partir del 13 de diciembre se pronostica el in...",
+      "paragraphs": [
+        "IMPORTANTE | En las próximas horas ingresará un sistema frontal y su masa de aire polar; provocará lluvias y rachas de viento. De acuerdo con un análisis meteorológico, a partir del 13 de diciembre se pronostica el ingreso del nuevo #FrenteFrío12 en la región norte del país, impulsado por una masa de aire polar. El sistema frontal y su masa de aire se desplazarán hacia el noreste, oriente y parte del sureste del país, provocando: - Temperaturas frías - Lluvias fuertes - Rachas de viento - Nieblas en zonas altas ¿Dónde se concentrarán dichos efectos? La masa de aire frío se internará gradualmente a través del norte, noreste y oriente del país, específicamente en #Chihuahua, #Coahuila, #NuevoLeón, #Tamaulipas, #SanLuisPotosí y #Veracruz, provocando temperaturas muy frías a frescas. Sin embargo, no se descarta que el aire frío logre escurrirse hacia el bajío y centro del país, favoreciendo el registro de temperaturas frías a frescas.",
+        "En cuanto a las precipitaciones, estas serán más limitadas. De acuerdo con el análisis meteorológico, los mayores efectos se concentrarán en el oriente y sureste, estimando acumulados de entre 15 y 30 mm, sin descartar máximos de 50 mm o superiores en sectores de #Veracruz, #Oaxaca (norte), #Tabasco, #Chiapas (norte), #Campeche, #Yucatán y #QuintanaRoo. La mayor actividad de inestabilidad se concentrará entre el lunes 14 y el miércoles 16 de diciembre."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-13T09:21:14+00:00",
+      "fbPostId": "1702980446226659_122103218781576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1194-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4510,38 +4530,6 @@
         {
           "type": "image",
           "url": "/media/post-682-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 679,
-      "slug": "camioneta-cae-a-zanja-en-la-carretera-federal-15-a-la-altura-de-679",
-      "title": "Camioneta cae a zanja en la carretera federal 15 a la altura de San Cayetano",
-      "lead": "Una camioneta de color gris salió de la cinta asfáltica y terminó dentro de una zanja sobre la carretera federal 15, en el kilómetro 217 y a la altura de la colonia Guadalupe, en la localidad de San Cayetano, municipi...",
-      "paragraphs": [
-        "Una camioneta de color gris salió de la cinta asfáltica y terminó dentro de una zanja sobre la carretera federal 15, en el kilómetro 217 y a la altura de la colonia Guadalupe, en la localidad de San Cayetano, municipio de Tepic. El vehículo circulaba con dirección a la capital nayarita cuando el conductor perdió el control y se desvió del camino, lo que dejó únicamente daños materiales.",
-        "Elementos de la Policía Estatal de Caminos acudieron al lugar para tomar conocimiento del percance vial, mientras que el personal de grúas se encargó de realizar las maniobras necesarias para el rescate de la unidad."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-08T20:52:23+00:00",
-      "fbPostId": "1702980446226659_122099101173576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-679-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-679-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-679-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-679-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
