@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-13T07:36:14+00:00"
+    "updatedAt": "2026-12-13T07:57:14+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,26 @@
         {
           "type": "image",
           "url": "/media/post-1210-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1190,
+      "slug": "bendicen-el-centro-de-futbol-antonio-echevarria-dominguez-1190",
+      "title": "Bendicen el Centro de Fútbol Antonio Echevarría Domínguez",
+      "lead": "El Centro de Fútbol \"Antonio Echevarría Domínguez\", nueva casa de los Tigres de Álica, fue bendecido antes de la final disputada entre las selecciones de México y El Salvador.",
+      "paragraphs": [
+        "El Centro de Fútbol \"Antonio Echevarría Domínguez\", nueva casa de los Tigres de Álica, fue bendecido antes de la final disputada entre las selecciones de México y El Salvador.",
+        "¿Cuál es tu análisis tras este resultado? Déjalo en los comentarios."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-13T07:57:14+00:00",
+      "fbPostId": "1702980446226659_122103152325576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1190-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4515,26 +4535,6 @@
         {
           "type": "image",
           "url": "/media/post-667-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 666,
-      "slug": "movimiento-ciudadano-y-levantate-nayarit-formalizan-alianza-y-an-666",
-      "title": "Movimiento Ciudadano y ¡Levántate Nayarit! formalizan alianza y anuncian precandidatura de Gustavo Ayón",
-      "lead": "Los partidos Movimiento Ciudadano (MC) y ¡Levántate Nayarit! (LN) concretaron una alianza política mediante la cual distribuirán de manera proporcional las candidaturas a presidencias municipales, diputaciones y regid...",
-      "paragraphs": [
-        "Los partidos Movimiento Ciudadano (MC) y ¡Levántate Nayarit! (LN) concretaron una alianza política mediante la cual distribuirán de manera proporcional las candidaturas a presidencias municipales, diputaciones y regidurías conforme a la ley.",
-        "Durante el anuncio, realizado en conferencia de prensa, se confirmó también que Gustavo Ayón se registrará la próxima semana como precandidato a gobernador de Nayarit."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-08T19:54:01+00:00",
-      "fbPostId": "1702980446226659_122099062653576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-666-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
