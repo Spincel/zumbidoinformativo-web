@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-13T06:54:14+00:00"
+    "updatedAt": "2026-12-13T07:15:14+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,26 @@
         {
           "type": "image",
           "url": "/media/post-1210-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1189,
+      "slug": "dif-nayarit-entrega-apoyos-en-especie-a-artesanos-de-la-cultura-1189",
+      "title": "DIF Nayarit entrega apoyos en especie a artesanos de la cultura local",
+      "lead": "La doctora Beatriz Estrada Martínez, presidenta del Sistema DIF Nayarit, encabezó la entrega de apoyos en especie destinados a artesanas y artesanos de la entidad, con el objetivo de fortalecer su trabajo y su economí...",
+      "paragraphs": [
+        "La doctora Beatriz Estrada Martínez, presidenta del Sistema DIF Nayarit, encabezó la entrega de apoyos en especie destinados a artesanas y artesanos de la entidad, con el objetivo de fortalecer su trabajo y su economía, además de contribuir a que sus tradiciones sigan vivas.",
+        "Durante el evento, celebrado en un espacio institucional con muestras de cultura y tradiciones locales, se destacó la importancia de respaldar el talento creativo de hombres y mujeres dedicados a preservar su identidad a través de obras artesanales, dotándolos de herramientas e insumos necesarios para su producción."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-13T07:15:14+00:00",
+      "fbPostId": "1702980446226659_122103122931576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1189-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4515,26 +4535,6 @@
         {
           "type": "image",
           "url": "/media/post-664-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 663,
-      "slug": "instalaran-pabellon-gratuito-nayarit-produce-en-la-feria-naviden-663",
-      "title": "Instalarán pabellón gratuito 'Nayarit Produce' en la Feria Navideña para impulsar a emprendedores",
-      "lead": "Del 13 de diciembre al 6 de enero, emprendedores y productores nayaritas contarán con el pabellón gratuito e itinerante “Nayarit Produce” en la Feria Navideña, informó el secretario de Desarrollo Económico y Social, C...",
-      "paragraphs": [
-        "Del 13 de diciembre al 6 de enero, emprendedores y productores nayaritas contarán con el pabellón gratuito e itinerante “Nayarit Produce” en la Feria Navideña, informó el secretario de Desarrollo Económico y Social, César Octavio Lara Fonseca. El espacio se ubicará del lado izquierdo del acceso por Rey Nayar y ofrecerá 12 lugares por semana, con al menos 36 participantes confirmados para las primeras tres semanas.",
-        "El pabellón integrará productos frescos como coco, aguacate, piña y café, además de alimentos procesados, prestadores de servicios y productores serranos del programa Sembrando Vida que ofrecerán miel, chile chiltepín y especias. Las personas interesadas en ocupar los espacios disponibles aún pueden realizar su registro en la avenida Insurgentes 854."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-08T19:53:44+00:00",
-      "fbPostId": "1702980446226659_122099062467576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-663-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
