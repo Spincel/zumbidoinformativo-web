@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-13T20:03:14+00:00"
+    "updatedAt": "2026-12-13T20:13:13+00:00"
   },
   "posts": [
+    {
+      "id": 1239,
+      "slug": "samuel-garcia-niega-congelamiento-de-cuentas-y-muestra-documento-1239",
+      "title": "Samuel García niega congelamiento de cuentas y muestra documento de la ASF",
+      "lead": "📰 Zumbido Noticias",
+      "paragraphs": [
+        "📰 Zumbido Noticias",
+        "El gobernador de Nuevo León, Samuel García Sepúlveda, rechazó que sus cuentas bancarias se encuentren congeladas y, bajo la frase \"papelito habla\", mostró un documento de la Auditoría Superior de la Federación (ASF) con el que aseguró haber atendido tres observaciones sobre la fiscalización de la Cuenta Pública 2025. El mandatario explicó que su administración respondió dentro del plazo establecido y presumió que este periodo ha sido el de menor cantidad de observaciones en su gestión, detallando que recibió únicamente tres pliegos de un presupuesto total de 170 mil millones de pesos.",
+        "Con esta postura, el titular del Ejecutivo estatal respondió a las versiones sobre un supuesto bloqueo de sus recursos financieros, mientras la atención permanece centrada en las aclaraciones presentadas ante la autoridad fiscalizadora."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-13T20:13:13+00:00",
+      "fbPostId": "1702980446226659_122103755871576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1239-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1231,
       "slug": "incierta-la-permanencia-de-los-jaguares-en-tepic-ante-malos-resu-1231",
@@ -4471,26 +4492,6 @@
         {
           "type": "image",
           "url": "/media/post-751-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 750,
-      "slug": "cierran-paso-vehicular-en-la-autopista-tepicpuerto-vallarta-por-750",
-      "title": "Cierran paso vehicular en la autopista Tepic–Puerto Vallarta por accidente en Bahía de Banderas",
-      "lead": "Se reporta el cierre total del paso vehicular en la carretera federal 200D (autopista Tepic–Puerto Vallarta), específicamente a la altura del kilómetro 115, en el tramo que comprende de El Monteón hacia Bucerías, dent...",
-      "paragraphs": [
-        "Se reporta el cierre total del paso vehicular en la carretera federal 200D (autopista Tepic–Puerto Vallarta), específicamente a la altura del kilómetro 115, en el tramo que comprende de El Monteón hacia Bucerías, dentro del municipio de Bahía de Banderas.",
-        "La interrupción de la circulación obedece a un accidente que invade ambos carriles de la vía. Las autoridades competentes se encuentran en el lugar para brindar la atención correspondiente, por lo que se exhorta a los automovilistas a extremar precauciones, respetar los señalamientos viales y no exceder los límites de velocidad."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-09T16:15:55+00:00",
-      "fbPostId": "1702980446226659_122099824953576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-750-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
