@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-13T05:51:14+00:00"
+    "updatedAt": "2026-12-13T06:12:14+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,27 @@
         {
           "type": "image",
           "url": "/media/post-1210-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1179,
+      "slug": "zumbido-sucesos-rectora-de-la-uan-solicita-dialogo-legislativo-t-1179",
+      "title": "🚨 Zumbido Sucesos: Rectora de la UAN solicita diálogo legislativo tras resolución judicial y reto financiero",
+      "lead": "Durante una intervención pública, Norma Liliana Galván Meza, rectora de la Universidad Autónoma de Nayarit (UAN), abordó la situación financiera e institucional de la casa de estudios tras las resoluciones de la Supre...",
+      "paragraphs": [
+        "Durante una intervención pública, Norma Liliana Galván Meza, rectora de la Universidad Autónoma de Nayarit (UAN), abordó la situación financiera e institucional de la casa de estudios tras las resoluciones de la Suprema Corte de Justicia de la Nación respecto al impuesto especial destinado a la institución. La rectora señaló que la universidad respeta las determinaciones del máximo tribunal bajo el principio de estado de derecho, advirtiendo que el impacto afecta directamente a becas, infraestructura, investigación, deporte, cultura y las condiciones de estudio de la comunidad universitaria.",
+        "Asimismo, Galván Meza solicitó a las y los diputados la apertura de un espacio de diálogo serio y técnico para construir una ruta de financiamiento estable y sostenible, y enfatizó: “No pedimos privilegios, pedimos condiciones para cumplirle a las familias nayaritas”.",
+        "¿Cuál es tu análisis tras este resultado? Déjalo en los comentarios."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-13T06:12:14+00:00",
+      "fbPostId": "1702980446226659_122103085731576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1179-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4511,27 +4532,6 @@
         {
           "type": "image",
           "url": "/media/post-660-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 659,
-      "slug": "atienden-salud-y-procesos-legales-en-penales-de-nayarit-con-nuev-659",
-      "title": "Atienden salud y procesos legales en penales de Nayarit con nuevo dormitorio",
-      "lead": "La directora general de Prevención y Reinserción en Nayarit, Jazmín Burbón Ochoa, informó que se da atención oportuna a las inquietudes en los centros penitenciarios del estado, enfocándose en salud y seguimiento lega...",
-      "paragraphs": [
-        "La directora general de Prevención y Reinserción en Nayarit, Jazmín Burbón Ochoa, informó que se da atención oportuna a las inquietudes en los centros penitenciarios del estado, enfocándose en salud y seguimiento legal. Explicó que se realizan consultas médicas generales y traslados diarios a especialidades junto con el IMSS-Bienestar y la Secretaría de Salud.",
-        "Asimismo, destacó que desde hace más de un mes opera un nuevo dormitorio tipo comunidad terapéutica para 300 internos próximos a compurgar su pena, lo cual se suma al anuncio federal sobre la construcción de un nuevo penal en la entidad.",
-        "¿Ya aplicabas este tip o conoces otro mejor? Cuéntanos en los comentarios."
-      ],
-      "category": "consejo",
-      "publishedAt": "2026-12-08T19:13:23+00:00",
-      "fbPostId": "1702980446226659_122099035089576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-659-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
