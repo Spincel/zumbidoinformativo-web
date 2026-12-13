@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-13T20:55:14+00:00"
+    "updatedAt": "2026-12-13T21:16:15+00:00"
   },
   "posts": [
     {
@@ -84,6 +84,26 @@
         {
           "type": "image",
           "url": "/media/post-1229-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1225,
+      "slug": "zumbido-sucesos-activan-fichas-de-busqueda-para-localizar-a-dos-1225",
+      "title": "🚨 Zumbido Sucesos: Activan fichas de búsqueda para localizar a dos extranjeros desaparecidos en ruta Tepic-San Blas",
+      "lead": "La Comisión Estatal de Búsqueda de Personas de Nayarit activó fichas de búsqueda para localizar a Émeline Verstraeten, de 30 años, y a Renaud Bulpa, de 28 años, ciudadanos extranjeros de quienes no se sabe nada desde...",
+      "paragraphs": [
+        "La Comisión Estatal de Búsqueda de Personas de Nayarit activó fichas de búsqueda para localizar a Émeline Verstraeten, de 30 años, y a Renaud Bulpa, de 28 años, ciudadanos extranjeros de quienes no se sabe nada desde el pasado viernes 11 de diciembre de 2026. De acuerdo con la información oficial, ambos fueron vistos por última vez en la Central de Autobuses de Tepic al abordar un autobús con destino al municipio de San Blas, perdiéndose su rastro desde entonces.",
+        "Émeline es de complexión delgada, tez blanca, cabello rubio, largo y liso, y ojos azules; el día de su desaparición vestía un suéter guinda. Por su parte, Renaud cuenta con complexión delgada, tez blanca, cabello castaño claro y ojos color miel, y vestía una sudadera guinda, short caqui oscuro y tenis negros. Las autoridades solicitan el apoyo de la ciudadanía y ponen a disposición los teléfonos 311-216-14-01 y 311-269-33-91, así como el correo electrónico cebp@nayarit.gob.mx, para recibir cualquier información que ayude a su localización."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-13T21:16:15+00:00",
+      "fbPostId": "1702980446226659_122103795873576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1225-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4459,26 +4479,6 @@
         {
           "type": "image",
           "url": "/media/post-755-1.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 754,
-      "slug": "captan-objeto-volador-no-identificado-sobrevolando-la-ciudad-de-754",
-      "title": "Captan objeto volador no identificado sobrevolando la ciudad de Tepic",
-      "lead": "Un objeto volador no identificado fue captado en video durante la madrugada de este miércoles mientras sobrevolaba la ciudad de Tepic, generando expectación por los movimientos que realizó en el cielo de la capital na...",
-      "paragraphs": [
-        "Un objeto volador no identificado fue captado en video durante la madrugada de este miércoles mientras sobrevolaba la ciudad de Tepic, generando expectación por los movimientos que realizó en el cielo de la capital nayarita. El avistamiento mostró una extraña trayectoria que inició en dirección al basurero de El Iztete y continuó hacia la salida a Guadalajara, con rumbo al volcán Sangangüey, donde finalmente se perdió de vista.",
-        "Durante el registro también se reportaron otras luces en el cielo. Este avistamiento se suma a una serie de reportes viralizados en las últimas semanas en México, donde ciudadanos han compartido videos de objetos con movimientos inusuales, sin que hasta el momento se cuente con información que permita determinar de qué se trataba."
-      ],
-      "category": "deportes",
-      "publishedAt": "2026-12-09T17:18:19+00:00",
-      "fbPostId": "1702980446226659_122099867295576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-754-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
