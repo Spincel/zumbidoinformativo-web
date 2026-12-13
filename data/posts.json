@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-13T08:18:20+00:00"
+    "updatedAt": "2026-12-13T08:39:14+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,26 @@
         {
           "type": "image",
           "url": "/media/post-1210-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1192,
+      "slug": "anuncian-gran-final-de-concurso-de-canto-en-la-colonia-nuevo-mex-1192",
+      "title": "Anuncian gran final de concurso de canto en la colonia Nuevo México de Santiago",
+      "lead": "El municipio de Santiago se alista para celebrar este día a las 8:00 de la noche la gran final del concurso de canto en el Santuario de la Virgen de Guadalupe, situado en la colonia Nuevo México.",
+      "paragraphs": [
+        "El municipio de Santiago se alista para celebrar este día a las 8:00 de la noche la gran final del concurso de canto en el Santuario de la Virgen de Guadalupe, situado en la colonia Nuevo México.",
+        "Durante el evento se entregarán regalos especiales gracias a la participación de patrocinadores locales y habrá una premiación en efectivo por parte del comité Guadalupano destinada a los tres primeros lugares del certamen."
+      ],
+      "category": "comunidad",
+      "publishedAt": "2026-12-13T08:39:14+00:00",
+      "fbPostId": "1702980446226659_122103186117576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1192-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4523,30 +4543,6 @@
         {
           "type": "image",
           "url": "/media/post-677-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 672,
-      "slug": "rescatan-a-hombre-de-la-cajuela-y-detienen-a-cuatro-personas-en-672",
-      "title": "Rescatan a hombre de la cajuela y detienen a cuatro personas en Bahía de Banderas",
-      "lead": "Una fuerte movilización policial en la localidad de San José del Valle, municipio de Bahía de Banderas, derivó en el rescate de un hombre que era transportado en la cajuela de un automóvil Volkswagen Jetta color gris,...",
-      "paragraphs": [
-        "Una fuerte movilización policial en la localidad de San José del Valle, municipio de Bahía de Banderas, derivó en el rescate de un hombre que era transportado en la cajuela de un automóvil Volkswagen Jetta color gris, y en la detención de cuatro personas. El operativo se activó tras una llamada al 911 que alertó sobre una presunta privación ilegal de la libertad.",
-        "Las corporaciones de seguridad interceptaron el vehículo con dos tripulantes y aseguraron a dos motociclistas que presuntamente escoltaban la unidad. Versiones preliminares señalan que la víctima, quien presentaba huellas de golpes y recibió atención médica en el lugar, habría sido agredida y obligada a subir al vehículo por el supuesto robo de una herramienta. Los cuatro detenidos y los vehículos quedaron a disposición de la autoridad competente para el esclarecimiento de los hechos."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-08T20:11:06+00:00",
-      "fbPostId": "1702980446226659_122099073579576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-672-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-672-1.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
