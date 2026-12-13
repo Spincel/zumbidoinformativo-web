@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-13T19:21:17+00:00"
+    "updatedAt": "2026-12-13T19:42:15+00:00"
   },
   "posts": [
     {
@@ -63,6 +63,26 @@
         {
           "type": "image",
           "url": "/media/post-1229-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1218,
+      "slug": "fuerte-accidente-tipo-carambola-en-cruce-de-avenida-flores-magon-1218",
+      "title": "Fuerte accidente tipo carambola en cruce de avenida Flores Magón y Santa Teresita",
+      "lead": "Un fuerte accidente tipo carambola se registró en el cruce de la avenida Flores Magón y Santa Teresita, un percance presuntamente provocado por un conductor que se encontraba en estado de ebriedad.",
+      "paragraphs": [
+        "Un fuerte accidente tipo carambola se registró en el cruce de la avenida Flores Magón y Santa Teresita, un percance presuntamente provocado por un conductor que se encontraba en estado de ebriedad.",
+        "El choque múltiple involucró a varios automóviles particulares que sufrieron daños materiales considerables y quedaron a la orilla de la vialidad, mientras fragmentos de carrocería quedaron esparcidos sobre el pavimento y el tráfico continuó circulando con precaución por el carril contiguo."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-13T19:42:15+00:00",
+      "fbPostId": "1702980446226659_122103726609576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1218-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4471,26 +4491,6 @@
         {
           "type": "image",
           "url": "/media/post-749-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 743,
-      "slug": "tortilleria-san-martin-celebra-16-anos-de-servicio-en-tepic-743",
-      "title": "Tortillería San Martín celebra 16 años de servicio en Tepic",
-      "lead": "Tortillería San Martín conmemora 16 años de trayectoria ofreciendo tortillas recién hechas y elaboradas con materia prima de calidad para las familias de Tepic, Nayarit. El establecimiento cuenta con maquinaria especi...",
-      "paragraphs": [
-        "Tortillería San Martín conmemora 16 años de trayectoria ofreciendo tortillas recién hechas y elaboradas con materia prima de calidad para las familias de Tepic, Nayarit. El establecimiento cuenta con maquinaria especializada para la producción automatizada de tortillas, asegurando un proceso eficiente desde su elaboración hasta el empaque a cargo de su personal.",
-        "Para atender a sus clientes, el negocio dispone de dos ubicaciones en la capital nayarita: la sucursal López Mateos, situada en el número 120 entre Rayón y Victoria, colonia López Mateos, y la sucursal La Cantera, ubicada en la calle Ignacio Jacobo Ríos esquina con Humberto Vidal, en la colonia La Antorcha del Ejido La Cantera."
-      ],
-      "category": "comunidad",
-      "publishedAt": "2026-12-09T14:50:01+00:00",
-      "fbPostId": "1702980446226659_122099755953576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-743-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
