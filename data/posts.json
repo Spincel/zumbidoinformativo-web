@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-13T11:27:13+00:00"
+    "updatedAt": "2026-12-13T11:48:14+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,27 @@
         {
           "type": "image",
           "url": "/media/post-1210-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1205,
+      "slug": "hacienda-analiza-congelar-cuentas-de-samuel-garcia-y-mantiene-bl-1205",
+      "title": "Hacienda analiza congelar cuentas de Samuel García y mantiene bloqueadas las de Rubén Rocha Moya",
+      "lead": "La Secretaría de Hacienda analiza congelar las cuentas bancarias de Samuel García, gobernador de Nuevo León.",
+      "paragraphs": [
+        "La Secretaría de Hacienda analiza congelar las cuentas bancarias de Samuel García, gobernador de Nuevo León.",
+        "Por otra parte, las cuentas de Rubén Rocha Moya, gobernador con licencia de Sinaloa, se encuentran bloqueadas desde el mes de mayo.",
+        "Un tema clave para el país. ¿Cuál es tu punto de vista?"
+      ],
+      "category": "nacional",
+      "publishedAt": "2026-12-13T11:48:14+00:00",
+      "fbPostId": "1702980446226659_122103320883576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1205-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4501,26 +4522,6 @@
         {
           "type": "image",
           "url": "/media/post-714-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 712,
-      "slug": "celebran-peregrinacion-a-la-virgen-de-guadalupe-en-la-presa-naya-712",
-      "title": "Celebran peregrinación a la Virgen de Guadalupe en La Presa, Nayarit",
-      "lead": "Feligreses llevaron a cabo la peregrinación con destino a la iglesia de la Virgen de Guadalupe, en la localidad de La Presa, Nayarit. Como parte de la festividad, se contó con la participación de un carro alegórico pa...",
-      "paragraphs": [
-        "Feligreses llevaron a cabo la peregrinación con destino a la iglesia de la Virgen de Guadalupe, en la localidad de La Presa, Nayarit. Como parte de la festividad, se contó con la participación de un carro alegórico patrocinado por Antojitos La Jarocha, del mismo poblado, el cual fue presentado en agradecimiento a las bendiciones recibidas.",
-        "La celebración religiosa y comunitaria contempla además la quema de un castillo y un ambiente de alegría entre los asistentes."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-09T01:59:57+00:00",
-      "fbPostId": "1702980446226659_122099258361576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-712-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
