@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-13T18:03:52+00:00"
+    "updatedAt": "2026-12-13T18:15:53+00:00"
   },
   "posts": [
+    {
+      "id": 1230,
+      "slug": "tragedia-en-el-nayar-accidente-de-autobus-deja-7-personas-sin-vi-1230",
+      "title": "Tragedia en El Nayar: Accidente de autobús deja 7 personas sin vida y 27 lesionadas",
+      "lead": "Un accidente de autobús registrado en el municipio de El Nayar, Nayarit, dejó un saldo preliminar de siete personas fallecidas y 27 lesionadas, según informaron autoridades estatales.",
+      "paragraphs": [
+        "Un accidente de autobús registrado en el municipio de El Nayar, Nayarit, dejó un saldo preliminar de siete personas fallecidas y 27 lesionadas, según informaron autoridades estatales.",
+        "En la unidad viajaban 35 pasajeros en total; sin embargo, tras el percance, una persona aún no ha sido localizada mientras continúan las labores de información en desarrollo."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-13T18:15:53+00:00",
+      "fbPostId": "1702980446226659_122103657633576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1230-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1229,
       "slug": "tragedia-en-el-nayar-accidente-de-autobus-deja-7-muertos-y-27-le-1229",
@@ -4455,30 +4475,6 @@
         {
           "type": "image",
           "url": "/media/post-735-1.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 734,
-      "slug": "volcadura-de-trailer-interrumpe-la-circulacion-en-la-carretera-f-734",
-      "title": "Volcadura de tráiler interrumpe la circulación en la carretera federal 15",
-      "lead": "En el tramo Peñas–Puerta Colorada de la carretera federal 15 libre México–Nogales, pasando el crucero hacia Ruiz, se registró la salida de camino y volcadura de un tráiler que al parecer transportaba jitomate, lo que...",
-      "paragraphs": [
-        "En el tramo Peñas–Puerta Colorada de la carretera federal 15 libre México–Nogales, pasando el crucero hacia Ruiz, se registró la salida de camino y volcadura de un tráiler que al parecer transportaba jitomate, lo que interrumpió la circulación vehicular.",
-        "El operador fue valorado en el sitio por cuerpos de emergencia sin requerir traslado hospitalario, mientras que el tránsito permanece detenido debido a los trabajos de rescate con grúas, en el lugar se encuentran elementos de la Policía Estatal y la Guardia Nacional."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-09T05:58:41+00:00",
-      "fbPostId": "1702980446226659_122099398317576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-734-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-734-1.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
