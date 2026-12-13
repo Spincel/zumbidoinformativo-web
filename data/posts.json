@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-13T11:06:15+00:00"
+    "updatedAt": "2026-12-13T11:27:13+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,26 @@
         {
           "type": "image",
           "url": "/media/post-1210-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1204,
+      "slug": "zumbido-sucesos-fuerte-operativo-conjunto-moviliza-la-zona-de-ix-1204",
+      "title": "🚨 Zumbido Sucesos: Fuerte operativo conjunto moviliza la zona de Ixcuintla",
+      "lead": "Un fuerte operativo coordinado entre fuerzas militares, federales y estatales mantiene sitiada la zona de la calle prolongación Jiménez, a la altura del motel Ixcuintla. En el lugar se encuentran desplegados un camión...",
+      "paragraphs": [
+        "Un fuerte operativo coordinado entre fuerzas militares, federales y estatales mantiene sitiada la zona de la calle prolongación Jiménez, a la altura del motel Ixcuintla. En el lugar se encuentran desplegados un camión del Ejército, camionetas artilladas de la Guardia Nacional, así como elementos de la Policía Estatal y de la Fiscalía del Estado de Nayarit.",
+        "La movilización, que lleva cerca de dos horas en el área, ha causado gran expectación entre los vecinos. Hasta el momento, no se ha informado la situación que prevalece en el cateo y operativo desplegado en dicho punto."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-13T11:27:13+00:00",
+      "fbPostId": "1702980446226659_122103303711576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1204-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4501,26 +4521,6 @@
         {
           "type": "image",
           "url": "/media/post-712-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 711,
-      "slug": "devuelven-mobiliario-del-balneario-el-salto-a-comuneros-de-puert-711",
-      "title": "Devuelven mobiliario del balneario El Salto a comuneros de Puerta de Platanares en Ruiz",
-      "lead": "La Fiscalía General del Estado de Nayarit hizo entrega formal de 250 mesas y 1,038 sillas de plástico a los comuneros de Puerta de Platanares, mobiliario perteneciente al balneario El Salto, ubicado en el municipio de...",
-      "paragraphs": [
-        "La Fiscalía General del Estado de Nayarit hizo entrega formal de 250 mesas y 1,038 sillas de plástico a los comuneros de Puerta de Platanares, mobiliario perteneciente al balneario El Salto, ubicado en el municipio de Ruiz, el cual se encontraba bajo resguardo oficial. La entrega se llevó a cabo el pasado 7 de diciembre y fue recibida por los comuneros junto con su mesa directiva, encabezada por Faustino Rodríguez Hernández, presidente del Comisariado de Bienes Comunales, derivado de una de las cuatro carpetas de investigación iniciadas por el presunto delito de robo calificado en agravio de la comunidad, existiendo además otros procesos pendientes ante el Juzgado Penal Acusatorio con sede en Santiago Ixcuintla.",
-        "Tras la restitución de los bienes, los representantes comunitarios expresaron su agradecimiento a la fiscal del estado, Elvia Lusmila Heredia, y al gobernador de Nayarit, Miguel Ángel Navarro Quintero, por su disposición para favorecer el diálogo y la concertación. Asimismo, la mesa directiva manifestó su confianza en que el balneario El Salto logre reabrir sus puertas para la próxima temporada vacacional de verano, al tiempo que reiteraron su exigencia de que se aplique el Estado de Derecho y se garantice justicia y respeto a los derechos de los comuneros."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-09T01:54:27+00:00",
-      "fbPostId": "1702980446226659_122099253627576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-711-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
