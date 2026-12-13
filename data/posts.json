@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-13T00:39:14+00:00"
+    "updatedAt": "2026-12-13T01:00:14+00:00"
   },
   "posts": [
+    {
+      "id": 1168,
+      "slug": "realizan-peregrinacion-en-honor-a-la-virgen-de-guadalupe-en-tecu-1168",
+      "title": "Realizan peregrinación en honor a la Virgen de Guadalupe en Tecuala",
+      "lead": "Una peregrinación en honor a la Virgen de Guadalupe recorrió diversas calles y barrios del municipio de Tecuala, en la zona norte de Nayarit, con la participación activa de los transportistas locales.",
+      "paragraphs": [
+        "Una peregrinación en honor a la Virgen de Guadalupe recorrió diversas calles y barrios del municipio de Tecuala, en la zona norte de Nayarit, con la participación activa de los transportistas locales.",
+        "Durante el trayecto, las calles se llenaron de fieles que acompañaron carros alegóricos decorados con motivos religiosos, imágenes de la Virgen y danzas tradicionales con la asistencia de familias enteras. La procesión estuvo encabezada por vehículos agrícolas adornados, carros con representaciones y contingentes a pie que portaban estandartes y ofrendas florales en señal de devoción."
+      ],
+      "category": "cultura",
+      "publishedAt": "2026-12-13T01:00:14+00:00",
+      "fbPostId": "1702980446226659_122102934615576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1168-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1164,
       "slug": "bailazo-de-cierre-de-fiestas-reune-a-cientos-en-villa-hidalgo-1164",
@@ -4506,26 +4526,6 @@
         {
           "type": "image",
           "url": "/media/post-648-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 641,
-      "slug": "inician-transmisiones-informativas-desde-la-capital-nayarita-641",
-      "title": "Inician transmisiones informativas desde la capital nayarita",
-      "lead": "Desde la ciudad de Tepic, Nayarit, se llevó a cabo una transmisión en vivo para ofrecer los pormenores de una conferencia de prensa convocada este día.",
-      "paragraphs": [
-        "Desde la ciudad de Tepic, Nayarit, se llevó a cabo una transmisión en vivo para ofrecer los pormenores de una conferencia de prensa convocada este día.",
-        "El encuentro con los medios locales permitió dar a conocer diversos posicionamientos y anuncios relevantes directamente desde el territorio nayarita."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-08T17:15:17+00:00",
-      "fbPostId": "1702980446226659_122098961949576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-641-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
