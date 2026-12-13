@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-13T09:42:14+00:00"
+    "updatedAt": "2026-12-13T10:03:15+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,26 @@
         {
           "type": "image",
           "url": "/media/post-1210-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1196,
+      "slug": "culmina-el-novenario-en-honor-a-la-virgen-de-guadalupe-en-santia-1196",
+      "title": "Culmina el Novenario en honor a la Virgen de Guadalupe en Santiago",
+      "lead": "Este día se realiza la última peregrinación del Novenario en honor a la Virgen de Guadalupe, partiendo desde la Presa Nayarit.",
+      "paragraphs": [
+        "Este día se realiza la última peregrinación del Novenario en honor a la Virgen de Guadalupe, partiendo desde la Presa Nayarit.",
+        "En esta jornada, todos los barrios desfilan para dar por concluidas estas festividades en la Iglesia de la Santa Patrona \"La Virgen de Guadalupe\"."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-13T10:03:15+00:00",
+      "fbPostId": "1702980446226659_122103247653576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1196-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4501,35 +4521,6 @@
         {
           "type": "image",
           "url": "/media/post-692-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 683,
-      "slug": "motociclista-derrapa-y-es-auxiliado-en-el-boulevard-tepic-xalisc-683",
-      "title": "Motociclista derrapa y es auxiliado en el boulevard Tepic-Xalisco",
-      "lead": "Un motociclista recibió atención médica oportuna tras sufrir un derrape mientras circulaba por el boulevard Tepic-Xalisco, de acuerdo con la información emitida por la Secretaría de Seguridad y Protección Ciudadana de...",
-      "paragraphs": [
-        "Un motociclista recibió atención médica oportuna tras sufrir un derrape mientras circulaba por el boulevard Tepic-Xalisco, de acuerdo con la información emitida por la Secretaría de Seguridad y Protección Ciudadana de Nayarit.",
-        "En el sitio, personal del Grupo de Atención Médica Táctica (GAMT) se encargó de estabilizar y valorar al lesionado, labor que realizaron en coordinación con paramédicos de la Cruz Roja Mexicana, quienes finalmente concretaron su traslado a un hospital.",
-        "Un tema clave para el país. ¿Cuál es tu punto de vista?"
-      ],
-      "category": "nacional",
-      "publishedAt": "2026-12-08T21:32:17+00:00",
-      "fbPostId": "1702980446226659_122099124627576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-683-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-683-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-683-2.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
