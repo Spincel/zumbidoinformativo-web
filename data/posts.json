@@ -4,9 +4,38 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-13T17:24:35+00:00"
+    "updatedAt": "2026-12-13T17:47:14+00:00"
   },
   "posts": [
+    {
+      "id": 1212,
+      "slug": "en-las-proximas-horas-ingresara-un-sistema-frontal-y-su-masa-de-1212",
+      "title": "En las próximas horas ingresará un sistema frontal y su masa de aire polar; provocará lluvias y rachas de viento",
+      "lead": "De acuerdo con un análisis meteorológico, a partir del 13 de diciembre se pronostica el ingreso del nuevo #FrenteFrío12 en la región norte del país, impulsado por una masa de aire polar.",
+      "paragraphs": [
+        "De acuerdo con un análisis meteorológico, a partir del 13 de diciembre se pronostica el ingreso del nuevo #FrenteFrío12 en la región norte del país, impulsado por una masa de aire polar.",
+        "El sistema frontal y su masa de aire se desplazarán hacia el noreste, oriente y parte del sureste del país, provocando:",
+        "- Temperaturas frías",
+        "- Lluvias fuertes",
+        "- Rachas de viento",
+        "- Nieblas en zonas altas",
+        "¿Dónde se concentrarán dichos efectos?",
+        "La masa de aire frío se internará gradualmente a través del norte, noreste y oriente del país, específicamente en #Chihuahua, #Coahuila, #NuevoLeón, #Tamaulipas, #SanLuisPotosí y #Veracruz, provocando temperaturas muy frías a frescas.",
+        "Sin embargo, no se descarta que el aire frío logre escurrirse hacia el bajío y centro del país, favoreciendo el registro de temperaturas frías a frescas.",
+        "En cuanto a las precipitaciones, estas serán más limitadas. De acuerdo con el análisis meteorológico, los mayores efectos se concentrarán en el oriente y sureste, estimando acumulados de entre 15 y 30 mm, sin descartar máximos de 50 mm o superiores en sectores de #Veracruz, #Oaxaca (norte), #Tabasco, #Chiapas (norte), #Campeche, #Yucatán y #QuintanaRoo.",
+        "La mayor actividad de inestabilidad se concentrará entre el lunes 14 y el miércoles 16 de diciembre."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-13T17:47:14+00:00",
+      "fbPostId": "1702980446226659_122103634575576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1212-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1211,
       "slug": "santiago-en-redes-on-reels-1211",
@@ -4462,26 +4491,6 @@
         {
           "type": "image",
           "url": "/media/post-729-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 727,
-      "slug": "mujer-resulta-lesionada-tras-derrapar-en-motocicleta-en-xalisco-727",
-      "title": "Mujer resulta lesionada tras derrapar en motocicleta en Xalisco",
-      "lead": "Una mujer de 31 años, identificada como Amalia Guadalupe “N”, resultó lesionada tras sufrir una caída en motocicleta en la intersección de las calles Xalapa y José María Mercado, en la ciudad de Xalisco.",
-      "paragraphs": [
-        "Una mujer de 31 años, identificada como Amalia Guadalupe “N”, resultó lesionada tras sufrir una caída en motocicleta en la intersección de las calles Xalapa y José María Mercado, en la ciudad de Xalisco.",
-        "Paramédicos de Protección Civil Municipal acudieron al lugar para brindarle los primeros auxilios al presentar golpes contusos y una lesión en la muñeca izquierda, efectuando posteriormente su traslado a un hospital local, mientras que las autoridades correspondientes tomaron conocimiento del percance."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-09T04:36:40+00:00",
-      "fbPostId": "1702980446226659_122099358681576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-727-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
