@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-12T23:57:14+00:00"
+    "updatedAt": "2026-12-13T00:18:15+00:00"
   },
   "posts": [
+    {
+      "id": 1163,
+      "slug": "a-25-anos-del-fobaproa-el-rescate-bancario-que-se-convirtio-en-d-1163",
+      "title": "A 25 años del Fobaproa: el rescate bancario que se convirtió en deuda pública",
+      "lead": "El 12 de diciembre de 1998, durante el gobierno del presidente Ernesto Zedillo, la Cámara de Diputados aprobó la Ley de Protección al Ahorro Bancario, permitiendo que los compromisos del rescate bancario se convirtier...",
+      "paragraphs": [
+        "El 12 de diciembre de 1998, durante el gobierno del presidente Ernesto Zedillo, la Cámara de Diputados aprobó la Ley de Protección al Ahorro Bancario, permitiendo que los compromisos del rescate bancario se convirtieran en obligaciones respaldadas por recursos públicos. La medida contó con el respaldo mayoritario de los partidos PRI y PAN, en un contexto donde miles de familias mexicanas enfrentaban deudas impagables, pérdida de viviendas y el cierre de sus negocios tras la crisis económica de 1994.",
+        "Aunque el argumento oficial fue evitar el colapso del sistema bancario y proteger los ahorros ciudadanos, la decisión generó una amplia controversia debido a que las instituciones bancarias recibieron el rescate mientras la carga financiera recayó sobre los contribuyentes y las finanzas públicas, consolidándose como uno de los episodios más cuestionados de los gobiernos priistas y de la historia económica nacional."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-13T00:18:15+00:00",
+      "fbPostId": "1702980446226659_122102915913576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1163-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1162,
       "slug": "asf-solicita-bloqueo-de-cuentas-a-los-gobernadores-samuel-garcia-1162",
@@ -4506,27 +4526,6 @@
         {
           "type": "image",
           "url": "/media/post-636-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 634,
-      "slug": "localizan-sin-vida-a-velador-de-la-tercera-edad-en-pleno-centro-634",
-      "title": "Localizan sin vida a velador de la tercera edad en pleno centro de Tepic",
-      "lead": "Un hombre de la tercera edad, que se desempeñaba como vigilante nocturno, perdió la vida dentro de un local comercial situado en la intersección de la avenida México y la calle Allende, en la zona centro de la capital...",
-      "paragraphs": [
-        "Un hombre de la tercera edad, que se desempeñaba como vigilante nocturno, perdió la vida dentro de un local comercial situado en la intersección de la avenida México y la calle Allende, en la zona centro de la capital nayarita.",
-        "El hallazgo se produjo tras una llamada al servicio de emergencias 911, lo que movilizó a los agentes de la Policía Municipal hacia el establecimiento para atender la contingencia y delimitar el perímetro con cintas restrictivas.",
-        "Datos obtenidos en el sitio señalan que el octogenario quedó tendido en el pavimento del inmueble durante el transcurso de la noche, siendo localizado posteriormente sin signos vitales por las corporaciones de seguridad."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-08T16:57:50+00:00",
-      "fbPostId": "1702980446226659_122098949097576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-634-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
