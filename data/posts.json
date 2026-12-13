@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-13T08:39:14+00:00"
+    "updatedAt": "2026-12-13T09:00:15+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,26 @@
         {
           "type": "image",
           "url": "/media/post-1210-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1193,
+      "slug": "dif-nayarit-entrega-apoyos-en-especie-a-artesanas-y-artesanos-de-1193",
+      "title": "DIF Nayarit entrega apoyos en especie a artesanas y artesanos del estado",
+      "lead": "La doctora Beatriz Estrada Martínez, presidenta del Sistema DIF Nayarit, entregó apoyos en especie destinados a fortalecer el trabajo y la economía de las artesanas y los artesanos de la entidad.",
+      "paragraphs": [
+        "La doctora Beatriz Estrada Martínez, presidenta del Sistema DIF Nayarit, entregó apoyos en especie destinados a fortalecer el trabajo y la economía de las artesanas y los artesanos de la entidad.",
+        "Con esta entrega, el organismo busca contribuir a que las tradiciones del sector artesanal del estado sigan vivas y continúe impulsándose su talento."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-13T09:00:15+00:00",
+      "fbPostId": "1702980446226659_122103202785576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1193-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4522,27 +4542,6 @@
         {
           "type": "image",
           "url": "/media/post-679-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 677,
-      "slug": "niega-policia-de-tepic-proteger-camioneta-sospechosa-durante-blo-677",
-      "title": "Niega Policía de Tepic proteger camioneta sospechosa durante bloqueos",
-      "lead": "El director de la Policía Municipal de Tepic, José de Jesús Ibarra, rechazó las acusaciones sobre una supuesta protección a una camioneta sospechosa que circuló frente a elementos de seguridad durante los recientes bl...",
-      "paragraphs": [
-        "El director de la Policía Municipal de Tepic, José de Jesús Ibarra, rechazó las acusaciones sobre una supuesta protección a una camioneta sospechosa que circuló frente a elementos de seguridad durante los recientes bloqueos registrados en el estado el pasado martes, asegurando que nunca supieron quién viajaba en el vehículo.",
-        "El funcionario explicó que la unidad transitaba a exceso de velocidad y que, al detectarla, se solicitó apoyo por radio a las patrullas desplegadas en la ciudad, priorizando la vigilancia de los accesos y la protección de la ciudadanía para evitar que los bloqueos llegaran a las calles de la capital.",
-        "Asimismo, Ibarra indicó que los elementos municipales intervinieron de inmediato para evitar que un intento de bloqueo en las inmediaciones de Plaza Forum se agravara. El funcionario reconoció que posteriormente la Policía Estatal y la Marina realizaron una intervención de mayor alcance, al tiempo que defendió el trabajo de su corporación y aseguró que se mantuvo alerta ante el riesgo para las familias de Tepic."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-08T20:47:21+00:00",
-      "fbPostId": "1702980446226659_122099097717576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-677-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
