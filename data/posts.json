@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-13T07:57:14+00:00"
+    "updatedAt": "2026-12-13T08:18:20+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,38 @@
         {
           "type": "image",
           "url": "/media/post-1210-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1191,
+      "slug": "mexico-sub-16-se-corona-en-la-copa-4-naciones-en-nayarit-1191",
+      "title": "México Sub-16 se corona en la Copa 4 Naciones en Nayarit",
+      "lead": "La selección mexicana Sub-16 conquistó el título de la Copa 4 Naciones \"Antonio Echevarría Domínguez\" tras golear 4-0 a El Salvador en la gran final disputada en el municipio de Xalisco, Nayarit.",
+      "paragraphs": [
+        "La selección mexicana Sub-16 conquistó el título de la Copa 4 Naciones \"Antonio Echevarría Domínguez\" tras golear 4-0 a El Salvador en la gran final disputada en el municipio de Xalisco, Nayarit.",
+        "El conjunto dirigido por el nayarita Yasser Corona cerró una destacada participación en el torneo al acumular tres victorias, nueve goles a favor y cero en contra."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-13T08:18:20+00:00",
+      "fbPostId": "1702980446226659_122103174249576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1191-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1191-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1191-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1191-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4515,26 +4547,6 @@
         {
           "type": "image",
           "url": "/media/post-672-1.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 667,
-      "slug": "egresados-del-tecnologico-de-tepic-desarrollan-sistema-de-cobro-667",
-      "title": "Egresados del Tecnológico de Tepic desarrollan sistema de cobro y GPS para transporte público",
-      "lead": "Egresados de la carrera de Ingeniería en Mecatrónica del Instituto Tecnológico de Tepic desarrollaron un sistema integral de cobro automatizado y monitoreo GPS para unidades del transporte público. El proyecto, que co...",
-      "paragraphs": [
-        "Egresados de la carrera de Ingeniería en Mecatrónica del Instituto Tecnológico de Tepic desarrollaron un sistema integral de cobro automatizado y monitoreo GPS para unidades del transporte público. El proyecto, que comenzó como trabajo de titulación y fue puesto a prueba en camiones de la ruta Progreso 5, fue elaborado durante cerca de dos años por Francisco Campos y compañeros de su generación.",
-        "El sistema opera mediante alcancía, tarjeta y, próximamente, tecnología NFC desde teléfonos celulares. Asimismo, contempla una tarjeta estudiantil única avalada por las escuelas para evitar el uso de credenciales falsas, todo con un costo de producción menor a los 200 mil pesos que cuestan los sistemas comerciales actuales."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-08T19:54:11+00:00",
-      "fbPostId": "1702980446226659_122099062767576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-667-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
