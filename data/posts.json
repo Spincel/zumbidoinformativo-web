@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-14T22:17:50+00:00"
+    "updatedAt": "2026-12-14T23:16:16+00:00"
   },
   "posts": [
+    {
+      "id": 1340,
+      "slug": "zumbido-noticias-preven-temporal-invernal-para-el-occidente-baji-1340",
+      "title": "📰 Zumbido Noticias: Prevén temporal invernal para el occidente, bajío y centro de México",
+      "lead": "En los próximos días podría establecerse un temporal invernal en el occidente, bajío y centro de México, de acuerdo con un análisis meteorológico que indica que hacia el final de la semana podría desarrollarse una baj...",
+      "paragraphs": [
+        "En los próximos días podría establecerse un temporal invernal en el occidente, bajío y centro de México, de acuerdo con un análisis meteorológico que indica que hacia el final de la semana podría desarrollarse una baja presión en niveles medios y altos de la troposfera frente a las costas del occidente del país, con el potencial de favorecer la activación de la corriente subtropical.",
+        "La circulación y el desplazamiento de este sistema podrían propiciar lluvias, nubosidad densa, descenso de temperatura y caída de nieve en zonas altas. Por el momento, se mantiene una vigilancia sobre dichas regiones, por lo que se recomienda a la población mantenerse atenta a las próximas actualizaciones."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-14T23:16:16+00:00",
+      "fbPostId": "1702980446226659_122104999017576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1340-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1310,
       "slug": "alejandro-galvan-renuncia-a-la-jefatura-de-gabinete-del-ayuntami-1310",
@@ -4495,26 +4515,6 @@
         {
           "type": "image",
           "url": "/media/post-800-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 799,
-      "slug": "zumbido-sucesos-detienen-en-tepic-a-agustin-n-por-robo-calificad-799",
-      "title": "🚨 Zumbido Sucesos: Detienen en Tepic a Agustín “N” por robo calificado a empresa",
-      "lead": "Elementos de la Agencia de Investigación Criminal, adscritos a la Fiscalía General del Estado de Nayarit, ejecutaron una orden de aprehensión en la localidad 5 de Mayo, ubicada en el municipio de Tepic, en contra de A...",
-      "paragraphs": [
-        "Elementos de la Agencia de Investigación Criminal, adscritos a la Fiscalía General del Estado de Nayarit, ejecutaron una orden de aprehensión en la localidad 5 de Mayo, ubicada en el municipio de Tepic, en contra de Agustín “N”. Lo anterior por su probable participación en hechos señalados por la ley como delito de robo calificado, cometido en agravio del patrimonio de la empresa Productos Empacados Barajas Aldays, S. de R.L. de C.V.",
-        "Tras su captura, el detenido quedó a disposición del Juez de Control del Juzgado de Primera Instancia del Sistema Penal Acusatorio y Oral, con sede en la ciudad de Tepic, autoridad que lo requiere para determinar su situación jurídica conforme a los principios de legalidad, presunción de inocencia y debido proceso."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-09T22:04:19+00:00",
-      "fbPostId": "1702980446226659_122100037779576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-799-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
