@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-14T02:57:30+00:00"
+    "updatedAt": "2026-12-14T03:10:50+00:00"
   },
   "posts": [
+    {
+      "id": 1242,
+      "slug": "zumbido-noticias-mantiene-marisol-contreras-recorridos-por-comun-1242",
+      "title": "📰 Zumbido Noticias: Mantiene Marisol Contreras recorridos por comunidades de Santiago Ixcuintla",
+      "lead": "La diputada local Marisol Contreras continúa con sus visitas a cada rincón de Santiago Ixcuintla para llevar el mensaje de defensa de la transformación y la soberanía, además de escuchar de viva voz las necesidades de...",
+      "paragraphs": [
+        "La diputada local Marisol Contreras continúa con sus visitas a cada rincón de Santiago Ixcuintla para llevar el mensaje de defensa de la transformación y la soberanía, además de escuchar de viva voz las necesidades de los habitantes en cada ejido y comunidad del municipio.",
+        "En su carácter de aspirante a coordinar los trabajos de defensa de la transformación y soberanía en la demarcación, la originaria de Estación Yago ha encabezado encuentros informativos en la región de las haciendas, Yago, La Presa, Villa Hidalgo, la cabecera municipal y diversas localidades, donde dialoga con ciudadanos, representantes comunitarios y liderazgos. Durante las reuniones aborda temas de organización del movimiento, la importancia de la unidad y la atención a las inquietudes familiares, reiterando su compromiso con el contacto directo y los principios del movimiento, mientras entre sus simpatizantes resuena la consigna ¡En Santiago es tiempo de mujeres!"
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-14T03:10:50+00:00",
+      "fbPostId": "1702980446226659_122104005789576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1242-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1242-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1242-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1242-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1239,
       "slug": "samuel-garcia-niega-congelamiento-de-cuentas-y-muestra-documento-1239",
@@ -4469,26 +4501,6 @@
         {
           "type": "image",
           "url": "/media/post-768-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 765,
-      "slug": "comparten-el-standing-de-la-liga-real-camaronera-de-beisbol-765",
-      "title": "Comparten el standing de la Liga Real Camaronera de Béisbol",
-      "lead": "El profesor Rey David Ponce hizo llegar el standing correspondiente a la Liga Real Camaronera de béisbol, destacada como una de las competencias más tradicionales y fuertes del municipio.",
-      "paragraphs": [
-        "El profesor Rey David Ponce hizo llegar el standing correspondiente a la Liga Real Camaronera de béisbol, destacada como una de las competencias más tradicionales y fuertes del municipio.",
-        "El circuito deportivo cuenta con la participación de excelentes peloteros de la región, además de la incorporación de sus respectivos refuerzos."
-      ],
-      "category": "deportes",
-      "publishedAt": "2026-12-09T17:45:36+00:00",
-      "fbPostId": "1702980446226659_122099883741576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-765-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
