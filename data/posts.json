@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-13T21:37:13+00:00"
+    "updatedAt": "2026-12-14T02:57:30+00:00"
   },
   "posts": [
     {
@@ -24,6 +24,38 @@
         {
           "type": "image",
           "url": "/media/post-1239-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1233,
+      "slug": "tragedia-en-la-sierra-del-nayar-camion-se-queda-sin-frenos-en-la-1233",
+      "title": "Tragedia en la sierra del Nayar: camión se queda sin frenos en la carretera Ruíz - Zacatecas",
+      "lead": "Un accidente registrado la mañana de este día en la carretera Ruíz - Zacatecas dejó un saldo de una persona fallecida y 15 lesionadas, de las cuales tres se reportan en estado grave. Los hechos ocurrieron cuando un ca...",
+      "paragraphs": [
+        "Un accidente registrado la mañana de este día en la carretera Ruíz - Zacatecas dejó un saldo de una persona fallecida y 15 lesionadas, de las cuales tres se reportan en estado grave. Los hechos ocurrieron cuando un camión proveniente de Tepic y con destino a Jesús María, en el municipio Del Nayar, se quedó sin frenos en la bajada del Puente Agua Fría.",
+        "De acuerdo con la información disponible, el chófer de la unidad realizó maniobras en el descenso para evitar una tragedia mayor, logrando salvar numerosas vidas humanas a pesar del fatal desenlace."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-14T02:57:30+00:00",
+      "fbPostId": "1702980446226659_122103997653576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1233-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1233-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1233-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1233-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4457,26 +4489,6 @@
         {
           "type": "image",
           "url": "/media/post-765-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 758,
-      "slug": "detienen-en-ahuacatlan-a-carlos-n-alias-el-chino-vinculado-a-est-758",
-      "title": "Detienen en Ahuacatlán a Carlos \"N\", alias \"El Chino\", vinculado a estructura criminal",
-      "lead": "Durante la conferencia de prensa matutina encabezada por la presidenta de México, Claudia Sheinbaum Pardo, el secretario de Seguridad y Protección Ciudadana, Omar García Harfuch, informó sobre la detención de Carlos A...",
-      "paragraphs": [
-        "Durante la conferencia de prensa matutina encabezada por la presidenta de México, Claudia Sheinbaum Pardo, el secretario de Seguridad y Protección Ciudadana, Omar García Harfuch, informó sobre la detención de Carlos Alberto «N», alias «El Chino», en el municipio de Ahuacatlán, Nayarit, señalado como presunto integrante de un grupo delictivo con presencia en la región.",
-        "Este resultado forma parte del trabajo coordinado entre las instituciones federales y estatales, dentro de la estrategia nacional de seguridad. El Gobierno de Nayarit, que encabeza el gobernador Miguel Ángel Navarro Quintero, mantiene la colaboración con el Gobierno de México para combatir el delito y proteger a las familias nayaritas."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-09T18:19:46+00:00",
-      "fbPostId": "1702980446226659_122099902569576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-758-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
