@@ -4,9 +4,37 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-14T14:56:07+00:00"
+    "updatedAt": "2026-12-14T14:56:22+00:00"
   },
   "posts": [
+    {
+      "id": 1258,
+      "slug": "cruz-azul-se-corona-bicampeon-al-vencer-a-chivas-1258",
+      "title": "Cruz Azul se corona bicampeón al vencer a Chivas",
+      "lead": "Cruz Azul se convirtió esta noche en bicampeón del torneo tras dejar en el campo al conjunto de las Chivas.",
+      "paragraphs": [
+        "Cruz Azul se convirtió esta noche en bicampeón del torneo tras dejar en el campo al conjunto de las Chivas.",
+        "Con este resultado, la Máquina consumó el campeonato en una definición donde superó al Rebaño Sagrado."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-14T14:56:22+00:00",
+      "fbPostId": "1702980446226659_122104580151576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1258-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1258-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1258-2.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1249,
       "slug": "aseguran-tractocamion-con-casi-media-tonelada-de-metanfetamina-e-1249",
@@ -4502,26 +4530,6 @@
         {
           "type": "image",
           "url": "/media/post-785-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 784,
-      "slug": "anuncian-en-nayarit-contenidos-anticorrupcion-en-escuelas-y-oper-784",
-      "title": "Anuncian en Nayarit contenidos anticorrupción en escuelas y operativos en ventanillas para enero",
-      "lead": "El secretario ejecutivo del Sistema Local Anticorrupción de Nayarit, Juan Carlos Alvarado, anunció la presentación de una propuesta educativa permanente en coordinación con SEPEN, SEP, universidades y escuelas particu...",
-      "paragraphs": [
-        "El secretario ejecutivo del Sistema Local Anticorrupción de Nayarit, Juan Carlos Alvarado, anunció la presentación de una propuesta educativa permanente en coordinación con SEPEN, SEP, universidades y escuelas particulares, además de un convenio con la UIPE para fortalecer la capacitación institucional.",
-        "Asimismo, advirtió que pese al avance en los indicadores del INEGI, persisten focos de atención en trámites de ventanilla y alcoholímetros en municipios como Tepic, Bahía de Banderas y Compostela, motivo por el cual en enero desplegarán una campaña preventiva y exhortaron a la población a denunciar o documentar intentos de extorsión."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-09T19:34:31+00:00",
-      "fbPostId": "1702980446226659_122099944773576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-784-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
