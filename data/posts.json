@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-14T03:10:50+00:00"
+    "updatedAt": "2026-12-14T14:55:46+00:00"
   },
   "posts": [
+    {
+      "id": 1245,
+      "slug": "masa-de-aire-polar-del-frente-frio-12-provocara-temperaturas-de-1245",
+      "title": "Masa de aire polar del Frente Frío 12 provocará temperaturas de hasta -10°C en el norte y noroeste de México",
+      "lead": "La masa de aire polar asociada al Frente Frío 12 generará condiciones de ambiente frío a helado durante esta noche y las primeras horas del 14 de diciembre en el norte y noroeste del territorio nacional. Las regiones...",
+      "paragraphs": [
+        "La masa de aire polar asociada al Frente Frío 12 generará condiciones de ambiente frío a helado durante esta noche y las primeras horas del 14 de diciembre en el norte y noroeste del territorio nacional. Las regiones más afectadas serán el norte de Sonora, Chihuahua, Durango y el norte de Coahuila, donde se estiman temperaturas mínimas de entre 5 y -5 grados Celsius, con posibilidad de registrar hasta -10 grados Celsius en zonas rurales y montañosas.",
+        "Asimismo, se pronostican valores mínimos de entre 5 y 10 grados Celsius para Baja California, el resto de Sonora, el norte y centro de Baja California Sur, el norte y centro de Sinaloa, Zacatecas, el resto de Coahuila, el norte de Nuevo León, el norte de San Luis Potosí y Aguascalientes, mientras que en el resto del país no se espera un descenso térmico significativo."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-14T14:55:46+00:00",
+      "fbPostId": "1702980446226659_122104578255576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1245-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1245-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1245-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1245-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1242,
       "slug": "zumbido-noticias-mantiene-marisol-contreras-recorridos-por-comun-1242",
@@ -4480,27 +4512,6 @@
         {
           "type": "image",
           "url": "/media/post-771-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 768,
-      "slug": "localizan-a-hombre-sin-vida-y-en-estado-de-descomposicion-en-tep-768",
-      "title": "Localizan a hombre sin vida y en estado de descomposición en Tepic",
-      "lead": "📣 La Audiencia Zumba",
-      "paragraphs": [
-        "📣 La Audiencia Zumba",
-        "Una movilización de corporaciones policiacas se registró durante la madrugada de este miércoles 9 de diciembre, luego de que vecinos reportaran fuertes olores provenientes de una vivienda ubicada sobre la calle 21 de Febrero, casi en su cruce con Manuel Lozada, en la colonia Lomas de la Laguna, en Tepic.",
-        "Elementos de la Policía Municipal ingresaron al domicilio y localizaron el cuerpo sin vida de un hombre de 36 años, identificado como Christian Ramón Navarro Santiago, el cual presentaba un avanzado estado de descomposición. Hasta el momento, las autoridades no han informado las causas del fallecimiento, por lo que serán las instancias correspondientes las encargadas de realizar las investigaciones."
-      ],
-      "category": "comunidad",
-      "publishedAt": "2026-12-09T18:40:49+00:00",
-      "fbPostId": "1702980446226659_122099913771576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-768-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
