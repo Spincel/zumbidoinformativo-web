@@ -4,9 +4,42 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-14T14:56:22+00:00"
+    "updatedAt": "2026-12-14T14:56:53+00:00"
   },
   "posts": [
+    {
+      "id": 1260,
+      "slug": "oscar-alexis-tolentino-gana-automovil-en-la-inauguracion-de-carn-1260",
+      "title": "Óscar Alexis Tolentino gana automóvil en la inauguración de Carnes Selectas Nayarit en Mazatlán",
+      "lead": "📣 La Audiencia Zumba",
+      "paragraphs": [
+        "📣 La Audiencia Zumba",
+        "Durante la gran apertura de la quinta sucursal de Carnes Selectas Nayarit en Mazatlán —que representa la unidad número 28 de la empresa, ubicada en la calle Aquiles Serdán #1216 Sur, esquina con Mariano Escobedo en la colonia Centro—, Óscar Alexis Tolentino resultó ganador de un automóvil último modelo con el boleto #1016.",
+        "El ganador, originario de la colonia Villas del Sol e hijo del conocido \"Profe Tole\" de la UAS, obtuvo su premio durante el cierre de la celebración realizada este domingo 13 de diciembre, evento que contó con música en vivo, promociones especiales y una alta participación de las familias mazatlecas."
+      ],
+      "category": "comunidad",
+      "publishedAt": "2026-12-14T14:56:53+00:00",
+      "fbPostId": "1702980446226659_122104581111576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1260-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1260-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1260-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1260-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1258,
       "slug": "cruz-azul-se-corona-bicampeon-al-vencer-a-chivas-1258",
@@ -4510,26 +4543,6 @@
         {
           "type": "image",
           "url": "/media/post-788-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 785,
-      "slug": "companias-artisticas-de-danza-de-paraguay-y-chile-se-presentan-e-785",
-      "title": "Compañías artísticas de danza de Paraguay y Chile se presentan en Santiago Ixcuintla",
-      "lead": "Las Compañías Artísticas de Danza de Paraguay y Chile realizan una visita al municipio de Santiago Ixcuintla.",
-      "paragraphs": [
-        "Las Compañías Artísticas de Danza de Paraguay y Chile realizan una visita al municipio de Santiago Ixcuintla.",
-        "El encuentro cultural contempla una presentación previa en el Teatro Ixcuintla, antes de su actuación estelar en la plaza principal programada para las 7:00 de la noche."
-      ],
-      "category": "cultura",
-      "publishedAt": "2026-12-09T19:06:25+00:00",
-      "fbPostId": "1702980446226659_122099928393576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-785-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
