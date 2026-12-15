@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T15:28:42+00:00"
+    "updatedAt": "2026-12-15T15:49:41+00:00"
   },
   "posts": [
+    {
+      "id": 1362,
+      "slug": "don-miguel-cardona-se-encuentra-internado-en-el-imss-bienestar-t-1362",
+      "title": "Don Miguel Cardona se encuentra internado en el IMSS Bienestar tras sufrir una caída",
+      "lead": "Don Miguel Cardona se encuentra hospitalizado en las instalaciones del IMSS Bienestar tras haber sufrido una caída.",
+      "paragraphs": [
+        "Don Miguel Cardona se encuentra hospitalizado en las instalaciones del IMSS Bienestar tras haber sufrido una caída.",
+        "Ante su situación actual, personal del centro médico realiza la búsqueda de sus familiares para brindar la atención y el seguimiento correspondiente.",
+        "¿Ya aplicabas este tip o conoces otro mejor? Cuéntanos en los comentarios."
+      ],
+      "category": "consejo",
+      "publishedAt": "2026-12-15T15:49:41+00:00",
+      "fbPostId": "1702980446226659_122105732523576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1362-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1357,
       "slug": "asegura-fgr-mas-de-4-mil-litros-de-probable-hidrocarburo-tras-ca-1357",
@@ -4462,26 +4483,6 @@
         {
           "type": "image",
           "url": "/media/post-915-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 914,
-      "slug": "sheinbaum-rechaza-senalamientos-de-marco-rubio-sobre-control-de-914",
-      "title": "Sheinbaum rechaza señalamientos de Marco Rubio sobre control de cárteles en México",
-      "lead": "La presidenta de México, Claudia Sheinbaum, respondió a los señalamientos del secretario de Estado de Estados Unidos, Marco Rubio, quien afirmó que existen regiones del país donde los grupos del crimen organizado tien...",
-      "paragraphs": [
-        "La presidenta de México, Claudia Sheinbaum, respondió a los señalamientos del secretario de Estado de Estados Unidos, Marco Rubio, quien afirmó que existen regiones del país donde los grupos del crimen organizado tienen mayor control que las propias autoridades. Durante sus declaraciones, Sheinbaum rechazó categóricamente esa postura y aseguró que no corresponde a la realidad que vive México, señalando de manera directa que \"no es cierto\".",
-        "Asimismo, sostuvo que el Gobierno federal actúa cuando detecta posibles vínculos entre autoridades y organizaciones criminales mediante investigaciones de la Fiscalía General de la República y el trabajo coordinado del Gabinete de Seguridad, afirmando que existen pruebas y resultados contra la corrupción y la colusión de servidores públicos con grupos delictivos para defender su estrategia de seguridad."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-10T17:48:27+00:00",
-      "fbPostId": "1702980446226659_122100751491576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-914-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
