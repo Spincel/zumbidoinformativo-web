@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T06:43:45+00:00"
+    "updatedAt": "2026-12-15T07:04:42+00:00"
   },
   "posts": [
+    {
+      "id": 1303,
+      "slug": "zumbido-consejos-sheinbaum-destaca-aporte-de-migrantes-y-coopera-1303",
+      "title": "💡 Zumbido Consejos: Sheinbaum destaca aporte de migrantes y cooperación en el G20",
+      "lead": "Durante su participación en la cumbre del G20, la presidenta Claudia Sheinbaum sostuvo que el desarrollo de los países no debe medirse únicamente por el tamaño de sus economías o el volumen de su comercio, sino por el...",
+      "paragraphs": [
+        "Durante su participación en la cumbre del G20, la presidenta Claudia Sheinbaum sostuvo que el desarrollo de los países no debe medirse únicamente por el tamaño de sus economías o el volumen de su comercio, sino por el bienestar y la calidad de vida de sus habitantes, ofreciendo un mensaje centrado en la cooperación internacional, la autodeterminación de los pueblos y la solución pacífica de controversias conforme a los principios constitucionales del país.",
+        "En su intervención, la mandataria reconoció de manera especial la contribución de las y los mexicanos que radican en Estados Unidos, a quienes describió como personas trabajadoras y emprendedoras que fortalecen aquella economía, respaldan a sus familias en México mediante el envío de remesas y construyen vínculos de amistad entre ambas naciones, señalando además que México y Estados Unidos representan un ejemplo de lo que se puede lograr mediante la cooperación bilateral.",
+        "Guarda este consejo y compártelo con alguien a quien le pueda servir hoy."
+      ],
+      "category": "consejo",
+      "publishedAt": "2026-12-15T07:04:42+00:00",
+      "fbPostId": "1702980446226659_122105280039576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1303-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1302,
       "slug": "sre-activa-protocolos-de-proteccion-ante-alerta-por-reclutamient-1302",
@@ -4456,38 +4477,6 @@
         {
           "type": "image",
           "url": "/media/post-838-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 837,
-      "slug": "realizan-marcha-en-tepic-para-exigir-justicia-por-personas-desap-837",
-      "title": "Realizan marcha en Tepic para exigir justicia por personas desaparecidas",
-      "lead": "Madres, padres, hermanas, hermanos, hijas e hijos marcharon por las calles de Tepic para exigir respuestas, justicia y que nadie más sea olvidado, portando fichas, fotografías y lanzando consignas.",
-      "paragraphs": [
-        "Madres, padres, hermanas, hermanos, hijas e hijos marcharon por las calles de Tepic para exigir respuestas, justicia y que nadie más sea olvidado, portando fichas, fotografías y lanzando consignas.",
-        "La movilización reunió a familias de Nayarit que continúan en la búsqueda de sus seres queridos, bajo la premisa de que buscar a quien falta es buscar a todos, hasta encontrarles."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-10T00:42:49+00:00",
-      "fbPostId": "1702980446226659_122100116073576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-837-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-837-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-837-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-837-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
