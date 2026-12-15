@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T05:19:41+00:00"
+    "updatedAt": "2026-12-15T05:40:41+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,26 @@
         {
           "type": "image",
           "url": "/media/post-1301-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1293,
+      "slug": "aseguran-motocicleta-con-reporte-de-robo-en-la-zona-centro-de-te-1293",
+      "title": "Aseguran motocicleta con reporte de robo en la zona centro de Tepic",
+      "lead": "Tepic, Nayarit; 13 de diciembre de 2026.- Durante un recorrido preventivo realizado en la zona centro de Tepic por la Base de Operaciones Interinstitucionales (B.O.I.) —conformada por la Secretaría de Seguridad y Prot...",
+      "paragraphs": [
+        "Tepic, Nayarit; 13 de diciembre de 2026.- Durante un recorrido preventivo realizado en la zona centro de Tepic por la Base de Operaciones Interinstitucionales (B.O.I.) —conformada por la Secretaría de Seguridad y Protección Ciudadana (SSPC), la Guardia Nacional y la Policía Municipal de Tepic—, elementos de seguridad atendieron un reporte sobre una motocicleta abandonada.",
+        "En el sitio, los agentes localizaron una unidad en color rojo con negro, sin placas de circulación y con daños en el área de encendido. Al verificar su número de serie en el departamento de robo de vehículos, se confirmó que contaba con reporte de robo vigentes, por lo que la motocicleta fue puesta a disposición de la autoridad competente."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-15T05:40:41+00:00",
+      "fbPostId": "1702980446226659_122105217885576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1293-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4472,26 +4492,6 @@
         {
           "type": "image",
           "url": "/media/post-832-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 829,
-      "slug": "ejecutan-orden-de-aprehension-en-tepic-por-el-delito-de-violenci-829",
-      "title": "Ejecutan orden de aprehensión en Tepic por el delito de violencia familiar",
-      "lead": "Elementos de la Agencia de Investigación Criminal cumplimentaron una orden de aprehensión en la ciudad de Tepic en contra de Pablo Alawin “N”, por su probable participación en hechos señalados por la ley como delitos...",
-      "paragraphs": [
-        "Elementos de la Agencia de Investigación Criminal cumplimentaron una orden de aprehensión en la ciudad de Tepic en contra de Pablo Alawin “N”, por su probable participación en hechos señalados por la ley como delitos de v10l3nc14 familiar, cometidos en agravio de una mujer de identidad reservada.",
-        "El imputado quedó a disposición del Juez de Control de Primera Instancia del Sistema Acusatorio y Oral con sede en Tepic, autoridad que será la encargada de determinar su situación jurídica conforme a los principios legales correspondientes."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-09T23:31:11+00:00",
-      "fbPostId": "1702980446226659_122100081543576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-829-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
