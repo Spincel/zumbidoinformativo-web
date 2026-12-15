@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T09:10:44+00:00"
+    "updatedAt": "2026-12-15T09:31:47+00:00"
   },
   "posts": [
+    {
+      "id": 1319,
+      "slug": "mantienen-operativos-de-vigilancia-y-seguridad-en-zonas-serranas-1319",
+      "title": "Mantienen operativos de vigilancia y seguridad en zonas serranas de Nayarit",
+      "lead": "El Gobierno del Estado, a través de la Secretaría de Seguridad y Protección Ciudadana, mantiene operativos de vigilancia y prevención en las zonas serranas de Nayarit, mediante la Policía Estatal en coordinación con e...",
+      "paragraphs": [
+        "El Gobierno del Estado, a través de la Secretaría de Seguridad y Protección Ciudadana, mantiene operativos de vigilancia y prevención en las zonas serranas de Nayarit, mediante la Policía Estatal en coordinación con el Ejército Mexicano, la Secretaría de Marina y la Guardia Nacional.",
+        "Estas acciones tienen como objetivo fortalecer la presencia institucional, preservar el orden y brindar seguridad a las familias nayaritas, mediante recorridos y labores coordinadas en las distintas localidades."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-15T09:31:47+00:00",
+      "fbPostId": "1702980446226659_122105391549576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1319-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1319-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1319-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1319-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1318,
       "slug": "claudia-sheinbaum-reconoce-aportacion-de-migrantes-mexicanos-en-1318",
@@ -4439,26 +4471,6 @@
         {
           "type": "image",
           "url": "/media/post-847-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 845,
-      "slug": "duelo-verbal-en-el-senado-norona-responde-a-anaya-tras-senalamie-845",
-      "title": "Duelo verbal en el Senado: Noroña responde a Anaya tras señalamientos",
-      "lead": "Durante una sesión en el pleno del Senado de la República, se registró un intenso intercambio de señalamientos entre legisladores durante el debate sobre la reforma a los seguros de gastos médicos mayores, momento en...",
-      "paragraphs": [
-        "Durante una sesión en el pleno del Senado de la República, se registró un intenso intercambio de señalamientos entre legisladores durante el debate sobre la reforma a los seguros de gastos médicos mayores, momento en el cual uno de los participantes calificó de \"cobarde\" a su contraparte desde la tribuna.",
-        "En respuesta a las alusiones, el senador interpelado rechazó los calificativos y respondió de manera enérgica al manifestar que no aceptaba insultos, señalando textualmente: \"Te retaría a un duelo si estuviéramos en el siglo XIX\". La discusión continuó con interrupciones y reclamos mutuos sobre el uso de la voz en el recinto legislativo."
-      ],
-      "category": "nacional",
-      "publishedAt": "2026-12-10T01:09:33+00:00",
-      "fbPostId": "1702980446226659_122100129189576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-845-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
