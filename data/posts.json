@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T13:22:41+00:00"
+    "updatedAt": "2026-12-15T13:43:47+00:00"
   },
   "posts": [
+    {
+      "id": 1350,
+      "slug": "zumbido-noticias-entregan-medalla-nayarit-a-la-investigacion-cie-1350",
+      "title": "📰 Zumbido Noticias: Entregan Medalla Nayarit a la Investigación Científica y Tecnológica",
+      "lead": "El gobernador de Nayarit, Miguel Ángel Navarro Quintero, acompañado por la presidenta del Sistema DIF Nayarit, Beatriz Estrada Martínez, entregó la Medalla Nayarit a la Investigación Científica y Tecnológica de las ed...",
+      "paragraphs": [
+        "El gobernador de Nayarit, Miguel Ángel Navarro Quintero, acompañado por la presidenta del Sistema DIF Nayarit, Beatriz Estrada Martínez, entregó la Medalla Nayarit a la Investigación Científica y Tecnológica de las ediciones 2025 y 2026. En la ceremonia se otorgaron cinco distinciones por cada edición, acompañadas de un estímulo económico de 50 mil pesos para cada galardonado, destacando la importancia de orientar la investigación a la solución de problemas sociales y la reducción de desigualdades.",
+        "Durante el evento, el mandatario estatal informó que, tras gestiones ante el Instituto Mexicano del Seguro Social (IMSS), se aceptó en principio convertir el Hospital de Especialidades IMSS Bienestar “Dr. Antonio González Guevara” en la segunda unidad de alta especialidad en cancerología del país, para brindar atención a toda la población sin importar su derechohabiencia, con el objetivo de consolidar al estado en materia de salud y servicios médicos especializados."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-15T13:43:47+00:00",
+      "fbPostId": "1702980446226659_122105594505576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1350-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1350-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1350-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1350-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1348,
       "slug": "celebran-el-primer-aniversario-del-salon-de-la-fama-en-santiago-1348",
@@ -4459,26 +4491,6 @@
         {
           "type": "image",
           "url": "/media/post-894-2.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 887,
-      "slug": "choque-contra-arbol-en-avenida-de-los-insurgentes-deja-lesionado-887",
-      "title": "Choque contra árbol en avenida de los Insurgentes deja lesionados",
-      "lead": "Un aparatoso accidente automovilístico ocurrió durante la noche sobre la avenida de los Insurgentes, entre Mazatlán y calle León, en las inmediaciones del parque de la Loma, tras el impacto de una camioneta pick-up de...",
-      "paragraphs": [
-        "Un aparatoso accidente automovilístico ocurrió durante la noche sobre la avenida de los Insurgentes, entre Mazatlán y calle León, en las inmediaciones del parque de la Loma, tras el impacto de una camioneta pick-up de color oscuro contra un árbol ubicado en el camellón central.",
-        "Elementos de protección civil, bomberos y paramédicos acudieron al lugar a bordo de unidades de emergencia y patrullas para brindar auxilio, realizar maniobras de rescate y trasladar a uno de los lesionados en camilla hacia una ambulancia, mientras que el percance vial fue atribuido preliminarmente al exceso de velocidad y a la falta de precaución al conducir sobre dicha vialidad."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-10T14:07:30+00:00",
-      "fbPostId": "1702980446226659_122100602325576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-887-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
