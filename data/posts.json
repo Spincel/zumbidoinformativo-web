@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T03:00:02+00:00"
+    "updatedAt": "2026-12-15T03:13:41+00:00"
   },
   "posts": [
     {
@@ -75,6 +75,26 @@
         {
           "type": "image",
           "url": "/media/post-1281-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1276,
+      "slug": "cae-en-michoacan-cesar-n-alias-el-guero-loco-presunto-lider-crim-1276",
+      "title": "Cae en Michoacán César “N”, alias “El Güero Loco”, presunto líder criminal y buscado por el FBI",
+      "lead": "Elementos de la Secretaría de la Defensa Nacional (Sedena) detuvieron este domingo 13 de diciembre a César “N”, alias “El Güero Loco” o “J3”, señalado como presunto líder de la célula criminal “Los Calaveras”, vincula...",
+      "paragraphs": [
+        "Elementos de la Secretaría de la Defensa Nacional (Sedena) detuvieron este domingo 13 de diciembre a César “N”, alias “El Güero Loco” o “J3”, señalado como presunto líder de la célula criminal “Los Calaveras”, vinculada al Cártel Jalisco Nueva Generación (CJNG). La captura se logró en el municipio de Marcos Castellanos, Michoacán, tras una persecución que concluyó en un choque luego de que el sospechoso y su acompañante, identificado como Kevin Michel “N”, intentaran escapar a bordo de un vehículo tipo Racer al percatarse de la presencia militar.",
+        "Ambos ocupantes resultaron lesionados durante el impacto y fueron trasladados a un hospital de la región para recibir atención médica. Posteriormente, mediante labores de inteligencia e investigación, la Fiscalía General del Estado de Michoacán estableció la verdadera identidad de César “N”, quien presuntamente había proporcionado un nombre falso; registros oficiales lo señalan como presunto jefe de plaza en Tingüindín, Cotija y Tocumbo, además de contar con una búsqueda activa por parte del FBI."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-15T03:13:41+00:00",
+      "fbPostId": "1702980446226659_122105130165576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1276-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4494,26 +4514,6 @@
         {
           "type": "image",
           "url": "/media/post-807-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 806,
-      "slug": "gobierno-federal-reconoce-vacio-legal-en-transparencia-tras-desa-806",
-      "title": "Gobierno federal reconoce vacío legal en transparencia tras desaparición del INAI",
-      "lead": "Durante la conferencia matutina, la presidenta Claudia Sheinbaum fue cuestionada sobre la falta de transparencia en los gastos de los viajes de los ministros de la Suprema Corte entre septiembre de 2025 y junio de 202...",
-      "paragraphs": [
-        "Durante la conferencia matutina, la presidenta Claudia Sheinbaum fue cuestionada sobre la falta de transparencia en los gastos de los viajes de los ministros de la Suprema Corte entre septiembre de 2025 y junio de 2026, señalando que dichos recursos deben transparentarse y solicitando a Raquel Buenrostro aclarar qué institución tiene facultades para atender las inconformidades ciudadanas.",
-        "En respuesta, la Secretaría Anticorrupción y Buen Gobierno reconoció mediante un comunicado que, antes de la desaparición del INAI, este organismo autónomo podía intervenir en asuntos de transparencia sobre los gastos de la Corte, facultad de la que ahora carece la dependencia Transparencia para el Pueblo. Ante la negativa del máximo tribunal de entregar información, las quejas de los ciudadanos serán resueltas por un comité integrado por tres ministros de la propia Suprema Corte: Sara Irene Herrerías, Arístides Guerrero e Irving Espinosa."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-09T20:40:09+00:00",
-      "fbPostId": "1702980446226659_122099979279576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-806-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
