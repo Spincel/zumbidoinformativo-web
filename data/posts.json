@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T16:52:42+00:00"
+    "updatedAt": "2026-12-15T18:33:36+00:00"
   },
   "posts": [
+    {
+      "id": 1422,
+      "slug": "zumbido-consejos-destacan-liderazgo-de-la-presidenta-en-el-g20-y-1422",
+      "title": "💡 Zumbido Consejos: Destacan liderazgo de la Presidenta en el G20 y visión de prosperidad compartida",
+      "lead": "Jasmín Bugarín, coordinadora estatal de la Defensa de la Transformación y la Soberanía Nacional en Nayarit, reconoció el liderazgo de la Presidenta Claudia Sheinbaum Pardo durante su participación en la Cumbre de Líde...",
+      "paragraphs": [
+        "Jasmín Bugarín, coordinadora estatal de la Defensa de la Transformación y la Soberanía Nacional en Nayarit, reconoció el liderazgo de la Presidenta Claudia Sheinbaum Pardo durante su participación en la Cumbre de Líderes del G20 en Miami, donde fortaleció el diálogo y la cooperación internacional bajo el principio de prosperidad compartida. Bugarín destacó que la presencia de México en este encuentro refrenda el compromiso de un modelo de desarrollo que coloca a las personas en el centro de las decisiones y busca que el crecimiento económico beneficie a todos los sectores.",
+        "Asimismo, resaltó los encuentros de la Mandataria con el primer ministro de India, Narendra Modi, y la primera ministra de Japón, Sanae Takaichi, para abrir nuevas oportunidades de cooperación. La coordinadora señaló que estos acercamientos representan una oportunidad para que entidades como Nayarit se sumen a esta visión, fortalezcan sus sectores productivos y aprovechen la inversión, el intercambio comercial y la innovación, reiterando su respaldo para que el desarrollo se traduzca en bienestar para las familias nayaritas.",
+        "¿Ya aplicabas este tip o conoces otro mejor? Cuéntanos en los comentarios."
+      ],
+      "category": "consejo",
+      "publishedAt": "2026-12-15T18:33:36+00:00",
+      "fbPostId": "1702980446226659_122105900325576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1422-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1366,
       "slug": "atienden-presencia-de-enjambre-de-abejas-en-el-bordo-sur-1366",
@@ -4486,26 +4507,6 @@
         {
           "type": "image",
           "url": "/media/post-924-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 923,
-      "slug": "zumbido-sucesos-pipa-de-agua-sofoca-incendio-de-camioneta-en-san-923",
-      "title": "🚨 Zumbido Sucesos: Pipa de agua sofoca incendio de camioneta en San José del Valle",
-      "lead": "Una camioneta comenzó a incendiarse en el cruce de las calles México y Michoacán, frente a la secundaria Hermanos Serdán, en la localidad de San José del Valle, municipio de Bahía de Banderas. Las llamas fueron sofoca...",
-      "paragraphs": [
-        "Una camioneta comenzó a incendiarse en el cruce de las calles México y Michoacán, frente a la secundaria Hermanos Serdán, en la localidad de San José del Valle, municipio de Bahía de Banderas. Las llamas fueron sofocadas oportunamente gracias a la intervención del conductor de una pipa repartidora de agua que circulaba por el lugar y se detuvo de inmediato para apagar el fuego.",
-        "Posteriormente arribaron al sitio elementos de Bomberos de Bahía de Banderas para atender el reporte. De manera preliminar se presume que el siniestro pudo originarse por un cortocircuito en el motor, sin que hasta el momento se conozcan las causas exactas."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-10T19:23:31+00:00",
-      "fbPostId": "1702980446226659_122100802347576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-923-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
