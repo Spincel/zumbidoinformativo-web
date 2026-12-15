@@ -4,9 +4,28 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T18:33:36+00:00"
+    "updatedAt": "2026-12-15T20:02:09+00:00"
   },
   "posts": [
+    {
+      "id": 1432,
+      "slug": "sostienen-encuentro-con-representantes-de-medios-de-comunicacion-1432",
+      "title": "Sostienen encuentro con representantes de medios de comunicación en Nayarit",
+      "lead": "Representantes de los medios de comunicación sostuvieron una reunión para abordar diversos asuntos relacionados con la agenda pública y la actualidad del estado de Nayarit. El desarrollo de este encuentro fue comparti...",
+      "paragraphs": [
+        "Representantes de los medios de comunicación sostuvieron una reunión para abordar diversos asuntos relacionados con la agenda pública y la actualidad del estado de Nayarit. El desarrollo de este encuentro fue compartido a través de una transmisión en vivo desde el espacio de diálogo establecido para tal fin."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-15T20:02:09+00:00",
+      "fbPostId": "1702980446226659_122105969973576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1432-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1422,
       "slug": "zumbido-consejos-destacan-liderazgo-de-la-presidenta-en-el-g20-y-1422",
@@ -4486,27 +4505,6 @@
         {
           "type": "image",
           "url": "/media/post-925-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 924,
-      "slug": "jasmin-bugarin-refrenda-compromiso-con-los-derechos-humanos-en-n-924",
-      "title": "Jasmín Bugarín refrenda compromiso con los derechos humanos en Nayarit",
-      "lead": "💡 Zumbido Consejos: En el marco del Día de los Derechos Humanos, Jasmín Bugarín, coordinadora estatal de la Defensa de la Transformación y la Soberanía Nacional en Nayarit, destacó la importancia de colocar la dignida...",
-      "paragraphs": [
-        "💡 Zumbido Consejos: En el marco del Día de los Derechos Humanos, Jasmín Bugarín, coordinadora estatal de la Defensa de la Transformación y la Soberanía Nacional en Nayarit, destacó la importancia de colocar la dignidad de las personas en el centro del trabajo político y social.",
-        "Para garantizar una vida digna, con justicia, igualdad y bienestar, es necesario actuar con honestidad, responsabilidad y sensibilidad ante las necesidades de la población.",
-        "Guarda este consejo y compártelo con alguien a quien le pueda servir hoy."
-      ],
-      "category": "consejo",
-      "publishedAt": "2026-12-10T19:23:38+00:00",
-      "fbPostId": "1702980446226659_122100802641576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-924-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
