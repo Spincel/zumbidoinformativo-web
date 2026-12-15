@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T10:13:41+00:00"
+    "updatedAt": "2026-12-15T10:34:46+00:00"
   },
   "posts": [
+    {
+      "id": 1326,
+      "slug": "mantienen-operativos-de-vigilancia-en-zonas-serranas-de-nayarit-1326",
+      "title": "Mantienen operativos de vigilancia en zonas serranas de Nayarit",
+      "lead": "El Gobierno del Estado, a través de la Secretaría de Seguridad y Protección Ciudadana, mantiene operativos de vigilancia y prevención en las zonas serranas de Nayarit, mediante la Policía Estatal en coordinación con e...",
+      "paragraphs": [
+        "El Gobierno del Estado, a través de la Secretaría de Seguridad y Protección Ciudadana, mantiene operativos de vigilancia y prevención en las zonas serranas de Nayarit, mediante la Policía Estatal en coordinación con el Ejército Mexicano, la Secretaría de Marina y la Guardia Nacional.",
+        "Estas acciones tienen como objetivo fortalecer la presencia institucional, preservar el orden y brindar seguridad a las familias nayaritas, mediante recorridos y labores coordinadas en las distintas localidades."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-15T10:34:46+00:00",
+      "fbPostId": "1702980446226659_122105439147576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1326-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1326-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1326-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1326-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1324,
       "slug": "motociclista-sobrevive-tras-impactarse-contra-camioneta-en-santi-1324",
@@ -4452,26 +4484,6 @@
         {
           "type": "image",
           "url": "/media/post-861-0.png"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 850,
-      "slug": "realizan-peregrinacion-nocturna-y-desfile-de-carros-alegoricos-e-850",
-      "title": "Realizan peregrinación nocturna y desfile de carros alegóricos en La Presa",
-      "lead": "Durante la noche, se registró una peregrinación en la localidad denominada La Presa, donde un numeroso grupo de personas recorrió las calles en un ambiente festivo y tradicional.",
-      "paragraphs": [
-        "Durante la noche, se registró una peregrinación en la localidad denominada La Presa, donde un numeroso grupo de personas recorrió las calles en un ambiente festivo y tradicional.",
-        "Los participantes portaron diversos disfraces alusivos a festividades y personajes populares, integrándose al contingente que desfiló por la vía pública. Asimismo, la procesión incluyó carros alegóricos adornados con motivos religiosos y representaciones escénicas que reunieron a vecinos y asistentes durante el recorrido nocturno de la festividad comunitaria."
-      ],
-      "category": "comunidad",
-      "publishedAt": "2026-12-10T02:04:14+00:00",
-      "fbPostId": "1702980446226659_122100156903576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-850-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
