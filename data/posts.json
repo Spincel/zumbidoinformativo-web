@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T09:31:47+00:00"
+    "updatedAt": "2026-12-15T09:52:41+00:00"
   },
   "posts": [
+    {
+      "id": 1320,
+      "slug": "denuncian-fuga-de-agua-y-excavacion-abierta-en-la-colonia-lopez-1320",
+      "title": "Denuncian fuga de agua y excavación abierta en la colonia López Mateos de Tepic",
+      "lead": "Vecinos de la colonia López Mateos, en Tepic, reportaron la reaparición de una abundante fuga de agua y una excavación abierta sobre la calle Francisco I. Madero, entre Plutarco Elías Calles y Cicacalco. El problema s...",
+      "paragraphs": [
+        "Vecinos de la colonia López Mateos, en Tepic, reportaron la reaparición de una abundante fuga de agua y una excavación abierta sobre la calle Francisco I. Madero, entre Plutarco Elías Calles y Cicacalco. El problema se originó luego de que personal acudiera a reparar una falla hidráulica que llevaba varios días en la zona; sin embargo, durante la noche, al restablecerse el suministro, el agua volvió a brotar con intensidad y llenó la excavación, generando un derrame constante.",
+        "Ante esta situación, la ciudadanía hace un llamado al SIAPA Tepic para que acuda a verificar si faltó material o si la reparación quedó mal realizada, solicitando que se atienda nuevamente el desperfecto para frenar el desperdicio de agua y evitar riesgos en el lugar."
+      ],
+      "category": "comunidad",
+      "publishedAt": "2026-12-15T09:52:41+00:00",
+      "fbPostId": "1702980446226659_122105403657576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1320-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1319,
       "slug": "mantienen-operativos-de-vigilancia-y-seguridad-en-zonas-serranas-1319",
@@ -4451,26 +4471,6 @@
         {
           "type": "image",
           "url": "/media/post-848-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 847,
-      "slug": "captan-caida-de-motociclista-en-calle-de-yago-847",
-      "title": "Captan caída de motociclista en calle de Yago",
-      "lead": "En la localidad de Yago, una cámara de seguridad captó el momento en el que un motociclista que transitaba por una calle pavimentada sufre una repentina caída mientras maneja.",
-      "paragraphs": [
-        "En la localidad de Yago, una cámara de seguridad captó el momento en el que un motociclista que transitaba por una calle pavimentada sufre una repentina caída mientras maneja.",
-        "Tras el incidente, el conductor se levanta rápidamente junto con su unidad y se dirige hacia la banqueta frente a una finca para revisar el estado del vehículo."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-10T01:43:09+00:00",
-      "fbPostId": "1702980446226659_122100149397576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-847-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
