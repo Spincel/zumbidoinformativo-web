@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T08:28:41+00:00"
+    "updatedAt": "2026-12-15T08:49:42+00:00"
   },
   "posts": [
+    {
+      "id": 1315,
+      "slug": "ataque-armado-en-irapuato-deja-un-militar-muerto-y-otro-herido-1315",
+      "title": "Ataque armado en Irapuato deja un militar muerto y otro herido",
+      "lead": "Un ataque a balazos perpetrado contra dos elementos de la Secretaría de la Defensa Nacional (Defensa) dejó como saldo un militar sin vida y otro más lesionado en el municipio de Irapuato, Guanajuato. Los hechos ocurri...",
+      "paragraphs": [
+        "Un ataque a balazos perpetrado contra dos elementos de la Secretaría de la Defensa Nacional (Defensa) dejó como saldo un militar sin vida y otro más lesionado en el municipio de Irapuato, Guanajuato. Los hechos ocurrieron en la colonia Emiliano Zapata II, donde los dos uniformados se encontraban en su día de descanso y fueron sorprendidos por sujetos armados que viajaban a bordo de una motocicleta y abrieron fuego en su contra.",
+        "Tras la agresión, los presuntos responsables escaparon del lugar. Uno de los elementos perdió la vida en el sitio, mientras que su compañero resultó herido y fue trasladado a un hospital en un vehículo particular. Policías municipales acudieron a resguardar la zona y elementos de la Defensa desplegaron un operativo de búsqueda sin que se reportaran detenciones, quedando la Fiscalía General del Estado de Guanajuato a cargo de las investigaciones."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-15T08:49:42+00:00",
+      "fbPostId": "1702980446226659_122105358939576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1315-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1310,
       "slug": "alejandro-galvan-renuncia-a-la-jefatura-de-gabinete-del-ayuntami-1310",
@@ -4451,26 +4471,6 @@
         {
           "type": "image",
           "url": "/media/post-844-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 842,
-      "slug": "zumbido-sucesos-tesoro-de-ee-uu-pone-la-lupa-en-ixtlan-del-rio-y-842",
-      "title": "🚨 Zumbido Sucesos: Tesoro de EE. UU. pone la lupa en Ixtlán del Río y zona sur de Nayarit por red del CJNG",
-      "lead": "El Departamento del Tesoro de Estados Unidos, a través de la Oficina de Control de Activos Extranjeros (OFAC), amplió las sanciones contra la estructura del Cártel Jalisco Nueva Generación (CJNG) vinculada a Audias Fl...",
-      "paragraphs": [
-        "El Departamento del Tesoro de Estados Unidos, a través de la Oficina de Control de Activos Extranjeros (OFAC), amplió las sanciones contra la estructura del Cártel Jalisco Nueva Generación (CJNG) vinculada a Audias Flores Silva, alias «El Jardinero», y señaló que tras su detención, su colaborador Raúl Morín Flores, alias «Fresa», asumió el control de las operaciones criminales. Según el comunicado, aunque «El Jardinero» fue detenido por autoridades mexicanas el 27 de abril de 2026, su red continúa operando.",
-        "Entre los señalados destaca Fernando Antonio Olazaba Razo, alias «Peque», identificado como jefe de plaza del CJNG en Ixtlán del Río, Nayarit, lo que coloca a este municipio y a la zona sur del estado en el centro de las investigaciones estadounidenses. Además, la OFAC identificó a presuntos operadores financieros y logísticos: José Manuel Rojas García, encargado de la nómina; Virginio Conejo Chávez, alias «Don Viky», relacionado con el almacenamiento de combustible robado, y Salvador Ulises Parra Marmolejo, alias «Chavillo», señalado por producir metanfetamina en Ixtlán del Río. La medida representa una nueva ofensiva financiera contra la estructura de «El Jardinero» y pone bajo la lupa a presuntos operadores que mantienen activa la red criminal."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-10T00:53:20+00:00",
-      "fbPostId": "1702980446226659_122100121521576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-842-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
