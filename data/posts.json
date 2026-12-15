@@ -4,9 +4,33 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T07:04:42+00:00"
+    "updatedAt": "2026-12-15T07:25:43+00:00"
   },
   "posts": [
+    {
+      "id": 1304,
+      "slug": "zumbido-noticias-emiten-alerta-en-tuxpan-por-ataque-de-abejas-en-1304",
+      "title": "📰 Zumbido Noticias: Emiten alerta en Tuxpan por ataque de abejas en el bordo de contención",
+      "lead": "Familias del municipio de Tuxpan recibieron un atento aviso para evitar transitar en este momento por el bordo de contención sur, en el tramo comprendido desde la calle Fortuna hasta la calle Morelos, a la altura del...",
+      "paragraphs": [
+        "Familias del municipio de Tuxpan recibieron un atento aviso para evitar transitar en este momento por el bordo de contención sur, en el tramo comprendido desde la calle Fortuna hasta la calle Morelos, a la altura del Hotel Emperador.",
+        "La medida se debe a que en dicha zona se encuentran abejas atacando a la población, por lo que se pidió extremar precauciones y mantenerse alejados del lugar para salvaguardar la integridad física."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-15T07:25:43+00:00",
+      "fbPostId": "1702980446226659_122105296509576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1304-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1304-1.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1303,
       "slug": "zumbido-consejos-sheinbaum-destaca-aporte-de-migrantes-y-coopera-1303",
@@ -4457,26 +4481,6 @@
         {
           "type": "image",
           "url": "/media/post-839-2.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 838,
-      "slug": "aumento-salarial-provocara-alza-de-hasta-15-en-productos-basicos-838",
-      "title": "Aumento salarial provocará alza de hasta 15% en productos básicos, advierte CANACO",
-      "lead": "El aumento del diez por ciento al salario mínimo a partir de enero de 2027 provocará un alza generalizada en los productos de la canasta básica y en todo tipo de servicios para evitar la quiebra de los pequeños y medi...",
-      "paragraphs": [
-        "El aumento del diez por ciento al salario mínimo a partir de enero de 2027 provocará un alza generalizada en los productos de la canasta básica y en todo tipo de servicios para evitar la quiebra de los pequeños y medianos negocios, pronosticó el presidente de la Cámara Nacional de Comercio (CANACO), Ramón Padilla Mota, quien advirtió que antes de autorizar la medida las autoridades debieron analizar sus puntos buenos y malos.",
-        "Los comerciantes enfrentarán dificultades para cubrir los nuevos sueldos y subirán sus precios entre un 10 y un 15 por ciento para evitar el cierre definitivo. Padilla Mota calificó el incremento como una estrategia “fantasma” que no ayuda al bolsillo de los trabajadores, ya que al encarecerse la operación del negocio, la mercancía y los servicios suben de inmediato, dejando al empleado en la misma situación o peor al realizar sus compras diarias. Aunque aclaró que los patrones no se oponen a mejores sueldos, exigió al gobierno apoyos reales, mejores financiamientos, reducir el impuesto sobre nómina y eliminar trabas burocráticas para evitar un colapso económico a corto plazo en las micro, pequeñas y medianas empresas."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-10T00:42:56+00:00",
-      "fbPostId": "1702980446226659_122100116289576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-838-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
