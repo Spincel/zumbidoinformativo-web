@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T12:19:41+00:00"
+    "updatedAt": "2026-12-15T12:40:42+00:00"
   },
   "posts": [
+    {
+      "id": 1342,
+      "slug": "impulsan-iniciativa-para-proteger-los-derechos-de-la-ninez-indig-1342",
+      "title": "Impulsan iniciativa para proteger los derechos de la niñez indígena en Nayarit",
+      "lead": "La diputada Carmina Regalado Mardueño presentó una iniciativa con proyecto de decreto para adicionar el capítulo vigésimo, denominado de la niñez indígena, y el artículo 91 a la Ley de los Derechos de las Niñas, los N...",
+      "paragraphs": [
+        "La diputada Carmina Regalado Mardueño presentó una iniciativa con proyecto de decreto para adicionar el capítulo vigésimo, denominado de la niñez indígena, y el artículo 91 a la Ley de los Derechos de las Niñas, los Niños y Adolescentes para el Estado de Nayarit.",
+        "La propuesta también contempla la adición de un segundo párrafo al artículo cuarto y un tercer párrafo al artículo sexto de la Ley de los Derechos y la Cultura Indígena del Estado de Nayarit, con el propósito de fortalecer la protección comunitaria e intercultural de este sector."
+      ],
+      "category": "cultura",
+      "publishedAt": "2026-12-15T12:40:42+00:00",
+      "fbPostId": "1702980446226659_122105544849576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1342-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1341,
       "slug": "sesion-publica-ordinaria-del-14-de-noviembre-de-2026-1341",
@@ -4463,26 +4483,6 @@
         {
           "type": "image",
           "url": "/media/post-884-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 880,
-      "slug": "seccion-49-confirma-pago-quincenal-pero-mantiene-protesta-880",
-      "title": "Sección 49 confirma pago quincenal pero mantiene protesta",
-      "lead": "📰 Zumbido Noticias",
-      "paragraphs": [
-        "📰 Zumbido Noticias",
-        "La Sección 49 confirmó el pago correspondiente a la primera quincena de diciembre, sin embargo, informó que se mantienen los “brazos caídos” programados para los días 10 y 11 de diciembre en las escuelas estatales."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-10T06:02:19+00:00",
-      "fbPostId": "1702980446226659_122100288435576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-880-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
