@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T04:58:41+00:00"
+    "updatedAt": "2026-12-15T05:19:41+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,26 @@
         {
           "type": "image",
           "url": "/media/post-1301-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1292,
+      "slug": "zumbido-noticias-claudia-sheinbaum-participa-en-fotografia-ofici-1292",
+      "title": "📰 Zumbido Noticias: Claudia Sheinbaum participa en fotografía oficial de cumbre en Miami",
+      "lead": "Claudia Sheinbaum posó junto a líderes mundiales en la fotografía oficial de la cumbre celebrada en el complejo Trump National Doral, en Miami, Florida.",
+      "paragraphs": [
+        "Claudia Sheinbaum posó junto a líderes mundiales en la fotografía oficial de la cumbre celebrada en el complejo Trump National Doral, en Miami, Florida.",
+        "En la imagen grupal dispuesta sobre una alfombra roja frente a un edificio con columnas y banderas internacionales, se observa la presencia de la mandataria junto a diversos jefes de Estado y de Gobierno de distintas naciones, como parte de las actividades protocolarias del encuentro internacional."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-15T05:19:41+00:00",
+      "fbPostId": "1702980446226659_122105205525576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1292-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4472,34 +4492,6 @@
         {
           "type": "image",
           "url": "/media/post-829-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 823,
-      "slug": "inauguran-c4-carretero-para-fortalecer-la-seguridad-en-vias-fede-823",
-      "title": "Inauguran C4 Carretero para fortalecer la seguridad en vías federales",
-      "lead": "La presidenta Claudia Sheinbaum Pardo inauguró el C4 Carretero en las instalaciones de la Secretaría de Seguridad y Protección Ciudadana, con el objetivo de fortalecer la seguridad en las vías federales del país, enfo...",
-      "paragraphs": [
-        "La presidenta Claudia Sheinbaum Pardo inauguró el C4 Carretero en las instalaciones de la Secretaría de Seguridad y Protección Ciudadana, con el objetivo de fortalecer la seguridad en las vías federales del país, enfocándose particularmente en los corredores prioritarios México-Puebla-Veracruz, México-Acapulco, México-Querétaro y Culiacán-Mazatlán-Durango.",
-        "Este centro está diseñado para atender emergencias y combatir el robo de autotransporte, operando con mil puntos de monitoreo inteligente, más de tres mil cámaras de videovigilancia y 120 arcos de identificación vehicular."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-09T23:52:18+00:00",
-      "fbPostId": "1702980446226659_122100092607576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-823-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-823-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-823-2.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
