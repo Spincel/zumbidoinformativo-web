@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T13:01:45+00:00"
+    "updatedAt": "2026-12-15T13:22:41+00:00"
   },
   "posts": [
+    {
+      "id": 1348,
+      "slug": "celebran-el-primer-aniversario-del-salon-de-la-fama-en-santiago-1348",
+      "title": "Celebran el Primer Aniversario del Salón de la Fama en Santiago Ixcuintla",
+      "lead": "Este sábado 19 a las 4:00 p.m., el Teatro del Pueblo será sede de la celebración por el primer aniversario del Salón de la Fama en Santiago Ixcuintla, evento al que se invita a la comunidad.",
+      "paragraphs": [
+        "Este sábado 19 a las 4:00 p.m., el Teatro del Pueblo será sede de la celebración por el primer aniversario del Salón de la Fama en Santiago Ixcuintla, evento al que se invita a la comunidad.",
+        "En esta conmemoración del primer año se llevará a cabo la inclusión de más personajes al Salón de la Fama."
+      ],
+      "category": "cultura",
+      "publishedAt": "2026-12-15T13:22:41+00:00",
+      "fbPostId": "1702980446226659_122105577885576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1348-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1346,
       "slug": "entrega-navarro-quintero-medalla-a-la-investigacion-cientifica-y-1346",
@@ -4459,38 +4479,6 @@
         {
           "type": "image",
           "url": "/media/post-887-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 886,
-      "slug": "suman-cuatro-muertos-por-accidente-de-taxi-en-santiago-ixcuintla-886",
-      "title": "Suman cuatro muertos por accidente de taxi en Santiago Ixcuintla",
-      "lead": "Yessy Inda falleció a consecuencia de un paro cardíaco tras sufrir graves fracturas de cadera y pierna en el accidente automovilístico del taxi de Los Corchos, con lo que la cifra de víctimas mortales por este hecho a...",
-      "paragraphs": [
-        "Yessy Inda falleció a consecuencia de un paro cardíaco tras sufrir graves fracturas de cadera y pierna en el accidente automovilístico del taxi de Los Corchos, con lo que la cifra de víctimas mortales por este hecho aumentó a cuatro. La mujer se dirigía a las 5:00 de la mañana a tomar el transporte para vender tamales en las comunidades y en la cabecera municipal de Santiago Ixcuintla cuando el taxi fue impactado en la parte trasera por un vehículo.",
-        "En el lugar del choque fallecieron de manera instantánea tres personas, mientras que Yessy luchó contra las lesiones y el dolor hasta sufrir el paro cardíaco que le causó la mu3rt3. De acuerdo con los datos del hecho, el conductor responsable circulaba presuntamente bajo los efectos del alcohol tras regresar de las fechas en Villa Juárez, descendió del automóvil sin poder sostenerse y posteriormente huyó del lugar."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-10T14:07:23+00:00",
-      "fbPostId": "1702980446226659_122100602097576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-886-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-886-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-886-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-886-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
