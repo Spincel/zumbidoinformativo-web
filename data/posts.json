@@ -4,74 +4,9 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T02:49:24+00:00"
+    "updatedAt": "2026-12-15T03:00:02+00:00"
   },
   "posts": [
-    {
-      "id": 1340,
-      "slug": "zumbido-noticias-preven-temporal-invernal-para-el-occidente-baji-1340",
-      "title": "📰 Zumbido Noticias: Prevén temporal invernal para el occidente, bajío y centro de México",
-      "lead": "En los próximos días podría establecerse un temporal invernal en el occidente, bajío y centro de México, de acuerdo con un análisis meteorológico que indica que hacia el final de la semana podría desarrollarse una baj...",
-      "paragraphs": [
-        "En los próximos días podría establecerse un temporal invernal en el occidente, bajío y centro de México, de acuerdo con un análisis meteorológico que indica que hacia el final de la semana podría desarrollarse una baja presión en niveles medios y altos de la troposfera frente a las costas del occidente del país, con el potencial de favorecer la activación de la corriente subtropical.",
-        "La circulación y el desplazamiento de este sistema podrían propiciar lluvias, nubosidad densa, descenso de temperatura y caída de nieve en zonas altas. Por el momento, se mantiene una vigilancia sobre dichas regiones, por lo que se recomienda a la población mantenerse atenta a las próximas actualizaciones."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-14T23:16:16+00:00",
-      "fbPostId": "1702980446226659_122104999017576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1340-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1332,
-      "slug": "zumbido-consejos-motociclista-choca-contra-pick-up-en-la-carrete-1332",
-      "title": "💡 Zumbido Consejos: Motociclista choca contra pick-up en la carretera El Corte–Guadalupe Victoria",
-      "lead": "Un motociclista identificado como Nazario García, de 41 años, resultó lesionado tras impactarse contra una camioneta tipo pick-up en las inmediaciones del Vado del Solito, sobre la carretera El Corte–Guadalupe Victori...",
-      "paragraphs": [
-        "Un motociclista identificado como Nazario García, de 41 años, resultó lesionado tras impactarse contra una camioneta tipo pick-up en las inmediaciones del Vado del Solito, sobre la carretera El Corte–Guadalupe Victoria, en la zona conocida como “La Virocha”. Debido al choque, la motocicleta salió proyectada y cayó a un canal, mientras que el conductor quedó sobre la cinta asfáltica.",
-        "Paramédicos de Grupo GREEN de Villa Hidalgo, a cargo del comandante Juan, acudieron como primeros respondientes para brindar los primeros auxilios, siendo apoyados posteriormente por personal de Cruz Roja Mexicana. El lesionado fue reportado como estable, un hecho que reitera la importancia de conducir con precaución para prevenir accidentes viales en la región.",
-        "Guarda este consejo y compártelo con alguien a quien le pueda servir hoy."
-      ],
-      "category": "consejo",
-      "publishedAt": "2026-12-15T00:32:10+00:00",
-      "fbPostId": "1702980446226659_122105030907576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1332-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1332-1.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1310,
-      "slug": "alejandro-galvan-renuncia-a-la-jefatura-de-gabinete-del-ayuntami-1310",
-      "title": "Alejandro Galván renuncia a la jefatura de gabinete del Ayuntamiento de Tepic",
-      "lead": "El jefe de gabinete del Ayuntamiento de Tepic acudió a presidencia municipal para entregar sus documentos de cierre de gestión y pendientes a la presidenta municipal Blanca Simancas, formalizando así su salida del cargo.",
-      "paragraphs": [
-        "El jefe de gabinete del Ayuntamiento de Tepic acudió a presidencia municipal para entregar sus documentos de cierre de gestión y pendientes a la presidenta municipal Blanca Simancas, formalizando así su salida del cargo.",
-        "Durante el encuentro en la oficina de la alcaldía, ambos funcionarios dialogaron sobre las labores realizadas y los proyectos futuros, concluyendo con expresiones de agradecimiento mutuo, un abrazo y el reconocimiento a la labor del equipo municipal de Tepic."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-14T22:17:50+00:00",
-      "fbPostId": "1702980446226659_122104969803576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1310-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
     {
       "id": 1301,
       "slug": "anuncian-entrega-del-premio-estatal-de-ciencia-y-tecnologia-en-n-1301",
@@ -4519,6 +4454,66 @@
         {
           "type": "image",
           "url": "/media/post-810-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 808,
+      "slug": "ee-uu-senala-presuntos-vinculos-del-cjng-con-funcionarios-y-mand-808",
+      "title": "EE.UU. señala presuntos vínculos del CJNG con funcionarios y mandos policiales en Nayarit",
+      "lead": "Una investigación del Departamento del Tesoro de Estados Unidos puso bajo la lupa una presunta red de colaboración y corrupción vinculada al Cártel Jalisco Nueva Generación (CJNG), con operaciones señaladas en Nayarit...",
+      "paragraphs": [
+        "Una investigación del Departamento del Tesoro de Estados Unidos puso bajo la lupa una presunta red de colaboración y corrupción vinculada al Cártel Jalisco Nueva Generación (CJNG), con operaciones señaladas en Nayarit y Jalisco. Entre los señalamientos se encuentran presuntos policías que habrían facilitado patrullas oficiales para el traslado de dr0g4s, así como un ingeniero que estaría en activo dentro del Gobierno de Nayarit y antiguos mandos policiales que, según las autoridades estadounidenses, habrían fungido como enlaces de la organización criminal. Uno de los señalados estaría relacionado con la Dirección de Seguridad Pública de La Yesca, Nayarit, donde se desempeñaría como director de Seguridad, de acuerdo con la información referida.",
+        "La Oficina de Control de Activos Extranjeros (OFAC) anunció sanciones contra 34 personas y empresas relacionadas con esta presunta estructura criminal. En el caso de Nayarit, otro de los nombres mencionados es Raúl Morín Flores, alias “El Fresa”, a quien las autoridades estadounidenses señalan de haber asumido el control de las operaciones del grupo en la entidad tras la caída de “El Jardinero”. El anuncio vuelve a colocar a Nayarit en el centro de los señalamientos internacionales sobre presuntas redes de protección y colaboración que habrían permitido operar al crimen organizado, aunque las acusaciones corresponden a señalamientos de autoridades estadounidenses y no constituyen por sí mismas una sentencia judicial."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-09T22:46:14+00:00",
+      "fbPostId": "1702980446226659_122100056949576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-808-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 807,
+      "slug": "choque-y-volcadura-en-el-bulevar-colosio-de-tepic-deja-dos-herid-807",
+      "title": "Choque y volcadura en el bulevar Colosio de Tepic deja dos heridos graves",
+      "lead": "Durante la madrugada de este miércoles se registró un choque y volcadura en el cruce del bulevar Luis Donaldo Colosio y avenida Principal, en Tepic, luego de que el conductor de una camioneta marca Ford circulara a ve...",
+      "paragraphs": [
+        "Durante la madrugada de este miércoles se registró un choque y volcadura en el cruce del bulevar Luis Donaldo Colosio y avenida Principal, en Tepic, luego de que el conductor de una camioneta marca Ford circulara a velocidad inmoderada en dirección hacia la avenida Tecnológico.",
+        "Al llegar a dicha intersección el conductor, quien presuntamente presentaba aliento alcohólico, perdió el control de la unidad, impactó contra el machuelo del camellón y un poste de luminaria, y terminó volcando; como saldo del percance, dos personas resultaron lesionadas y fueron reportadas en estado grave, por lo que fueron trasladadas de urgencia a un hospital."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-09T20:43:41+00:00",
+      "fbPostId": "1702980446226659_122099981511576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-807-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 806,
+      "slug": "gobierno-federal-reconoce-vacio-legal-en-transparencia-tras-desa-806",
+      "title": "Gobierno federal reconoce vacío legal en transparencia tras desaparición del INAI",
+      "lead": "Durante la conferencia matutina, la presidenta Claudia Sheinbaum fue cuestionada sobre la falta de transparencia en los gastos de los viajes de los ministros de la Suprema Corte entre septiembre de 2025 y junio de 202...",
+      "paragraphs": [
+        "Durante la conferencia matutina, la presidenta Claudia Sheinbaum fue cuestionada sobre la falta de transparencia en los gastos de los viajes de los ministros de la Suprema Corte entre septiembre de 2025 y junio de 2026, señalando que dichos recursos deben transparentarse y solicitando a Raquel Buenrostro aclarar qué institución tiene facultades para atender las inconformidades ciudadanas.",
+        "En respuesta, la Secretaría Anticorrupción y Buen Gobierno reconoció mediante un comunicado que, antes de la desaparición del INAI, este organismo autónomo podía intervenir en asuntos de transparencia sobre los gastos de la Corte, facultad de la que ahora carece la dependencia Transparencia para el Pueblo. Ante la negativa del máximo tribunal de entregar información, las quejas de los ciudadanos serán resueltas por un comité integrado por tres ministros de la propia Suprema Corte: Sara Irene Herrerías, Arístides Guerrero e Irving Espinosa."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-09T20:40:09+00:00",
+      "fbPostId": "1702980446226659_122099979279576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-806-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
