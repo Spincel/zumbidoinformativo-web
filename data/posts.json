@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T08:49:42+00:00"
+    "updatedAt": "2026-12-15T09:10:44+00:00"
   },
   "posts": [
+    {
+      "id": 1318,
+      "slug": "claudia-sheinbaum-reconoce-aportacion-de-migrantes-mexicanos-en-1318",
+      "title": "Claudia Sheinbaum reconoce aportación de migrantes mexicanos en cumbre del G20",
+      "lead": "Durante su participación en la Cumbre de Líderes del G20 celebrada en Miami 2026, la presidenta de México, Claudia Sheinbaum Pardo, destacó y reconoció ante mandatarios internacionales, incluido el presidente de Estad...",
+      "paragraphs": [
+        "Durante su participación en la Cumbre de Líderes del G20 celebrada en Miami 2026, la presidenta de México, Claudia Sheinbaum Pardo, destacó y reconoció ante mandatarios internacionales, incluido el presidente de Estados Unidos, Donald Trump, la contribución de las y los migrantes mexicanos que radican en territorio estadounidense.",
+        "En su mensaje, la mandataria resaltó que la comunidad migrante mexicana en Estados Unidos está integrada por personas honestas, trabajadoras y solidarias que contribuyen al fortalecimiento económico de ambos países, al tiempo que construyen diariamente lazos de amistad y fraternidad entre ambas naciones."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-15T09:10:44+00:00",
+      "fbPostId": "1702980446226659_122105374017576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1318-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1315,
       "slug": "ataque-armado-en-irapuato-deja-un-militar-muerto-y-otro-herido-1315",
@@ -4439,38 +4459,6 @@
         {
           "type": "image",
           "url": "/media/post-845-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 844,
-      "slug": "zumbido-sucesos-tres-hombres-sobreviven-tras-caer-con-su-camione-844",
-      "title": "🚨 Zumbido Sucesos: Tres hombres sobreviven tras caer con su camioneta a un barranco en Xalisco",
-      "lead": "Tres hombres que laboraban en una empresa de herrería salvaron la vida tras sufrir un aparatoso accidente sobre la carretera Tepic-Puerto Vallarta, en el municipio de Xalisco. Los hechos ocurrieron a la altura del kil...",
-      "paragraphs": [
-        "Tres hombres que laboraban en una empresa de herrería salvaron la vida tras sufrir un aparatoso accidente sobre la carretera Tepic-Puerto Vallarta, en el municipio de Xalisco. Los hechos ocurrieron a la altura del kilómetro 25, en la curva conocida como El Thomasson, cuando la camioneta Ford negra en la que viajaban con dirección de Compostela a Tepic salió de la cinta asfáltica y se precipitó a un barranco, presuntamente a causa del exceso de velocidad.",
-        "A pesar de la magnitud del percance y de la caída, los tres ocupantes resultaron únicamente con lesiones menores y fueron auxiliados por elementos de rescate y corporaciones policiacas que acudieron a atender la emergencia tras el incidente."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-10T01:04:55+00:00",
-      "fbPostId": "1702980446226659_122100127611576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-844-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-844-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-844-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-844-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
