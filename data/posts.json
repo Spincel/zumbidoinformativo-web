@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T04:37:41+00:00"
+    "updatedAt": "2026-12-15T04:58:41+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,26 @@
         {
           "type": "image",
           "url": "/media/post-1301-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1291,
+      "slug": "detienen-en-flagrancia-a-geovanny-n-por-narcomenudeo-en-nayarit-1291",
+      "title": "Detienen en flagrancia a Geovanny “N” por narcomenudeo en Nayarit",
+      "lead": "La Fiscalía General del Estado de Nayarit, a través de elementos de la Agencia de Investigación Criminal, detuvo en flagrancia a Geovanny “N” por su probable participación en el delito contra la salud en la modalidad...",
+      "paragraphs": [
+        "La Fiscalía General del Estado de Nayarit, a través de elementos de la Agencia de Investigación Criminal, detuvo en flagrancia a Geovanny “N” por su probable participación en el delito contra la salud en la modalidad de narcomenudeo con fines de venta. Durante la intervención se aseguraron diversas bolsas con una sustancia cristalina y granulada con características de la dr0g4 conocida como cristal, así como bolsas con vegetal verde y seco similar a la marihuana.",
+        "Asimismo, los agentes decomisaron dos pipas de cristal, 15 tarjetas de presentación con leyendas, dos teléfonos celulares y una bolsa tipo mochila. El detenido y los indicios quedaron a disposición del Ministerio Público para definir su situación jurídica. La dependencia estatal indicó que, de enero a la fecha, se ha detenido en flagrancia a un total de 1,895 personas por este delito."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-15T04:58:41+00:00",
+      "fbPostId": "1702980446226659_122105192577576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1291-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4480,39 +4500,6 @@
         {
           "type": "image",
           "url": "/media/post-823-2.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 817,
-      "slug": "realizan-audiencia-publica-en-el-hospital-general-del-issste-en-817",
-      "title": "Realizan audiencia pública en el Hospital General del ISSSTE en Tepic",
-      "lead": "💡 Zumbido Consejos: En el Hospital General del ISSSTE en Tepic se llevó a cabo una audiencia pública con el objetivo de abrir un espacio para que la derechohabiencia pudiera acercarse, plantear sus peticiones y recibi...",
-      "paragraphs": [
-        "💡 Zumbido Consejos: En el Hospital General del ISSSTE en Tepic se llevó a cabo una audiencia pública con el objetivo de abrir un espacio para que la derechohabiencia pudiera acercarse, plantear sus peticiones y recibir orientación de manera directa.",
-        "Durante esta jornada, el Cuerpo de Gobierno delegacional y del hospital estuvo presente para atender las inquietudes de las personas que acudieron a las instalaciones.",
-        "¿Ya aplicabas este tip o conoces otro mejor? Cuéntanos en los comentarios."
-      ],
-      "category": "consejo",
-      "publishedAt": "2026-12-09T23:28:20+00:00",
-      "fbPostId": "1702980446226659_122100079773576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-817-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-817-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-817-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-817-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
