@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T03:13:41+00:00"
+    "updatedAt": "2026-12-15T03:34:41+00:00"
   },
   "posts": [
     {
@@ -75,6 +75,25 @@
         {
           "type": "image",
           "url": "/media/post-1281-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1277,
+      "slug": "podrian-cambiar-las-condiciones-meteorologicas-en-nayarit-1277",
+      "title": "Podrían cambiar las condiciones meteorológicas en Nayarit",
+      "lead": "Las condiciones meteorológicas podrían cambiar hacia finales de esta semana en el estado de Nayarit.",
+      "paragraphs": [
+        "Las condiciones meteorológicas podrían cambiar hacia finales de esta semana en el estado de Nayarit."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-15T03:34:41+00:00",
+      "fbPostId": "1702980446226659_122105141775576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1277-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4494,26 +4513,6 @@
         {
           "type": "image",
           "url": "/media/post-808-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 807,
-      "slug": "choque-y-volcadura-en-el-bulevar-colosio-de-tepic-deja-dos-herid-807",
-      "title": "Choque y volcadura en el bulevar Colosio de Tepic deja dos heridos graves",
-      "lead": "Durante la madrugada de este miércoles se registró un choque y volcadura en el cruce del bulevar Luis Donaldo Colosio y avenida Principal, en Tepic, luego de que el conductor de una camioneta marca Ford circulara a ve...",
-      "paragraphs": [
-        "Durante la madrugada de este miércoles se registró un choque y volcadura en el cruce del bulevar Luis Donaldo Colosio y avenida Principal, en Tepic, luego de que el conductor de una camioneta marca Ford circulara a velocidad inmoderada en dirección hacia la avenida Tecnológico.",
-        "Al llegar a dicha intersección el conductor, quien presuntamente presentaba aliento alcohólico, perdió el control de la unidad, impactó contra el machuelo del camellón y un poste de luminaria, y terminó volcando; como saldo del percance, dos personas resultaron lesionadas y fueron reportadas en estado grave, por lo que fueron trasladadas de urgencia a un hospital."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-09T20:43:41+00:00",
-      "fbPostId": "1702980446226659_122099981511576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-807-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
