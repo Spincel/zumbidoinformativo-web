@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T09:52:41+00:00"
+    "updatedAt": "2026-12-15T10:13:41+00:00"
   },
   "posts": [
+    {
+      "id": 1324,
+      "slug": "motociclista-sobrevive-tras-impactarse-contra-camioneta-en-santi-1324",
+      "title": "Motociclista sobrevive tras impactarse contra camioneta en Santiago Ixcuintla",
+      "lead": "Un motociclista identificado como Nazario García, de 41 años, sobrevivió tras impactarse contra una camioneta en las inmediaciones del Vado del Solito, sobre la carretera que va de El Corte a General Victoria, en Sant...",
+      "paragraphs": [
+        "Un motociclista identificado como Nazario García, de 41 años, sobrevivió tras impactarse contra una camioneta en las inmediaciones del Vado del Solito, sobre la carretera que va de El Corte a General Victoria, en Santiago Ixcuintla. Tras la colisión, la motocicleta salió volando hacia un canal, mientras que el conductor quedó sobre la carretera.",
+        "Paramédicos de Grupo Green Villa Hidalgo, a cargo del comandante Juan, acudieron como primeros respondientes para brindar los primeros auxilios, contando posteriormente con el apoyo de la Cruz Roja Mexicana. El lesionado fue reportado como estable."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-15T10:13:41+00:00",
+      "fbPostId": "1702980446226659_122105419137576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1324-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1320,
       "slug": "denuncian-fuga-de-agua-y-excavacion-abierta-en-la-colonia-lopez-1320",
@@ -4452,25 +4472,6 @@
         {
           "type": "image",
           "url": "/media/post-850-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 848,
-      "slug": "nayarit-refuerza-coordinacion-con-el-gobierno-de-mexico-en-segur-848",
-      "title": "Nayarit refuerza coordinación con el Gobierno de México en seguridad y protección civil",
-      "lead": "El estado de Nayarit ha fortalecido las acciones de coordinación institucional con el Gobierno de México en materia de seguridad y protección civil, con el objetivo de optimizar la capacidad de respuesta y la salvagua...",
-      "paragraphs": [
-        "El estado de Nayarit ha fortalecido las acciones de coordinación institucional con el Gobierno de México en materia de seguridad y protección civil, con el objetivo de optimizar la capacidad de respuesta y la salvaguarda de la población en la entidad."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-10T01:43:17+00:00",
-      "fbPostId": "1702980446226659_122100149499576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-848-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
