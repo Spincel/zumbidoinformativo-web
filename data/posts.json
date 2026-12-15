@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T08:07:41+00:00"
+    "updatedAt": "2026-12-15T08:28:41+00:00"
   },
   "posts": [
+    {
+      "id": 1310,
+      "slug": "alejandro-galvan-renuncia-a-la-jefatura-de-gabinete-del-ayuntami-1310",
+      "title": "Alejandro Galván renuncia a la jefatura de gabinete del Ayuntamiento de Tepic",
+      "lead": "El jefe de gabinete del Ayuntamiento de Tepic acudió a presidencia municipal para entregar sus documentos de cierre de gestión y pendientes a la presidenta municipal Blanca Simancas, formalizando así su salida del cargo.",
+      "paragraphs": [
+        "El jefe de gabinete del Ayuntamiento de Tepic acudió a presidencia municipal para entregar sus documentos de cierre de gestión y pendientes a la presidenta municipal Blanca Simancas, formalizando así su salida del cargo.",
+        "Durante el encuentro en la oficina de la alcaldía, ambos funcionarios dialogaron sobre las labores realizadas y los proyectos futuros, concluyendo con expresiones de agradecimiento mutuo, un abrazo y el reconocimiento a la labor del equipo municipal de Tepic."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-15T08:28:41+00:00",
+      "fbPostId": "1702980446226659_122105344791576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1310-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1308,
       "slug": "miguel-angel-luna-noticias-on-reels-1308",
@@ -4451,27 +4471,6 @@
         {
           "type": "image",
           "url": "/media/post-842-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 841,
-      "slug": "desarrollador-crea-fieldwatch-aplicacion-de-codigo-abierto-para-841",
-      "title": "Desarrollador crea Fieldwatch, aplicación de código abierto para detectar dispositivos de rastreo y vigilancia",
-      "lead": "Un desarrollador ha creado una aplicación de código abierto llamada Fieldwatch, diseñada para detectar hasta 242 dispositivos de rastreo diferentes mediante el análisis de señales Wi-Fi y Bluetooth en el sistema opera...",
-      "paragraphs": [
-        "Un desarrollador ha creado una aplicación de código abierto llamada Fieldwatch, diseñada para detectar hasta 242 dispositivos de rastreo diferentes mediante el análisis de señales Wi-Fi y Bluetooth en el sistema operativo Android.",
-        "Entre los equipos que la herramienta es capaz de identificar se encuentran rastreadores escondidos, cámaras corporales de policía, drones junto con su piloto, gafas inteligentes y micrófonos.",
-        "¿Ya probaste esta herramienta o tienes dudas? Cuéntanos en Zumbido Tecnológico."
-      ],
-      "category": "tech",
-      "publishedAt": "2026-12-10T00:47:50+00:00",
-      "fbPostId": "1702980446226659_122100119205576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-841-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
