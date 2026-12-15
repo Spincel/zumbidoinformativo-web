@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T05:40:41+00:00"
+    "updatedAt": "2026-12-15T06:01:46+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,38 @@
         {
           "type": "image",
           "url": "/media/post-1301-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1297,
+      "slug": "alertan-por-presencia-de-enjambre-de-abejas-en-el-bordo-sur-de-t-1297",
+      "title": "Alertan por presencia de enjambre de abejas en el bordo sur de Tuxpan",
+      "lead": "El Gobierno Municipal de Tuxpan emitió un aviso preventivo debido a la presencia de un enjambre de abejas en el bordo sur, ubicado entre las calles Morelos y Fortuna. En el lugar, elementos de Protección Civil y Bombe...",
+      "paragraphs": [
+        "El Gobierno Municipal de Tuxpan emitió un aviso preventivo debido a la presencia de un enjambre de abejas en el bordo sur, ubicado entre las calles Morelos y Fortuna. En el lugar, elementos de Protección Civil y Bomberos, en coordinación con la Dirección de Seguridad Pública, llevan a cabo maniobras de atención para controlar el riesgo.",
+        "Por motivos de seguridad, las autoridades exhortaron a la ciudadanía a evitar transitar por la zona y a utilizar rutas alternas mientras concluyen los trabajos correspondientes."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-15T06:01:46+00:00",
+      "fbPostId": "1702980446226659_122105230911576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1297-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1297-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1297-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1297-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4472,26 +4504,6 @@
         {
           "type": "image",
           "url": "/media/post-833-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 832,
-      "slug": "zumbido-noticias-advierten-sobre-extorsiones-y-corrupcion-de-ser-832",
-      "title": "📰 Zumbido Noticias: Advierten sobre extorsiones y corrupción de servidores públicos al cierre de administraciones en Nayarit",
-      "lead": "Ante el cierre de administraciones estatales y municipales en Nayarit, el Sistema Local Anticorrupción (SESLAN) reforzará la vigilancia para evitar abusos vinculados con el llamado «año de Hidalgo». Juan Carlos Alvara...",
-      "paragraphs": [
-        "Ante el cierre de administraciones estatales y municipales en Nayarit, el Sistema Local Anticorrupción (SESLAN) reforzará la vigilancia para evitar abusos vinculados con el llamado «año de Hidalgo». Juan Carlos Alvarado, secretario ejecutivo del organismo, lanzó una advertencia a la ciudadanía para que no permita cobros ilegales, extorsiones ni abusos por parte de servidores públicos que busquen obtener beneficios antes de dejar sus cargos, recordando además que tanto dar como recibir sobornos constituye un delito.",
-        "Como medida de presión y prevención, en el mes de enero se realizarán recorridos por diversas oficinas municipales con el objetivo de detectar cobros indebidos, irregularidades y posibles actos de corrupción."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-10T00:42:05+00:00",
-      "fbPostId": "1702980446226659_122100115149576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-832-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
