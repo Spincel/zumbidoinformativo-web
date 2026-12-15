@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T15:07:41+00:00"
+    "updatedAt": "2026-12-15T15:28:42+00:00"
   },
   "posts": [
+    {
+      "id": 1357,
+      "slug": "asegura-fgr-mas-de-4-mil-litros-de-probable-hidrocarburo-tras-ca-1357",
+      "title": "Asegura FGR más de 4 mil litros de probable hidrocarburo tras cateo en Jala",
+      "lead": "La Fiscalía General de la República (FGR), a través de su representación en Nayarit, ejecutó una orden de cateo en un inmueble del municipio de Jala, donde aseguró aproximadamente cuatro mil 799 litros de probable hid...",
+      "paragraphs": [
+        "La Fiscalía General de la República (FGR), a través de su representación en Nayarit, ejecutó una orden de cateo en un inmueble del municipio de Jala, donde aseguró aproximadamente cuatro mil 799 litros de probable hidrocarburo y diversos contenedores. La intervención derivó de una puesta a disposición por parte de elementos de la Guardia Nacional y Defensa, quienes realizaban recorridos sobre la carretera libre Ahuacatlán-Jala y detectaron a dos hombres manipulando bidones en una camioneta y saliendo de un predio, los cuales huyeron al percatarse de la presencia de las fuerzas federales. En el sitio inicial se aseguraron un vehículo y cuatro bidones con líquido, notificando al Ministerio Público Federal para solicitar la ordene judicial.",
+        "El mandamiento de cateo fue cumplimentado por agentes de la Policía Federal Ministerial de la Agencia de Investigación Criminal, con el apoyo de peritos, personal de Defensa y Guardia Nacional. Durante la revisión del inmueble se confiscaron tres cubitanques, cinco tambos y 27 bidones que contenían el hidrocarburo. El predio y los indicios quedaron a disposición del Ministerio Público Federal para dar continuidad a la integración de la carpeta de investigación correspondiente."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-15T15:28:42+00:00",
+      "fbPostId": "1702980446226659_122105714475576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1357-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1356,
       "slug": "desfile-navideno-en-santiago-ixcuintla-2026-1356",
@@ -4462,26 +4482,6 @@
         {
           "type": "image",
           "url": "/media/post-914-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 911,
-      "slug": "arranca-el-torneo-internacional-4-naciones-en-nayarit-con-el-enc-911",
-      "title": "⚽ Arranca el Torneo Internacional 4 Naciones en Nayarit con el encuentro entre México y Guatemala",
-      "lead": "⚽ Zumbido Deportes — Da inicio el Torneo Internacional 4 NACIONES con el primer encuentro de la competencia disputado entre las selecciones de México y Guatemala en territorio nayarita.",
-      "paragraphs": [
-        "⚽ Zumbido Deportes — Da inicio el Torneo Internacional 4 NACIONES con el primer encuentro de la competencia disputado entre las selecciones de México y Guatemala en territorio nayarita.",
-        "Los aficionados pueden seguir las acciones del partido en vivo a través de la señal de televisión abierta."
-      ],
-      "category": "deportes",
-      "publishedAt": "2026-12-10T17:43:32+00:00",
-      "fbPostId": "1702980446226659_122100746109576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-911-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
