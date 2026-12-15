@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T11:16:44+00:00"
+    "updatedAt": "2026-12-15T11:37:41+00:00"
   },
   "posts": [
+    {
+      "id": 1339,
+      "slug": "joel-huiqui-encabeza-el-primer-bicampeonato-de-cruz-azul-en-torn-1339",
+      "title": "Joel Huiqui encabeza el primer bicampeonato de Cruz Azul en torneos cortos",
+      "lead": "En apenas 35 partidos, Joel Huiqui llevó a Cruz Azul a conquistar su primer bicampeonato en torneos cortos mediante una fórmula basada en reunir a los mejores jugadores y ubicarlos en el lugar correcto. Con este logro...",
+      "paragraphs": [
+        "En apenas 35 partidos, Joel Huiqui llevó a Cruz Azul a conquistar su primer bicampeonato en torneos cortos mediante una fórmula basada en reunir a los mejores jugadores y ubicarlos en el lugar correcto. Con este logro, La Máquina llegó a 11 títulos de liga y se encuentra a uno de alcanzar al Guadalajara.",
+        "Por su parte, el Club Deportivo Guadalajara volvió a quedarse en la orilla y se acerca a una década sin levantar el trofeo de la Liga MX."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-15T11:37:41+00:00",
+      "fbPostId": "1702980446226659_122105490303576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1339-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1332,
       "slug": "zumbido-consejos-motociclista-choca-contra-pick-up-en-la-carrete-1332",
@@ -4464,25 +4484,6 @@
         {
           "type": "image",
           "url": "/media/post-877-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 874,
-      "slug": "bahia-de-banderas-fortalece-sus-playas-y-suma-tres-nuevos-galard-874",
-      "title": "Bahía de Banderas fortalece sus playas y suma tres nuevos galardones internacionales Blue Flag",
-      "lead": "El municipio de Bahía de Banderas ha fortalecido sus playas tras sumar tres nuevos galardones internacionales Blue Flag, consolidando el reconocimiento a la calidad y gestión ambiental de su litoral.",
-      "paragraphs": [
-        "El municipio de Bahía de Banderas ha fortalecido sus playas tras sumar tres nuevos galardones internacionales Blue Flag, consolidando el reconocimiento a la calidad y gestión ambiental de su litoral."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-10T04:36:32+00:00",
-      "fbPostId": "1702980446226659_122100229689576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-874-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
