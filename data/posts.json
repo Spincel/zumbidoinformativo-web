@@ -4,9 +4,37 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T12:40:42+00:00"
+    "updatedAt": "2026-12-15T13:01:45+00:00"
   },
   "posts": [
+    {
+      "id": 1346,
+      "slug": "entrega-navarro-quintero-medalla-a-la-investigacion-cientifica-y-1346",
+      "title": "Entrega Navarro Quintero Medalla a la Investigación Científica y anuncia avance para Hospital Oncológico",
+      "lead": "El gobernador de Nayarit, Miguel Ángel Navarro Quintero, acompañado de la presidenta del Sistema DIF Nayarit, doctora Beatriz Estrada Martínez, entregó la Medalla Nayarit a la Investigación Científica y Tecnológica co...",
+      "paragraphs": [
+        "El gobernador de Nayarit, Miguel Ángel Navarro Quintero, acompañado de la presidenta del Sistema DIF Nayarit, doctora Beatriz Estrada Martínez, entregó la Medalla Nayarit a la Investigación Científica y Tecnológica correspondiente a las ediciones 2025 y 2026, otorgando cinco distinciones por edición y un estímulo económico de 50 mil pesos a cada persona galardonada.",
+        "Durante el evento, el mandatario anunció que, tras gestiones ante el IMSS, se aceptó en principio convertir el Hospital de Especialidades IMSS Bienestar “Dr. Antonio González Guevara” en la segunda unidad de alta especialidad en cancerología del país, con atención universal sin importar derechohabiencia."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-15T13:01:45+00:00",
+      "fbPostId": "1702980446226659_122105561619576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1346-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1346-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1346-2.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1342,
       "slug": "impulsan-iniciativa-para-proteger-los-derechos-de-la-ninez-indig-1342",
@@ -4463,26 +4491,6 @@
         {
           "type": "image",
           "url": "/media/post-886-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 884,
-      "slug": "exigen-dar-con-responsable-de-choque-a-camioneta-estacionada-884",
-      "title": "Exigen dar con responsable de choque a camioneta estacionada",
-      "lead": "A través de un video difundido en redes sociales, una mujer denunció que su camioneta blanca marca Kia resultó con daños severos tras estar estacionada en la calle Cedro, entre Jacarandas y cerca de la esquina con Jac...",
-      "paragraphs": [
-        "A través de un video difundido en redes sociales, una mujer denunció que su camioneta blanca marca Kia resultó con daños severos tras estar estacionada en la calle Cedro, entre Jacarandas y cerca de la esquina con Jacarandas, en las inmediaciones de un establecimiento comercial.",
-        "La propietaria explicó que descubrió la unidad con daños en el costado al regresar de trabajar. Ante la ausencia de testigos presenciales y de datos sobre el responsable o el vehículo involucrado, hizo un llamado a la ciudadanía para compartir la grabación con el fin de localizar a la persona responsable y exigir que se haga cargo de los daños ocasionados."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-10T14:07:11+00:00",
-      "fbPostId": "1702980446226659_122100601767576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-884-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
