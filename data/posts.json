@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T16:10:47+00:00"
+    "updatedAt": "2026-12-15T16:31:47+00:00"
   },
   "posts": [
+    {
+      "id": 1366,
+      "slug": "atienden-presencia-de-enjambre-de-abejas-en-el-bordo-sur-1366",
+      "title": "Atienden presencia de enjambre de abejas en el bordo sur",
+      "lead": "Elementos de la Dirección de Protección Civil y Bomberos, en coordinación con la Dirección de Seguridad Pública, realizan este día maniobras de atención en el bordo sur, entre las calles Morelos y Fortuna, debido a la...",
+      "paragraphs": [
+        "Elementos de la Dirección de Protección Civil y Bomberos, en coordinación con la Dirección de Seguridad Pública, realizan este día maniobras de atención en el bordo sur, entre las calles Morelos y Fortuna, debido a la presencia de un enjambre de abejas en la zona.",
+        "Por seguridad de la ciudadanía, se exhorta a tomar rutas alternas y evitar transitar por el lugar mientras se llevan a cabo los trabajos para controlar el riesgo y salvaguardar la integridad de las familias."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-15T16:31:47+00:00",
+      "fbPostId": "1702980446226659_122105783709576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1366-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1366-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1366-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1366-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1364,
       "slug": "mantienen-operativos-conjuntos-de-seguridad-en-zonas-serranas-de-1364",
@@ -4474,27 +4506,6 @@
         {
           "type": "image",
           "url": "/media/post-921-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 918,
-      "slug": "otorgan-libertad-al-ex-fiscal-anticorrupcion-jose-guadalupe-froy-918",
-      "title": "Otorgan libertad al ex fiscal anticorrupción José Guadalupe Froylán Virgen Ceja tras un año en prisión",
-      "lead": "📰 Zumbido Noticias",
-      "paragraphs": [
-        "📰 Zumbido Noticias",
-        "El licenciado José Guadalupe Froylán Virgen Ceja, originario de Las Haciendas, municipio de Santiago Ixcuintla, obtuvo su libertad tras pasar un año en la cárcel, luego de que este domingo 29 de noviembre de 2026 se celebrara una audiencia presidida por el Juez de Control del Centro de Justicia Penal de Bucerías, Nayarit.",
-        "En cumplimiento a una sentencia de amparo indirecto, al ex fiscal anticorrupción se le cambiaron las medidas cautelares, consistiendo estas en presentarse cada 15 días ante el juez penal, la prohibición de salir del estado mientras dure el proceso y la restricción de comunicarse con los testigos. A Virgen Ceja se le sigue una causa penal junto con Enrique “N”, Notario Público No. 4 con cese en Ixtlán, y otra persona, como presuntos responsables de diversos delitos; en tanto, Enrique “N” continúa en prisión debido a que enfrenta cuatro causas penales en su contra."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-10T19:23:09+00:00",
-      "fbPostId": "1702980446226659_122100802005576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-918-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
