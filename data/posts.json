@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T16:31:47+00:00"
+    "updatedAt": "2026-12-15T16:52:42+00:00"
   },
   "posts": [
     {
@@ -88,6 +88,26 @@
         {
           "type": "image",
           "url": "/media/post-1362-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1359,
+      "slug": "aprueban-en-nayarit-reformas-a-la-ley-de-movilidad-y-leyes-de-in-1359",
+      "title": "Aprueban en Nayarit reformas a la Ley de Movilidad y leyes de ingresos municipales",
+      "lead": "El Congreso del Estado de Nayarit, en su trigésima cuarta legislatura, aprobó diversas reformas a la Ley de Movilidad del Estado de Nayarit en materia de tarifas preferenciales, así como modificaciones a la Ley de Hac...",
+      "paragraphs": [
+        "El Congreso del Estado de Nayarit, en su trigésima cuarta legislatura, aprobó diversas reformas a la Ley de Movilidad del Estado de Nayarit en materia de tarifas preferenciales, así como modificaciones a la Ley de Hacienda Municipal y a la Ley Municipal para incorporar medios electrónicos en la recaudación de ingresos de los ayuntamientos.",
+        "Asimismo, durante la sesión del Pleno, las y los diputados autorizaron las leyes de ingresos para el año 2027 correspondientes a los municipios de Xalisco, San Blas, Santa María del Oro, Compostela y Tepic."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-15T16:52:42+00:00",
+      "fbPostId": "1702980446226659_122105809125576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1359-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4486,26 +4506,6 @@
         {
           "type": "image",
           "url": "/media/post-923-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 921,
-      "slug": "zumbido-sucesos-operativo-militar-deja-aseguramiento-millonario-921",
-      "title": "🚨 Zumbido Sucesos: Operativo militar deja aseguramiento millonario en Amatlán de Cañas",
-      "lead": "Elementos del Ejército mexicano, con el apoyo de la Fuerza Aérea Mexicana, llevaron a cabo un operativo en el municipio de Amatlán de Cañas, Nayarit.",
-      "paragraphs": [
-        "Elementos del Ejército mexicano, con el apoyo de la Fuerza Aérea Mexicana, llevaron a cabo un operativo en el municipio de Amatlán de Cañas, Nayarit.",
-        "Derivado de estas acciones, las autoridades militares informaron sobre un aseguramiento valuado en 20 millones de pesos."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-10T19:23:19+00:00",
-      "fbPostId": "1702980446226659_122100802185576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-921-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
