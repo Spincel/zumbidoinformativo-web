@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T11:37:41+00:00"
+    "updatedAt": "2026-12-15T11:58:42+00:00"
   },
   "posts": [
+    {
+      "id": 1340,
+      "slug": "zumbido-noticias-preven-temporal-invernal-para-el-occidente-baji-1340",
+      "title": "📰 Zumbido Noticias: Prevén temporal invernal para el occidente, bajío y centro de México",
+      "lead": "En los próximos días podría establecerse un temporal invernal en el occidente, bajío y centro de México, de acuerdo con un análisis meteorológico que indica que hacia el final de la semana podría desarrollarse una baj...",
+      "paragraphs": [
+        "En los próximos días podría establecerse un temporal invernal en el occidente, bajío y centro de México, de acuerdo con un análisis meteorológico que indica que hacia el final de la semana podría desarrollarse una baja presión en niveles medios y altos de la troposfera frente a las costas del occidente del país, con el potencial de favorecer la activación de la corriente subtropical.",
+        "La circulación y el desplazamiento de este sistema podrían propiciar lluvias, nubosidad densa, descenso de temperatura y caída de nieve en zonas altas. Por el momento, se mantiene una vigilancia sobre dichas regiones, por lo que se recomienda a la población mantenerse atenta a las próximas actualizaciones."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-15T11:58:42+00:00",
+      "fbPostId": "1702980446226659_122105509767576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1340-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1339,
       "slug": "joel-huiqui-encabeza-el-primer-bicampeonato-de-cruz-azul-en-torn-1339",
@@ -4464,26 +4484,6 @@
         {
           "type": "image",
           "url": "/media/post-878-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 877,
-      "slug": "captan-la-galaxia-de-andromeda-y-la-via-lactea-desde-yago-877",
-      "title": "Captan la galaxia de Andrómeda y la Vía Láctea desde Yago",
-      "lead": "El fotógrafo Emmanuel L.N captó una imagen de la galaxia de Andrómeda y la Vía Láctea desde la localidad de Yago.",
-      "paragraphs": [
-        "El fotógrafo Emmanuel L.N captó una imagen de la galaxia de Andrómeda y la Vía Láctea desde la localidad de Yago.",
-        "La captura astronómica muestra a ambos cuerpos celestes en el firmamento de esta región."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-10T06:01:40+00:00",
-      "fbPostId": "1702980446226659_122100287925576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-877-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
