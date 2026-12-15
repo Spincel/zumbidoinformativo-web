@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T14:04:41+00:00"
+    "updatedAt": "2026-12-15T14:25:41+00:00"
   },
   "posts": [
+    {
+      "id": 1353,
+      "slug": "invierten-mas-de-45-millones-de-pesos-en-reconstruccion-de-tramo-1353",
+      "title": "Invierten más de 45 millones de pesos en reconstrucción de tramo carretero Ruiz-Zacatecas",
+      "lead": "Ante las denuncias de habitantes de la zona serrana por las malas condiciones de las vialidades, la Secretaría de Infraestructura de Nayarit destinó más de 45 millones de pesos para la reconstrucción del tramo compren...",
+      "paragraphs": [
+        "Ante las denuncias de habitantes de la zona serrana por las malas condiciones de las vialidades, la Secretaría de Infraestructura de Nayarit destinó más de 45 millones de pesos para la reconstrucción del tramo comprendido entre El Venado y San Pedro Ixcatán, en la carretera Ruiz-Zacatecas.",
+        "El titular de la dependencia, Marco Antonio Verdín, detalló que los daños más severos se ubican en el punto conocido como El Mal Paso, donde la erosión provocada por el huracán Willa destruyó parte del camino y obligó a circular por un solo cuerpo de la carretera. La obra contempla estructuras de concreto, acero y grandes soportes para prevenir futuros daños ocasionados por las corrientes del río y mejorar la seguridad vial."
+      ],
+      "category": "nacional",
+      "publishedAt": "2026-12-15T14:25:41+00:00",
+      "fbPostId": "1702980446226659_122105653875576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1353-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1351,
       "slug": "el-peso-registra-depreciacion-al-arranque-de-jornada-y-recupera-1351",
@@ -4462,26 +4482,6 @@
         {
           "type": "image",
           "url": "/media/post-900-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 897,
-      "slug": "pronostico-del-clima-para-este-10-de-diciembre-de-2026-en-mexico-897",
-      "title": "Pronóstico del clima para este 10 de diciembre de 2026 en México",
-      "lead": "Para este 10 de diciembre de 2026 se pronostican temperaturas máximas de 35 a 40 °C en las costas de Sinaloa, Nayarit, Jalisco, Colima, Michoacán, Guerrero, así como en las costas de Oaxaca y Chiapas. Asimismo, se pre...",
-      "paragraphs": [
-        "Para este 10 de diciembre de 2026 se pronostican temperaturas máximas de 35 a 40 °C en las costas de Sinaloa, Nayarit, Jalisco, Colima, Michoacán, Guerrero, así como en las costas de Oaxaca y Chiapas. Asimismo, se prevé viento de 10 a 20 km/h con rachas de 30 a 50 km/h en Sinaloa, Chihuahua, Coahuila, Nuevo León, Durango, Zacatecas, Aguascalientes, San Luis Potosí, Nayarit, Jalisco, Michoacán, Guanajuato, Querétaro, Hidalgo, Tlaxcala, Estado de México, Ciudad de México y Guerrero.",
-        "En la región Pacífico Centro prevalecerá cielo despejado a parcialmente nublado durante el día, sin probabilidad de lluvia en Nayarit, Jalisco, Colima y Michoacán. Por la mañana se espera ambiente fresco a templado en la mayor parte de la zona, además de ambiente frío con posibles heladas en zonas serranas de Jalisco y Michoacán. Por la tarde el ambiente será cálido en la mayor parte de la región y caluroso en las zonas costeras de Nayarit, Jalisco, Colima y Michoacán. Se registrará viento de dirección variable de 10 a 20 km/h, con rachas de 30 a 50 km/h en Nayarit, Jalisco y Michoacán, y rachas de hasta 30 km/h en Colima, donde también se prevé oleaje de 1.0 a 2.0 metros de altura en su costa."
-      ],
-      "category": "nacional",
-      "publishedAt": "2026-12-10T16:06:12+00:00",
-      "fbPostId": "1702980446226659_122100684201576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-897-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
