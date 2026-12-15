@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T02:48:57+00:00"
+    "updatedAt": "2026-12-15T02:49:09+00:00"
   },
   "posts": [
     {
@@ -88,6 +88,26 @@
         {
           "type": "image",
           "url": "/media/post-1301-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1281,
+      "slug": "auto-se-sale-del-camino-en-el-libramiento-de-tepic-sin-lesionado-1281",
+      "title": "Auto se sale del camino en el libramiento de Tepic sin lesionados",
+      "lead": "Un vehículo marca Mazda, color tinto, protagonizó una salida de camino a la altura del kilómetro 7+300 del Libramiento de Tepic, en el sentido de salida hacia Guadalajara rumbo a Mazatlán, luego de que su conductor pr...",
+      "paragraphs": [
+        "Un vehículo marca Mazda, color tinto, protagonizó una salida de camino a la altura del kilómetro 7+300 del Libramiento de Tepic, en el sentido de salida hacia Guadalajara rumbo a Mazatlán, luego de que su conductor presuntamente se quedara dormido al volante, perdiera el control en una curva y se impactara contra un muro de tierra a un costado de un puente del Parque Lineal.",
+        "Al sitio acudieron elementos de la Policía Estatal de Caminos y del grupo Lobos Grises para tomar conocimiento de lo ocurrido y abanderar la zona, lo que generó tráfico lento en la circulación vehicular mientras se realizaban las diligencias correspondientes. No se reportaron personas lesionadas tras el percance."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-15T02:49:09+00:00",
+      "fbPostId": "1702980446226659_122105116941576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1281-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4487,26 +4507,6 @@
         {
           "type": "image",
           "url": "/media/post-808-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 807,
-      "slug": "choque-y-volcadura-en-el-bulevar-colosio-de-tepic-deja-dos-herid-807",
-      "title": "Choque y volcadura en el bulevar Colosio de Tepic deja dos heridos graves",
-      "lead": "Durante la madrugada de este miércoles se registró un choque y volcadura en el cruce del bulevar Luis Donaldo Colosio y avenida Principal, en Tepic, luego de que el conductor de una camioneta marca Ford circulara a ve...",
-      "paragraphs": [
-        "Durante la madrugada de este miércoles se registró un choque y volcadura en el cruce del bulevar Luis Donaldo Colosio y avenida Principal, en Tepic, luego de que el conductor de una camioneta marca Ford circulara a velocidad inmoderada en dirección hacia la avenida Tecnológico.",
-        "Al llegar a dicha intersección el conductor, quien presuntamente presentaba aliento alcohólico, perdió el control de la unidad, impactó contra el machuelo del camellón y un poste de luminaria, y terminó volcando; como saldo del percance, dos personas resultaron lesionadas y fueron reportadas en estado grave, por lo que fueron trasladadas de urgencia a un hospital."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-09T20:43:41+00:00",
-      "fbPostId": "1702980446226659_122099981511576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-807-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
