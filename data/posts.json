@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T14:25:41+00:00"
+    "updatedAt": "2026-12-15T14:46:42+00:00"
   },
   "posts": [
+    {
+      "id": 1354,
+      "slug": "seis-personas-fallecen-en-cinco-accidentes-viales-registrados-du-1354",
+      "title": "Seis personas fallecen en cinco accidentes viales registrados durante el fin de semana en Nayarit",
+      "lead": "Cinco accidentes de tránsito, entre choques y percances de motocicletas reportados en distintos puntos carreteros y vialidades del estado como la carretera federal 200 y el bulevar Pantanal-Jalisco, dejaron un saldo d...",
+      "paragraphs": [
+        "Cinco accidentes de tránsito, entre choques y percances de motocicletas reportados en distintos puntos carreteros y vialidades del estado como la carretera federal 200 y el bulevar Pantanal-Jalisco, dejaron un saldo de seis personas sin vida durante el fin de semana en Nayarit.",
+        "Ante estos hechos, la Fiscalía General del Estado de Nayarit emitió un llamado urgente a la ciudadanía para conducir con responsabilidad, exhortando a evitar el manejo bajo los efectos del alcohol o sustancias, respetar los límites de velocidad, no usar el teléfono celular al conducir y utilizar siempre el cinturón de seguridad."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-15T14:46:42+00:00",
+      "fbPostId": "1702980446226659_122105676489576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1354-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1353,
       "slug": "invierten-mas-de-45-millones-de-pesos-en-reconstruccion-de-tramo-1353",
@@ -4462,26 +4482,6 @@
         {
           "type": "image",
           "url": "/media/post-905-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 900,
-      "slug": "fuerte-accidente-de-motocicleta-en-bucerias-genera-trafico-lento-900",
-      "title": "Fuerte accidente de motocicleta en Bucerías genera tráfico lento",
-      "lead": "Se registró un fuerte accidente en el que se vio involucrada una motocicleta de la marca KTM, a la altura de Telmex en la localidad de Bucerías.",
-      "paragraphs": [
-        "Se registró un fuerte accidente en el que se vio involucrada una motocicleta de la marca KTM, a la altura de Telmex en la localidad de Bucerías.",
-        "Derivado de estos hechos, se reporta tráfico lento en la zona con dirección hacia Mezcales, por lo que se recomienda a los automovilistas tomar precauciones."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-10T16:06:28+00:00",
-      "fbPostId": "1702980446226659_122100684381576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-900-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
