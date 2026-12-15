@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T02:48:49+00:00"
+    "updatedAt": "2026-12-15T02:48:57+00:00"
   },
   "posts": [
     {
@@ -88,6 +88,26 @@
         {
           "type": "image",
           "url": "/media/post-1301-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1274,
+      "slug": "zumbido-deportes-reabre-la-alberca-olimpica-nayarit-en-el-parque-1274",
+      "title": "⚽ Zumbido Deportes: Reabre la Alberca Olímpica Nayarit en el parque La Loma de Tepic",
+      "lead": "La Alberca Olímpica Nayarit, ubicada en el parque La Loma de Tepic, ha abierto nuevamente sus puertas con el objetivo de que este espacio recupere su vitalidad, ofreciendo las condiciones necesarias para que las y los...",
+      "paragraphs": [
+        "La Alberca Olímpica Nayarit, ubicada en el parque La Loma de Tepic, ha abierto nuevamente sus puertas con el objetivo de que este espacio recupere su vitalidad, ofreciendo las condiciones necesarias para que las y los deportistas continúen su preparación y las familias y la población en general puedan volver a utilizar las instalaciones.",
+        "El gobernador del estado, Miguel Ángel Navarro Quintero, busca que este lugar emblemático, el cual ha sido parte de la historia de muchas personas que aprendieron a nadar y alcanzaron sus primeras metas, sea retomado por la ciudadanía para construir nuevas historias alrededor del deporte."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-15T02:48:57+00:00",
+      "fbPostId": "1702980446226659_122105116797576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1274-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4487,26 +4507,6 @@
         {
           "type": "image",
           "url": "/media/post-807-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 806,
-      "slug": "gobierno-federal-reconoce-vacio-legal-en-transparencia-tras-desa-806",
-      "title": "Gobierno federal reconoce vacío legal en transparencia tras desaparición del INAI",
-      "lead": "Durante la conferencia matutina, la presidenta Claudia Sheinbaum fue cuestionada sobre la falta de transparencia en los gastos de los viajes de los ministros de la Suprema Corte entre septiembre de 2025 y junio de 202...",
-      "paragraphs": [
-        "Durante la conferencia matutina, la presidenta Claudia Sheinbaum fue cuestionada sobre la falta de transparencia en los gastos de los viajes de los ministros de la Suprema Corte entre septiembre de 2025 y junio de 2026, señalando que dichos recursos deben transparentarse y solicitando a Raquel Buenrostro aclarar qué institución tiene facultades para atender las inconformidades ciudadanas.",
-        "En respuesta, la Secretaría Anticorrupción y Buen Gobierno reconoció mediante un comunicado que, antes de la desaparición del INAI, este organismo autónomo podía intervenir en asuntos de transparencia sobre los gastos de la Corte, facultad de la que ahora carece la dependencia Transparencia para el Pueblo. Ante la negativa del máximo tribunal de entregar información, las quejas de los ciudadanos serán resueltas por un comité integrado por tres ministros de la propia Suprema Corte: Sara Irene Herrerías, Arístides Guerrero e Irving Espinosa."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-09T20:40:09+00:00",
-      "fbPostId": "1702980446226659_122099979279576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-806-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
