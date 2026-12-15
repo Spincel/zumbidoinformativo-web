@@ -4,9 +4,28 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T13:43:47+00:00"
+    "updatedAt": "2026-12-15T14:04:41+00:00"
   },
   "posts": [
+    {
+      "id": 1351,
+      "slug": "el-peso-registra-depreciacion-al-arranque-de-jornada-y-recupera-1351",
+      "title": "El peso registra depreciación al arranque de jornada y recupera terreno",
+      "lead": "El peso mexicano registró una depreciación durante los primeros minutos de la jornada, aunque posteriormente logró recuperar terreno en el transcurso de las operaciones.",
+      "paragraphs": [
+        "El peso mexicano registró una depreciación durante los primeros minutos de la jornada, aunque posteriormente logró recuperar terreno en el transcurso de las operaciones."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-15T14:04:41+00:00",
+      "fbPostId": "1702980446226659_122105623017576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1351-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1350,
       "slug": "zumbido-noticias-entregan-medalla-nayarit-a-la-investigacion-cie-1350",
@@ -4463,34 +4482,6 @@
         {
           "type": "image",
           "url": "/media/post-897-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 894,
-      "slug": "zumbido-deportes-impacto-del-frente-frio-11-y-lluvias-en-mexico-894",
-      "title": "⚽ Zumbido Deportes: Impacto del Frente Frío 11 y lluvias en México",
-      "lead": "Para este jueves 10 de diciembre se pronostica el potencial de precipitaciones en el oriente y sureste del país debido al avance del Frente Frío 11 hacia dicha región. Las lluvias más fuertes se registrarán durante la...",
-      "paragraphs": [
-        "Para este jueves 10 de diciembre se pronostica el potencial de precipitaciones en el oriente y sureste del país debido al avance del Frente Frío 11 hacia dicha región. Las lluvias más fuertes se registrarán durante las próximas 12 a 24 horas de manera dispersa en el sur de Veracruz, norte de Oaxaca, Tabasco, norte de Chiapas y el sur de Campeche, con acumulados estimados de 15 a 30 mm y máximos aislados de 75 mm o superiores. Asimismo, se prevén precipitaciones de forma más dispersa y aislada en San Luis Potosí, norte de Querétaro, zonas altas de Michoacán y Guerrero, sur del Estado de México, Ciudad de México, norte de Morelos, Hidalgo, norte de Puebla, el resto de Campeche, Yucatán y Quintana Roo.",
-        "En el transcurso de la tarde se esperan temperaturas frías a frescas de 10 a 20 °C en el norte, noreste, oriente, bajío y centro del territorio nacional a causa de la masa de aire polar que impulsa el sistema frontal, mientras que el noroeste, occidente, sur y sureste mantendrán registros de 27 a 35 °C. Por otra parte, continuará el evento de Norte a lo largo de la vertiente del Golfo de México con rachas de 45 a 80 km/h, las cuales podrán superar los 90 km/h en el Istmo y Golfo de Tehuantepec."
-      ],
-      "category": "deportes",
-      "publishedAt": "2026-12-10T14:59:35+00:00",
-      "fbPostId": "1702980446226659_122100633495576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-894-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-894-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-894-2.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
