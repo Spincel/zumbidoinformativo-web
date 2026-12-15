@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T07:25:43+00:00"
+    "updatedAt": "2026-12-15T07:46:41+00:00"
   },
   "posts": [
+    {
+      "id": 1307,
+      "slug": "anuncian-ruta-de-transporte-de-pasajeros-de-santiago-ixcuintla-a-1307",
+      "title": "Anuncian ruta de transporte de pasajeros de Santiago Ixcuintla a Tijuana",
+      "lead": "La empresa Autobuses Ejecutivos del Nayar ofrece servicios de transporte de pasajeros con ruta hacia Tijuana, operando desde su agencia ubicada en Santiago Ixcuintla, Nayarit.",
+      "paragraphs": [
+        "La empresa Autobuses Ejecutivos del Nayar ofrece servicios de transporte de pasajeros con ruta hacia Tijuana, operando desde su agencia ubicada en Santiago Ixcuintla, Nayarit.",
+        "Las unidades asignadas a este servicio, identificadas con los números 005, 006, 007, 009 y 010, cuentan con Wi-Fi Starlink ilimitado, cargadores para dispositivos, servicio de WC y seguro de viajero. Para la atención a los usuarios que buscan realizar informes y reservaciones, la línea dispuso el número telefónico 311 1623524."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-15T07:46:41+00:00",
+      "fbPostId": "1702980446226659_122105314221576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1307-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1304,
       "slug": "zumbido-noticias-emiten-alerta-en-tuxpan-por-ataque-de-abejas-en-1304",
@@ -4453,34 +4473,6 @@
         {
           "type": "image",
           "url": "/media/post-840-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 839,
-      "slug": "joven-nayarita-recibe-el-premio-estatal-de-la-juventud-2026-en-c-839",
-      "title": "Joven nayarita recibe el Premio Estatal de la Juventud 2026 en cultura política",
-      "lead": "Francisco Martín Suárez Rojas, estudiante de la Escuela Secundaria Federal Leyes de Reforma, fue galardonado con el Premio Estatal de la Juventud 2026 en la Categoría A.",
-      "paragraphs": [
-        "Francisco Martín Suárez Rojas, estudiante de la Escuela Secundaria Federal Leyes de Reforma, fue galardonado con el Premio Estatal de la Juventud 2026 en la Categoría A.",
-        "El reconocimiento fue otorgado al joven bajo la distinción de aportaciones a la cultura política, a los derechos político-electorales y/o democracia, destacando su participación en la transformación de su entorno."
-      ],
-      "category": "cultura",
-      "publishedAt": "2026-12-10T00:43:06+00:00",
-      "fbPostId": "1702980446226659_122100116547576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-839-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-839-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-839-2.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
