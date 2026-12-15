@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T10:34:46+00:00"
+    "updatedAt": "2026-12-15T10:55:41+00:00"
   },
   "posts": [
+    {
+      "id": 1329,
+      "slug": "zumbido-sucesos-reforzaran-revisiones-en-transporte-tras-acciden-1329",
+      "title": "🚨 Zumbido Sucesos: Reforzarán revisiones en transporte tras accidente en la Ruiz-Zacatecas",
+      "lead": "Tras el accidente de un autobús de transporte público en la carretera Ruiz-Zacatecas, que dejó un saldo de una persona fallecida y siete lesionadas, la Secretaría de Movilidad implementará operativos para revisar las...",
+      "paragraphs": [
+        "Tras el accidente de un autobús de transporte público en la carretera Ruiz-Zacatecas, que dejó un saldo de una persona fallecida y siete lesionadas, la Secretaría de Movilidad implementará operativos para revisar las unidades y aplicar más pruebas a los choferes para constatar que sean aptos para prestar el servicio.",
+        "Sistiel Buhaya, titular de la dependencia, informó que trabajarán en coordinación con la Secretaría de Comunicaciones y Transportes y la Guardia Nacional, debido a que se trata de una ruta con tramos federales y estatales, donde las unidades deben cumplir requisitos especiales por las condiciones de la zona serrana. Asimismo, señaló que esperarán los peritajes para determinar las causas del hecho."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-15T10:55:41+00:00",
+      "fbPostId": "1702980446226659_122105455605576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1329-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1326,
       "slug": "mantienen-operativos-de-vigilancia-en-zonas-serranas-de-nayarit-1326",
@@ -4458,32 +4478,6 @@
         {
           "type": "image",
           "url": "/media/post-869-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 861,
-      "slug": "sirve-o-puro-cuento-poner-una-cuchara-de-metal-para-que-no-se-ox-861",
-      "title": "🥑 ¿SIRVE O PURO CUENTO?: PONER UNA CUCHARA DE METAL PARA QUE NO SE OXIDE EL AGUACATE 🥄✨",
-      "lead": "Seguro has escuchado el famoso truco de guardar medio aguacate en el refrigerador con una cuchara encima o dejando el hueso puesto para que no se ponga negro. Pero, ¿realmente funciona? 🤔",
-      "paragraphs": [
-        "Seguro has escuchado el famoso truco de guardar medio aguacate en el refrigerador con una cuchara encima o dejando el hueso puesto para que no se ponga negro. Pero, ¿realmente funciona? 🤔",
-        "🚫 VEREDICTO: ¡PURO CUENTO!",
-        "El aguacate se pone café por la oxidación: una reacción química que ocurre cuando su pulpa entra en contacto con el OXÍGENO del aire. Ni el metal de la cuchara ni el hueso detienen ese proceso en la parte descubierta. ❌",
-        "✅ Unta unas gotas de jugo de LIMÓN o un poco de ACEITE DE OLIVA sobre la pulpa para crear una barrera contra el aire.",
-        "✅ Cúbrelo con plástico adherente pegado directamente a la pulpa (sin dejar burbujas de aire) y guárdalo en un recipiente hermético. 🥗🔒",
-        "¡Así se mantiene verde y fresco por mucho más tiempo! 🙌✨",
-        "Y tú, ¿qué truco aplicas en casa para que el aguacate no se ponga negro? ¡Cuéntanos en los comentarios! 👇💬",
-        "Más consejos prácticos en: zumbidoinformativo.online"
-      ],
-      "category": "consejo",
-      "publishedAt": "2026-12-10T02:28:58+00:00",
-      "fbPostId": "1702980446226659_122100168411576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-861-0.png"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
