@@ -4,9 +4,28 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T07:46:41+00:00"
+    "updatedAt": "2026-12-15T08:07:41+00:00"
   },
   "posts": [
+    {
+      "id": 1308,
+      "slug": "miguel-angel-luna-noticias-on-reels-1308",
+      "title": "Miguel Ángel Luna Noticias on Reels",
+      "lead": "Miguel Ángel Luna Noticias on Reels",
+      "paragraphs": [
+        "Miguel Ángel Luna Noticias on Reels"
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-15T08:07:41+00:00",
+      "fbPostId": "1702980446226659_122105329293576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1308-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1307,
       "slug": "anuncian-ruta-de-transporte-de-pasajeros-de-santiago-ixcuintla-a-1307",
@@ -4453,26 +4472,6 @@
         {
           "type": "image",
           "url": "/media/post-841-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 840,
-      "slug": "programas-sociales-de-claudia-sheinbaum-alcanzan-81-de-aprobacio-840",
-      "title": "Programas sociales de Claudia Sheinbaum alcanzan 81% de aprobación, destaca Jasmín Bugarín",
-      "lead": "La defensa de los programas sociales ha sido uno de los temas abordados por Jasmín Bugarín, coordinadora estatal de la Defensa de la Transformación y la Soberanía Nacional en Nayarit, durante sus encuentros con la ciu...",
-      "paragraphs": [
-        "La defensa de los programas sociales ha sido uno de los temas abordados por Jasmín Bugarín, coordinadora estatal de la Defensa de la Transformación y la Soberanía Nacional en Nayarit, durante sus encuentros con la ciudadanía. De acuerdo con la encuesta nacional de Enkoll, difundida por Morena, el 81 por ciento de las personas consultadas aprueba estos programas del gobierno de la presidenta de México, doctora Claudia Sheinbaum Pardo.",
-        "Este resultado refleja una valoración mayoritariamente favorable de la política social que impulsa la actual administración federal."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-10T00:43:16+00:00",
-      "fbPostId": "1702980446226659_122100116745576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-840-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
