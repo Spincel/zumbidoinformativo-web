@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T04:16:41+00:00"
+    "updatedAt": "2026-12-15T04:37:41+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,26 @@
         {
           "type": "image",
           "url": "/media/post-1301-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1290,
+      "slug": "sube-a-61-la-cifra-de-muertos-y-121-heridos-tras-terremoto-en-el-1290",
+      "title": "Sube a 61 la cifra de muertos y 121 heridos tras terremoto en el noroeste de China",
+      "lead": "Un terremoto de magnitud 5.8 registrado durante la madrugada de este lunes, a las 05:13 horas tiempo local, en el condado de Huining, perteneciente a la ciudad de Baiyin en la provincia de Gansu, dejó un saldo de 61 p...",
+      "paragraphs": [
+        "Un terremoto de magnitud 5.8 registrado durante la madrugada de este lunes, a las 05:13 horas tiempo local, en el condado de Huining, perteneciente a la ciudad de Baiyin en la provincia de Gansu, dejó un saldo de 61 personas fallecidas y al menos 121 lesionadas. El movimiento telúrico ocurrió a una profundidad aproximada de 10 kilómetros, generando severas afectaciones en la región.",
+        "El reporte oficial detalla que 59 de las víctimas mortales y 116 de los heridos corresponden a la provincia de Gansu, en tanto que en la vecina región de Ningxia se confirmaron dos fallecidos y cinco lesionados. Las autoridades mantienen las labores de evaluación de daños y la atención a los afectados por el desastre natural."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-15T04:37:41+00:00",
+      "fbPostId": "1702980446226659_122105179197576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1290-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4493,26 +4513,6 @@
         {
           "type": "image",
           "url": "/media/post-817-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 816,
-      "slug": "tension-y-gritos-en-reunion-politica-entre-levantate-para-nayari-816",
-      "title": "Tensión y gritos en reunión política entre Levántate para Nayarit y Movimiento Ciudadano",
-      "lead": "Una reunión política celebrada en Nayarit entre representantes de las fuerzas políticas Levántate para Nayarit y Movimiento Ciudadano derivó en una acalorada discusión y enfrentamiento verbal entre los dirigentes y as...",
-      "paragraphs": [
-        "Una reunión política celebrada en Nayarit entre representantes de las fuerzas políticas Levántate para Nayarit y Movimiento Ciudadano derivó en una acalorada discusión y enfrentamiento verbal entre los dirigentes y asistentes.",
-        "Durante el altercado, que estuvo cerca de pasar a los golpes y requirió la intervención de elementos de la Policía Municipal para calmar la situación y evitar que pasara a mayores, los participantes se encararon y gritaron sentados en una mesa con mantel fucsia, reflejando las marcadas tensiones de cara al proceso electoral en la entidad."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-09T21:44:02+00:00",
-      "fbPostId": "1702980446226659_122100030639576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-816-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
