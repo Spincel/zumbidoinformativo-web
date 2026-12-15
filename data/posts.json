@@ -4,9 +4,28 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T14:46:42+00:00"
+    "updatedAt": "2026-12-15T15:07:41+00:00"
   },
   "posts": [
+    {
+      "id": 1356,
+      "slug": "desfile-navideno-en-santiago-ixcuintla-2026-1356",
+      "title": "Desfile Navideño en Santiago Ixcuintla 2026",
+      "lead": "Se llevó a cabo la transmisión en vivo del Desfile Navideño en Santiago Ixcuintla correspondiente al año 2026.",
+      "paragraphs": [
+        "Se llevó a cabo la transmisión en vivo del Desfile Navideño en Santiago Ixcuintla correspondiente al año 2026."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-15T15:07:41+00:00",
+      "fbPostId": "1702980446226659_122105696145576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1356-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1354,
       "slug": "seis-personas-fallecen-en-cinco-accidentes-viales-registrados-du-1354",
@@ -4463,25 +4482,6 @@
         {
           "type": "image",
           "url": "/media/post-911-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 905,
-      "slug": "zumbido-sucesos-detienen-en-nayarit-a-objetivo-prioritario-de-ch-905",
-      "title": "🚨 Zumbido Sucesos: Detienen en Nayarit a objetivo prioritario de Chiapas vinculado con ataque a comandancia",
-      "lead": "Un hombre considerado objetivo prioritario de las autoridades de Chiapas fue encontrado en el estado de Nayarit. Entre los hechos que se le atribuyen figura un ataque armado contra una comandancia de policía, así como...",
-      "paragraphs": [
-        "Un hombre considerado objetivo prioritario de las autoridades de Chiapas fue encontrado en el estado de Nayarit. Entre los hechos que se le atribuyen figura un ataque armado contra una comandancia de policía, así como otros casos de alto impacto."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-10T16:39:20+00:00",
-      "fbPostId": "1702980446226659_122100705027576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-905-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
