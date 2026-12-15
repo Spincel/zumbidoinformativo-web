@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T06:01:46+00:00"
+    "updatedAt": "2026-12-15T06:22:41+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,25 @@
         {
           "type": "image",
           "url": "/media/post-1301-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1298,
+      "slug": "fotografia-oficial-de-la-presidenta-claudia-sheinbaum-pardo-en-l-1298",
+      "title": "Fotografía oficial de la presidenta Claudia Sheinbaum Pardo en la Cumbre de Líderes del G20 2026",
+      "lead": "Miami, Florida, Estados Unidos.",
+      "paragraphs": [
+        "Miami, Florida, Estados Unidos."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-15T06:22:41+00:00",
+      "fbPostId": "1702980446226659_122105248335576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1298-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4472,38 +4491,6 @@
         {
           "type": "image",
           "url": "/media/post-834-1.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 833,
-      "slug": "gustavo-ayon-presenta-iniciativa-de-ley-de-ingresos-2027-de-comp-833",
-      "title": "Gustavo Ayón presenta iniciativa de Ley de Ingresos 2027 de Compostela ante el Congreso de Nayarit",
-      "lead": "El presidente municipal de Compostela, Gustavo Ayón, compareció ante la Comisión Legislativa de Hacienda, Cuenta Pública y Presupuesto del H. Congreso del Estado de Nayarit para presentar la iniciativa de Ley de Ingre...",
-      "paragraphs": [
-        "El presidente municipal de Compostela, Gustavo Ayón, compareció ante la Comisión Legislativa de Hacienda, Cuenta Pública y Presupuesto del H. Congreso del Estado de Nayarit para presentar la iniciativa de Ley de Ingresos del municipio correspondiente al ejercicio fiscal 2027.",
-        "Esta propuesta busca dar continuidad a los proyectos y atender las necesidades de las familias compostelenses mediante una planeación financiera basada en la responsabilidad, la transparencia y una visión de futuro para atender las prioridades locales."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-10T00:42:23+00:00",
-      "fbPostId": "1702980446226659_122100115485576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-833-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-833-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-833-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-833-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
