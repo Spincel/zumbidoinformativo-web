@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T10:42:44+00:00"
+    "updatedAt": "2026-12-16T11:03:46+00:00"
   },
   "posts": [
     {
@@ -44,6 +44,38 @@
         {
           "type": "image",
           "url": "/media/post-1464-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1440,
+      "slug": "encabeza-miguel-angel-navarro-revision-de-estrategias-de-segurid-1440",
+      "title": "Encabeza Miguel Ángel Navarro revisión de estrategias de seguridad en Nayarit",
+      "lead": "El gobernador del estado, Miguel Ángel Navarro Quintero, encabezó la Mesa Estatal de Construcción de la Paz y la Seguridad, en una sesión donde se revisaron las incidencias registradas en Nayarit y la respuesta de las...",
+      "paragraphs": [
+        "El gobernador del estado, Miguel Ángel Navarro Quintero, encabezó la Mesa Estatal de Construcción de la Paz y la Seguridad, en una sesión donde se revisaron las incidencias registradas en Nayarit y la respuesta de las corporaciones ante cada una de ellas.",
+        "El mandatario estatal destacó que las necesidades en seguridad varían por región, por lo que subrayó la importancia de mantener comunicación directa entre instituciones y coordinar acciones para reforzar la prevención y vigilancia en favor de la tranquilidad de las familias nayaritas."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-16T11:03:46+00:00",
+      "fbPostId": "1702980446226659_122106570555576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1440-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1440-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1440-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1440-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4469,26 +4501,6 @@
         {
           "type": "image",
           "url": "/media/post-1006-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1004,
-      "slug": "diputado-jorge-alvarez-lopez-pide-garantizar-la-defensa-de-docen-1004",
-      "title": "Diputado Jorge Álvarez López pide garantizar la defensa de docentes en Nayarit",
-      "lead": "Durante una sesión legislativa en el Congreso del Estado, el diputado Jorge Salvador Álvarez López subió a tribuna para dirigirse a la diputada Carmina Yadira Regalado Mardueño respecto a la iniciativa que presentó an...",
-      "paragraphs": [
-        "Durante una sesión legislativa en el Congreso del Estado, el diputado Jorge Salvador Álvarez López subió a tribuna para dirigirse a la diputada Carmina Yadira Regalado Mardueño respecto a la iniciativa que presentó ante el Pleno para reformar la Ley de Educación del Estado de Nayarit en materia de cultura de paz, sana convivencia y fortalecimiento de las medidas de protección para niñas, niños y adolescentes en el entorno escolar.",
-        "El legislador solicitó que se proteja a los docentes que quedan en desventaja, señalando que los maestros tienen derecho a que se les respete su derecho a defenderse."
-      ],
-      "category": "cultura",
-      "publishedAt": "2026-12-11T14:37:16+00:00",
-      "fbPostId": "1702980446226659_122101546107576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1004-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
