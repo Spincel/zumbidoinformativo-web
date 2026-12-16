@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T08:57:41+00:00"
+    "updatedAt": "2026-12-16T09:18:41+00:00"
   },
   "posts": [
     {
@@ -63,6 +63,26 @@
         {
           "type": "image",
           "url": "/media/post-1432-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1430,
+      "slug": "rescatan-a-gato-atrapado-en-la-copa-de-un-arbol-en-tepic-1430",
+      "title": "Rescatan a gato atrapado en la copa de un árbol en Tepic",
+      "lead": "La mañana de este martes, elementos de Bomberos del Estado y del Municipio, con el apoyo de personal y una grúa de Alumbrado Público municipal, rescataron a un gato llamado \"Pinto\" que se encontraba atrapado en la cop...",
+      "paragraphs": [
+        "La mañana de este martes, elementos de Bomberos del Estado y del Municipio, con el apoyo de personal y una grúa de Alumbrado Público municipal, rescataron a un gato llamado \"Pinto\" que se encontraba atrapado en la copa de una araucaria de aproximadamente 12 metros de altura en la calle Prepa de Villa Hidalgo, ubicada en el fraccionamiento SPAUAN de Tepic.",
+        "Mediante el uso de una grúa elevadora con canastilla, los rescatistas realizaron las maniobras necesarias en la parte alta del árbol para alcanzar al felino, asegurar su descenso y entregarlo sano y salvo a sus dueños en tierra firme."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-16T09:18:41+00:00",
+      "fbPostId": "1702980446226659_122106477357576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1430-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4456,25 +4476,6 @@
         {
           "type": "image",
           "url": "/media/post-995-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 994,
-      "slug": "gabriel-fernandez-y-nicolas-ibanez-guian-remontada-en-el-estadio-994",
-      "title": "Gabriel Fernández y Nicolás Ibáñez guían remontada en el Estadio Banorte",
-      "lead": "Gabriel Fernández y Nicolás Ibáñez firmaron los goles con los que los cementeros remontaron el marcador en el Estadio Banorte.",
-      "paragraphs": [
-        "Gabriel Fernández y Nicolás Ibáñez firmaron los goles con los que los cementeros remontaron el marcador en el Estadio Banorte."
-      ],
-      "category": "deportes",
-      "publishedAt": "2026-12-11T06:15:15+00:00",
-      "fbPostId": "1702980446226659_122101186065576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-994-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
