@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T16:39:42+00:00"
+    "updatedAt": "2026-12-16T19:34:24+00:00"
   },
   "posts": [
+    {
+      "id": 1516,
+      "slug": "captan-pelea-entre-dos-mujeres-al-interior-de-una-farmacia-1516",
+      "title": "Captan pelea entre dos mujeres al interior de una farmacia",
+      "lead": "Un altercado al interior de un establecimiento comercial con mostrador azul fue captado en video desde un estacionamiento. En la grabación se observa a dos mujeres discutir e intercambiar agresiones físicas dentro del...",
+      "paragraphs": [
+        "Un altercado al interior de un establecimiento comercial con mostrador azul fue captado en video desde un estacionamiento. En la grabación se observa a dos mujeres discutir e intercambiar agresiones físicas dentro del local, cerca de la zona de la caja registradora.",
+        "El material audiovisual fue difundido junto con comentarios sobre los hechos registrados en una farmacia, cuya ubicación exacta no fue especificada en el reporte."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-16T19:34:24+00:00",
+      "fbPostId": "1702980446226659_122106995145576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1516-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1470,
       "slug": "inauguran-este-16-de-diciembre-el-festival-navideno-2026-en-el-p-1470",
@@ -4467,26 +4487,6 @@
         {
           "type": "image",
           "url": "/media/post-1046-2.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1045,
-      "slug": "gobierno-de-tepic-lamenta-el-fallecimiento-de-eusebio-rivas-reye-1045",
-      "title": "Gobierno de Tepic lamenta el fallecimiento de Eusebio Rivas Reyes",
-      "lead": "El Gobierno de Tepic expresó su profundo pesar por el fallecimiento del compañero Eusebio Rivas Reyes.",
-      "paragraphs": [
-        "El Gobierno de Tepic expresó su profundo pesar por el fallecimiento del compañero Eusebio Rivas Reyes.",
-        "Asimismo, la administración municipal manifestó su solidaridad con la familia del difunto, reiterando su compromiso de acompañarla y atender con responsabilidad la lamentable situación."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-12T06:07:14+00:00",
-      "fbPostId": "1702980446226659_122102186157576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1045-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
