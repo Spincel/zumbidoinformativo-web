@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T08:36:42+00:00"
+    "updatedAt": "2026-12-16T08:57:41+00:00"
   },
   "posts": [
     {
@@ -63,6 +63,27 @@
         {
           "type": "image",
           "url": "/media/post-1432-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1429,
+      "slug": "zumbido-noticias-atletas-nayaritas-conquistan-el-maraton-de-mont-1429",
+      "title": "📰 Zumbido Noticias: Atletas nayaritas conquistan el Maratón de Monterrey y consiguen pase a Boston",
+      "lead": "En su debut en la distancia de los 42 kilómetros, las atletas Kimberly Covarrubias y Daniela López obtuvieron el primero y segundo lugar de su categoría, respectivamente, en el Maratón de Monterrey. Con estos resultad...",
+      "paragraphs": [
+        "En su debut en la distancia de los 42 kilómetros, las atletas Kimberly Covarrubias y Daniela López obtuvieron el primero y segundo lugar de su categoría, respectivamente, en el Maratón de Monterrey. Con estos resultados, ambas consiguieron las marcas clasificatorias para competir en el Maratón de Boston.",
+        "En la justa deportiva, la también nayarita Jocelyn Silva también completó una destacada actuación dentro de la competencia.",
+        "¿Cuál es tu análisis tras este resultado? Déjalo en los comentarios."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-16T08:57:41+00:00",
+      "fbPostId": "1702980446226659_122106459741576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1429-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4454,25 +4475,6 @@
         {
           "type": "image",
           "url": "/media/post-994-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 993,
-      "slug": "antonio-tello-ntv-on-reels-993",
-      "title": "Antonio Tello - NTV+ on Reels",
-      "lead": "Antonio Tello - NTV+ on Reels",
-      "paragraphs": [
-        "Antonio Tello - NTV+ on Reels"
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-11T06:15:08+00:00",
-      "fbPostId": "1702980446226659_122101185753576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-993-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
