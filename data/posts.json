@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T16:18:41+00:00"
+    "updatedAt": "2026-12-16T16:39:42+00:00"
   },
   "posts": [
+    {
+      "id": 1470,
+      "slug": "inauguran-este-16-de-diciembre-el-festival-navideno-2026-en-el-p-1470",
+      "title": "Inauguran este 16 de diciembre el Festival Navideño 2026 en el parque La Loma de Tepic",
+      "lead": "El Gobierno del Estado y el Sistema DIF Nayarit invitan a las familias a la inauguración del Festival Navideño 2026, programada para este miércoles 16 de diciembre, a las 6:00 de la tarde, en el parque La Loma en Tepi...",
+      "paragraphs": [
+        "El Gobierno del Estado y el Sistema DIF Nayarit invitan a las familias a la inauguración del Festival Navideño 2026, programada para este miércoles 16 de diciembre, a las 6:00 de la tarde, en el parque La Loma en Tepic. El evento contará con el tradicional encendido del árbol navideño, la apertura de una pista de patinaje ecológica y la presentación del nuevo trenecito del DIF Nayarit.",
+        "La celebración forma parte de las actividades de la temporada decembrina para fomentar la convivencia familiar en la capital del estado."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-16T16:39:42+00:00",
+      "fbPostId": "1702980446226659_122106865101576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1470-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1469,
       "slug": "buscan-a-conductor-profugo-tras-arrollar-a-motociclistas-en-aven-1469",
@@ -4467,26 +4487,6 @@
         {
           "type": "image",
           "url": "/media/post-1045-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1044,
-      "slug": "zumbido-sucesos-despliegan-operativo-conjunto-de-seguridad-en-zo-1044",
-      "title": "🚨 Zumbido Sucesos: Despliegan operativo conjunto de seguridad en zonas serranas de Nayarit",
-      "lead": "Fuerzas de seguridad estatales y federales mantienen operativos de vigilancia y recorridos coordinados en comunidades serranas del estado de Nayarit. Estas acciones buscan fortalecer la presencia institucional, preven...",
-      "paragraphs": [
-        "Fuerzas de seguridad estatales y federales mantienen operativos de vigilancia y recorridos coordinados en comunidades serranas del estado de Nayarit. Estas acciones buscan fortalecer la presencia institucional, prevenir delitos y brindar tranquilidad a las familias de las zonas más alejadas.",
-        "En los patrullajes participan elementos de la Policía Estatal de la Secretaría de Seguridad y Protección Ciudadana (SSPC), personal de la Defensa Nacional, Marina (SEMAR) y Guardia Nacional, quienes despliegan labores de seguridad en terrenos complejos de la entidad."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-12T03:07:58+00:00",
-      "fbPostId": "1702980446226659_122102078235576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1044-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
