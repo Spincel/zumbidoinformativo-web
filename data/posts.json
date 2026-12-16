@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T14:12:43+00:00"
+    "updatedAt": "2026-12-16T14:33:46+00:00"
   },
   "posts": [
     {
@@ -44,6 +44,38 @@
         {
           "type": "image",
           "url": "/media/post-1464-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1459,
+      "slug": "realizan-posada-navidena-en-el-centro-de-educacion-indigena-taku-1459",
+      "title": "Realizan posada navideña en el Centro de Educación Indígena Takutzi de Nayarit",
+      "lead": "Por tercer año consecutivo, el secretario de Seguridad y Protección Ciudadana, Dr. Manasés Langarica Verdín, visitó a las niñas y los niños del Centro de Educación Indígena Takutzi, ubicado en la colonia Zitacua, para...",
+      "paragraphs": [
+        "Por tercer año consecutivo, el secretario de Seguridad y Protección Ciudadana, Dr. Manasés Langarica Verdín, visitó a las niñas y los niños del Centro de Educación Indígena Takutzi, ubicado en la colonia Zitacua, para encabezar su posada navideña. Durante la jornada se entregaron juguetes, dulces y piñatas, en una celebración marcada por juegos, sonrisas y convivencia con la comunidad.",
+        "Esta actividad forma parte de las acciones orientadas a mantener la cercanía con las familias nayaritas y compartir momentos especiales con la niñez de la región, destacando la labor institucional en la entidad."
+      ],
+      "category": "comunidad",
+      "publishedAt": "2026-12-16T14:33:46+00:00",
+      "fbPostId": "1702980446226659_122106762255576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1459-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1459-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1459-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1459-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4468,26 +4500,6 @@
         {
           "type": "image",
           "url": "/media/post-1032-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1028,
-      "slug": "vinculan-a-proceso-a-cinco-personas-en-tepic-por-presunto-fraude-1028",
-      "title": "Vinculan a proceso a cinco personas en Tepic por presunto fraude con membresías de viaje",
-      "lead": "La Fiscalía General del Estado informó que Ramsés “N”, Edson “N”, Brenda “N”, Arantza “N” y Antonio “N” fueron vinculados a proceso por su probable participación en el delito de asociación delictuosa, derivado de un p...",
-      "paragraphs": [
-        "La Fiscalía General del Estado informó que Ramsés “N”, Edson “N”, Brenda “N”, Arantza “N” y Antonio “N” fueron vinculados a proceso por su probable participación en el delito de asociación delictuosa, derivado de un presunto fraude cometido contra un hombre de identidad reservada.",
-        "De acuerdo con las indagatorias, en septiembre de 2026 la víctima fue contactada por teléfono por supuestos representantes bancarios que le ofrecieron obsequios y una cortesía de hospedaje, citándolo posteriormente en un hotel de Tepic donde pagó por una membresía turística de la empresa “ORBIT TRIPS”. Aunque al día siguiente solicitó cancelar y recibió un documento prometiendo el reembolso, el dinero nunca fue devuelto y perdió contacto con los involucrados, por lo que el juez fijó un plazo de tres meses para el cierre de la investigación complementaria."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-12T04:10:14+00:00",
-      "fbPostId": "1702980446226659_122102107953576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1028-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
