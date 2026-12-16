@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T07:12:41+00:00"
+    "updatedAt": "2026-12-16T07:33:41+00:00"
   },
   "posts": [
     {
@@ -84,6 +84,25 @@
         {
           "type": "image",
           "url": "/media/post-1422-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1418,
+      "slug": "encabeza-gobernador-miguel-angel-navarro-quintero-encuentro-con-1418",
+      "title": "Encabeza gobernador Miguel Ángel Navarro Quintero encuentro con medios de comunicación",
+      "lead": "El gobernador Miguel Ángel Navarro Quintero encabezó un encuentro con representantes de los medios de comunicación, configurado como un espacio para dialogar sobre la agenda pública y los asuntos que marcan la actuali...",
+      "paragraphs": [
+        "El gobernador Miguel Ángel Navarro Quintero encabezó un encuentro con representantes de los medios de comunicación, configurado como un espacio para dialogar sobre la agenda pública y los asuntos que marcan la actualidad en Nayarit."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-16T07:33:41+00:00",
+      "fbPostId": "1702980446226659_122106409317576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1418-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4459,26 +4478,6 @@
         {
           "type": "image",
           "url": "/media/post-983-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 980,
-      "slug": "arranca-el-torneo-internacional-de-futbol-4-naciones-antonio-ech-980",
-      "title": "Arranca el Torneo Internacional de Fútbol 4 Naciones Antonio Echevarría Domínguez con triunfos de México y El Salvador",
-      "lead": "Dio inicio el Torneo Internacional de Fútbol 4 Naciones, denominado Antonio Echevarría Domínguez, el cual arrancó con las victorias de las selecciones de México y El Salvador.",
-      "paragraphs": [
-        "Dio inicio el Torneo Internacional de Fútbol 4 Naciones, denominado Antonio Echevarría Domínguez, el cual arrancó con las victorias de las selecciones de México y El Salvador.",
-        "¿Cuál es tu análisis tras este resultado? Déjalo en los comentarios."
-      ],
-      "category": "deportes",
-      "publishedAt": "2026-12-11T03:31:42+00:00",
-      "fbPostId": "1702980446226659_122101078299576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-980-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
