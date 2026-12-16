@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T11:24:41+00:00"
+    "updatedAt": "2026-12-16T11:45:41+00:00"
   },
   "posts": [
     {
@@ -44,6 +44,25 @@
         {
           "type": "image",
           "url": "/media/post-1464-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1442,
+      "slug": "tienda-ley-express-abrira-sus-puertas-en-santiago-ixcuintla-1442",
+      "title": "Tienda Ley Express abrirá sus puertas en Santiago Ixcuintla",
+      "lead": "La tienda Ley Express en Santiago Ixcuintla abrirá sus puertas al público en general para ofrecer sus servicios y productos a la comunidad de este municipio.",
+      "paragraphs": [
+        "La tienda Ley Express en Santiago Ixcuintla abrirá sus puertas al público en general para ofrecer sus servicios y productos a la comunidad de este municipio."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-16T11:45:41+00:00",
+      "fbPostId": "1702980446226659_122106608679576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1442-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4481,26 +4500,6 @@
         {
           "type": "image",
           "url": "/media/post-1008-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1007,
-      "slug": "camioneta-derriba-poste-de-madera-sobre-vivienda-en-ixtlan-del-r-1007",
-      "title": "Camioneta derriba poste de madera sobre vivienda en Ixtlán del Río",
-      "lead": "La noche de este jueves se registró un accidente vial sobre la avenida Emilio M. González, en el municipio de Ixtlán del Río, cuando el conductor de una camioneta perdió el control de la unidad, chocó contra un poste...",
-      "paragraphs": [
-        "La noche de este jueves se registró un accidente vial sobre la avenida Emilio M. González, en el municipio de Ixtlán del Río, cuando el conductor de una camioneta perdió el control de la unidad, chocó contra un poste de madera y lo derribó, provocando que la estructura cayera sobre una vivienda.",
-        "Tras el incidente, unidades de emergencia y elementos de la policía acudieron al lugar para tomar conocimiento de los hechos. Las autoridades confirmaron que hasta el momento no se reportan personas lesionadas."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-11T15:19:13+00:00",
-      "fbPostId": "1702980446226659_122101579587576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1007-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
