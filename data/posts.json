@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T15:57:42+00:00"
+    "updatedAt": "2026-12-16T16:18:41+00:00"
   },
   "posts": [
     {
@@ -122,6 +122,26 @@
         {
           "type": "image",
           "url": "/media/post-1461-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1460,
+      "slug": "investigan-a-mas-de-50-servidores-publicos-en-nayarit-por-vincul-1460",
+      "title": "Investigan a más de 50 servidores públicos en Nayarit por vínculos criminales",
+      "lead": "Alrededor de 50 servidores públicos de al menos siete municipios de Nayarit se encuentran bajo investigación de la Fiscalía General del Estado por su posible relación con actividades delictivas, que incluyen peculado,...",
+      "paragraphs": [
+        "Alrededor de 50 servidores públicos de al menos siete municipios de Nayarit se encuentran bajo investigación de la Fiscalía General del Estado por su posible relación con actividades delictivas, que incluyen peculado, abuso de autoridad y presuntos vínculos con el crimen organizado, informó la fiscal general, Ludmila Heredia Verdugo. La funcionaria señaló que no le sorprenden los señalamientos del Departamento del Tesoro de Estados Unidos contra exservidores públicos de la Fiscalía y de Seguridad Pública, ya que la institución cuenta con indagatorias avanzadas y varios expedientes listos para presentarse ante un juez, aunque algunos aún requieren entrevistas y más información. Por motivos de seguridad y para proteger los procesos, evitó revelar los nombres de los municipios y de los funcionarios involucrados, entre quienes se encuentran posibles alcaldes, advirtiendo que las pesquisas también alcanzan a particulares y presuntos integrantes de la delincuencia organizada.",
+        "La fiscal precisó que se ha ejercido acción penal contra algunos servidores públicos de estos siete municipios, detallando que varios han sido detenidos tras apersonarse en lugares de cateo para obtener información."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-16T16:18:41+00:00",
+      "fbPostId": "1702980446226659_122106850545576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1460-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4467,26 +4487,6 @@
         {
           "type": "image",
           "url": "/media/post-1044-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1043,
-      "slug": "reportan-robo-de-camioneta-propiedad-de-la-alcaldesa-de-tepic-1043",
-      "title": "Reportan robo de camioneta propiedad de la alcaldesa de Tepic",
-      "lead": "Durante la madrugada de este viernes se registró el robo total de una camioneta Honda CR-V de color blanco en el cruce de la calle 7 y Abasolo, en la colonia El Rodeo, en Tepic.",
-      "paragraphs": [
-        "Durante la madrugada de este viernes se registró el robo total de una camioneta Honda CR-V de color blanco en el cruce de la calle 7 y Abasolo, en la colonia El Rodeo, en Tepic.",
-        "Al lugar acudieron elementos de la Policía Municipal, Policía Estatal y de la Agencia de Investigación Criminal (AIC), tras confirmarse que la unidad es propiedad de la presidenta municipal de Tepic, Blanca Simancas. Hasta el momento se desconoce la ubicación del vehículo, mientras las corporaciones policiacas mantienen activas las investigaciones para dar con su paradero."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-12T05:46:14+00:00",
-      "fbPostId": "1702980446226659_122102173671576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1043-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
