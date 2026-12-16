@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T07:54:46+00:00"
+    "updatedAt": "2026-12-16T08:15:41+00:00"
   },
   "posts": [
     {
@@ -63,6 +63,26 @@
         {
           "type": "image",
           "url": "/media/post-1432-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1425,
+      "slug": "captan-a-santa-claus-desfilando-suspendido-de-una-excavadora-en-1425",
+      "title": "Captan a Santa Claus desfilando suspendido de una excavadora en Santiago Ixcuintla",
+      "lead": "Un inusual evento navideño en Santiago Ixcuintla llamó la atención de los presentes cuando una persona disfrazada de Santa Claus fue captada suspendida de una cuerda amarrada al cucharón de una máquina excavadora o re...",
+      "paragraphs": [
+        "Un inusual evento navideño en Santiago Ixcuintla llamó la atención de los presentes cuando una persona disfrazada de Santa Claus fue captada suspendida de una cuerda amarrada al cucharón de una máquina excavadora o retroexcavadora en movimiento.",
+        "El personaje desfilaba por una calle empedrada mientras era transportado de esta manera poco convencional, simulando estar en un columpio decorado con guirnaldas rojas, frente a la mirada de decenas de espectadores congregados en la zona."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-16T08:15:41+00:00",
+      "fbPostId": "1702980446226659_122106431985576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1425-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4461,34 +4481,6 @@
         {
           "type": "image",
           "url": "/media/post-986-2.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 984,
-      "slug": "localizan-a-dos-adolescentes-victimas-de-presunta-extorsion-en-a-984",
-      "title": "Localizan a dos adolescentes víctimas de presunta extorsión en Ahuacatlán",
-      "lead": "Elementos de la Policía Estatal, adscritos a la Secretaría de Seguridad y Protección Ciudadana de Nayarit, localizaron sanos y salvos a dos menores de edad que habrían sido víctimas de una llamada de extorsión en el m...",
-      "paragraphs": [
-        "Elementos de la Policía Estatal, adscritos a la Secretaría de Seguridad y Protección Ciudadana de Nayarit, localizaron sanos y salvos a dos menores de edad que habrían sido víctimas de una llamada de extorsión en el municipio de Ahuacatlán.",
-        "Tras el aviso de sus familias ante mensajes preocupantes sobre su ubicación, las fuerzas estatales desplegaron la búsqueda en la carretera federal 15 libre, hallando el autobús donde se trasladaban y restituyéndolos con sus respectivos padres."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-11T06:14:37+00:00",
-      "fbPostId": "1702980446226659_122101184511576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-984-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-984-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-984-2.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
