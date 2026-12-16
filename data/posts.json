@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T06:30:41+00:00"
+    "updatedAt": "2026-12-16T06:51:41+00:00"
   },
   "posts": [
     {
@@ -84,6 +84,26 @@
         {
           "type": "image",
           "url": "/media/post-1422-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1413,
+      "slug": "zumbido-sucesos-investigan-intento-de-asalto-tras-ataque-armado-1413",
+      "title": "🚨 Zumbido Sucesos: Investigan intento de asalto tras ataque armado a autobús de 'El Bebeto' en Puebla",
+      "lead": "Un ataque armado contra el autobús en el que se trasladaban músicos y personal del cantante 'El Bebeto' se registró en el estado de Puebla, dejando un saldo de dos personas lesionadas. La unidad recibió cuatro impacto...",
+      "paragraphs": [
+        "Un ataque armado contra el autobús en el que se trasladaban músicos y personal del cantante 'El Bebeto' se registró en el estado de Puebla, dejando un saldo de dos personas lesionadas. La unidad recibió cuatro impactos de bala —tres en el parabrisas y uno en el costado derecho—, tras lo cual los heridos requirieron atención médica.",
+        "El secretario de Seguridad estatal, Francisco Sánchez, informó que la principal línea de investigación apunta a un intento de asalto, bajo la presunción de que los agresores creían que los músicos transportaban dinero en efectivo cuando regresaban a Sinaloa, luego de presentarse en un evento privado en San Andrés Cholula. Las autoridades ya analizan las cámaras de videovigilancia para esclarecer los hechos, mientras reportes indican que el intérprete no viajaba a bordo del vehículo."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-16T06:51:41+00:00",
+      "fbPostId": "1702980446226659_122106384723576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1413-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4470,25 +4490,6 @@
         {
           "type": "image",
           "url": "/media/post-979-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 978,
-      "slug": "registra-el-peso-mexicano-depreciacion-de-1-32-tras-alza-de-tasa-978",
-      "title": "Registra el peso mexicano depreciación de 1.32% tras alza de tasas de interés en EE. UU.",
-      "lead": "La moneda mexicana registró una depreciación de 1.32% luego del incremento de tasas de interés anunciado en Estados Unidos.",
-      "paragraphs": [
-        "La moneda mexicana registró una depreciación de 1.32% luego del incremento de tasas de interés anunciado en Estados Unidos."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-11T03:31:23+00:00",
-      "fbPostId": "1702980446226659_122101077447576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-978-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
