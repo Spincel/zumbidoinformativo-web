@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T02:39:41+00:00"
+    "updatedAt": "2026-12-16T03:00:41+00:00"
   },
   "posts": [
     {
@@ -84,6 +84,26 @@
         {
           "type": "image",
           "url": "/media/post-1422-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1392,
+      "slug": "zumbido-sucesos-detienen-a-hombre-que-asustaba-a-ciudadanos-con-1392",
+      "title": "🚨 Zumbido Sucesos: Detienen a hombre que asustaba a ciudadanos con una boa en Guayabitos",
+      "lead": "Un hombre fue detenido tras ser reportado por ciudadanos mientras asustaba a las personas utilizando una boa en la zona de Guayabitos.",
+      "paragraphs": [
+        "Un hombre fue detenido tras ser reportado por ciudadanos mientras asustaba a las personas utilizando una boa en la zona de Guayabitos.",
+        "Tras la intervención, el reptil quedó bajo resguardo policial en espera de ser entregado a la Procuraduría Federal de Protección al Ambiente (Profepa)."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-16T03:00:41+00:00",
+      "fbPostId": "1702980446226659_122106240861576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1392-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4449,38 +4469,6 @@
         {
           "type": "image",
           "url": "/media/post-950-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 948,
-      "slug": "entregan-certificados-de-competencias-laborales-a-bomberos-y-pol-948",
-      "title": "Entregan certificados de competencias laborales a Bomberos y Policía Estatal en Nayarit",
-      "lead": "La Secretaría de Seguridad y Protección Ciudadana (SSPC) llevó a cabo la ceremonia de entrega de certificados de competencias laborales a personal de Bomberos del Estado, Policía Estatal y del Instituto Estatal de Est...",
-      "paragraphs": [
-        "La Secretaría de Seguridad y Protección Ciudadana (SSPC) llevó a cabo la ceremonia de entrega de certificados de competencias laborales a personal de Bomberos del Estado, Policía Estatal y del Instituto Estatal de Estudios Superiores en Seguridad del Estado de Nayarit (IEESEN), quienes participaron desde el mes de abril en capacitaciones en materia de seguridad y protección civil, con el respaldo del gobernador Miguel Ángel Navarro Quintero.",
-        "Las acciones de formación incluyeron cursos impartidos por la UNIPOL en coordinación con la Universidad Tecnológica de Nayarit (UT), otorgando constancias y certificados avalados por el Consejo Nacional de Normalización y Certificación de Competencias Laborales (CONOCER), con reconocimiento estatal y federal, en un evento que contó con la presencia de autoridades estatales y educativas para impulsar la profesionalización de los elementos."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-11T03:27:44+00:00",
-      "fbPostId": "1702980446226659_122101073691576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-948-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-948-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-948-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-948-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
