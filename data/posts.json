@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T10:21:41+00:00"
+    "updatedAt": "2026-12-16T10:42:44+00:00"
   },
   "posts": [
     {
@@ -44,6 +44,30 @@
         {
           "type": "image",
           "url": "/media/post-1464-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1438,
+      "slug": "registran-dos-decesos-en-domicilios-de-tepic-durante-este-15-de-1438",
+      "title": "Registran dos decesos en domicilios de Tepic durante este 15 de diciembre",
+      "lead": "📣 La Audiencia Zumba — Dos personas perdieron la vida este 15 de diciembre en el interior de sus domicilios, en hechos distintos ocurridos en Tepic, Nayarit. El primer caso se registró en la colonia Los Sauces, donde...",
+      "paragraphs": [
+        "📣 La Audiencia Zumba — Dos personas perdieron la vida este 15 de diciembre en el interior de sus domicilios, en hechos distintos ocurridos en Tepic, Nayarit. El primer caso se registró en la colonia Los Sauces, donde una persona identificada como Diego, de 33 años de edad, fue localizada suspendida al interior de su vivienda.",
+        "El segundo reporte tuvo lugar en la colonia Jardines del Valle, donde las autoridades acudieron tras ser alertadas y confirmaron el fallecimiento de otra persona. Ambos sucesos ocurrieron durante este mes, generando consternación en el estado y alerta en la capital nayarita."
+      ],
+      "category": "comunidad",
+      "publishedAt": "2026-12-16T10:42:44+00:00",
+      "fbPostId": "1702980446226659_122106547761576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1438-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1438-1.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4465,26 +4489,6 @@
         {
           "type": "image",
           "url": "/media/post-1004-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1003,
-      "slug": "zumbido-sucesos-fuerte-choque-entre-dos-motocicletas-en-la-carre-1003",
-      "title": "🚨 Zumbido Sucesos: Fuerte choque entre dos motocicletas en la carretera a Amapa deja dos heridos",
-      "lead": "Un fuerte accidente vial ocurrido en la carretera que conduce a Amapa, en el tramo de la curva de Los Tulipanes hacia Amapa a pocos metros de la báscula, involucró a dos motocicletas tipo doble propósito, presuntament...",
-      "paragraphs": [
-        "Un fuerte accidente vial ocurrido en la carretera que conduce a Amapa, en el tramo de la curva de Los Tulipanes hacia Amapa a pocos metros de la báscula, involucró a dos motocicletas tipo doble propósito, presuntamente Italika DM250 y otra de similares características.",
-        "El percance dejó a dos personas lesionadas que sufrieron fuertes golpes en la cabeza, debido a que viajaban sin casco al momento del impacto; uno de los heridos quedó gravemente herido y tirado sobre la orilla de la carretera. Elementos de cuerpos de emergencia y paramédicos de la Cruz Roja acudieron al lugar para brindar los primeros auxilios a los jóvenes afectados y trasladarlos en ambulancia para su atención médica, mientras que autoridades policiacas y de vialidad abanderaron la zona."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-11T14:37:07+00:00",
-      "fbPostId": "1702980446226659_122101545993576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1003-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
