@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T05:27:42+00:00"
+    "updatedAt": "2026-12-16T05:48:41+00:00"
   },
   "posts": [
     {
@@ -84,6 +84,26 @@
         {
           "type": "image",
           "url": "/media/post-1422-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1410,
+      "slug": "reportan-hallazgo-simultaneo-de-dos-personas-sin-vida-en-tepic-1410",
+      "title": "Reportan hallazgo simultáneo de dos personas sin vida en Tepic",
+      "lead": "La mañana de este martes se registró una intensa movilización policial tras reportarse, de manera casi simultánea, el hallazgo de dos personas sin vida en diferentes domicilios de la ciudad, en hechos que, según versi...",
+      "paragraphs": [
+        "La mañana de este martes se registró una intensa movilización policial tras reportarse, de manera casi simultánea, el hallazgo de dos personas sin vida en diferentes domicilios de la ciudad, en hechos que, según versiones preliminares, podrían estar relacionados con presuntos casos de autolesión.",
+        "El primer reporte ingresó al 911 alertando sobre el fallecimiento de una persona al interior de una vivienda en la colonia Los Sauces, mientras que minutos después se recibió una segunda llamada por una situación similar en un inmueble de la colonia Jardines del Valle. Elementos de la Policía Municipal acordonaron ambas zonas como primeros respondientes, y personal de Servicios Periciales y del Servicio Médico Forense se hizo cargo del levantamiento de los cuerpos y de la recolección de indicios para la necropsia de rigor, quedando los casos bajo investigación sin que hasta el momento se hayan revelado las identidades de las víctimas."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-16T05:48:41+00:00",
+      "fbPostId": "1702980446226659_122106346191576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1410-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4470,25 +4490,6 @@
         {
           "type": "image",
           "url": "/media/post-973-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 971,
-      "slug": "encuentro-en-bahia-de-banderas-enfocado-en-economia-familiar-971",
-      "title": "Encuentro en Bahía de Banderas enfocado en economía familiar",
-      "lead": "Durante un encuentro realizado en Bahía de Banderas, se dialogó sobre la importancia de impulsar la economía y lograr que el crecimiento beneficie a las familias.",
-      "paragraphs": [
-        "Durante un encuentro realizado en Bahía de Banderas, se dialogó sobre la importancia de impulsar la economía y lograr que el crecimiento beneficie a las familias."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-11T03:30:41+00:00",
-      "fbPostId": "1702980446226659_122101076703576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-971-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
