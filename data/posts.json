@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T09:18:41+00:00"
+    "updatedAt": "2026-12-16T09:39:41+00:00"
   },
   "posts": [
     {
@@ -63,6 +63,26 @@
         {
           "type": "image",
           "url": "/media/post-1432-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1431,
+      "slug": "zumbido-sucesos-detienen-a-blanca-elizabeth-n-alias-la-paloma-pr-1431",
+      "title": "🚨 Zumbido Sucesos: Detienen a Blanca Elizabeth N., alias 'La Paloma', presunta líder de Los Mezcales",
+      "lead": "Un operativo conjunto denominado Operación Gusano Blanco, llevado a cabo en el Estado de México y Colima, derivó en la detención de tres mujeres presuntamente vinculadas a la organización criminal Los Mezcales. Entre...",
+      "paragraphs": [
+        "Un operativo conjunto denominado Operación Gusano Blanco, llevado a cabo en el Estado de México y Colima, derivó en la detención de tres mujeres presuntamente vinculadas a la organización criminal Los Mezcales. Entre las aprehendidas se encuentra Blanca Elizabeth N., alias “La Paloma”, identificada como una de las principales líderes del grupo y hermana de “La Vaca”, fundador de la organización detenido en 2022. 'La Paloma', quien enfrenta señalamientos por los delitos de h0m1c1d10 calificado y desaparición de personas, fue localizada en el municipio de Almoloya de Juárez junto con Katia Yocelín, señalada como presunta operadora financiera de la estructura delictiva.",
+        "En una acción simultánea realizada en el estado de Colima, las autoridades detuvieron a otra mujer identificada como “Candy”, quien también fungía como supuesta operadora financiera del grupo criminal. Su captura se concretó tras el arresto previo de su pareja sentimental, alias “El Abulón”, en Oaxaca. Estas tres detenciones forman parte de las acciones dirigidas contra la estructura de dicha organización delictiva."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-16T09:39:41+00:00",
+      "fbPostId": "1702980446226659_122106493527576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1431-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4456,26 +4476,6 @@
         {
           "type": "image",
           "url": "/media/post-996-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 995,
-      "slug": "liberan-la-carretera-federal-200-en-la-penita-de-jaltemba-tras-c-995",
-      "title": "Liberan la carretera federal 200 en La Peñita de Jaltemba tras cinco horas de bloqueo",
-      "lead": "Luego de cinco horas de tensión y afectaciones a cientos de automovilistas, la carretera federal 200 Tepic–Puerto Vallarta fue liberada pasadas las 21:00 horas de este jueves 10 de diciembre, tras el bloqueo realizado...",
-      "paragraphs": [
-        "Luego de cinco horas de tensión y afectaciones a cientos de automovilistas, la carretera federal 200 Tepic–Puerto Vallarta fue liberada pasadas las 21:00 horas de este jueves 10 de diciembre, tras el bloqueo realizado por repartidores y trabajadores de mandados en La Peñita de Jaltemba, municipio de Compostela. La apertura de la vialidad ocurrió después de que los manifestantes permitieran el traslado de Manuel Castillo, conocido como \"El Flaco\", un joven repartidor lesionado en un accidente de motocicleta el pasado martes frente al CONALEP, quien fue llevado desde el Hospital La Joya hacia Guadalajara para recibir atención médica especializada.",
-        "La movilización fue encabezada por compañeros del lesionado para exigir que los presuntos responsables del accidente respondieran por los gastos médicos, debido a que la familia ya no contaba con recursos suficientes para cubrir la atención en un hospital particular. El cierre total de la vía federal provocó un severo caos vial y la saturación de la autopista 200D como ruta alterna. La carretera fue liberada únicamente por el traslado del joven y no por un acuerdo económico, por lo que la exigencia de que se responda por las consecuencias del accidente continúa."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-11T06:15:21+00:00",
-      "fbPostId": "1702980446226659_122101186251576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-995-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
