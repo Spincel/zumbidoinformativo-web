@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T12:27:41+00:00"
+    "updatedAt": "2026-12-16T12:48:41+00:00"
   },
   "posts": [
     {
@@ -44,6 +44,26 @@
         {
           "type": "image",
           "url": "/media/post-1464-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1447,
+      "slug": "zumbido-sucesos-detienen-a-dos-hombres-por-violencia-familiar-en-1447",
+      "title": "🚨 Zumbido Sucesos: Detienen a dos hombres por violencia familiar en Tepic y Santiago Ixcuintla",
+      "lead": "Tepic, Nayarit; 15 de diciembre del 2026.- Elementos de la Policía Estatal, durante recorridos de vigilancia y prevención al delito implementados por la Secretaría de Seguridad y Protección Ciudadana, lograron el aseg...",
+      "paragraphs": [
+        "Tepic, Nayarit; 15 de diciembre del 2026.- Elementos de la Policía Estatal, durante recorridos de vigilancia y prevención al delito implementados por la Secretaría de Seguridad y Protección Ciudadana, lograron el aseguramiento de dos personas por su presunta participación en el delito de v10l3nc14 familiar.",
+        "En la colonia Centro de Tepic fue detenido Jairo Iván “N” “N”, de 37 años, en cumplimiento a una orden de aprehensión por su presunta participación en el hecho delictuoso de v10l3nc14 familiar en agravio de una mujer de identidad reservada. Asimismo, en el municipio de Santiago Ixcuintla se aseguró a Gustavo “N” “N”, de 39 años, quien también contaba con orden de aprehensión por el mismo delito en agravio de una persona del sexo femenino de identidad reservada. Ambos detenidos quedaron a disposición de la autoridad competente."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-16T12:48:41+00:00",
+      "fbPostId": "1702980446226659_122106666537576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1447-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4475,26 +4495,6 @@
         {
           "type": "image",
           "url": "/media/post-1020-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1015,
-      "slug": "choque-por-alcance-en-la-autopista-jalacompostela-deja-un-fallec-1015",
-      "title": "Choque por alcance en la autopista Jala–Compostela deja un fallecido",
-      "lead": "Un choque por alcance registrado este viernes 11 de diciembre a las 8:14 a. m. (hora de Tepic) en el kilómetro 52 de la autopista Jala–Compostela, con rumbo a Puerto Vallarta, dejó como saldo una persona fallecida.",
-      "paragraphs": [
-        "Un choque por alcance registrado este viernes 11 de diciembre a las 8:14 a. m. (hora de Tepic) en el kilómetro 52 de la autopista Jala–Compostela, con rumbo a Puerto Vallarta, dejó como saldo una persona fallecida.",
-        "Personal de AMEC de la autopista acudió al lugar de los hechos, donde se espera el arribo de peritos y del Servicio Médico Forense (SEMEFO). Las autoridades recomendaron reducir la velocidad, mantener la distancia y seguir las indicaciones en el tramo, sin que hasta el momento se haya confirmado el estado de la circulación."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-11T16:51:38+00:00",
-      "fbPostId": "1702980446226659_122101668447576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1015-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
