@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T13:51:42+00:00"
+    "updatedAt": "2026-12-16T14:12:43+00:00"
   },
   "posts": [
     {
@@ -44,6 +44,30 @@
         {
           "type": "image",
           "url": "/media/post-1464-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1455,
+      "slug": "integrantes-de-la-mansion-vip-2-llegan-de-vacaciones-a-puerto-va-1455",
+      "title": "Integrantes de La Mansión VIP 2 llegan de vacaciones a Puerto Vallarta",
+      "lead": "Los participantes del reality La Mansión VIP 2 arribaron a Puerto Vallarta para disfrutar de un periodo vacacional tras el cierre del programa, y dos de sus integrantes ya fueron vistos durante un paseo en Marina Vall...",
+      "paragraphs": [
+        "Los participantes del reality La Mansión VIP 2 arribaron a Puerto Vallarta para disfrutar de un periodo vacacional tras el cierre del programa, y dos de sus integrantes ya fueron vistos durante un paseo en Marina Vallarta.",
+        "Entre los nombres que figuran en el grupo se encuentran HotSpanish, Retojorjais, Itati Lopez, Tony Aguirre Official, lacukiss, jlexis, Edwin, JOA, oddete, Cossio, Yetus y Paola Suárez."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-16T14:12:43+00:00",
+      "fbPostId": "1702980446226659_122106740031576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1455-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1455-1.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4464,25 +4488,6 @@
         {
           "type": "image",
           "url": "/media/post-1028-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1027,
-      "slug": "zumbido-noticias-resumen-semanal-de-los-principales-acontecimien-1027",
-      "title": "Zumbido Noticias: Resumen semanal de los principales acontecimientos en Nayarit",
-      "lead": "Zumbido Informativo presenta un recuento con los acontecimientos más relevantes registrados durante la semana en el estado de Nayarit. En este espacio se comparte de forma directa lo más destacado de la agenda estatal.",
-      "paragraphs": [
-        "Zumbido Informativo presenta un recuento con los acontecimientos más relevantes registrados durante la semana en el estado de Nayarit. En este espacio se comparte de forma directa lo más destacado de la agenda estatal."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-12T03:49:14+00:00",
-      "fbPostId": "1702980446226659_122102099481576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1027-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
