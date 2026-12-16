@@ -4,9 +4,43 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T19:34:24+00:00"
+    "updatedAt": "2026-12-16T23:53:57+00:00"
   },
   "posts": [
+    {
+      "id": 1538,
+      "slug": "gustavo-ayon-se-registra-como-precandidato-unico-a-la-gubernatur-1538",
+      "title": "Gustavo Ayón se registra como precandidato único a la gubernatura de Nayarit por Movimiento Ciudadano",
+      "lead": "📰 Zumbido Noticias",
+      "paragraphs": [
+        "📰 Zumbido Noticias",
+        "Entre aplausos, porras y el respaldo de figuras nacionales del partido naranja, el exbasquetbolista Gustavo Ayón formalizó su registro como precandidato único a la gubernatura de Nayarit, tras entregar la documentación correspondiente.",
+        "Desde la Ciudad de México, y con la presencia de Jorge Álvarez Máynes y del líder moral de Movimiento Ciudadano, Dante Delgado, comenzaron a conformar el equipo rumbo al proceso electoral de 2027 en la entidad.",
+        "¿Cuál es tu análisis tras este resultado? Déjalo en los comentarios."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-16T23:53:57+00:00",
+      "fbPostId": "1702980446226659_122107171293576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1538-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1538-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1538-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1538-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1516,
       "slug": "captan-pelea-entre-dos-mujeres-al-interior-de-una-farmacia-1516",
@@ -4459,34 +4493,6 @@
         {
           "type": "image",
           "url": "/media/post-1047-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1046,
-      "slug": "confirman-hallazgo-sin-vida-de-las-hermanas-alexa-y-karla-en-ciu-1046",
-      "title": "Confirman hallazgo sin vida de las hermanas Alexa y Karla en Ciudad Juárez",
-      "lead": "La Fiscalía Especializada de la Mujer confirmó la localización sin vida de Alexa Guadalupe y Karla Jissel Hernández Talavera, de 26 y 19 años respectivamente, quienes se encontraban desaparecidas desde el pasado 4 de...",
-      "paragraphs": [
-        "La Fiscalía Especializada de la Mujer confirmó la localización sin vida de Alexa Guadalupe y Karla Jissel Hernández Talavera, de 26 y 19 años respectivamente, quienes se encontraban desaparecidas desde el pasado 4 de diciembre tras ser vistas por última vez en el sector de Los Arenales a bordo de un vehículo todoterreno tipo RZR.",
-        "Los cuerpos de ambas mujeres fueron encontrados durante la madrugada de este viernes en un arroyo cercano a Ciudad Universitaria en Ciudad Juárez, presentando huellas de v10l3nc14. Por este caso permanece detenido Jorge Luis “N”, identificado como pareja sentimental de una de las jóvenes y señalado por su probable participación en la desaparición, quien confesó el lugar donde se encontraban los cuerpos cerca de un predio de su propiedad, mientras las autoridades investigan versiones sobre la desaparición para esclarecer los hechos."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-12T06:28:18+00:00",
-      "fbPostId": "1702980446226659_122102206095576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1046-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1046-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1046-2.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
