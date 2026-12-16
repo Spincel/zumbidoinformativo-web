@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T04:45:42+00:00"
+    "updatedAt": "2026-12-16T05:06:43+00:00"
   },
   "posts": [
     {
@@ -84,6 +84,30 @@
         {
           "type": "image",
           "url": "/media/post-1422-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1401,
+      "slug": "zumbido-sucesos-hallan-cartuchos-utiles-al-interior-de-vehiculo-1401",
+      "title": "🚨 Zumbido Sucesos: Hallan cartuchos útiles al interior de vehículo sospechoso en Tepic",
+      "lead": "Agentes de la Policía Tepic localizaron cartuchos sin percutir al interior de un vehículo reportado como sospechoso en la colonia Fovissste. La intervención ocurrió tras un llamado al número de emergencias 911 que ale...",
+      "paragraphs": [
+        "Agentes de la Policía Tepic localizaron cartuchos sin percutir al interior de un vehículo reportado como sospechoso en la colonia Fovissste. La intervención ocurrió tras un llamado al número de emergencias 911 que alertaba sobre un automóvil abandonado en las inmediaciones de Playa Miramar y avenida Insurgentes.",
+        "Al arribar al sitio, los oficiales se percataron de que en el interior de la unidad había cinco cartuchos sobre el asiento trasero y otros dos en el piso de la parte posterior del lado del copiloto. Tras el hallazgo, procedieron a acordonar el vehículo y entregarlo a las autoridades correspondientes."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-16T05:06:43+00:00",
+      "fbPostId": "1702980446226659_122106321309576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1401-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1401-1.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4465,26 +4489,6 @@
         {
           "type": "image",
           "url": "/media/post-967-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 966,
-      "slug": "zumbido-sucesos-detienen-a-navor-n-presunto-operador-de-los-rugr-966",
-      "title": "🚨 Zumbido Sucesos: Detienen a Navor “N”, presunto operador de “Los Rugrats”, célula ligada a “La Mayiza”",
-      "lead": "Una organización criminal identificada como Los Rugrats, señalada por sus presuntos vínculos con el Cártel de Sinaloa y la facción conocida como Los Mayos o La Mayiza, volvió a colocarse en el radar de las autoridades...",
-      "paragraphs": [
-        "Una organización criminal identificada como Los Rugrats, señalada por sus presuntos vínculos con el Cártel de Sinaloa y la facción conocida como Los Mayos o La Mayiza, volvió a colocarse en el radar de las autoridades tras la captura de uno de sus presuntos operadores. Se trata de Navor “N”, identificado como supuesto encargado de labores financieras y logísticas dentro de esta estructura criminal, quien fue detenido el pasado 9 de diciembre de 2026 en Culiacán, Sinaloa, en un operativo donde participaron elementos del Ejército Mexicano y de la Guardia Nacional.",
-        "De acuerdo con los señalamientos de las autoridades mexicanas y estadounidenses, Los Rugrats estarían relacionados con narcotráfico, h0m1c1d10s, secuestros y operaciones de lavado de dinero, formando parte de la estructura de Los Mayos, cuyo presunto liderazgo enfrenta cargos en Estados Unidos relacionados con narcoterrorismo. La detención de Navor “N” representa un nuevo golpe a las estructuras financieras y operativas que las autoridades investigan por sus presuntos vínculos con esta organización criminal."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-11T03:30:14+00:00",
-      "fbPostId": "1702980446226659_122101076241576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-966-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
