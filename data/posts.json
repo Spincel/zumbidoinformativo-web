@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T01:50:05+00:00"
+    "updatedAt": "2026-12-16T01:57:50+00:00"
   },
   "posts": [
+    {
+      "id": 1469,
+      "slug": "buscan-a-conductor-profugo-tras-arrollar-a-motociclistas-en-aven-1469",
+      "title": "Buscan a conductor prófugo tras arrollar a motociclistas en avenida de Tepic",
+      "lead": "Familiares de dos personas lesionadas solicitan el apoyo de la ciudadanía para localizar al conductor de una camioneta Honda CR-V blanca, quien presuntamente se dio a la fuga tras provocar un accidente sobre la avenid...",
+      "paragraphs": [
+        "Familiares de dos personas lesionadas solicitan el apoyo de la ciudadanía para localizar al conductor de una camioneta Honda CR-V blanca, quien presuntamente se dio a la fuga tras provocar un accidente sobre la avenida México en Tepic.",
+        "El percance ocurrió cuando la unidad impactó a la motocicleta en la que viajaban las víctimas, quienes terminaron tendidas sobre el pavimento y posteriormente fueron trasladadas a un hospital para recibir atención médica debido a las lesiones sufridas."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-16T01:57:50+00:00",
+      "fbPostId": "1702980446226659_122106186669576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1469-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1464,
       "slug": "gobierno-de-nayarit-inicia-pago-de-aguinaldos-a-burocracia-y-mag-1464",
@@ -4461,38 +4481,6 @@
         {
           "type": "image",
           "url": "/media/post-942-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 930,
-      "slug": "mexico-vence-a-guatemala-en-el-inicio-del-torneo-internacional-4-930",
-      "title": "México vence a Guatemala en el inicio del Torneo Internacional 4 Naciones en Nayarit",
-      "lead": "La selección de México arrancó su participación en el Torneo Internacional 4 Naciones Antonio Echevarría Domínguez con una victoria por 1-0 ante su similar de Guatemala. El certamen se lleva a cabo en territorio nayar...",
-      "paragraphs": [
-        "La selección de México arrancó su participación en el Torneo Internacional 4 Naciones Antonio Echevarría Domínguez con una victoria por 1-0 ante su similar de Guatemala. El certamen se lleva a cabo en territorio nayarita.",
-        "Los encuentros del torneo se disputan en el nuevo centro de fútbol ubicado a la salida de la ciudad de Xalisco, donde el acceso para los asistentes es totalmente gratuito."
-      ],
-      "category": "deportes",
-      "publishedAt": "2026-12-10T20:30:49+00:00",
-      "fbPostId": "1702980446226659_122100835905576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-930-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-930-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-930-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-930-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
