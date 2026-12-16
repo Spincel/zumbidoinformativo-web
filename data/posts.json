@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T12:06:41+00:00"
+    "updatedAt": "2026-12-16T12:27:41+00:00"
   },
   "posts": [
     {
@@ -44,6 +44,33 @@
         {
           "type": "image",
           "url": "/media/post-1464-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1445,
+      "slug": "ya-hay-coordinadores-1445",
+      "title": "YA HAY COORDINADORES",
+      "lead": "En Sinaloa.",
+      "paragraphs": [
+        "En Sinaloa.",
+        "Seguirá ya Nayarit",
+        "Se comenta se ANUNCIARÁN de al menos 4 Municipios del Estado, los más Importantes..",
+        "Los restantes serán para la negociación de los grupos a los que no les tocó, los reconciliarán con otros Municipios.",
+        "Aparte hay distritos, Sindicaturas y regidurias de consolación.",
+        "Para evitar brinquen a otros partidos….",
+        "QUE YA LOS ESPERAN CON LOS BRAZOS ABIERTOS.",
+        "#Somos_Santiago_EnRedes Ver menos",
+        "¿Cuál es tu análisis tras este resultado? Déjalo en los comentarios."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-16T12:27:41+00:00",
+      "fbPostId": "1702980446226659_122106646071576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1445-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4468,38 +4495,6 @@
         {
           "type": "image",
           "url": "/media/post-1015-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1012,
-      "slug": "galeria-artesanal-nayarte-ofrece-decoracion-navidena-elaborada-p-1012",
-      "title": "Galería Artesanal Nayarte ofrece decoración navideña elaborada por manos nayaritas",
-      "lead": "La Galería Artesanal Nayarte cuenta con una selección de termos, adornos y artículos de decoración navideña elaborados de manera 100% artesanal. Con la adquisición de estas piezas, los compradores respaldan la labor,...",
-      "paragraphs": [
-        "La Galería Artesanal Nayarte cuenta con una selección de termos, adornos y artículos de decoración navideña elaborados de manera 100% artesanal. Con la adquisición de estas piezas, los compradores respaldan la labor, el talento y la creatividad de las artesanas y artesanos de la entidad, fomentando la preservación de las tradiciones y la riqueza cultural de Nayarit.",
-        "El espacio se encuentra ubicado en el Paseo de La Loma número 269, a un costado del Lienzo Charro, en la ciudad de Tepic, Nayarit."
-      ],
-      "category": "cultura",
-      "publishedAt": "2026-12-11T15:42:25+00:00",
-      "fbPostId": "1702980446226659_122101594197576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1012-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1012-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1012-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1012-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
