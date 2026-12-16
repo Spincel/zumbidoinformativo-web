@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-15T20:02:09+00:00"
+    "updatedAt": "2026-12-16T00:16:56+00:00"
   },
   "posts": [
+    {
+      "id": 1464,
+      "slug": "gobierno-de-nayarit-inicia-pago-de-aguinaldos-a-burocracia-y-mag-1464",
+      "title": "Gobierno de Nayarit inicia pago de aguinaldos a burocracia y magisterio",
+      "lead": "Al filo del mediodía de este martes 15 de diciembre comenzó el pago de la primera parte del aguinaldo a los trabajadores del Gobierno de Nayarit, correspondiente a 40 días de esta prestación, mientras que un día antes...",
+      "paragraphs": [
+        "Al filo del mediodía de este martes 15 de diciembre comenzó el pago de la primera parte del aguinaldo a los trabajadores del Gobierno de Nayarit, correspondiente a 40 días de esta prestación, mientras que un día antes se hizo lo propio con el magisterio estatal, informó el secretario de Administración y Finanzas, Julio César López Ruelas.",
+        "Gracias a las gestiones del gobernador Miguel Ángel Navarro Quintero, se logró contar con más de 800 millones de pesos para cubrir las prestaciones decembrinas y los pagos de nómina de 13 secretarías, el gabinete y organismos públicos descentralizados. Para la primera parte del aguinaldo de la burocracia activa se destinaron 99 millones de pesos y para jubilados 62.6 millones de pesos, sumándose los pagos al magisterio activo y pensionado.",
+        "López Ruelas reconoció que aún requieren cerca de 900 millones de pesos para la segunda quincena y la segunda parte del aguinaldo —fijada para el próximo 5 de enero, con 35 días para base y 20 para confianza—, esperando apoyo federal o recurriendo a un crédito a corto plazo. Asimismo, este martes arribó un apoyo federal para educación por 700 millones de pesos, monto menor a otros años por restricciones presupuestales, que ayuda a recuperar parte de lo destinado a las nóminas del magisterio."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-16T00:16:55+00:00",
+      "fbPostId": "1702980446226659_122106123099576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1464-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1432,
       "slug": "sostienen-encuentro-con-representantes-de-medios-de-comunicacion-1432",
@@ -4472,39 +4493,6 @@
         {
           "type": "image",
           "url": "/media/post-928-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 925,
-      "slug": "zumbido-deportes-inauguran-el-centro-de-futbol-antonio-echevarri-925",
-      "title": "⚽ Zumbido Deportes: Inauguran el Centro de Fútbol Antonio Echevarría Domínguez",
-      "lead": "Quedó formalmente inaugurado el Centro de Fútbol Antonio Echevarría Domínguez, luego de que el propio empresario develó la placa conmemorativa del nuevo espacio deportivo.",
-      "paragraphs": [
-        "Quedó formalmente inaugurado el Centro de Fútbol Antonio Echevarría Domínguez, luego de que el propio empresario develó la placa conmemorativa del nuevo espacio deportivo.",
-        "Durante el evento, se destacó que las instalaciones estarán al servicio de niñas, niños, jóvenes y adultos, con el propósito fundamental de impulsar el desarrollo del fútbol y abrir nuevas oportunidades para las futuras generaciones.",
-        "¿Cuál es tu análisis tras este resultado? Déjalo en los comentarios."
-      ],
-      "category": "deportes",
-      "publishedAt": "2026-12-10T19:23:49+00:00",
-      "fbPostId": "1702980446226659_122100802947576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-925-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-925-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-925-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-925-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
