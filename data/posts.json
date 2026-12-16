@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T00:30:17+00:00"
+    "updatedAt": "2026-12-16T01:50:05+00:00"
   },
   "posts": [
     {
@@ -64,6 +64,40 @@
         {
           "type": "image",
           "url": "/media/post-1422-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1390,
+      "slug": "linda-vista-amanecio-de-blanco-1390",
+      "title": "¡Linda Vista amaneció de blanco!",
+      "lead": "Y no, no fue una nevada. El día de ayer por la mañana, la localidad de Linda Vista, en el municipio de Del Nayar, despertó cubierta de escarcha, un fenómeno asociado a las heladas que deja una apariencia muy similar a...",
+      "paragraphs": [
+        "Y no, no fue una nevada. El día de ayer por la mañana, la localidad de Linda Vista, en el municipio de Del Nayar, despertó cubierta de escarcha, un fenómeno asociado a las heladas que deja una apariencia muy similar a la nieve sobre el suelo y la vegetación.",
+        "Durante las primeras horas de este lunes se registró una temperatura mínima de 3.2 °C.",
+        "Se prevé que las condiciones favorables para la formación de heladas y escarcha continúen durante las mañanas de los próximos tres días, principalmente en las localidades de mayor altitud del estado.",
+        "Seguimos monitoreando las condiciones meteorológicas para mantener informada a la población Ver menos"
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-16T01:50:05+00:00",
+      "fbPostId": "1702980446226659_122106178893576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1390-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1390-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1390-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1390-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4459,26 +4493,6 @@
         {
           "type": "image",
           "url": "/media/post-930-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 929,
-      "slug": "nayarit-fortalece-su-infraestructura-de-seguridad-con-arcos-carr-929",
-      "title": "Nayarit fortalece su infraestructura de seguridad con arcos carreteros y tecnología RFID",
-      "lead": "En concordancia con la Estrategia Nacional de Seguridad Pública 2024-2030 del Gobierno de México, el Gobierno de Nayarit fortaleció su inversión tecnológica y su infraestructura de seguridad mediante la instalación de...",
-      "paragraphs": [
-        "En concordancia con la Estrategia Nacional de Seguridad Pública 2024-2030 del Gobierno de México, el Gobierno de Nayarit fortaleció su inversión tecnológica y su infraestructura de seguridad mediante la instalación de nuevos arcos carreteros y puntos de monitoreo vehicular en la entidad.",
-        "Los equipos instalados cuentan con tecnología de radiofrecuencia (RFID) para detectar dispositivos electrónicos de identificación vehicular. El despliegue operativo en carreteras estatales incluye maniobras con grúas y equipo pesado para colocar las estructuras metálicas, generando información estratégica para labores de inteligencia, coordinación interinstitucional y la ubicación de unidades posiblemente relacionadas con hechos delictivos en protección del patrimonio de las familias nayaritas."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-10T20:30:36+00:00",
-      "fbPostId": "1702980446226659_122100835137576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-929-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
