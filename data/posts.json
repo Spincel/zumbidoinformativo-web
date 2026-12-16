@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T13:09:41+00:00"
+    "updatedAt": "2026-12-16T13:30:41+00:00"
   },
   "posts": [
     {
@@ -44,6 +44,26 @@
         {
           "type": "image",
           "url": "/media/post-1464-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1452,
+      "slug": "zumbido-sucesos-detienen-en-tepic-a-implicado-en-robo-a-jardin-d-1452",
+      "title": "🚨 Zumbido Sucesos: Detienen en Tepic a implicado en robo a jardín de niños",
+      "lead": "Elementos de la Agencia de Investigación Criminal, adscritos a la Fiscalía General del Estado de Nayarit, ejecutaron una orden de aprehensión en contra de Javier “N” por su probable participación en el delito de robo...",
+      "paragraphs": [
+        "Elementos de la Agencia de Investigación Criminal, adscritos a la Fiscalía General del Estado de Nayarit, ejecutaron una orden de aprehensión en contra de Javier “N” por su probable participación en el delito de robo calificado, cometido en agravio de un jardín de niños ubicado en la ciudad de Tepic.",
+        "El imputado fue puesto a disposición del Juez de Control del Juzgado de Primera Instancia del Sistema de Justicia Penal Acusatorio y Oral, con sede en Tepic, autoridad que será la encargada de determinar su situación jurídica conforme a los principios de legalidad, presunción de inocencia y debido proceso."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-16T13:30:41+00:00",
+      "fbPostId": "1702980446226659_122106701469576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1452-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4463,38 +4483,6 @@
         {
           "type": "image",
           "url": "/media/post-1024-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1021,
-      "slug": "zumbido-sucesos-miguel-angel-navarro-encabeza-revision-de-seguri-1021",
-      "title": "Zumbido Sucesos: Miguel Ángel Navarro encabeza revisión de seguridad para vacaciones de fin de año en Nayarit",
-      "lead": "El gobernador de Nayarit, Miguel Ángel Navarro Quintero, encabezó la Mesa Estatal de Construcción de la Paz y la Seguridad para poner especial atención en las medidas de prevención y vigilancia correspondientes a la t...",
-      "paragraphs": [
-        "El gobernador de Nayarit, Miguel Ángel Navarro Quintero, encabezó la Mesa Estatal de Construcción de la Paz y la Seguridad para poner especial atención en las medidas de prevención y vigilancia correspondientes a la temporada de fin de año. En la sesión con las instituciones participantes, se evaluaron los resultados de los operativos y los aseguramientos reportados por las corporaciones, con el propósito de definir las acciones que deberán reforzarse en cada municipio.",
-        "El mandatario estatal subrayó que durante estas fechas se registra un incremento en el flujo de familias que salen de viaje o regresan a casa para reunirse con sus seres queridos. Asimismo, enfatizó que la responsabilidad institucional es garantizar un tránsito seguro por las carreteras de la entidad, asegurando que tanto los visitantes nacionales como los extranjeros que elijan Nayarit gocen de una estancia tranquila durante su periodo vacacional."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-11T17:33:20+00:00",
-      "fbPostId": "1702980446226659_122101695447576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1021-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1021-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1021-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1021-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
