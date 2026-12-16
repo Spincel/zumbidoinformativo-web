@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T06:51:41+00:00"
+    "updatedAt": "2026-12-16T07:12:41+00:00"
   },
   "posts": [
     {
@@ -84,6 +84,27 @@
         {
           "type": "image",
           "url": "/media/post-1422-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1417,
+      "slug": "jasmin-bugarin-destaca-liderazgo-de-la-presidenta-en-el-g20-y-vi-1417",
+      "title": "Jasmín Bugarín destaca liderazgo de la Presidenta en el G20 y visión de prosperidad compartida",
+      "lead": "Jasmín Bugarín, coordinadora estatal de la Defensa de la Transformación y la Soberanía Nacional en Nayarit, reconoció el liderazgo de la Presidenta Claudia Sheinbaum Pardo durante su participación en la Cumbre de Líde...",
+      "paragraphs": [
+        "Jasmín Bugarín, coordinadora estatal de la Defensa de la Transformación y la Soberanía Nacional en Nayarit, reconoció el liderazgo de la Presidenta Claudia Sheinbaum Pardo durante su participación en la Cumbre de Líderes del G20 en Miami, donde fortaleció el diálogo y la cooperación internacional. Bugarín subrayó que la presencia de México en este foro refrenda el compromiso de un modelo de desarrollo que coloca a las personas en el centro de las decisiones y busca que el crecimiento económico se traduzca en bienestar para todas las familias.",
+        "Asimismo, resaltó los encuentros de la Mandataria con el primer ministro de India, Narendra Modi, y la primera ministra de Japón, Sanae Takaichi, para abrir nuevas oportunidades de cooperación. La coordinadora señaló que Nayarit debe sumarse a esta visión para fortalecer sus sectores productivos, aprovechar la inversión y el intercambio comercial, reiterando su respaldo a que la prosperidad compartida se construya desde todos los territorios en beneficio de las familias nayaritas.",
+        "Guarda este consejo y compártelo con alguien a quien le pueda servir hoy."
+      ],
+      "category": "consejo",
+      "publishedAt": "2026-12-16T07:12:41+00:00",
+      "fbPostId": "1702980446226659_122106395109576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1417-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4458,38 +4479,6 @@
         {
           "type": "image",
           "url": "/media/post-980-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 979,
-      "slug": "jovenes-de-las-higueras-reciben-respaldo-de-sergio-castillo-alfa-979",
-      "title": "Jóvenes de Las Higueras reciben respaldo de Sergio Castillo Alfaro 'Masecas' para fiestas del 12 de diciembre",
-      "lead": "Los jóvenes de Las Higueras, en la Región de las Haciendas, contaron con el respaldo de Sergio Castillo Alfaro, conocido como \"Masecas\", ante la necesidad de cumplir con la actividad anual que realizan con motivo de s...",
-      "paragraphs": [
-        "Los jóvenes de Las Higueras, en la Región de las Haciendas, contaron con el respaldo de Sergio Castillo Alfaro, conocido como \"Masecas\", ante la necesidad de cumplir con la actividad anual que realizan con motivo de sus máximas fiestas del 12 de diciembre.",
-        "Ante la situación para llevar a cabo esta tradición que impulsan con fe, solicitaron el apoyo ciudadano de \"Masecas\", quien se unió a la causa mediante la gestión de Elías Virgen para asegurar la realización de la actividad."
-      ],
-      "category": "cultura",
-      "publishedAt": "2026-12-11T03:31:35+00:00",
-      "fbPostId": "1702980446226659_122101077849576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-979-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-979-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-979-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-979-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
