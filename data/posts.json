@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T06:09:41+00:00"
+    "updatedAt": "2026-12-16T06:30:41+00:00"
   },
   "posts": [
     {
@@ -84,6 +84,26 @@
         {
           "type": "image",
           "url": "/media/post-1422-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1412,
+      "slug": "sheinbaum-y-xi-jinping-refrendan-lazos-de-amistad-y-cooperacion-1412",
+      "title": "Sheinbaum y Xi Jinping refrendan lazos de amistad y cooperación en el G20",
+      "lead": "En el marco de las actividades de la Cumbre del G20, la presidenta de México, Claudia Sheinbaum Pardo, sostuvo un encuentro con el presidente de China, Xi Jinping.",
+      "paragraphs": [
+        "En el marco de las actividades de la Cumbre del G20, la presidenta de México, Claudia Sheinbaum Pardo, sostuvo un encuentro con el presidente de China, Xi Jinping.",
+        "Ambos mandatarios protagonizaron un saludo que representa los vínculos diplomáticos entre México y China, así como la importancia de fortalecer las relaciones de amistad, diálogo y cooperación entre ambas naciones, en un encuentro entre dos países con importantes procesos de transformación económica y social."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-16T06:30:41+00:00",
+      "fbPostId": "1702980446226659_122106370719576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1412-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4469,26 +4489,6 @@
         {
           "type": "image",
           "url": "/media/post-978-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 974,
-      "slug": "reportan-agresion-a-un-joven-por-sujetos-armados-en-la-colonia-l-974",
-      "title": "Reportan agresión a un joven por sujetos armados en la colonia Lomas de Cortés en Tepic",
-      "lead": "Elementos de la policía estatal y una unidad de ambulancia acudieron durante la noche a una calle de la colonia Lomas de Cortés, en Tepic, Nayarit, tras recibirse reportes de emergencia en la línea 911.",
-      "paragraphs": [
-        "Elementos de la policía estatal y una unidad de ambulancia acudieron durante la noche a una calle de la colonia Lomas de Cortés, en Tepic, Nayarit, tras recibirse reportes de emergencia en la línea 911.",
-        "En el lugar se reportó la agresión a un joven que fue interceptado por sujetos armados a bordo de dos camionetas, quienes presuntamente lo golpearon antes de retirarse. Las autoridades policiacas y de auxilio realizaron las diligencias correspondientes en la zona de los hechos para recabar indicios y atender el reporte ciudadano."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-11T03:31:02+00:00",
-      "fbPostId": "1702980446226659_122101077183576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-974-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
