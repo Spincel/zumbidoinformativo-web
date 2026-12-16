@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T09:39:41+00:00"
+    "updatedAt": "2026-12-16T10:00:46+00:00"
   },
   "posts": [
     {
@@ -44,6 +44,38 @@
         {
           "type": "image",
           "url": "/media/post-1464-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1435,
+      "slug": "refuerzan-seguridad-y-prevencion-en-nayarit-por-temporada-vacaci-1435",
+      "title": "Refuerzan seguridad y prevención en Nayarit por temporada vacacional de invierno",
+      "lead": "Durante la sesión de la Mesa Estatal de Construcción de Paz y Seguridad, encabezada por el gobernador Miguel Ángel Navarro Quintero, autoridades federales y estatales revisaron las estrategias de prevención y los resu...",
+      "paragraphs": [
+        "Durante la sesión de la Mesa Estatal de Construcción de Paz y Seguridad, encabezada por el gobernador Miguel Ángel Navarro Quintero, autoridades federales y estatales revisaron las estrategias de prevención y los resultados de seguridad enfocados en proteger a los habitantes y visitantes de Nayarit durante las vacaciones de invierno.",
+        "Como parte de las acciones operativas coordinadas entre la Secretaría de la Defensa Nacional, la Secretaría de Marina, la Guardia Nacional y la Policía Estatal, se aseguraron 440 cartuchos útiles y cuatro cargadores en el municipio de Huajicori. Asimismo, en Tepic se decomisaron 128 envoltorios con sustancias ilícitas y se concretaron cuatro detenciones por parte de la Policía Estatal por presuntos delitos contra la salud. Por su parte, la Secretaría de Marina presentó los preparativos de la Operación Salvavidas Invierno 2026, la cual se implementará junto con autoridades de Compostela y Bahía de Banderas para reforzar la vigilancia y la atención de emergencias."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-16T10:00:46+00:00",
+      "fbPostId": "1702980446226659_122106513267576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1435-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1435-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1435-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1435-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4456,26 +4488,6 @@
         {
           "type": "image",
           "url": "/media/post-1000-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 996,
-      "slug": "camioneta-derriba-poste-de-madera-sobre-vivienda-en-ixtlan-del-r-996",
-      "title": "Camioneta derriba poste de madera sobre vivienda en Ixtlán del Río",
-      "lead": "La noche de este jueves se registró un accidente vial sobre la avenida Emilio M. González, en el municipio de Ixtlán del Río, cuando el conductor de una camioneta perdió el control de la unidad, chocó contra un poste...",
-      "paragraphs": [
-        "La noche de este jueves se registró un accidente vial sobre la avenida Emilio M. González, en el municipio de Ixtlán del Río, cuando el conductor de una camioneta perdió el control de la unidad, chocó contra un poste de madera y lo derribó, provocando que la estructura cayera sobre una vivienda.",
-        "Tras el incidente, unidades de emergencia y elementos policiales acudieron al lugar para tomar conocimiento de los hechos. Las autoridades confirmaron que, hasta el momento, no se reportan personas lesionadas."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-11T06:15:28+00:00",
-      "fbPostId": "1702980446226659_122101186437576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-996-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
