@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T02:18:41+00:00"
+    "updatedAt": "2026-12-16T02:39:41+00:00"
   },
   "posts": [
     {
@@ -84,6 +84,26 @@
         {
           "type": "image",
           "url": "/media/post-1422-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1391,
+      "slug": "zumbido-noticias-entregan-camino-rehabilitado-a-quiviquinta-en-h-1391",
+      "title": "📰 Zumbido Noticias: Entregan camino rehabilitado a Quiviquinta en Huajicori",
+      "lead": "En el municipio de Huajicori, el gobernador del estado, Miguel Ángel Navarro Quintero, y la presidenta del Sistema DIF Nayarit, doctora Beatriz Estrada Martínez, entregaron cinco kilómetros rehabilitados del camino qu...",
+      "paragraphs": [
+        "En el municipio de Huajicori, el gobernador del estado, Miguel Ángel Navarro Quintero, y la presidenta del Sistema DIF Nayarit, doctora Beatriz Estrada Martínez, entregaron cinco kilómetros rehabilitados del camino que conduce a Quiviquinta, además de asumir el compromiso de construir dos kilómetros adicionales.",
+        "Durante el evento, el mandatario estatal reiteró que continuarán trabajando para que las comunidades más alejadas cuenten con mejores caminos, servicios y condiciones de vida, al destacar que vivir en la sierra no debe significar esperar más tiempo para recibir la atención y los beneficios que les corresponden por derecho."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-16T02:39:41+00:00",
+      "fbPostId": "1702980446226659_122106222861576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1391-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4461,26 +4481,6 @@
         {
           "type": "image",
           "url": "/media/post-948-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 946,
-      "slug": "fortalecen-coordinacion-en-seguridad-y-proteccion-civil-entre-fe-946",
-      "title": "Fortalecen coordinación en seguridad y protección civil entre Federación y estados",
-      "lead": "📰 Zumbido Noticias",
-      "paragraphs": [
-        "📰 Zumbido Noticias",
-        "El gobernador del estado, Miguel Ángel Navarro Quintero, acudió a una reunión de trabajo con la presidenta de la República, Claudia Sheinbaum Pardo, con el objetivo de fortalecer la coordinación en materia de seguridad y protección civil entre la Federación y las entidades federativas."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-11T03:27:31+00:00",
-      "fbPostId": "1702980446226659_122101073253576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-946-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
