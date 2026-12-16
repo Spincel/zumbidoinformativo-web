@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T08:15:41+00:00"
+    "updatedAt": "2026-12-16T08:36:42+00:00"
   },
   "posts": [
     {
@@ -63,6 +63,26 @@
         {
           "type": "image",
           "url": "/media/post-1432-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1427,
+      "slug": "grupo-de-personas-se-salva-de-ser-arrollado-por-el-tren-en-puent-1427",
+      "title": "Grupo de personas se salva de ser arrollado por el tren en puente metálico",
+      "lead": "Un grupo de personas fue captado en video mientras corría sobre las vías férreas de un puente metálico para escapar de un tren en movimiento que se aproximaba a alta velocidad. En las imágenes se observa cómo los invo...",
+      "paragraphs": [
+        "Un grupo de personas fue captado en video mientras corría sobre las vías férreas de un puente metálico para escapar de un tren en movimiento que se aproximaba a alta velocidad. En las imágenes se observa cómo los involucrados intentan ponerse a salvo sobre la estructura mientras la locomotora avanza por la vía.",
+        "El material audiovisual evoca escenas de la cultura popular similares a la película 'Stand By Me', mostrando el momento exacto en que logran apartarse de las vías justo antes del paso de la unidad ferroviaria, evitando así ser alcanzados por la pesada máquina."
+      ],
+      "category": "cultura",
+      "publishedAt": "2026-12-16T08:36:41+00:00",
+      "fbPostId": "1702980446226659_122106444765576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1427-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4453,34 +4473,6 @@
         {
           "type": "image",
           "url": "/media/post-993-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 986,
-      "slug": "francisco-lopez-pancho-lopez-recibe-reconocimiento-en-santiago-i-986",
-      "title": "Francisco López \"Pancho López\" recibe reconocimiento en Santiago Ixcuintla",
-      "lead": "El talento internacional de Francisco López, conocido como \"Pancho López\" y distinguido como el charro chileno más mexicano, fue reconocido con la entrega de la medalla de la Región de Los Ríos de la República de Chile.",
-      "paragraphs": [
-        "El talento internacional de Francisco López, conocido como \"Pancho López\" y distinguido como el charro chileno más mexicano, fue reconocido con la entrega de la medalla de la Región de Los Ríos de la República de Chile.",
-        "Este reconocimiento se dio en el marco de la visita del artista a Santiago Ixcuintla durante el encuentro internacional de danza que contó con la participación de Paraguay y Chile como países invitados."
-      ],
-      "category": "deportes",
-      "publishedAt": "2026-12-11T06:14:48+00:00",
-      "fbPostId": "1702980446226659_122101184817576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-986-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-986-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-986-2.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
