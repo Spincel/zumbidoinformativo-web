@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T15:15:41+00:00"
+    "updatedAt": "2026-12-16T15:36:41+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,25 @@
         {
           "type": "image",
           "url": "/media/post-1469-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1466,
+      "slug": "captan-momento-en-el-que-vehiculo-arrolla-a-adultos-mayores-en-m-1466",
+      "title": "Captan momento en el que vehículo arrolla a adultos mayores en motocicleta",
+      "lead": "Una cámara de videovigilancia captó el momento en el que una unidad vehicular presuntamente invadió el carril y derribó una motocicleta en la que viajaban dos adultos mayores.",
+      "paragraphs": [
+        "Una cámara de videovigilancia captó el momento en el que una unidad vehicular presuntamente invadió el carril y derribó una motocicleta en la que viajaban dos adultos mayores."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-16T15:36:41+00:00",
+      "fbPostId": "1702980446226659_122106818793576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1466-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4468,26 +4487,6 @@
         {
           "type": "image",
           "url": "/media/post-1041-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1039,
-      "slug": "concluyen-rehabilitacion-integral-del-jardin-de-ninos-francisco-1039",
-      "title": "Concluyen rehabilitación integral del jardín de niños Francisco Gabilondo Soler en Tepic",
-      "lead": "El gobernador del estado, Miguel Ángel Navarro Quintero, y la presidenta del Sistema DIF Nayarit, Beatriz Estrada Martínez, encabezaron la conclusión de la rehabilitación integral del jardín de niños Francisco Gabilon...",
-      "paragraphs": [
-        "El gobernador del estado, Miguel Ángel Navarro Quintero, y la presidenta del Sistema DIF Nayarit, Beatriz Estrada Martínez, encabezaron la conclusión de la rehabilitación integral del jardín de niños Francisco Gabilondo Soler “Cri-Cri”, ubicado en Tepic. La intervención en el plantel incluyó mejoras en los espacios educativos, áreas de recreación y convivencia, con el objetivo de brindar mejores instalaciones para el aprendizaje de las niñas y los niños, así como respaldar la labor del cuerpo docente y la participación de madres y padres de familia.",
-        "Durante el encuentro, alumnos, docentes y representantes de los comités de padres expresaron su agradecimiento por la modernización de las instalaciones. Por su parte, el mandatario estatal agradeció las muestras de cariño y señaló que el propósito de estas acciones es que las y los pequeños acudan cada mañana a su escuela con ilusión y en espacios adecuados para su desarrollo."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-12T04:57:13+00:00",
-      "fbPostId": "1702980446226659_122102141073576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1039-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
