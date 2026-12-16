@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T14:54:41+00:00"
+    "updatedAt": "2026-12-16T15:15:41+00:00"
   },
   "posts": [
     {
@@ -44,6 +44,25 @@
         {
           "type": "image",
           "url": "/media/post-1464-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1463,
+      "slug": "club-nayarita-realizara-visorias-para-nuevos-talentos-1463",
+      "title": "Club nayarita realizará visorias para nuevos talentos",
+      "lead": "Este miércoles, jueves y viernes, el club nayarita llevará a cabo evaluaciones para nuevos talentos con el objetivo de integrarlos a la institución.",
+      "paragraphs": [
+        "Este miércoles, jueves y viernes, el club nayarita llevará a cabo evaluaciones para nuevos talentos con el objetivo de integrarlos a la institución."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-16T15:15:41+00:00",
+      "fbPostId": "1702980446226659_122106800085576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1463-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4469,25 +4488,6 @@
         {
           "type": "image",
           "url": "/media/post-1039-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1037,
-      "slug": "santiago-en-redes-on-reels-1037",
-      "title": "Santiago En Redes on Reels",
-      "lead": "Santiago En Redes on Reels",
-      "paragraphs": [
-        "Santiago En Redes on Reels"
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-12T04:36:14+00:00",
-      "fbPostId": "1702980446226659_122102127135576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1037-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
