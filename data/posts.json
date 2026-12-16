@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T05:48:41+00:00"
+    "updatedAt": "2026-12-16T06:09:41+00:00"
   },
   "posts": [
     {
@@ -84,6 +84,26 @@
         {
           "type": "image",
           "url": "/media/post-1422-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1411,
+      "slug": "escoltas-de-xi-jinping-frenan-a-mesero-que-intento-ofrecerle-caf-1411",
+      "title": "Escoltas de Xi Jinping frenan a mesero que intentó ofrecerle café en pleno evento",
+      "lead": "Durante una intervención del líder chino Xi Jinping, un camarero intentó aproximarse para ofrecerle café, pero elementos de seguridad lo interceptaron de inmediato antes de que lograra hacerle la pregunta.",
+      "paragraphs": [
+        "Durante una intervención del líder chino Xi Jinping, un camarero intentó aproximarse para ofrecerle café, pero elementos de seguridad lo interceptaron de inmediato antes de que lograra hacerle la pregunta.",
+        "La escena captó la atención y generó discusión respecto a los estrictos protocolos de resguardo implementados en torno al mandatario."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-16T06:09:41+00:00",
+      "fbPostId": "1702980446226659_122106357309576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1411-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4469,27 +4489,6 @@
         {
           "type": "image",
           "url": "/media/post-974-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 973,
-      "slug": "claudia-sheinbaum-entra-al-top-5-del-ranking-de-forbes-como-la-c-973",
-      "title": "Claudia Sheinbaum entra al Top 5 del ranking de Forbes como la cuarta mujer más poderosa del mundo",
-      "lead": "La presidenta de México, Claudia Sheinbaum Pardo, fue ubicada en el cuarto lugar del listado anual de la revista Forbes correspondiente a 2026, consolidándose entre las cinco mujeres más poderosas del planeta y como l...",
-      "paragraphs": [
-        "La presidenta de México, Claudia Sheinbaum Pardo, fue ubicada en el cuarto lugar del listado anual de la revista Forbes correspondiente a 2026, consolidándose entre las cinco mujeres más poderosas del planeta y como la única representante de América Latina dentro de los primeros 15 puestos del ranking internacional que evalúa la influencia en política, negocios, finanzas y tecnología.",
-        "La vigésima tercera edición de esta clasificación sitúa a Sanae Takaichi, primera ministra de Japón, en el primer puesto; a Ursula von der Leyen, presidenta de la Comisión Europea, en el segundo; y a Giorgia Meloni, primera ministra de Italia, en el tercero. El listado de Forbes se elabora a partir de cuatro factores principales —dinero, presencia en medios de comunicación, impacto y esferas de influencia—, además de considerar indicadores específicos para líderes políticos, como el tamaño de la economía y la población de las naciones que gobiernan.",
-        "Comparte este dato tecnológico con quien le pueda servir."
-      ],
-      "category": "tech",
-      "publishedAt": "2026-12-11T03:30:51+00:00",
-      "fbPostId": "1702980446226659_122101076931576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-973-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
