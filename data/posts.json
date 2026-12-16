@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T00:16:56+00:00"
+    "updatedAt": "2026-12-16T00:30:17+00:00"
   },
   "posts": [
     {
@@ -64,6 +64,26 @@
         {
           "type": "image",
           "url": "/media/post-1422-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1369,
+      "slug": "zumbido-noticias-captan-carruaje-navideno-tirado-por-caballo-en-1369",
+      "title": "📰 Zumbido Noticias: Captan carruaje navideño tirado por caballo en calles de Nayarit",
+      "lead": "En el estado de Nayarit, un video captó el inusual traslado de personas caracterizadas con motivos navideños a bordo de un carruaje tirado por un caballo, el cual se encuentra decorado con luces LED verdes.",
+      "paragraphs": [
+        "En el estado de Nayarit, un video captó el inusual traslado de personas caracterizadas con motivos navideños a bordo de un carruaje tirado por un caballo, el cual se encuentra decorado con luces LED verdes.",
+        "El vehículo de tracción animal fue videograbado mientras transita por calles urbanas durante la noche, atrayendo la atención de transeúntes que observan y graban el paso del carruaje adornado festivamente."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-16T00:30:17+00:00",
+      "fbPostId": "1702980446226659_122106130245576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1369-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4459,40 +4479,6 @@
         {
           "type": "image",
           "url": "/media/post-929-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 928,
-      "slug": "zumbido-sucesos-aseguran-mas-de-65-mil-dosis-de-droga-y-armament-928",
-      "title": "🚨 Zumbido Sucesos: Aseguran más de 65 mil dosis de droga y armamento en operativos en Nayarit",
-      "lead": "Como resultado de los operativos coordinados entre las instituciones de seguridad, la Secretaría de la Defensa Nacional informó el aseguramiento de 65 mil 200 dosis de dr0g4 en el municipio de Amatlán de Cañas, durant...",
-      "paragraphs": [
-        "Como resultado de los operativos coordinados entre las instituciones de seguridad, la Secretaría de la Defensa Nacional informó el aseguramiento de 65 mil 200 dosis de dr0g4 en el municipio de Amatlán de Cañas, durante una intervención realizada el 9 de diciembre. Este resultado fue presentado en la sesión de la Mesa Estatal de Construcción de Paz y Seguridad, presidida por el gobernador del estado, Miguel Ángel Navarro Quintero. Del total, 59 mil 600 dosis correspondían a cristal y 5 mil 600 a cocaína.",
-        "En otra intervención en el mismo municipio, personal de Defensa aseguró 50 kilogramos con 100 gramos de marihuana, 160 cargadores, 70 cartuchos y un vehículo. Mientras que, en Huajicori, el trabajo conjunto del Ejército Mexicano y la Policía Estatal permitió el aseguramiento de 70 cartuchos y una motocicleta.",
-        "Durante la sesión, la Secretaría de Seguridad y Protección Ciudadana de Nayarit informó la puesta a disposición de seis personas ante el Ministerio Público. Por su parte, la Fiscalía General del Estado reportó el cumplimiento de nueve órdenes de aprehensión y dos detenciones en flagrancia, mientras que la Secretaría de Marina informó de dos detenciones durante sus recorridos de vigilancia.",
-        "En materia de atención ciudadana, el C5 recibió mil 209 llamadas al 911. Por su parte, la Policía Estatal brindó 20 servicios viales y nueve atenciones prehospitalarias."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-10T20:30:29+00:00",
-      "fbPostId": "1702980446226659_122100834795576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-928-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-928-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-928-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-928-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
