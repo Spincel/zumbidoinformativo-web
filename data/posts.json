@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T14:33:46+00:00"
+    "updatedAt": "2026-12-16T14:54:41+00:00"
   },
   "posts": [
     {
@@ -44,6 +44,26 @@
         {
           "type": "image",
           "url": "/media/post-1464-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1461,
+      "slug": "realizan-desfile-navideno-en-la-comunidad-de-el-papalote-1461",
+      "title": "Realizan desfile navideño en la comunidad de El Papalote",
+      "lead": "Un desfile navideño recorre la comunidad de El Papalote, Nayarit, contando con la participación de carros alegóricos decorados con motivos decembrinos, globos y personajes tradicionales como Santa Claus y el Cascanueces.",
+      "paragraphs": [
+        "Un desfile navideño recorre la comunidad de El Papalote, Nayarit, contando con la participación de carros alegóricos decorados con motivos decembrinos, globos y personajes tradicionales como Santa Claus y el Cascanueces.",
+        "Durante el recorrido, que forma parte de las actividades festivas de la temporada, se observa la asistencia de familias, niños y grupos de menores disfrazados que participan y presencian el paso de los contingentes por las calles de la localidad."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-16T14:54:41+00:00",
+      "fbPostId": "1702980446226659_122106783309576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1461-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4468,38 +4488,6 @@
         {
           "type": "image",
           "url": "/media/post-1037-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1032,
-      "slug": "tragedia-en-el-rodeo-maquina-pesada-arrolla-y-mata-a-un-trabajad-1032",
-      "title": "Tragedia en El Rodeo: Máquina pesada arrolla y mata a un trabajador en Tepic",
-      "lead": "Una tragedia se registró la mañana de este viernes en la colonia El Rodeo, en Tepic, luego de que una máquina pesada presuntamente sufriera una falla mecánica mientras se realizaban trabajos de reparación vial sobre l...",
-      "paragraphs": [
-        "Una tragedia se registró la mañana de este viernes en la colonia El Rodeo, en Tepic, luego de que una máquina pesada presuntamente sufriera una falla mecánica mientras se realizaban trabajos de reparación vial sobre la calle Abasolo, entre las calles Ocho y Alaska, dejando como saldo un trabajador sin vida y otro hombre lesionado. Las labores de mantenimiento eran llevadas a cabo por personal que presuntamente pertenece al área de Obras Públicas del Ayuntamiento de Tepic.",
-        "De acuerdo con las primeras versiones, la maquinaria presentó la falla cuando realizaba maniobras para incorporarse a la zona de trabajo y arrolló a uno de los trabajadores, quien perdió la vida en el lugar, mientras que otro hombre identificado como Francisco resultó lesionado y fue trasladado a un hospital. Tras el incidente, la unidad terminó impactada contra la barda perimetral de un plantel educativo ubicado en el cruce. Elementos de la Policía Municipal y Estatal acudieron como primeros respondientes para acordonar el área en espera del personal de Servicios Periciales y del Servicio Médico Forense (SEMEFO), mientras que la identidad del fallecido no ha sido confirmada oficialmente."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-11T18:14:35+00:00",
-      "fbPostId": "1702980446226659_122101719363576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1032-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1032-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1032-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1032-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
