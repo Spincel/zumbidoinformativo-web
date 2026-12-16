@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T03:00:41+00:00"
+    "updatedAt": "2026-12-16T03:21:41+00:00"
   },
   "posts": [
     {
@@ -84,6 +84,26 @@
         {
           "type": "image",
           "url": "/media/post-1422-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1393,
+      "slug": "revela-asf-presuntos-esquemas-de-triangulacion-de-recursos-en-si-1393",
+      "title": "Revela ASF presuntos esquemas de triangulación de recursos en Sinaloa y Nuevo León",
+      "lead": "La Auditoría Superior de la Federación (ASF) publicó mapas que muestran posibles redes de triangulación de recursos públicos en Sinaloa y Nuevo León, casos que involucran al exgobernador Rubén Rocha y al actual mandat...",
+      "paragraphs": [
+        "La Auditoría Superior de la Federación (ASF) publicó mapas que muestran posibles redes de triangulación de recursos públicos en Sinaloa y Nuevo León, casos que involucran al exgobernador Rubén Rocha y al actual mandatario Samuel García. A través de un comunicado, la ASF expuso presuntos vínculos entre funcionarios, dependencias públicas, empresas y particulares, mediante esquemas en los que recursos del erario habrían pasado por distintas manos antes de llegar a sus posibles beneficiarios.",
+        "En el caso Sinaloa, dependencias estatales y municipales habrían adjudicado contratos de obra pública a una constructora creada por dos familiares de un funcionario del Gobierno estatal, empresa que posteriormente transfirió recursos a estas personas. La ruta del dinero señala que ambos habrían entregado millones de pesos a un exfuncionario de Finanzas como pago de un supuesto préstamo. En tanto, para el caso Nuevo León, la ASF identificó que el Gobierno estatal pagó más de 6 mil millones de pesos a cuatro empresas que transfirieron recursos a otras compañías, las cuales realizaron pagos a un despacho jurídico que canalizó dinero a una inmobiliaria; el Gobierno estatal, el despacho y la inmobiliaria tendrían en común aportaciones de recursos a un mismo funcionario. La ASF señaló que la fiscalización debe seguir la ruta de los recursos e identificar a los posibles beneficiarios."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-16T03:21:41+00:00",
+      "fbPostId": "1702980446226659_122106257169576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1393-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4449,26 +4469,6 @@
         {
           "type": "image",
           "url": "/media/post-954-1.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 950,
-      "slug": "trump-asegura-que-mexico-ya-pago-el-muro-fronterizo-muchas-veces-950",
-      "title": "Trump asegura que México ya pagó el muro fronterizo \"muchas veces\"",
-      "lead": "El presidente de Estados Unidos, Donald Trump, aseguró que México ya ha pagado el muro fronterizo \"muchas, muchas veces\". Durante un discurso en la ceremonia de graduación de la Academia Nacional del FBI, en Quantico,...",
-      "paragraphs": [
-        "El presidente de Estados Unidos, Donald Trump, aseguró que México ya ha pagado el muro fronterizo \"muchas, muchas veces\". Durante un discurso en la ceremonia de graduación de la Academia Nacional del FBI, en Quantico, Virginia, el mandatario estadounidense sostuvo que los ingresos que recibe su país procedentes de México mediante impuestos, aranceles e indemnizaciones superan ampliamente el costo de la construcción de la barrera.",
-        "Trump rememoró su promesa de campaña de que México terminaría pagando por la obra e insistió en su consigna de construir el muro. Estas declaraciones reavivan el debate en torno a su propuesta y a la relación económica y migratoria entre ambas naciones."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-11T03:27:51+00:00",
-      "fbPostId": "1702980446226659_122101073877576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-950-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
