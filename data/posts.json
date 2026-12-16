@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T07:33:41+00:00"
+    "updatedAt": "2026-12-16T07:54:46+00:00"
   },
   "posts": [
     {
@@ -63,6 +63,38 @@
         {
           "type": "image",
           "url": "/media/post-1432-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1423,
+      "slug": "dalinda-recibe-la-medalla-al-merito-de-la-comunicacion-de-la-cie-1423",
+      "title": "Dalinda recibe la Medalla al Mérito de la Comunicación de la Ciencia y la Tecnología, Nayarit 2025",
+      "lead": "Dalinda fue galardonada con la Medalla al Mérito de la Comunicación de la Ciencia y la Tecnología, Nayarit 2025, un reconocimiento que calificó como el resultado de una trayectoria compartida de aprendizajes, afectos...",
+      "paragraphs": [
+        "Dalinda fue galardonada con la Medalla al Mérito de la Comunicación de la Ciencia y la Tecnología, Nayarit 2025, un reconocimiento que calificó como el resultado de una trayectoria compartida de aprendizajes, afectos y voluntades.",
+        "En su mensaje, expresó su agradecimiento a la Universidad Autónoma de Nayarit por su formación y oportunidades en el arte audiovisual, la comunicación, los estudios de género y la investigación, así como al Gobierno del Estado, al Consejo Estatal de Ciencia y Tecnología y al Congreso del Estado de Nayarit."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-16T07:54:46+00:00",
+      "fbPostId": "1702980446226659_122106419619576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1423-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1423-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1423-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1423-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4457,27 +4489,6 @@
         {
           "type": "image",
           "url": "/media/post-984-2.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 983,
-      "slug": "exdirector-de-la-policia-estatal-de-nayarit-fue-separado-del-car-983",
-      "title": "Exdirector de la Policía Estatal de Nayarit fue separado del cargo en abril tras señalamientos de EE. UU.",
-      "lead": "El exdirector de la Policía Estatal de Nayarit, Nicolás Rivera Navarro, dejó su cargo y salió de la corporación desde el pasado mes de abril, confirmó el secretario de Seguridad y Protección Ciudadana del estado, Mana...",
-      "paragraphs": [
-        "El exdirector de la Policía Estatal de Nayarit, Nicolás Rivera Navarro, dejó su cargo y salió de la corporación desde el pasado mes de abril, confirmó el secretario de Seguridad y Protección Ciudadana del estado, Manasés Langarica, tras los recientes señalamientos del Departamento del Tesoro de Estados Unidos por presuntos nexos de este personaje con la delincuencia organizada. El funcionario explicó que se dio de baja al exmando desde hace meses como parte de un relevo en la estructura operativa para colocar a un nuevo titular, y señaló que durante el tiempo en que estuvo en funciones, la corporación no recibió reportes ni alertas sobre posibles vínculos ilícitos.",
-        "Ante la difusión del informe estadounidense, Langarica expresó respeto hacia las declaraciones y manifestó total apertura ante cualquier investigación, detallando que la instrucción directa del gobernador consiste en colaborar con la Fiscalía General de la República, la Fiscalía General del Estado o cualquier otra instancia nacional competente. Asimismo, indicó que su corporación no tiene facultades para abrir carpetas de investigación contra el exjefe policiaco, por lo que serán las fiscalías las encargadas de realizarlas, y subrayó que las instituciones de seguridad en Nayarit mantienen filtros de reclutamiento y depuración interna.",
-        "Por otro lado, para fortalecer la seguridad en las vías de comunicación, el secretario indicó que se instalaron arcos carreteros de monitoreo vehicular."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-11T06:14:26+00:00",
-      "fbPostId": "1702980446226659_122101184283576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-983-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
