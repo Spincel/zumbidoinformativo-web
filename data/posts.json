@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-16T11:45:41+00:00"
+    "updatedAt": "2026-12-16T12:06:41+00:00"
   },
   "posts": [
     {
@@ -44,6 +44,26 @@
         {
           "type": "image",
           "url": "/media/post-1464-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1444,
+      "slug": "zumbido-noticias-conoce-la-trayectoria-de-adahan-casas-empresari-1444",
+      "title": "📰 Zumbido Noticias: Conoce la trayectoria de Adahán Casas, empresario y diputado local",
+      "lead": "Adahán Casas es originario del ejido de La Labor, municipio de Santa María del Oro. Desde pequeño demostró interés por la administración y el buen manejo de los recursos al hacerse cargo de una tienda de abarrotes de...",
+      "paragraphs": [
+        "Adahán Casas es originario del ejido de La Labor, municipio de Santa María del Oro. Desde pequeño demostró interés por la administración y el buen manejo de los recursos al hacerse cargo de una tienda de abarrotes de sus padres en su pueblo natal, mostrando que con esfuerzo se pueden alcanzar grandes objetivos. Actualmente es un empresario exitoso con trayectoria en el sector privado y diputado local por MORENA, representando al Distrito 12, el cual comprende los municipios de Jala, Santa María del Oro, Tepic y La Yesca.",
+        "Durante el periodo 2017-2021 formó parte de la Legislatura local representando al Distrito 13, con cabecera en Jala, tiempo en el que ocupó cargos como la presidencia de la Comisión de Asuntos Municipales. Con experiencia en el ámbito empresarial y el servicio público, su nombre figura entre los perfiles mencionados para asumir la coordinación de la 4T en la capital nayarita, un escenario que abre el debate sobre el rumbo de Tepic."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-16T12:06:41+00:00",
+      "fbPostId": "1702980446226659_122106624465576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1444-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4480,26 +4500,6 @@
         {
           "type": "image",
           "url": "/media/post-1012-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1008,
-      "slug": "sentencian-a-57-anos-de-prision-por-hechos-ocurridos-en-tepic-y-1008",
-      "title": "Sentencian a 57 años de prisión por hechos ocurridos en Tepic y San Blas",
-      "lead": "La Fiscalía General del Estado de Nayarit dio a conocer una sentencia condenatoria de 57 años de prisión en contra de una mujer, derivada de hechos que involucraron el traslado de un vehículo desde el municipio de Tep...",
-      "paragraphs": [
-        "La Fiscalía General del Estado de Nayarit dio a conocer una sentencia condenatoria de 57 años de prisión en contra de una mujer, derivada de hechos que involucraron el traslado de un vehículo desde el municipio de Tepic hasta San Blas.",
-        "La resolución judicial fue informada por la dependencia estatal tras concluir los procedimientos legales correspondientes sobre el caso."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-11T15:40:14+00:00",
-      "fbPostId": "1702980446226659_122101592559576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1008-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
