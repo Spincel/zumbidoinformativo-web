@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-17T03:09:18+00:00"
+    "updatedAt": "2026-12-17T19:09:12+00:00"
   },
   "posts": [
+    {
+      "id": 1619,
+      "slug": "zumbido-sucesos-reportan-robo-millonario-en-agencia-de-autos-de-1619",
+      "title": "🚨 Zumbido Sucesos: Reportan robo millonario en agencia de autos de Tepic",
+      "lead": "Elementos de la Fiscalía General del Estado de Nayarit acudieron este jueves a la agencia de automóviles Nissan, ubicada sobre la avenida Insurgentes casi esquina con la calle Fresno en Tepic, tras un reporte al 9-1-1...",
+      "paragraphs": [
+        "Elementos de la Fiscalía General del Estado de Nayarit acudieron este jueves a la agencia de automóviles Nissan, ubicada sobre la avenida Insurgentes casi esquina con la calle Fresno en Tepic, tras un reporte al 9-1-1 sobre el robo de varios relojes y alhajas con un valor aproximado de 8 millones de pesos. Los indicios señalan que el presunto responsable sería el propio guardia de seguridad, de alrededor de 70 años, quien días antes habría tomado fotografías del interior y posteriormente rompió un cristal para forzar la caja de seguridad utilizando una llave de cruceta.",
+        "De manera extraoficial se informó sobre una persona detenida por estos hechos por parte de la Policía Estatal, quedando a la espera del informe oficial correspondiente."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-17T19:09:12+00:00",
+      "fbPostId": "1702980446226659_122107888371576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1619-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1569,
       "slug": "inauguran-la-feria-navidena-2026-y-encienden-el-arbol-en-el-parq-1569",
@@ -4487,26 +4507,6 @@
         {
           "type": "image",
           "url": "/media/post-1072-1.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1068,
-      "slug": "motociclista-muere-tras-chocar-contra-trailer-en-el-bulevar-pant-1068",
-      "title": "Motociclista muere tras chocar contra tráiler en el bulevar Pantanal, Xalisco",
-      "lead": "Un motociclista perdió la vida tras impactarse contra la parte posterior de un tráiler en el bulevar Pantanal, ubicado en el municipio de Xalisco, Nayarit, poco antes de llegar al entronque con la carretera hacia Pant...",
-      "paragraphs": [
-        "Un motociclista perdió la vida tras impactarse contra la parte posterior de un tráiler en el bulevar Pantanal, ubicado en el municipio de Xalisco, Nayarit, poco antes de llegar al entronque con la carretera hacia Pantanal.",
-        "El lugar del accidente fue asegurado por elementos de la Secretaría de Movilidad, la policía municipal y tránsito de Jalisco, quienes realizaron el cierre de la circulación en sentido hacia Jalisco a la espera de la llegada de los servicios periciales y forenses."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-12T09:18:14+00:00",
-      "fbPostId": "1702980446226659_122102347953576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1068-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
