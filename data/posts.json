@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-17T00:42:05+00:00"
+    "updatedAt": "2026-12-17T00:44:43+00:00"
   },
   "posts": [
+    {
+      "id": 1566,
+      "slug": "congreso-de-nayarit-rechaza-dictamen-para-la-fiscalia-general-de-1566",
+      "title": "Congreso de Nayarit rechaza dictamen para la Fiscalía General del Estado",
+      "lead": "Con cinco votos en contra y cuatro a favor, diputados del Congreso de Nayarit rechazaron el dictamen que contenía la lista de diez aspirantes a ocupar la titularidad de la Fiscalía General del Estado, entre quienes se...",
+      "paragraphs": [
+        "Con cinco votos en contra y cuatro a favor, diputados del Congreso de Nayarit rechazaron el dictamen que contenía la lista de diez aspirantes a ocupar la titularidad de la Fiscalía General del Estado, entre quienes se encontraba Ludmila Heredia. La votación en contra fue emitida por Luis Enrique Miramontes «El Pecas», Georgina Pedroza, Marisol Sánchez y Calderón, mientras que a favor lo hicieron Nataly, Marisol Contreras, Jocelyn y Jorge Castañeda.",
+        "Este resultado frena el procedimiento para elegir la terna de la próxima titular de la fiscalía y representa un revés para las aspiraciones de Ludmila Heredia, quien podría permanecer como encargada de despacho ante la perfilada reposición del procedimiento, abriendo un nuevo escenario político en la entidad de cara al año electoral de 2027."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-17T00:44:43+00:00",
+      "fbPostId": "1702980446226659_122107198929576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1566-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1565,
       "slug": "zumbido-noticias-avanza-proceso-para-terna-de-magistratura-y-ali-1565",
@@ -4473,26 +4493,6 @@
         {
           "type": "image",
           "url": "/media/post-1056-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1051,
-      "slug": "fuerte-accidente-de-motocicleta-en-bucerias-genera-trafico-lento-1051",
-      "title": "Fuerte accidente de motocicleta en Bucerías genera tráfico lento",
-      "lead": "Se registró un fuerte accidente en el que se vio involucrada una motocicleta de la marca KTM, a la altura de Telmex en la localidad de Bucerías.",
-      "paragraphs": [
-        "Se registró un fuerte accidente en el que se vio involucrada una motocicleta de la marca KTM, a la altura de Telmex en la localidad de Bucerías.",
-        "Derivado de estos hechos, se reporta tráfico lento en la zona que se extiende hasta Mezcales, por lo que se recomienda a los automovilistas tomar precauciones."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-12T07:33:14+00:00",
-      "fbPostId": "1702980446226659_122102254959576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1051-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
