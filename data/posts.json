@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-17T00:44:43+00:00"
+    "updatedAt": "2026-12-17T01:05:35+00:00"
   },
   "posts": [
     {
@@ -129,6 +129,38 @@
         {
           "type": "image",
           "url": "/media/post-1538-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1519,
+      "slug": "en-abandono-parques-infantiles-de-santiago-ixcuintla-vecinos-exi-1519",
+      "title": "En abandono, parques infantiles de Santiago Ixcuintla; vecinos exigen renovación completa",
+      "lead": "Habitantes de la colonia Independencia, en la cabecera municipal de Santiago Ixcuintla, denunciaron las condiciones de abandono en las que se encuentra el parque infantil local, donde los juegos están deteriorados y o...",
+      "paragraphs": [
+        "Habitantes de la colonia Independencia, en la cabecera municipal de Santiago Ixcuintla, denunciaron las condiciones de abandono en las que se encuentra el parque infantil local, donde los juegos están deteriorados y obsoletos, provocando una disminución en la asistencia de niñas y niños a este espacio recreativo.",
+        "Los vecinos señalaron que las intervenciones actuales, limitadas a trabajos ocasionales de pintura, son insuficientes, por lo que solicitaron a las autoridades municipales una rehabilitación integral que incluya juegos nuevos e instalaciones adecuadas para garantizar espacios dignos de convivencia familiar."
+      ],
+      "category": "comunidad",
+      "publishedAt": "2026-12-17T01:05:35+00:00",
+      "fbPostId": "1702980446226659_122107209861576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1519-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1519-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1519-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1519-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4473,26 +4505,6 @@
         {
           "type": "image",
           "url": "/media/post-1058-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1056,
-      "slug": "arranca-operativo-vacacional-de-invierno-en-nayarit-con-particip-1056",
-      "title": "Arranca operativo vacacional de invierno en Nayarit con participación de corporaciones de seguridad",
-      "lead": "Inició en Nayarit el operativo vacacional de invierno con la participación de diversas corporaciones de seguridad y rescate, las cuales se encuentran coordinadas a nivel estatal y federal.",
-      "paragraphs": [
-        "Inició en Nayarit el operativo vacacional de invierno con la participación de diversas corporaciones de seguridad y rescate, las cuales se encuentran coordinadas a nivel estatal y federal.",
-        "Durante el despliegue inicial se observa la circulación de unidades policiales, patrullas de movilidad y vehículos oficiales por una vialidad urbana, lo que marca el comienzo de las labores de vigilancia y auxilio vial. Asimismo, las autoridades reiteran el llamado a la población a extremar precauciones durante la temporada vacacional, mientras los cuerpos de seguridad mantienen presencia en puntos estratégicos del estado."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-12T07:54:14+00:00",
-      "fbPostId": "1702980446226659_122102268723576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1056-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
