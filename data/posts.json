@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-17T01:26:29+00:00"
+    "updatedAt": "2026-12-17T01:47:31+00:00"
   },
   "posts": [
     {
@@ -95,6 +95,27 @@
         {
           "type": "image",
           "url": "/media/post-1559-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1556,
+      "slug": "zumbido-sucesos-detienen-mediante-extradicion-a-mujer-vinculada-1556",
+      "title": "🚨 Zumbido Sucesos: Detienen mediante extradición a mujer vinculada con choque fatal en Tepic",
+      "lead": "La Fiscalía General del Estado de Nayarit cumplimentó una orden de aprehensión contra María Félix “N”, de nacionalidad salvadoreña, tras su detención en el Aeropuerto Internacional de la Ciudad de México derivada de u...",
+      "paragraphs": [
+        "La Fiscalía General del Estado de Nayarit cumplimentó una orden de aprehensión contra María Félix “N”, de nacionalidad salvadoreña, tras su detención en el Aeropuerto Internacional de la Ciudad de México derivada de una alerta migratoria y ficha roja. La imputada es señalada por su probable participación en los delitos de h0m1c1d10 culposo, lesiones graves culposas y lesiones culposas.",
+        "Los hechos ocurrieron el 2 de marzo de 2025, cuando la detenida presuntamente conducía en sentido contrario sobre la carretera federal 15D Tepic-Mazatlán, a la altura de la localidad de El Pichón, en el municipio de Tepic. En ese punto, habría impactado a un vehículo que circulaba de manera reglamentaria, provocando que se proyectara contra el muro divisorio y volcara, tras lo cual la conductora presuntamente se retiró del lugar sin brindar auxilio.",
+        "El percance dejó un saldo de una persona fallecida, cinco lesionadas —algunas con heridas que pusieron en peligro su vida— y daños materiales. Tras su entrega a elementos de la Agencia de Investigación Criminal de Nayarit y su traslado al estado, quedó a disposición del Juez de Control de Primera Instancia en Tepic, quien definirá su situación jurídica."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-17T01:47:31+00:00",
+      "fbPostId": "1702980446226659_122107228557576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1556-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4486,25 +4507,6 @@
         {
           "type": "image",
           "url": "/media/post-1067-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1066,
-      "slug": "antonio-tello-ntv-on-reels-1066",
-      "title": "Antonio Tello - NTV+ on Reels",
-      "lead": "Antonio Tello - NTV+ on Reels",
-      "paragraphs": [
-        "Antonio Tello - NTV+ on Reels"
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-12T08:36:14+00:00",
-      "fbPostId": "1702980446226659_122102296899576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1066-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
