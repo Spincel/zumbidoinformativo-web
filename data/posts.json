@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-17T00:23:48+00:00"
+    "updatedAt": "2026-12-17T00:40:21+00:00"
   },
   "posts": [
+    {
+      "id": 1564,
+      "slug": "zumbido-sucesos-llega-a-tepic-maria-felix-n-para-enfrentar-a-la-1564",
+      "title": "🚨 Zumbido Sucesos: Llega a Tepic María Félix “N” para enfrentar a la justicia por el caso Paco Carrillo",
+      "lead": "María Félix “N”, señalada como presunta responsable del accidente ocurrido en marzo de 2025 sobre la autopista Tepic-Mazatlán donde perdió la vida Francisco Javier Carrillo, “Paco”, y varios de sus familiares resultar...",
+      "paragraphs": [
+        "María Félix “N”, señalada como presunta responsable del accidente ocurrido en marzo de 2025 sobre la autopista Tepic-Mazatlán donde perdió la vida Francisco Javier Carrillo, “Paco”, y varios de sus familiares resultaron lesionados, ya se encuentra en Nayarit para enfrentar el proceso judicial correspondiente. Tras el hecho, la mujer habría abandonado el lugar y salido del país hacia El Salvador, donde fue detenida el pasado 25 de julio de 2026 para concretar su extradición a México.",
+        "Este martes 15 de diciembre, María Félix “N” llegó a Tepic y fue recluida en el Centro de Reinserción Social Femenil, ubicado en la colonia San Juan. Ese mismo día se realizó la primera audiencia de manera virtual, mientras que la próxima está programada para este jueves 17 de diciembre, dando inicio a una nueva etapa en este proceso judicial y en la exigencia de justicia por parte de la familia afectada."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-17T00:40:20+00:00",
+      "fbPostId": "1702980446226659_122107195401576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1564-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1559,
       "slug": "jasmin-bugarin-encabeza-preferencias-electorales-rumbo-a-2027-en-1559",
@@ -4461,38 +4481,6 @@
         {
           "type": "image",
           "url": "/media/post-1050-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1049,
-      "slug": "zumbido-sucesos-fgr-incinera-mas-de-dos-toneladas-y-media-de-nar-1049",
-      "title": "🚨 Zumbido Sucesos: FGR incinera más de dos toneladas y media de narcóticos y destruye máquinas tragamonedas en Nayarit",
-      "lead": "La Fiscalía General de la República (FGR), a través de la Fiscalía Federal en el estado de Nayarit y en coordinación con la Fiscalía Especializada en Materia de Delincuencia Organizada (FEMDO), llevó a cabo la ceremon...",
-      "paragraphs": [
-        "La Fiscalía General de la República (FGR), a través de la Fiscalía Federal en el estado de Nayarit y en coordinación con la Fiscalía Especializada en Materia de Delincuencia Organizada (FEMDO), llevó a cabo la ceremonia de incineración de dos toneladas 637 kilos 696 gramos 910 miligramos de narcóticos, además de la destrucción de 171 máquinas tragamonedas y 370 objetos constitutivos de distintos delitos.",
-        "En total, el material destruido incluyó dos toneladas 167 kilos 115 gramos 400 miligramos de marihuana, 49 kilos 667 gramos 420 miligramos de clorhidrato de metanfetamina, dos kilos 472 gramos de semillas de marihuana, 429 gramos 850 miligramos de clorhidrato de cocaína, 12 gramos 240 miligramos de sustancia negativa, 16 unidades de LSD, ocho unidades de clonazepam, los 171 dispositivos de juego y 370 objetos relacionados con la probable comisión de delitos federales, sumando también 418 kilos de clorhidrato de cocaína incinerados por parte de la FEMDO."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-12T06:49:22+00:00",
-      "fbPostId": "1702980446226659_122102223951576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1049-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1049-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1049-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1049-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
