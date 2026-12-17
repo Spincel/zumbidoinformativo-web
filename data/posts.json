@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-17T19:09:12+00:00"
+    "updatedAt": "2026-12-17T19:53:12+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,38 @@
         {
           "type": "image",
           "url": "/media/post-1619-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1617,
+      "slug": "morena-encabeza-preferencias-electorales-en-nayarit-segun-medici-1617",
+      "title": "Morena encabeza preferencias electorales en Nayarit, según medición de De las Heras Demotecnia",
+      "lead": "En la más reciente medición cara a cara en vivienda realizada por De las Heras Demotecnia, el 68% de los entrevistados en Nayarit consideró que Jasmín Bugarín y la coalición Morena–PVEM–PT (con un desglose de 54% para...",
+      "paragraphs": [
+        "En la más reciente medición cara a cara en vivienda realizada por De las Heras Demotecnia, el 68% de los entrevistados en Nayarit consideró que Jasmín Bugarín y la coalición Morena–PVEM–PT (con un desglose de 54% para Morena, 8% para el PVEM y 6% para el PT) ganarían la gubernatura. En comparación, un 8% apuntó hacia Ivideliza Reyes de la alianza PAN–PRI y un 6% hacia Gustavo Ayón de Movimiento Ciudadano, con un panorama general que ubica las preferencias partidistas en 59% para Morena, 13% para la coalición PAN-PRI y 10% para Movimiento Ciudadano.",
+        "Rodrigo Galván de las Heras explicó que las entrevistas en vivienda permiten verificar la identidad y residencia real del votante. Asimismo, destacó que el posicionamiento en la entidad se encuentra impulsado por el 72% de opinión positiva que registra la presidenta Claudia Sheinbaum."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-17T19:53:12+00:00",
+      "fbPostId": "1702980446226659_122107903629576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1617-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1617-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1617-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1617-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4482,31 +4514,6 @@
         {
           "type": "image",
           "url": "/media/post-1073-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1072,
-      "slug": "ine-nayarit-establece-fechas-para-las-precampanas-federales-de-2-1072",
-      "title": "INE Nayarit establece fechas para las precampañas federales de 2027",
-      "lead": "La vocal ejecutiva del Instituto Nacional Electoral (INE) en Nayarit, Verónica Sandoval Castañeda, informó que las precampañas federales se llevarán a cabo del 4 de enero al 12 de febrero de 2027, con una duración tot...",
-      "paragraphs": [
-        "La vocal ejecutiva del Instituto Nacional Electoral (INE) en Nayarit, Verónica Sandoval Castañeda, informó que las precampañas federales se llevarán a cabo del 4 de enero al 12 de febrero de 2027, con una duración total de 40 días, periodo para el cual aún no se cuenta con candidatos definidos.",
-        "Durante esta etapa, el organismo electoral intensificará el monitoreo en radio y televisión para verificar que los partidos políticos, precandidatos y medios de comunicación cumplan estrictamente con lo establecido en la Ley Electoral.",
-        "¿Cuál es tu análisis tras este resultado? Déjalo en los comentarios."
-      ],
-      "category": "deportes",
-      "publishedAt": "2026-12-12T12:48:16+00:00",
-      "fbPostId": "1702980446226659_122102497581576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1072-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1072-1.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
