@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-17T01:47:31+00:00"
+    "updatedAt": "2026-12-17T03:09:18+00:00"
   },
   "posts": [
+    {
+      "id": 1569,
+      "slug": "inauguran-la-feria-navidena-2026-y-encienden-el-arbol-en-el-parq-1569",
+      "title": "Inauguran la Feria Navideña 2026 y encienden el árbol en el parque La Loma de Tepic",
+      "lead": "Con el encendido del árbol navideño comenzó formalmente la Feria Navideña 2026 en el parque La Loma de Tepic, consolidándose como un espacio destinado para que las familias disfruten y compartan la alegría de la tempo...",
+      "paragraphs": [
+        "Con el encendido del árbol navideño comenzó formalmente la Feria Navideña 2026 en el parque La Loma de Tepic, consolidándose como un espacio destinado para que las familias disfruten y compartan la alegría de la temporada.",
+        "El gobernador Miguel Ángel Navarro Quintero y la doctora Beatriz Estrada Martínez acompañaron a las familias nayaritas durante esta noche especial de celebración."
+      ],
+      "category": "cultura",
+      "publishedAt": "2026-12-17T03:09:18+00:00",
+      "fbPostId": "1702980446226659_122107279689576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1569-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1566,
       "slug": "congreso-de-nayarit-rechaza-dictamen-para-la-fiscalia-general-de-1566",
@@ -4487,26 +4507,6 @@
         {
           "type": "image",
           "url": "/media/post-1068-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1067,
-      "slug": "zumbido-noticias-registran-trafico-pesado-en-la-carretera-200-po-1067",
-      "title": "📰 Zumbido Noticias: Registran tráfico pesado en la carretera 200 por peregrinación",
-      "lead": "Se registra gran tráfico vehicular a la altura de Bucerías Flamingos hacia Mezcales, sobre la carretera 200, debido a una peregrinación en la zona.",
-      "paragraphs": [
-        "Se registra gran tráfico vehicular a la altura de Bucerías Flamingos hacia Mezcales, sobre la carretera 200, debido a una peregrinación en la zona.",
-        "Se recomienda a los automovilistas y ciudadanía en general tomar sus precauciones al circular por este tramo carretero."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-12T08:57:14+00:00",
-      "fbPostId": "1702980446226659_122102313525576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1067-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
