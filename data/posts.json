@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-17T01:05:35+00:00"
+    "updatedAt": "2026-12-17T01:26:29+00:00"
   },
   "posts": [
     {
@@ -181,6 +181,26 @@
         {
           "type": "image",
           "url": "/media/post-1516-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1515,
+      "slug": "claudia-sheinbaum-confirma-cuentas-congeladas-de-ruben-rocha-y-g-1515",
+      "title": "Claudia Sheinbaum confirma cuentas congeladas de Rubén Rocha y Guadalupe Taddei",
+      "lead": "La presidenta de México, Claudia Sheinbaum, confirmó que las cuentas bancarias del gobernador de Sinaloa, Rubén Rocha Moya, y de la consejera presidenta del INE, Guadalupe Taddei, ya se encontraban congeladas.",
+      "paragraphs": [
+        "La presidenta de México, Claudia Sheinbaum, confirmó que las cuentas bancarias del gobernador de Sinaloa, Rubén Rocha Moya, y de la consejera presidenta del INE, Guadalupe Taddei, ya se encontraban congeladas.",
+        "Asimismo, la mandataria solicitó a la Auditoría Superior de la Federación (ASF) que explique cuáles fueron las irregularidades detectadas para pedir la inmovilización de cuentas de empresas en el estado de Sinaloa."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-17T01:26:29+00:00",
+      "fbPostId": "1702980446226659_122107220211576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1515-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4485,26 +4505,6 @@
         {
           "type": "image",
           "url": "/media/post-1066-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1058,
-      "slug": "zumbido-sucesos-dan-banderazo-de-salida-al-operativo-vacacional-1058",
-      "title": "🚨 Zumbido Sucesos: Dan banderazo de salida al Operativo Vacacional en Nayarit",
-      "lead": "Autoridades y funcionarios estatales realizaron el banderazo de arranque del Operativo Vacacional en una vialidad principal, ondeando banderas blancas con la leyenda oficial del programa mientras desfilaban unidades d...",
-      "paragraphs": [
-        "Autoridades y funcionarios estatales realizaron el banderazo de arranque del Operativo Vacacional en una vialidad principal, ondeando banderas blancas con la leyenda oficial del programa mientras desfilaban unidades de seguridad pública, tránsito, motocicletas de patrullaje y ambulancias de emergencia.",
-        "El evento protocolario contó con la presencia de representantes gubernamentales ubicados sobre el paso elevado, quienes despidieron formalmente a los contingentes motorizados encargados de vigilar y brindar asistencia durante la temporada vacacional en la entidad."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-12T08:15:14+00:00",
-      "fbPostId": "1702980446226659_122102282037576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1058-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
