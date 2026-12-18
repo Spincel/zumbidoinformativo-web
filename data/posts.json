@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-18T02:49:06+00:00"
+    "updatedAt": "2026-12-18T02:49:14+00:00"
   },
   "posts": [
     {
@@ -55,6 +55,27 @@
         {
           "type": "image",
           "url": "/media/post-1617-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1573,
+      "slug": "zumbido-sucesos-arrancan-operativos-de-vigilancia-para-la-protec-1573",
+      "title": "🚨 Zumbido Sucesos: Arrancan operativos de vigilancia para la protección de ballenas en costas de Nayarit",
+      "lead": "Inician operativos de vigilancia en Bahía de Banderas y otras costas de Nayarit para proteger a las ballenas durante la actual temporada oficial de avistamiento, la cual arrancó el pasado 8 de diciembre y concluye en...",
+      "paragraphs": [
+        "Inician operativos de vigilancia en Bahía de Banderas y otras costas de Nayarit para proteger a las ballenas durante la actual temporada oficial de avistamiento, la cual arrancó el pasado 8 de diciembre y concluye en marzo. Personal de la Procuraduría Federal de Protección al Ambiente (Profepa), en coordinación con la Comisión Nacional de Áreas Naturales Protegidas (Conanp), realiza recorridos dos veces por semana para evitar que embarcaciones y motos acuáticas se acerquen demasiado a los ejemplares, incluidas madres con sus crías.",
+        "El delegado de la Profepa, Roberto Rodríguez Medrano, explicó que durante las inspecciones se levantan actas y se aplican sanciones contra quienes incumplan la Norma Oficial Mexicana. Se revisa que cada lancha cuente con el permiso de la Semarnat a la vista, porte el banderín oficial y respete las distancias y velocidades permitidas, recordando que está prohibido tocar, alimentar o arrojar objetos a los cetáceos.",
+        "Las motos acuáticas o jetskis no cuentan con autorización para ofrecer recorridos de avistamiento; si una persona se encuentra con una ballena debe detenerse hasta que el animal se aleje, de lo contrario se procederá legalmente. La responsabilidad por cualquier falta recae directamente en el propietario de la embarcación, quien se expone a multas económicas y al decomiso de la misma."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-18T02:49:14+00:00",
+      "fbPostId": "1702980446226659_122108036901576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1573-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4482,26 +4503,6 @@
         {
           "type": "image",
           "url": "/media/post-1078-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1075,
-      "slug": "zumbido-noticias-dif-nayarit-e-iniciativa-estatal-entregan-jugue-1075",
-      "title": "📰 Zumbido Noticias: DIF Nayarit e iniciativa estatal entregan juguetes a niñez de la zona serrana",
-      "lead": "Niñas y niños de la zona serrana del estado recibirán un juguete esta Navidad, gracias a una iniciativa impulsada por el Gobierno del Estado y el Sistema DIF Nayarit para llevar alegría a la niñez que enfrenta condici...",
-      "paragraphs": [
-        "Niñas y niños de la zona serrana del estado recibirán un juguete esta Navidad, gracias a una iniciativa impulsada por el Gobierno del Estado y el Sistema DIF Nayarit para llevar alegría a la niñez que enfrenta condiciones vulnerables y limitaciones económicas.",
-        "El gobernador Miguel Ángel Navarro Quintero y la doctora Beatriz Estrada Martínez encabezaron un evento donde se formalizó la entrega y el apoyo para las familias serranas, refrendando su compromiso con la felicidad y el bienestar de la niñez nayarita sin importar las distancias."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-12T10:00:15+00:00",
-      "fbPostId": "1702980446226659_122102376279576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1075-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
