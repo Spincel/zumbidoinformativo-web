@@ -4,9 +4,33 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-18T06:42:35+00:00"
+    "updatedAt": "2026-12-18T07:03:33+00:00"
   },
   "posts": [
+    {
+      "id": 1632,
+      "slug": "presentan-iniciativa-para-reformar-la-ley-de-inclusion-de-person-1632",
+      "title": "Presentan iniciativa para reformar la Ley de Inclusión de Personas con Discapacidad en Nayarit",
+      "lead": "El diputado Flavio Fonseca Robles presentó una iniciativa con proyecto de decreto para reformar y adicionar diversas disposiciones de la Ley de Protección e Inclusión de las Personas con Discapacidad del estado de Nay...",
+      "paragraphs": [
+        "El diputado Flavio Fonseca Robles presentó una iniciativa con proyecto de decreto para reformar y adicionar diversas disposiciones de la Ley de Protección e Inclusión de las Personas con Discapacidad del estado de Nayarit, enfocándose en materia de seguimiento y protección integral.",
+        "Durante la presentación, el legislador estuvo acompañado por invitadas especiales, entre las que se encuentran Michel Bugarin, Margarita Flores y Dinorah Rivas."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-18T07:03:33+00:00",
+      "fbPostId": "1702980446226659_122108116599576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1632-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1632-1.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1630,
       "slug": "grupo-embotellador-nayar-inaugura-nueva-linea-de-produccion-en-t-1630",
@@ -4452,26 +4476,6 @@
         {
           "type": "image",
           "url": "/media/post-1111-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1109,
-      "slug": "registran-largas-filas-y-congestionamiento-en-la-carretera-feder-1109",
-      "title": "Registran largas filas y congestionamiento en la Carretera Federal 15 por paso de peregrinos",
-      "lead": "Se registra un fuerte congestionamiento vehicular y largas filas en la Carretera Federal 15, a la altura de la localidad de Peñas, debido al paso de peregrinos por dicha zona.",
-      "paragraphs": [
-        "Se registra un fuerte congestionamiento vehicular y largas filas en la Carretera Federal 15, a la altura de la localidad de Peñas, debido al paso de peregrinos por dicha zona.",
-        "Ante esta situación, se recomienda a los automovilistas extremar precauciones, disminuir la velocidad y respetar a las personas que realizan su recorrido a pie por la vialidad para prevenir accidentes."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-12T05:04:12+00:00",
-      "fbPostId": "1702980446226659_122102146155576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1109-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
