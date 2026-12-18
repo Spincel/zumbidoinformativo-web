@@ -4,9 +4,28 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-18T05:39:31+00:00"
+    "updatedAt": "2026-12-18T06:00:30+00:00"
   },
   "posts": [
+    {
+      "id": 1621,
+      "slug": "preven-fin-de-semana-lluvioso-en-nayarit-por-rio-atmosferico-pre-1621",
+      "title": "Prevén fin de semana lluvioso en Nayarit por río atmosférico previo a Navidad",
+      "lead": "Un río atmosférico podría dejar un fin de semana lluvioso en Nayarit, justo antes de la celebración de Navidad. Ante este fenómeno, el Servicio Meteorológico Nacional prevé precipitaciones de hasta 75 litros de agua p...",
+      "paragraphs": [
+        "Un río atmosférico podría dejar un fin de semana lluvioso en Nayarit, justo antes de la celebración de Navidad. Ante este fenómeno, el Servicio Meteorológico Nacional prevé precipitaciones de hasta 75 litros de agua por metro cuadrado en algunas zonas del estado."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-18T06:00:30+00:00",
+      "fbPostId": "1702980446226659_122108094891576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1621-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1619,
       "slug": "zumbido-sucesos-reportan-robo-millonario-en-agencia-de-autos-de-1619",
@@ -4452,26 +4471,6 @@
         {
           "type": "image",
           "url": "/media/post-1107-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1106,
-      "slug": "inician-peregrinaciones-rumbo-a-la-barranca-de-el-pichon-en-visp-1106",
-      "title": "Inician peregrinaciones rumbo a la barranca de El Pichón en vísperas guadalupanas",
-      "lead": "Durante la noche, a pocas horas de que comience la celebración del día de la Virgen de Guadalupe, decenas de personas se congregan sobre la avenida Insurgentes, en Tepic, en el punto donde inicia el camino del peregri...",
-      "paragraphs": [
-        "Durante la noche, a pocas horas de que comience la celebración del día de la Virgen de Guadalupe, decenas de personas se congregan sobre la avenida Insurgentes, en Tepic, en el punto donde inicia el camino del peregrino rumbo a la barranca de El Pichón.",
-        "En las inmediaciones del cruce hacia la carretera a Miramar y Puerto Vallarta, ciudadanos y familias enteras caminan a pie por la banqueta y la zona habilitada con señalamientos viales, resguardados por patrullas y vehículos de apoyo vial que controlan el tráfico nocturno ante un flujo constante de feligreses que avanzan hacia el santuario para participar en las tradicionales mañanitas y festividades."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-12T04:15:26+00:00",
-      "fbPostId": "1702980446226659_122102110161576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1106-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
