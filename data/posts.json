@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-18T04:15:31+00:00"
+    "updatedAt": "2026-12-18T04:36:29+00:00"
   },
   "posts": [
     {
@@ -55,6 +55,26 @@
         {
           "type": "image",
           "url": "/media/post-1617-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1611,
+      "slug": "roban-ocho-millones-de-pesos-en-agencia-nissan-de-tepic-tras-pre-1611",
+      "title": "Roban ocho millones de pesos en agencia Nissan de Tepic tras presunta complicidad de guardia",
+      "lead": "Un presunto asalto en progreso se registró en la agencia de vehículos Nissan, ubicada sobre la avenida De los Insurgentes, en su esquina con Fresno, en Tepic, donde un elemento de seguridad privada que custodiaba las...",
+      "paragraphs": [
+        "Un presunto asalto en progreso se registró en la agencia de vehículos Nissan, ubicada sobre la avenida De los Insurgentes, en su esquina con Fresno, en Tepic, donde un elemento de seguridad privada que custodiaba las instalaciones habría traicionado a sus patrones para ingresar a las oficinas administrativas y sustraer dinero.",
+        "La cantidad robada ascendería a ocho millones de pesos. Durante el hurto, las instalaciones sufrieron daños en chapas y vidrios, mientras que un sujeto fue detenido por las autoridades para dar inicio a las investigaciones correspondientes."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-18T04:36:29+00:00",
+      "fbPostId": "1702980446226659_122108069835576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1611-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4464,38 +4484,6 @@
         {
           "type": "image",
           "url": "/media/post-1098-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1097,
-      "slug": "acerca-congreso-de-nayarit-a-jovenes-a-la-construccion-de-su-pro-1097",
-      "title": "Acerca Congreso de Nayarit a jóvenes a la construcción de su proyecto de vida",
-      "lead": "Tepic, 11 de diciembre de 2026.- Estudiantes de la Escuela Secundaria Técnica número 2, Benito Juárez del municipio de Xalisco, participaron en la primera visita guiada por las instalaciones del Poder Legislativo dent...",
-      "paragraphs": [
-        "Tepic, 11 de diciembre de 2026.- Estudiantes de la Escuela Secundaria Técnica número 2, Benito Juárez del municipio de Xalisco, participaron en la primera visita guiada por las instalaciones del Poder Legislativo dentro del programa estatal Tu Vida, Tu Proyecto, Tus Metas Cuentan, hagamos equipo para alcanzarlas, donde conocieron de cerca el trabajo legislativo, la función de las y los representantes populares y las diferentes áreas del Congreso del Estado.",
-        "Durante el encuentro, el presidente del Congreso, diputado Salvador Castañeda Rangel, llamó a las y los jóvenes a vivir con libertad de conciencia, tomar decisiones responsables y mantenerse alejados de las adicciones. La iniciativa busca promover entre las juventudes la orientación, la prevención y el autocuidado a través del acercamiento a las instituciones públicas."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-12T03:20:49+00:00",
-      "fbPostId": "1702980446226659_122102084949576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1097-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1097-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1097-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1097-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
