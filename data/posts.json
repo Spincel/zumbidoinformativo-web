@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-18T08:48:32+00:00"
+    "updatedAt": "2026-12-18T09:09:30+00:00"
   },
   "posts": [
+    {
+      "id": 1654,
+      "slug": "activan-corriente-subtropical-y-preven-periodo-invernal-en-nayar-1654",
+      "title": "Activan corriente subtropical y prevén periodo invernal en Nayarit y diversos estados del país",
+      "lead": "Un análisis meteorológico indica que una vaguada polar se aproxima al territorio nacional y comenzará a profundizarse para dar lugar a la formación de una baja presión en altura, un sistema que mantendrá activa la cor...",
+      "paragraphs": [
+        "Un análisis meteorológico indica que una vaguada polar se aproxima al territorio nacional y comenzará a profundizarse para dar lugar a la formación de una baja presión en altura, un sistema que mantendrá activa la corriente subtropical durante las próximas 72 horas.",
+        "Estas condiciones impulsarán el ingreso de nubosidad y humedad con potencial de lluvias, además de dar origen a un periodo invernal en los estados de Sinaloa, Nayarit, Jalisco, Durango, Zacatecas, Aguascalientes, Guanajuato, Nuevo León, Tamaulipas y San Luis Potosí, sin descartar la posibilidad de caída de nieve o aguanieve en zonas montañosas del bajío y occidente del país hasta el próximo 21 de diciembre."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-18T09:09:30+00:00",
+      "fbPostId": "1702980446226659_122108168115576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1654-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1653,
       "slug": "zumbido-noticias-vinculan-a-dos-sujetos-por-delitos-contra-la-sa-1653",
@@ -4446,26 +4466,6 @@
         {
           "type": "image",
           "url": "/media/post-1126-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1125,
-      "slug": "celebran-las-mananitas-a-la-virgen-de-guadalupe-en-el-pichon-1125",
-      "title": "Celebran las Mañanitas a la Virgen de Guadalupe en El Pichón",
-      "lead": "📰 Zumbido Noticias",
-      "paragraphs": [
-        "📰 Zumbido Noticias",
-        "Desde el santuario de El Pichón, ubicado en el municipio de Tepic, se llevaron a cabo las tradicionales Mañanitas a la Virgen de Guadalupe."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-12T14:58:22+00:00",
-      "fbPostId": "1702980446226659_122102601429576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1125-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
