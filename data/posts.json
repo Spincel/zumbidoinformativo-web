@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-18T03:54:29+00:00"
+    "updatedAt": "2026-12-18T04:15:31+00:00"
   },
   "posts": [
     {
@@ -55,6 +55,26 @@
         {
           "type": "image",
           "url": "/media/post-1617-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1608,
+      "slug": "samuel-garcia-no-se-presenta-ante-la-asf-y-buscaran-notificarlo-1608",
+      "title": "Samuel García no se presenta ante la ASF y buscarán notificarlo en Nuevo León",
+      "lead": "El gobernador de Nuevo León, Samuel García, no se presentó ante la Auditoría Superior de la Federación (ASF), por lo que las autoridades buscarán notificarlo directamente en el estado.",
+      "paragraphs": [
+        "El gobernador de Nuevo León, Samuel García, no se presentó ante la Auditoría Superior de la Federación (ASF), por lo que las autoridades buscarán notificarlo directamente en el estado.",
+        "La situación se da en el marco de los procesos de revisión y fiscalización correspondientes, ante los cuales se procederá a realizar la notificación bajo los mecanismos establecidos."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-18T04:15:31+00:00",
+      "fbPostId": "1702980446226659_122108062569576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1608-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4476,26 +4496,6 @@
         {
           "type": "image",
           "url": "/media/post-1097-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1094,
-      "slug": "zumbido-sucesos-fuerte-accidente-de-camioneta-del-ejercito-mexic-1094",
-      "title": "🚨 Zumbido Sucesos: Fuerte accidente de camioneta del Ejército Mexicano en autopista Guadalajara-Tepic",
-      "lead": "Una camioneta del Ejército Mexicano resultó con daños visibles en su parte frontal tras impactarse contra un objeto sobre la autopista Guadalajara-Tepic. En el lugar del percance se presentaron elementos de la policía...",
-      "paragraphs": [
-        "Una camioneta del Ejército Mexicano resultó con daños visibles en su parte frontal tras impactarse contra un objeto sobre la autopista Guadalajara-Tepic. En el lugar del percance se presentaron elementos de la policía estatal, unidades de rescate y ambulancias para atender la emergencia.",
-        "A causa del accidente y la congestión generada en el sentido hacia Tepic, la circulación vehicular presenta largas filas y tránsito lento mientras los cuerpos de seguridad y asistencia médica continúan con las labores en la zona."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-12T11:45:14+00:00",
-      "fbPostId": "1702980446226659_122102447559576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1094-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
