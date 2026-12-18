@@ -4,9 +4,33 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-18T08:27:29+00:00"
+    "updatedAt": "2026-12-18T08:48:32+00:00"
   },
   "posts": [
+    {
+      "id": 1653,
+      "slug": "zumbido-noticias-vinculan-a-dos-sujetos-por-delitos-contra-la-sa-1653",
+      "title": "📰 Zumbido Noticias: Vinculan a dos sujetos por delitos contra la salud en Nayarit",
+      "lead": "Dos sujetos fueron vinculados a proceso en el estado de Nayarit por su probable responsabilidad en delitos contra la salud.",
+      "paragraphs": [
+        "Dos sujetos fueron vinculados a proceso en el estado de Nayarit por su probable responsabilidad en delitos contra la salud.",
+        "La información fue dada a conocer por las autoridades correspondientes, quienes detallaron que los imputados enfrentarán su proceso legal tras la determinación judicial."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-18T08:48:32+00:00",
+      "fbPostId": "1702980446226659_122108160723576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1653-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1653-1.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1644,
       "slug": "fgr-vincula-a-proceso-a-oscar-n-por-secuestro-agravado-en-nayari-1644",
@@ -4442,26 +4466,6 @@
         {
           "type": "image",
           "url": "/media/post-1125-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1120,
-      "slug": "mariachi-ofrece-interpretacion-en-vivo-a-la-virgen-de-guadalupe-1120",
-      "title": "Mariachi ofrece interpretación en vivo a la Virgen de Guadalupe en La Presa",
-      "lead": "En la víspera de la celebración a la Virgen de Guadalupe, un grupo de mariachi interpretó canciones en vivo dentro de un templo religioso ubicado en la localidad de La Presa.",
-      "paragraphs": [
-        "En la víspera de la celebración a la Virgen de Guadalupe, un grupo de mariachi interpretó canciones en vivo dentro de un templo religioso ubicado en la localidad de La Presa.",
-        "Durante la presentación musical, los integrantes del mariachi, vestidos con trajes típicos en tono naranja y negro, se ubicaron cerca del altar adornado con flores y una imagen de la Virgen, mientras los feligreses participaban en la ceremonia."
-      ],
-      "category": "cultura",
-      "publishedAt": "2026-12-12T07:12:52+00:00",
-      "fbPostId": "1702980446226659_122102241687576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1120-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
