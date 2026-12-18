@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-18T08:06:29+00:00"
+    "updatedAt": "2026-12-18T08:27:29+00:00"
   },
   "posts": [
+    {
+      "id": 1644,
+      "slug": "fgr-vincula-a-proceso-a-oscar-n-por-secuestro-agravado-en-nayari-1644",
+      "title": "FGR vincula a proceso a Oscar “N” por secuestro agravado en Nayarit",
+      "lead": "La Fiscalía General de la República (FGR) obtuvo la vinculación a proceso en contra de Oscar “N” por su probable participación en el delito de s3cu3str0 agravado en perjuicio de tres víctimas, hechos ocurridos en marz...",
+      "paragraphs": [
+        "La Fiscalía General de la República (FGR) obtuvo la vinculación a proceso en contra de Oscar “N” por su probable participación en el delito de s3cu3str0 agravado en perjuicio de tres víctimas, hechos ocurridos en marzo de 2025 en distintos puntos del estado de Nayarit. El juez impuso la medida cautelar de prisión preventiva oficiosa en el CEFERESO No. 4 \"Noroeste\", ubicado en El Rincón, Nayarit, y estableció un plazo de cuatro meses para la investigación complementaria.",
+        "La captura se derivó de las indagatorias de la Fiscalía Especializada en materia de Delincuencia Organizada (FEMDO), lo que permitió que elementos de la Agencia de Investigación Criminal (AIC), en coordinación con la Secretaría de Marina y la Secretaría de Seguridad y Protección Ciudadana (SSPC), ejecutaran un cateo en dos domicilios en Nayarit, cumplimentando la orden de aprehensión contra el imputado en uno de ellos. Conforme a la ley, a la persona mencionada se le presume inocente en tanto no se emita una sentencia condenatoria por la autoridad judicial competente."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-18T08:27:29+00:00",
+      "fbPostId": "1702980446226659_122108153751576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1644-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1642,
       "slug": "aprueban-prorroga-de-periodo-ordinario-y-ampliacion-de-funciones-1642",
@@ -4442,26 +4462,6 @@
         {
           "type": "image",
           "url": "/media/post-1120-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1119,
-      "slug": "la-audiencia-zumba-menores-queman-pirotecnia-en-calles-durante-f-1119",
-      "title": "📣 La Audiencia Zumba: Menores queman pirotecnia en calles durante fiestas patronales de La Presa",
-      "lead": "Durante los festejos patronales en honor a la Virgen de Guadalupe en la comunidad de La Presa, municipio de Santiago Ixcuintla, Nayarit, un grupo de niños y jóvenes participan en la quema de pirotecnia en la vía pública.",
-      "paragraphs": [
-        "Durante los festejos patronales en honor a la Virgen de Guadalupe en la comunidad de La Presa, municipio de Santiago Ixcuintla, Nayarit, un grupo de niños y jóvenes participan en la quema de pirotecnia en la vía pública.",
-        "En las grabaciones compartidas en redes sociales se observa a varios menores jugando y corriendo entre chispas y humo generados por artefactos pirotécnicos encendidos directamente en la calle, cerca de motocicletas estacionadas y viviendas decoradas con banderines festivos. Durante la dinámica de juego, uno de los participantes sufre una caída en el suelo pavimentado mientras los demás continúan riendo y lanzando cohetes, en un ambiente nocturno con asistencia de vecinos y familias de la localidad."
-      ],
-      "category": "comunidad",
-      "publishedAt": "2026-12-12T07:12:40+00:00",
-      "fbPostId": "1702980446226659_122102241363576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1119-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
