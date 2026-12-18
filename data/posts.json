@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-18T04:36:29+00:00"
+    "updatedAt": "2026-12-18T04:57:29+00:00"
   },
   "posts": [
     {
@@ -55,6 +55,26 @@
         {
           "type": "image",
           "url": "/media/post-1617-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1612,
+      "slug": "morena-lidera-preferencias-electorales-en-nayarit-con-52-segun-e-1612",
+      "title": "Morena lidera preferencias electorales en Nayarit con 52% según encuesta de De Las Heras Demotecnia",
+      "lead": "En entrevista, Rodrigo De Las Heras, director de De Las Heras Demotecnia, presentó los resultados de un levantamiento de 1,000 entrevistas cara a cara en el estado de Nayarit, donde se abordaron la preferencia partidi...",
+      "paragraphs": [
+        "En entrevista, Rodrigo De Las Heras, director de De Las Heras Demotecnia, presentó los resultados de un levantamiento de 1,000 entrevistas cara a cara en el estado de Nayarit, donde se abordaron la preferencia partidista de cara a las elecciones para gobernador, escenarios con figuras políticas, percepción de triunfo, saldo de opinión de los partidos y aprobación presidencial. Los datos revelan que Morena encabeza las preferencias con el 52%, mientras que el resto de los partidos registra porcentajes menores.",
+        "Durante la presentación, el especialista explicó las diferencias metodológicas entre los sondeos en vivienda y las mediciones telefónicas o digitales. Detalló que las entrevistas presenciales brindan mayor certeza y control sobre la identidad de los participantes, asegurando que cumplan con los requisitos electorales de la demarcación evaluada."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-18T04:57:29+00:00",
+      "fbPostId": "1702980446226659_122108075937576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1612-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4465,25 +4485,6 @@
         {
           "type": "image",
           "url": "/media/post-1100-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1098,
-      "slug": "asi-luce-el-altar-del-santuario-de-nuestra-senora-de-guadalupe-e-1098",
-      "title": "Así luce el altar del Santuario de Nuestra Señora de Guadalupe en El Pichón",
-      "lead": "A unas horas de las tradicionales mañanitas a la Virgen, así luce el altar del Santuario de Nuestra Señora de Guadalupe, ubicado en El Pichón.",
-      "paragraphs": [
-        "A unas horas de las tradicionales mañanitas a la Virgen, así luce el altar del Santuario de Nuestra Señora de Guadalupe, ubicado en El Pichón."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-12T12:06:14+00:00",
-      "fbPostId": "1702980446226659_122102465781576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1098-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
