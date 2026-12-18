@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-18T04:57:29+00:00"
+    "updatedAt": "2026-12-18T05:18:30+00:00"
   },
   "posts": [
     {
@@ -55,6 +55,26 @@
         {
           "type": "image",
           "url": "/media/post-1617-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1614,
+      "slug": "inicia-profepa-operativo-en-playas-de-sayulita-para-garantizar-l-1614",
+      "title": "Inicia Profepa operativo en playas de Sayulita para garantizar libre tránsito",
+      "lead": "Ante la reducción del espacio para caminar en algunos tramos de la playa de Sayulita debido al oleaje y los comercios, la Procuraduría Federal de Protección al Ambiente (Profepa) puso en marcha un operativo.",
+      "paragraphs": [
+        "Ante la reducción del espacio para caminar en algunos tramos de la playa de Sayulita debido al oleaje y los comercios, la Procuraduría Federal de Protección al Ambiente (Profepa) puso en marcha un operativo.",
+        "El objetivo de estas acciones es garantizar el libre tránsito de los visitantes durante la temporada de vacaciones decembrinas."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-18T05:18:30+00:00",
+      "fbPostId": "1702980446226659_122108082315576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1614-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4452,39 +4472,6 @@
         {
           "type": "image",
           "url": "/media/post-1104-1.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1100,
-      "slug": "zumbido-sucesos-reportan-aseguramientos-y-destruccion-de-droga-e-1100",
-      "title": "🚨 Zumbido Sucesos: Reportan aseguramientos y destrucción de droga en operativos coordinados en Nayarit",
-      "lead": "Como resultado de operativos coordinados de seguridad en distintos municipios de Nayarit, el Ejército Mexicano y la Secretaría de Marina localizaron tres secaderos en el municipio de La Yesca, donde destruyeron aproxi...",
-      "paragraphs": [
-        "Como resultado de operativos coordinados de seguridad en distintos municipios de Nayarit, el Ejército Mexicano y la Secretaría de Marina localizaron tres secaderos en el municipio de La Yesca, donde destruyeron aproximadamente 800 kilogramos de marihuana. En otra acción realizada en Ixtlán del Río, el Ejército y la Guardia Nacional recuperaron un vehículo con reporte de robo y aseguraron 190 bolsas con marihuana.",
-        "Estos resultados fueron dados a conocer durante la sesión de la Mesa Estatal de Construcción de Paz y Seguridad, presidida por el gobernador Miguel Ángel Navarro Quintero. En Bahía de Banderas, elementos del Ejército, la Guardia Nacional y la Policía Municipal detuvieron a una persona, asegurando 22 dosis de cristal y 10 envoltorios con marihuana, mientras que la Secretaría de Seguridad y Protección Ciudadana estatal reportó siete detenciones por presuntos delitos contra la salud.",
-        "Finalmente, en la jornada de incineración y destrucción llevada a cabo en Tepic, el balance de cierre reportó la destrucción de 2 toneladas con 220 kilogramos de sustancias ilícitas, así como 171 máquinas tragamonedas y 380 objetos del delito."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-12T03:28:29+00:00",
-      "fbPostId": "1702980446226659_122102089515576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1100-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1100-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1100-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1100-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
