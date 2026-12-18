@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-18T07:45:30+00:00"
+    "updatedAt": "2026-12-18T08:06:29+00:00"
   },
   "posts": [
+    {
+      "id": 1642,
+      "slug": "aprueban-prorroga-de-periodo-ordinario-y-ampliacion-de-funciones-1642",
+      "title": "Aprueban prórroga de periodo ordinario y ampliación de funciones en la Trigésima Cuarta Legislatura",
+      "lead": "📰 Zumbido Noticias",
+      "paragraphs": [
+        "📰 Zumbido Noticias",
+        "El Pleno aprobó la prórroga de la cláusula del primer periodo ordinario de sesiones, correspondiente al tercer año de ejercicio constitucional de la Trigésima Cuarta Legislatura, así como la ampliación de funciones de la mesa directiva."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-18T08:06:29+00:00",
+      "fbPostId": "1702980446226659_122108141919576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1642-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1639,
       "slug": "union-europea-impone-multa-historica-a-tiktok-por-2-040-millones-1639",
@@ -4442,35 +4462,6 @@
         {
           "type": "image",
           "url": "/media/post-1119-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1118,
-      "slug": "retiran-delimitaciones-que-impedian-el-libre-transito-en-playa-v-1118",
-      "title": "Retiran delimitaciones que impedían el libre tránsito en playa Varadero, Nayarit",
-      "lead": "📣 La Audiencia Zumba",
-      "paragraphs": [
-        "📣 La Audiencia Zumba",
-        "Derivado de una denuncia ciudadana por restricciones al paso en la zona federal marítimo terrestre, se ordenó el retiro inmediato de delimitaciones que impedían el libre tránsito en playa Varadero, ubicada en Nuevo Vallarta, Nayarit.",
-        "Asimismo, se informó a los responsables sobre las sanciones que podrían aplicarse en caso de persistir en estas prácticas, conforme a lo establecido en la Ley General de Bienes Nacionales."
-      ],
-      "category": "comunidad",
-      "publishedAt": "2026-12-12T07:12:33+00:00",
-      "fbPostId": "1702980446226659_122102241075576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1118-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1118-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1118-2.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
