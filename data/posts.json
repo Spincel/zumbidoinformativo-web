@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-18T05:18:30+00:00"
+    "updatedAt": "2026-12-18T05:39:31+00:00"
   },
   "posts": [
     {
@@ -55,6 +55,30 @@
         {
           "type": "image",
           "url": "/media/post-1617-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1615,
+      "slug": "zumbido-sucesos-reportan-grave-accidente-sobre-la-carretera-200-1615",
+      "title": "🚨 Zumbido Sucesos: Reportan grave accidente sobre la carretera 200 rumbo a Mezcales",
+      "lead": "Se registró un grave accidente vial sobre la carretera Federal 200, con dirección a Mezcales, a la altura de la entrada que conduce al club Flamingos.",
+      "paragraphs": [
+        "Se registró un grave accidente vial sobre la carretera Federal 200, con dirección a Mezcales, a la altura de la entrada que conduce al club Flamingos.",
+        "Ante estos hechos, se exhorta a la ciudadanía y a los automovilistas que transitan por la zona a circular con extrema precaución para evitar nuevos incidentes."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-18T05:39:31+00:00",
+      "fbPostId": "1702980446226659_122108087967576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1615-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1615-1.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4448,30 +4472,6 @@
         {
           "type": "image",
           "url": "/media/post-1106-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1104,
-      "slug": "accidente-en-la-autopista-tepic-guadalajara-deja-cinco-militares-1104",
-      "title": "Accidente en la autopista Tepic-Guadalajara deja cinco militares gravemente heridos",
-      "lead": "Un aparatoso accidente registrado sobre la autopista Tepic–Guadalajara dejó, de manera preliminar, al menos cinco elementos del Ejército Mexicano gravemente heridos.",
-      "paragraphs": [
-        "Un aparatoso accidente registrado sobre la autopista Tepic–Guadalajara dejó, de manera preliminar, al menos cinco elementos del Ejército Mexicano gravemente heridos.",
-        "Tras el impacto, varios militares habrían salido proyectados, por lo que fue necesaria la intervención de los cuerpos de emergencia. Hasta el momento, se espera información oficial sobre su estado de salud."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-12T12:27:16+00:00",
-      "fbPostId": "1702980446226659_122102482119576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1104-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1104-1.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
