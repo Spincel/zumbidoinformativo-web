@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-18T20:29:42+00:00"
+    "updatedAt": "2026-12-18T21:14:28+00:00"
   },
   "posts": [
+    {
+      "id": 1713,
+      "slug": "morena-emite-registro-definitivo-de-hector-javier-santana-garcia-1713",
+      "title": "Morena emite registro definitivo de Héctor Javier Santana García en Bahía de Banderas",
+      "lead": "La Comisión Nacional de Elecciones de Morena informó, a través de un comunicado oficial emitido en la Ciudad de México el 18 de diciembre de 2026, la aprobación del registro de Héctor Javier Santana García en el munic...",
+      "paragraphs": [
+        "La Comisión Nacional de Elecciones de Morena informó, a través de un comunicado oficial emitido en la Ciudad de México el 18 de diciembre de 2026, la aprobación del registro de Héctor Javier Santana García en el municipio de Bahía de Banderas.",
+        "El documento oficial precisa que este registro se da en el marco del proceso interno para las Coordinaciones Municipales de los Comités de Defensa de la Transformación y la Soberanía Nacional en Nayarit, y cuenta con un carácter definitivo en los términos de la convocatoria vigente."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-18T21:14:28+00:00",
+      "fbPostId": "1702980446226659_122108431917576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1713-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1703,
       "slug": "zumbido-sucesos-reaprehenden-a-hilario-n-en-tepic-por-despojo-de-1703",
@@ -4447,38 +4467,6 @@
         {
           "type": "image",
           "url": "/media/post-1131-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1129,
-      "slug": "basilica-de-guadalupe-recibe-a-miles-de-fieles-para-cantar-las-m-1129",
-      "title": "Basílica de Guadalupe recibe a miles de fieles para cantar las Mañanitas",
-      "lead": "La Basílica de Guadalupe, ubicada en la Ciudad de México, reúne esta madrugada a miles de fieles que acuden a cantar las mañanitas a la Virgen. Esta celebración se da en el marco de una masiva afluencia que, hasta la...",
-      "paragraphs": [
-        "La Basílica de Guadalupe, ubicada en la Ciudad de México, reúne esta madrugada a miles de fieles que acuden a cantar las mañanitas a la Virgen. Esta celebración se da en el marco de una masiva afluencia que, hasta la noche previa, acumulaba más de 8.5 millones de peregrinos en el recinto.",
-        "Un tema clave para el país. ¿Cuál es tu punto de vista?"
-      ],
-      "category": "nacional",
-      "publishedAt": "2026-12-12T15:20:19+00:00",
-      "fbPostId": "1702980446226659_122102619693576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1129-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1129-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1129-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1129-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
