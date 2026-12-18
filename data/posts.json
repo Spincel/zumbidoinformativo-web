@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-18T02:49:14+00:00"
+    "updatedAt": "2026-12-18T02:49:22+00:00"
   },
   "posts": [
     {
@@ -55,6 +55,26 @@
         {
           "type": "image",
           "url": "/media/post-1617-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1574,
+      "slug": "vinculan-a-proceso-a-dos-implicados-en-asalto-a-sucursal-de-towe-1574",
+      "title": "Vinculan a proceso a dos implicados en asalto a sucursal de Tower Pizza en Tepic",
+      "lead": "La Fiscalía General del Estado de Nayarit obtuvo la vinculación a proceso de Luis Octavio “N” y Édgar Eduardo “N”, por su probable responsabilidad en el delito de robo calificado en agravio de un establecimiento comer...",
+      "paragraphs": [
+        "La Fiscalía General del Estado de Nayarit obtuvo la vinculación a proceso de Luis Octavio “N” y Édgar Eduardo “N”, por su probable responsabilidad en el delito de robo calificado en agravio de un establecimiento comercial de pizzas ubicado en Tepic. Los hechos ocurrieron el 28 de noviembre de 2026, cuando ambos imputados acudieron al lugar y, presuntamente, Édgar Eduardo “N” ingresó portando un objeto con características similares a un 4rm4 de fuego para intimidar a los presentes y despojar a dos personas de sus teléfonos celulares, mientras que Luis Octavio “N” se dirigió a la caja para sustraer dinero en efectivo y dos teléfonos celulares, además de que Édgar Eduardo “N” tomó una tableta Samsung antes de que ambos huyeran.",
+        "Durante la audiencia inicial, el Ministerio Público formuló la imputación y solicitó la vinculación a proceso, la cual fue concedida por un Juez de Control tras analizar los argumentos presentados. La autoridad judicial dictó auto de vinculación a proceso, impuso la medida cautelar de prisión preventiva justificada a los imputados y estableció un plazo de dos meses para el cierre de la investigación complementaria."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-18T02:49:22+00:00",
+      "fbPostId": "1702980446226659_122108037015576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1574-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4483,26 +4503,6 @@
         {
           "type": "image",
           "url": "/media/post-1081-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1078,
-      "slug": "inicia-operativo-el-pichon-2026-por-seguridad-de-peregrinos-1078",
-      "title": "Inicia Operativo El Pichón 2026 por seguridad de peregrinos",
-      "lead": "Desde temprana hora de este 11 de diciembre dio inicio el Operativo El Pichón 2026, en el que elementos de la Policía Estatal y Policía Municipal, en coordinación con la Guardia Nacional, mantienen vigilancia constant...",
-      "paragraphs": [
-        "Desde temprana hora de este 11 de diciembre dio inicio el Operativo El Pichón 2026, en el que elementos de la Policía Estatal y Policía Municipal, en coordinación con la Guardia Nacional, mantienen vigilancia constante para prevenir accidentes y brindar seguridad a los peregrinos que acuden a visitar a la Virgen y agradecer por los favores recibidos.",
-        "Hasta el momento, las autoridades reportan saldo blanco, sin incidentes que lamentar."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-12T10:21:14+00:00",
-      "fbPostId": "1702980446226659_122102388381576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1078-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
