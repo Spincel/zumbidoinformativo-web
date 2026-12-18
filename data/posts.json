@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-18T03:33:30+00:00"
+    "updatedAt": "2026-12-18T03:54:29+00:00"
   },
   "posts": [
     {
@@ -55,6 +55,27 @@
         {
           "type": "image",
           "url": "/media/post-1617-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1603,
+      "slug": "jasmin-bugarin-encabeza-preferencias-rumbo-a-gubernatura-de-naya-1603",
+      "title": "Jasmín Bugarín encabeza preferencias rumbo a gubernatura de Nayarit en 2027",
+      "lead": "De acuerdo con la encuesta de noviembre realizada por De las Heras Demotecnia, Jasmín Bugarín aventaja por 46 puntos porcentuales a Ivideliza Reyes en un escenario hipotético rumbo a la gubernatura de Nayarit en el añ...",
+      "paragraphs": [
+        "De acuerdo con la encuesta de noviembre realizada por De las Heras Demotecnia, Jasmín Bugarín aventaja por 46 puntos porcentuales a Ivideliza Reyes en un escenario hipotético rumbo a la gubernatura de Nayarit en el año 2027.",
+        "Asimismo, el estudio de opinión revela que el 68% de los entrevistados considera que la senadora cuenta con las mayores posibilidades de obtener el triunfo en dicho proceso electoral.",
+        "Un tema clave para el país. ¿Cuál es tu punto de vista?"
+      ],
+      "category": "nacional",
+      "publishedAt": "2026-12-18T03:54:29+00:00",
+      "fbPostId": "1702980446226659_122108056365576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1603-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4475,30 +4496,6 @@
         {
           "type": "image",
           "url": "/media/post-1094-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1090,
-      "slug": "reconocen-atencion-a-denuncias-ciudadanas-en-villa-hidalgo-y-san-1090",
-      "title": "Reconocen atención a denuncias ciudadanas en Villa Hidalgo y Santiago Ixcuintla",
-      "lead": "📰 Zumbido Noticias",
-      "paragraphs": [
-        "📰 Zumbido Noticias",
-        "Ciudadanos reconocieron la labor del delegado de Villa Hidalgo, ToNy Fuentes, y del profesor Ernesto Virgen, representante de Ooamapas Santiago Ixcuintla, por atender las denuncias públicas y resolver las problemáticas de la comunidad. Se destacó que la atención a las demandas sociales es una obligación de los funcionarios públicos y un derecho de la ciudadanía, exhortándoles a mantener el trabajo ante las diversas necesidades existentes."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-12T11:24:16+00:00",
-      "fbPostId": "1702980446226659_122102432163576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1090-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1090-1.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
