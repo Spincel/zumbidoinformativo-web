@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-18T09:56:31+00:00"
+    "updatedAt": "2026-12-18T20:29:42+00:00"
   },
   "posts": [
+    {
+      "id": 1703,
+      "slug": "zumbido-sucesos-reaprehenden-a-hilario-n-en-tepic-por-despojo-de-1703",
+      "title": "🚨 Zumbido Sucesos: Reaprehenden a Hilario “N” en Tepic por despojo de inmuebles",
+      "lead": "Elementos de la Agencia de Investigación Criminal, adscritos a la Fiscalía General del Estado de Nayarit, cumplimentaron una orden de reaprehensión en contra de Hilario “N” debido a su probable responsabilidad en el d...",
+      "paragraphs": [
+        "Elementos de la Agencia de Investigación Criminal, adscritos a la Fiscalía General del Estado de Nayarit, cumplimentaron una orden de reaprehensión en contra de Hilario “N” debido a su probable responsabilidad en el delito de despojo de inmuebles, cometido en agravio de una víctima masculina cuya identidad se mantiene bajo reserva.",
+        "Tras su captura, el imputado quedó a disposición del Juez de Control del Juzgado de Primera Instancia del Sistema de Justicia Penal Acusatorio y Oral, con sede en Tepic, autoridad que se encargará de definir su situación jurídica conforme a los principios legales correspondientes."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-18T20:29:40+00:00",
+      "fbPostId": "1702980446226659_122108418105576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1703-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1665,
       "slug": "poder-legislativo-de-nayarit-amplia-periodo-de-sesiones-hasta-el-1665",
@@ -4459,26 +4479,6 @@
         {
           "type": "image",
           "url": "/media/post-1129-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1128,
-      "slug": "implementan-operativo-de-seguridad-y-centro-de-mando-en-evento-n-1128",
-      "title": "Implementan operativo de seguridad y centro de mando en evento nocturno en Tepic",
-      "lead": "Durante un evento nocturno con gran afluencia de personas en Tepic, Nayarit, las autoridades implementaron un operativo de seguridad y vigilancia con la participación de corporaciones policiales municipales y estatale...",
-      "paragraphs": [
-        "Durante un evento nocturno con gran afluencia de personas en Tepic, Nayarit, las autoridades implementaron un operativo de seguridad y vigilancia con la participación de corporaciones policiales municipales y estatales. En la zona se instaló un centro de mando para coordinar las acciones preventivas y garantizar el orden ante la concentración masiva de asistentes.",
-        "Asimismo, en las inmediaciones del sitio se desplegaron unidades de apoyo y vehículos de emergencia, incluyendo patrullas de tránsito y ambulancias, para atender cualquier eventualidad y salvaguardar la integridad de la ciudadanía durante el desarrollo de las actividades festivas."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-12T14:58:53+00:00",
-      "fbPostId": "1702980446226659_122102602113576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1128-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
