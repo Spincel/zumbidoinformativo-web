@@ -4,9 +4,42 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-18T06:21:29+00:00"
+    "updatedAt": "2026-12-18T06:42:35+00:00"
   },
   "posts": [
+    {
+      "id": 1630,
+      "slug": "grupo-embotellador-nayar-inaugura-nueva-linea-de-produccion-en-t-1630",
+      "title": "Grupo Embotellador Nayar inaugura nueva línea de producción en Tepic con inversión de 220 millones de pesos",
+      "lead": "💡 Zumbido Consejos: Con una inversión de 220 millones de pesos, Grupo Embotellador Nayar apostó por su crecimiento en Nayarit al inaugurar este jueves en Tepic una nueva línea de producción que incrementa en un 50% su...",
+      "paragraphs": [
+        "💡 Zumbido Consejos: Con una inversión de 220 millones de pesos, Grupo Embotellador Nayar apostó por su crecimiento en Nayarit al inaugurar este jueves en Tepic una nueva línea de producción que incrementa en un 50% su capacidad instalada.",
+        "El evento inaugural fue encabezado conjuntamente por Antonio Echevarría Domínguez, fundador y presidente del Consejo Directivo de Grupo Álica, y Louis Balat, presidente de Coca-Cola México.",
+        "¿Ya aplicabas este tip o conoces otro mejor? Cuéntanos en los comentarios."
+      ],
+      "category": "consejo",
+      "publishedAt": "2026-12-18T06:42:35+00:00",
+      "fbPostId": "1702980446226659_122108109813576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1630-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1630-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1630-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1630-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1623,
       "slug": "investigan-a-mas-de-50-funcionarios-en-nayarit-por-posibles-nexo-1623",
@@ -4439,38 +4472,6 @@
         {
           "type": "image",
           "url": "/media/post-1109-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1108,
-      "slug": "gobierno-de-nayarit-conmemora-el-37-o-aniversario-de-bahia-de-ba-1108",
-      "title": "Gobierno de Nayarit conmemora el 37.º aniversario de Bahía de Banderas",
-      "lead": "En representación del gobernador Miguel Ángel Navarro Quintero, la secretaria general de Gobierno, Rocío Esther González García, asistió a la Sexta Sesión Solemne del XII Ayuntamiento de Bahía de Banderas en la plaza...",
-      "paragraphs": [
-        "En representación del gobernador Miguel Ángel Navarro Quintero, la secretaria general de Gobierno, Rocío Esther González García, asistió a la Sexta Sesión Solemne del XII Ayuntamiento de Bahía de Banderas en la plaza pública de Valle de Banderas, con motivo del 37.º aniversario de la creación del municipio. Durante su mensaje, transmitió la felicitación del mandatario estatal a las familias, reconoció a los fundadores por preservar las tradiciones y dar la bienvenida a nuevos habitantes, y destacó la labor del sector agropecuario y la iniciativa de la juventud.",
-        "González García subrayó que el crecimiento del municipio debe reflejarse en mejores servicios locales y en oportunidades de desarrollo para las y los jóvenes, reiterando el respaldo del Gobierno del Estado al Ayuntamiento y a las comunidades. Como parte de la sesión solemne, se entregaron reconocimientos al gobernador Miguel Ángel Navarro Quintero, al primer presidente municipal de Bahía de Banderas, Crescenciano Flores Alvarado, y al exgobernador de Nayarit, Celso Humberto Delgado Ramírez."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-12T05:04:05+00:00",
-      "fbPostId": "1702980446226659_122102145945576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1108-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1108-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1108-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1108-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
