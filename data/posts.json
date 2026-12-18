@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-18T02:49:33+00:00"
+    "updatedAt": "2026-12-18T03:12:33+00:00"
   },
   "posts": [
     {
@@ -55,6 +55,34 @@
         {
           "type": "image",
           "url": "/media/post-1617-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1587,
+      "slug": "registran-volcadura-con-personas-lesionadas-en-la-autopista-tepi-1587",
+      "title": "Registran volcadura con personas lesionadas en la autopista Tepic–Mazatlán",
+      "lead": "Se registró una volcadura en la autopista Tepic–Mazatlán, aproximadamente en el kilómetro 9, antes del retorno a El Pichón, la cual dejó personas lesionadas.",
+      "paragraphs": [
+        "Se registró una volcadura en la autopista Tepic–Mazatlán, aproximadamente en el kilómetro 9, antes del retorno a El Pichón, la cual dejó personas lesionadas.",
+        "Elementos de la Comisión Nacional de Emergencias se encuentran en el sitio atendiendo el percance, mientras autoridades se dirigen al lugar. Se exhorta a los automovilistas a tomar precauciones, reducir la velocidad y permitir el paso de las unidades de emergencia."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-18T03:12:33+00:00",
+      "fbPostId": "1702980446226659_122108044887576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1587-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1587-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1587-2.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4471,25 +4499,6 @@
         {
           "type": "image",
           "url": "/media/post-1089-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1085,
-      "slug": "corporaciones-estatales-y-federales-coordinan-operativos-de-segu-1085",
-      "title": "Corporaciones estatales y federales coordinan operativos de seguridad",
-      "lead": "Corporaciones estatales y federales trabajarán juntas para brindar seguridad en carreteras, destinos turísticos y comunidades.",
-      "paragraphs": [
-        "Corporaciones estatales y federales trabajarán juntas para brindar seguridad en carreteras, destinos turísticos y comunidades."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-12T10:42:14+00:00",
-      "fbPostId": "1702980446226659_122102402421576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1085-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
