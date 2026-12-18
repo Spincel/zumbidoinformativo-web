@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-18T06:00:30+00:00"
+    "updatedAt": "2026-12-18T06:21:29+00:00"
   },
   "posts": [
+    {
+      "id": 1623,
+      "slug": "investigan-a-mas-de-50-funcionarios-en-nayarit-por-posibles-nexo-1623",
+      "title": "Investigan a más de 50 funcionarios en Nayarit por posibles nexos criminales y corrupción",
+      "lead": "Más de 50 funcionarios y servidores públicos del estado de Nayarit se encuentran bajo investigación debido a su presunta relación con delitos como peculado, ejercicio indebido y abuso de autoridad, así como por posibl...",
+      "paragraphs": [
+        "Más de 50 funcionarios y servidores públicos del estado de Nayarit se encuentran bajo investigación debido a su presunta relación con delitos como peculado, ejercicio indebido y abuso de autoridad, así como por posibles vínculos con operaciones de financiamiento a la delincuencia organizada.",
+        "La información fue dada a conocer por la fiscal local, Elvia Heredia, quien detalló que las indagatorias comenzaron en enero del presente año. Las autoridades estatales mantienen labores de coordinación y revisión en diversas fiscalías especiales para esclarecer los casos detectados."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-18T06:21:29+00:00",
+      "fbPostId": "1702980446226659_122108103021576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1623-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1621,
       "slug": "preven-fin-de-semana-lluvioso-en-nayarit-por-rio-atmosferico-pre-1621",
@@ -4451,26 +4471,6 @@
         {
           "type": "image",
           "url": "/media/post-1108-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1107,
-      "slug": "zumbido-sucesos-asaltan-tienda-oxxo-en-la-colonia-los-fresnos-de-1107",
-      "title": "🚨 Zumbido Sucesos: Asaltan tienda OXXO en la colonia Los Fresnos de Tepic",
-      "lead": "Un asalto armado se registró en una tienda de conveniencia OXXO ubicada en la colonia Los Fresnos, en Tepic, Nayarit. Un individuo armado con un 4rm4 blanca ingresó al establecimiento para amenazar a los empleados y s...",
-      "paragraphs": [
-        "Un asalto armado se registró en una tienda de conveniencia OXXO ubicada en la colonia Los Fresnos, en Tepic, Nayarit. Un individuo armado con un 4rm4 blanca ingresó al establecimiento para amenazar a los empleados y sustraer la caja registradora con dinero en efectivo.",
-        "Tras el asalto, el responsable huyó del lugar. Elementos de la policía estatal y municipal desplegaron un operativo de búsqueda y localización en la zona, sobre el bulevar Tepic-Xalisco, a la espera de peritos de la Fiscalía General del Estado y de la Agencia de Investigación Criminal."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-12T05:03:52+00:00",
-      "fbPostId": "1702980446226659_122102145573576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1107-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
