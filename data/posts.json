@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-17T19:53:12+00:00"
+    "updatedAt": "2026-12-18T02:49:06+00:00"
   },
   "posts": [
     {
@@ -55,6 +55,26 @@
         {
           "type": "image",
           "url": "/media/post-1617-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1571,
+      "slug": "nayarit-bajo-vigilancia-por-posible-temporal-invernal-a-partir-d-1571",
+      "title": "Nayarit bajo vigilancia por posible temporal invernal a partir del 18 de diciembre",
+      "lead": "Nayarit se encuentra entre los estados con mayor atención ante un nuevo escenario meteorológico que podría generar lluvias, descenso de temperaturas y condiciones invernales a partir del viernes 18 de diciembre, según...",
+      "paragraphs": [
+        "Nayarit se encuentra entre los estados con mayor atención ante un nuevo escenario meteorológico que podría generar lluvias, descenso de temperaturas y condiciones invernales a partir del viernes 18 de diciembre, según un análisis difundido.",
+        "El desarrollo de una baja presión en niveles medios y altos de la atmósfera, combinado con la corriente subtropical, favorecerá el incremento de nubosidad y precipitaciones. Para Nayarit y las regiones señaladas se contemplan lluvias de ligeras a moderadas con acumulados de entre 15 y 30 milímetros, sin descartar registros aislados de 50 milímetros o superiores, así como la posibilidad de nieve o aguanieve en zonas montañosas. Este escenario podría extenderse hasta el domingo 20 de diciembre."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-18T02:49:06+00:00",
+      "fbPostId": "1702980446226659_122108036805576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1571-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4482,38 +4502,6 @@
         {
           "type": "image",
           "url": "/media/post-1075-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1073,
-      "slug": "zumbido-sucesos-motociclista-muere-tras-chocar-contra-trailer-en-1073",
-      "title": "🚨 Zumbido Sucesos: Motociclista muere tras chocar contra tráiler en el bulevar Pantanal",
-      "lead": "Un motociclista identificado como Luis Ángel perdió la vida la tarde de este viernes tras chocar contra un tráiler sobre el bulevar Pantanal, en el municipio de Xalisco, Nayarit. El fatal percance ocurrió a unos metro...",
-      "paragraphs": [
-        "Un motociclista identificado como Luis Ángel perdió la vida la tarde de este viernes tras chocar contra un tráiler sobre el bulevar Pantanal, en el municipio de Xalisco, Nayarit. El fatal percance ocurrió a unos metros de la carretera que conecta a Pantanal con la cabecera municipal, cuando el conductor de una motocicleta Kawasaki Ninja negra se impactó por alcance contra el remolque de un tráiler que realizaba una maniobra para ingresar a un camino saca cosechas.",
-        "En el lugar quedó una huella de frenado de varios metros, aparentemente de la motocicleta, y el conductor terminó golpeándose contra el estribo del remolque. Elementos policiacos acordonaron el área, mientras personal de Servicios Periciales levantó los indicios y el Servicio Médico Forense realizó el traslado del cuerpo; en tanto, el chofer del tráiler fue asegurado y puesto a disposición de las autoridades para determinar su situación jurídica y deslindar responsabilidades."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-12T09:39:19+00:00",
-      "fbPostId": "1702980446226659_122102362731576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1073-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1073-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1073-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1073-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
