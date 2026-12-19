@@ -4,9 +4,28 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-19T03:11:04+00:00"
+    "updatedAt": "2026-12-19T03:15:40+00:00"
   },
   "posts": [
+    {
+      "id": 1755,
+      "slug": "sesion-de-la-mesa-de-seguridad-y-conferencia-mananera-de-sheinba-1755",
+      "title": "Sesión de la Mesa de Seguridad y conferencia mañanera de Sheinbaum serán desde Nayarit",
+      "lead": "La Mesa de Seguridad y la conferencia mañanera de la presidenta Claudia Sheinbaum se llevarán a cabo desde el estado de Nayarit el próximo lunes.",
+      "paragraphs": [
+        "La Mesa de Seguridad y la conferencia mañanera de la presidenta Claudia Sheinbaum se llevarán a cabo desde el estado de Nayarit el próximo lunes."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-19T03:15:40+00:00",
+      "fbPostId": "1702980446226659_122108516613576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1755-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1753,
       "slug": "escenario-politico-en-nayarit-toma-forma-rumbo-al-2027-1753",
@@ -4448,26 +4467,6 @@
         {
           "type": "image",
           "url": "/media/post-1138-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1137,
-      "slug": "zumbido-sucesos-capturan-en-guatemala-a-yosef-rosner-miembro-de-1137",
-      "title": "🚨 Zumbido Sucesos: Capturan en Guatemala a Yosef Rosner, miembro de Lev Tahor buscado en México",
-      "lead": "Guatemala.– Autoridades capturaron en la aldea Oratorio, departamento de Santa Rosa, a Yosef Rosner, de 54 años e integrante de la secta ultraortodoxa judía Lev Tahor, quien era buscado por la justicia mexicana por su...",
-      "paragraphs": [
-        "Guatemala.– Autoridades capturaron en la aldea Oratorio, departamento de Santa Rosa, a Yosef Rosner, de 54 años e integrante de la secta ultraortodoxa judía Lev Tahor, quien era buscado por la justicia mexicana por su presunta participación en delincuencia organizada y trata de personas. La detención fue realizada en un operativo por agentes de la División de Información Policial de la Policía Nacional Civil de Guatemala.",
-        "Rosner, de nacionalidad estadounidense, contaba con una orden de aprehensión emitida por un juzgado de control de Tapachula, Chiapas, convirtiéndose en el extraditable número 51 detenido en Guatemala durante 2026. Al momento de su arresto portaba un dispositivo electrónico de geolocalización debido a procesos judiciales previos en México y Guatemala. Las investigaciones lo vinculan con presuntos abusos físicos a menores y matrimonios forzados en la comunidad que encabezaba, recordando antecedentes como el operativo de septiembre de 2022 en Unión Juárez, Chiapas, donde fue detenido junto a Menachem Enden Alter y tras el cual alrededor de 20 menores resguardados por el DIF se trasladaron a Guatemala."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-12T16:51:45+00:00",
-      "fbPostId": "1702980446226659_122102685507576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1137-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
