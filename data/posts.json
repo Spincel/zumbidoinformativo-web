@@ -4,9 +4,34 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-19T21:45:50+00:00"
+    "updatedAt": "2026-12-19T22:31:59+00:00"
   },
   "posts": [
+    {
+      "id": 1798,
+      "slug": "morena-da-a-conocer-registros-aprobados-para-coordinaciones-muni-1798",
+      "title": "Morena da a conocer registros aprobados para coordinaciones municipales en Jalisco",
+      "lead": "La Comisión Nacional de Elecciones de Morena, de conformidad con las bases sexta y décima segunda de su convocatoria emitida por el Comité Ejecutivo Nacional, dio a conocer los registros aprobados correspondientes a l...",
+      "paragraphs": [
+        "La Comisión Nacional de Elecciones de Morena, de conformidad con las bases sexta y décima segunda de su convocatoria emitida por el Comité Ejecutivo Nacional, dio a conocer los registros aprobados correspondientes a las Coordinaciones Municipales de los Comités de Defensa de la Transformation y la Soberanía Nacional en el estado de Jalisco.",
+        "La lista oficial con los nombres de los aspirantes seleccionados fue publicada a través de los canales institucionales del partido político para su consulta pública.",
+        "¿Cuál es tu análisis tras este resultado? Déjalo en los comentarios."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-19T22:31:59+00:00",
+      "fbPostId": "1702980446226659_122108884743576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1798-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1798-1.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1797,
       "slug": "avenida-insurgentes-de-tepic-registra-fuerte-congestionamiento-v-1797",
@@ -4459,30 +4484,6 @@
         {
           "type": "image",
           "url": "/media/post-1184-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1181,
-      "slug": "joven-de-19-anos-es-localizada-sin-vida-en-vivienda-de-el-jicote-1181",
-      "title": "Joven de 19 años es localizada sin vida en vivienda de El Jicote, Tepic",
-      "lead": "Una joven de 19 años, identificada como Rosa María García López, fue localizada sin vida la mañana del sábado 12 de diciembre al interior de una vivienda ubicada a un costado de la carretera federal 15 Tepic-Mazatlán,...",
-      "paragraphs": [
-        "Una joven de 19 años, identificada como Rosa María García López, fue localizada sin vida la mañana del sábado 12 de diciembre al interior de una vivienda ubicada a un costado de la carretera federal 15 Tepic-Mazatlán, a la altura del poblado El Jicote, en el municipio de Tepic. Elementos de la Policía Municipal acudieron al sitio alrededor de las 09:31 horas tras un reporte al número de emergencias 911 sobre una persona inconsciente.",
-        "La pareja sentimental de la joven indicó que desde el día anterior presentaba fiebre, tos y, por la mañana, fuertes dolores en el cuerpo y la espalda. Según su testimonio, salió un momento y al volver su hijo de cuatro años le avisó que su madre se había desmayado, percatándose de que ya no respondía al intentar auxiliarla. Paramédicos del Grupo Operativo de Emergencias Médicas (GOEM) confirmaron el deceso, mientras que personal de la Fiscalía General del Estado y un médico legista realizaron las diligencias, estableciendo como probable causa de mu3rt3 un paro cardiorrespiratorio de origen natural."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-13T06:33:16+00:00",
-      "fbPostId": "1702980446226659_122103097899576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1181-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1181-1.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
