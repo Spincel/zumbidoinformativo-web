@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-19T21:13:38+00:00"
+    "updatedAt": "2026-12-19T21:13:44+00:00"
   },
   "posts": [
     {
@@ -83,6 +83,26 @@
         {
           "type": "image",
           "url": "/media/post-1787-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1785,
+      "slug": "cientos-de-familias-disfrutan-del-renovado-trenecito-en-el-parqu-1785",
+      "title": "Cientos de familias disfrutan del renovado trenecito en el parque La Loma",
+      "lead": "Desde su primer día de operación, cientos de familias disfrutaron del nuevo trenecito del parque La Loma, una atracción tradicional que ahora se presenta totalmente renovada para el público.",
+      "paragraphs": [
+        "Desde su primer día de operación, cientos de familias disfrutaron del nuevo trenecito del parque La Loma, una atracción tradicional que ahora se presenta totalmente renovada para el público.",
+        "La ciudadanía está invitada a asistir al Festival Navideño y disfrutar de esta atracción en un horario de viernes, sábados y domingos, de 1:00 de la tarde a 9:00 de la noche."
+      ],
+      "category": "cultura",
+      "publishedAt": "2026-12-19T21:13:44+00:00",
+      "fbPostId": "1702980446226659_122108867667576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1785-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4464,25 +4484,6 @@
         {
           "type": "image",
           "url": "/media/post-1179-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1177,
-      "slug": "alimentacion-nutritiva-y-calientes-en-el-dif-nayarit-1177",
-      "title": "Alimentación nutritiva y calientes en el DIF Nayarit",
-      "lead": "En el Sistema DIF Nayarit, se acompaña a quienes más lo necesitan mediante la entrega de alimentos nutritivos y calientes, bajo el principio de que la solidaridad también se comparte en un plato de comida.",
-      "paragraphs": [
-        "En el Sistema DIF Nayarit, se acompaña a quienes más lo necesitan mediante la entrega de alimentos nutritivos y calientes, bajo el principio de que la solidaridad también se comparte en un plato de comida."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-13T05:51:14+00:00",
-      "fbPostId": "1702980446226659_122103073767576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1177-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
