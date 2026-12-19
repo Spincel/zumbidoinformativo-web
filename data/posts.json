@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-19T19:13:47+00:00"
+    "updatedAt": "2026-12-19T21:13:13+00:00"
   },
   "posts": [
+    {
+      "id": 1795,
+      "slug": "congreso-de-nayarit-cancela-posada-navidena-por-falta-de-recurso-1795",
+      "title": "Congreso de Nayarit cancela posada navideña por falta de recursos",
+      "lead": "Este año, el Congreso del Estado de Nayarit no llevará a cabo su tradicional posada navideña para los trabajadores debido a la falta de recursos económicos, de acuerdo con la confirmación de empleados del Poder Legisl...",
+      "paragraphs": [
+        "Este año, el Congreso del Estado de Nayarit no llevará a cabo su tradicional posada navideña para los trabajadores debido a la falta de recursos económicos, de acuerdo con la confirmación de empleados del Poder Legislativo.",
+        "Los trabajadores señalaron que esta podría ser la primera legislatura en la que se cancela dicha celebración y atribuyeron la falta de fondos a la retención de participaciones, argumentando que el Poder Legislativo local carece de autonomía."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-19T21:13:13+00:00",
+      "fbPostId": "1702980446226659_122108867259576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1795-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1792,
       "slug": "cierran-circulacion-en-la-carretera-ramal-a-la-laguna-de-santa-m-1792",
@@ -4475,34 +4495,6 @@
         {
           "type": "image",
           "url": "/media/post-1172-1.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1169,
-      "slug": "jovencita-de-19-anos-fallece-por-causas-naturales-en-vivienda-de-1169",
-      "title": "Jovencita de 19 años fallece por causas naturales en vivienda de El Jicote, Tepic",
-      "lead": "Una joven mujer identificada como Rosa María García López, de 19 años de edad, fue localizada sin vida la mañana del sábado 12 de diciembre en una vivienda ubicada a un costado de la carretera federal 15 Tepic-Mazatlá...",
-      "paragraphs": [
-        "Una joven mujer identificada como Rosa María García López, de 19 años de edad, fue localizada sin vida la mañana del sábado 12 de diciembre en una vivienda ubicada a un costado de la carretera federal 15 Tepic-Mazatlán, a la altura del poblado El Jicote, en el municipio de Tepic. Elementos de la Policía Municipal acudieron al sitio alrededor de las 09:31 horas tras un reporte al número de emergencias 911.",
-        "En el lugar, la pareja sentimental de la joven informó a los oficiales que desde el día anterior presentaba problemas de salud como fiebre y tos, y que durante la mañana refirió fuertes dolores en el cuerpo y la espalda. Tras salir momentáneamente del domicilio, el hombre regresó y su hijo de cuatro años le avisó que su madre se había desmayado, percatándose de que no respondía al intentar auxiliarla. Paramédicos del Grupo Operativo de Emergencias Médicas (GOEM) confirmaron la ausencia de signos vitales, mientras que personal de la Fiscalía General del Estado y un médico legista determinaron posteriormente que el deceso ocurrió por causas naturales, derivado de un probable paro cardiorrespiratorio."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-13T01:21:18+00:00",
-      "fbPostId": "1702980446226659_122102941353576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1169-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1169-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1169-2.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
