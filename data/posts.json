@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-19T03:16:18+00:00"
+    "updatedAt": "2026-12-19T03:37:02+00:00"
   },
   "posts": [
     {
@@ -127,6 +127,25 @@
         {
           "type": "image",
           "url": "/media/post-1744-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1721,
+      "slug": "zumbido-noticias-mauricio-ochmann-impulsa-proyecto-residencial-e-1721",
+      "title": "📰 Zumbido Noticias: Mauricio Ochmann impulsa proyecto residencial en la Riviera Nayarit",
+      "lead": "El actor Mauricio Ochmann participa en la promoción de Alma Bucerías, un proyecto residencial ubicado a 150 metros del mar que busca combinar la arquitectura contemporánea con el encanto de vivir en la Riviera Nayarit.",
+      "paragraphs": [
+        "El actor Mauricio Ochmann participa en la promoción de Alma Bucerías, un proyecto residencial ubicado a 150 metros del mar que busca combinar la arquitectura contemporánea con el encanto de vivir en la Riviera Nayarit."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-19T03:37:02+00:00",
+      "fbPostId": "1702980446226659_122108521437576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1721-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4460,25 +4479,6 @@
         {
           "type": "image",
           "url": "/media/post-1145-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1141,
-      "slug": "amanece-la-basilica-en-honor-a-la-virgen-de-guadalupe-1141",
-      "title": "Amanece la Basílica en honor a la Virgen de Guadalupe",
-      "lead": "Así amanece la Basílica a la Virgen de Guadalupe, en medio de muestras de devoción donde los fieles expresan su veneración.",
-      "paragraphs": [
-        "Así amanece la Basílica a la Virgen de Guadalupe, en medio de muestras de devoción donde los fieles expresan su veneración."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-12T16:59:44+00:00",
-      "fbPostId": "1702980446226659_122102689677576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1141-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
