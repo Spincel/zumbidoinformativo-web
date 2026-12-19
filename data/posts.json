@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-19T21:13:44+00:00"
+    "updatedAt": "2026-12-19T21:45:50+00:00"
   },
   "posts": [
+    {
+      "id": 1797,
+      "slug": "avenida-insurgentes-de-tepic-registra-fuerte-congestionamiento-v-1797",
+      "title": "Avenida Insurgentes de Tepic registra fuerte congestionamiento vial por lluvia",
+      "lead": "La avenida Insurgentes en Tepic, Nayarit, registra un colapso vial debido a la fuerte carga vehicular y a las condiciones climáticas adversas provocadas por la presencia de lluvia.",
+      "paragraphs": [
+        "La avenida Insurgentes en Tepic, Nayarit, registra un colapso vial debido a la fuerte carga vehicular y a las condiciones climáticas adversas provocadas por la presencia de lluvia.",
+        "Automovilistas en la zona reportan largas filas y dificultades para avanzar, por lo que se exhorta a los conductores a extremar precauciones y tener paciencia al circular por este sector."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-19T21:45:50+00:00",
+      "fbPostId": "1702980446226659_122108875605576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1797-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1795,
       "slug": "congreso-de-nayarit-cancela-posada-navidena-por-falta-de-recurso-1795",
@@ -4463,27 +4483,6 @@
         {
           "type": "image",
           "url": "/media/post-1181-1.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1179,
-      "slug": "zumbido-sucesos-rectora-de-la-uan-solicita-dialogo-legislativo-t-1179",
-      "title": "🚨 Zumbido Sucesos: Rectora de la UAN solicita diálogo legislativo tras resolución judicial y reto financiero",
-      "lead": "Durante una intervención pública, Norma Liliana Galván Meza, rectora de la Universidad Autónoma de Nayarit (UAN), abordó la situación financiera e institucional de la casa de estudios tras las resoluciones de la Supre...",
-      "paragraphs": [
-        "Durante una intervención pública, Norma Liliana Galván Meza, rectora de la Universidad Autónoma de Nayarit (UAN), abordó la situación financiera e institucional de la casa de estudios tras las resoluciones de la Suprema Corte de Justicia de la Nación respecto al impuesto especial destinado a la institución. La rectora señaló que la universidad respeta las determinaciones del máximo tribunal bajo el principio de estado de derecho, advirtiendo que el impacto afecta directamente a becas, infraestructura, investigación, deporte, cultura y las condiciones de estudio de la comunidad universitaria.",
-        "Asimismo, Galván Meza solicitó a las y los diputados la apertura de un espacio de diálogo serio y técnico para construir una ruta de financiamiento estable y sostenible, y enfatizó: “No pedimos privilegios, pedimos condiciones para cumplirle a las familias nayaritas”.",
-        "¿Cuál es tu análisis tras este resultado? Déjalo en los comentarios."
-      ],
-      "category": "deportes",
-      "publishedAt": "2026-12-13T06:12:14+00:00",
-      "fbPostId": "1702980446226659_122103085731576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1179-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
