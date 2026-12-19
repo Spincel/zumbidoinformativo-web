@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-19T16:45:17+00:00"
+    "updatedAt": "2026-12-19T17:07:07+00:00"
   },
   "posts": [
     {
@@ -43,6 +43,38 @@
         {
           "type": "image",
           "url": "/media/post-1777-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1776,
+      "slug": "inauguran-nueva-tienda-ley-en-santiago-ixcuintla-1776",
+      "title": "Inauguran nueva tienda Ley en Santiago Ixcuintla",
+      "lead": "El pasado viernes 18 de diciembre abrió sus puertas la nueva sucursal de Ley en Santiago Ixcuintla, ubicada en la calle Luis Figueroa, frente al Jardín Juárez. El establecimiento opera todos los días en un horario de...",
+      "paragraphs": [
+        "El pasado viernes 18 de diciembre abrió sus puertas la nueva sucursal de Ley en Santiago Ixcuintla, ubicada en la calle Luis Figueroa, frente al Jardín Juárez. El establecimiento opera todos los días en un horario de 7:00 de la mañana a 10:00 de la noche, ofreciendo a las familias santiaguenses una nueva alternativa para realizar sus compras.",
+        "La tienda cuenta con un estacionamiento con capacidad para 100 vehículos, pasillos amplios y libres de obstáculos, así como carritos eléctricos destinados a adultos mayores y personas con discapacidad. Asimismo, el gerente del establecimiento señaló que la seguridad de los clientes es una prioridad, para lo cual disponen de un sistema de circuito cerrado con más de 80 cámaras instaladas."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-19T17:07:07+00:00",
+      "fbPostId": "1702980446226659_122108798139576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1776-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1776-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1776-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1776-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4457,26 +4489,6 @@
         {
           "type": "image",
           "url": "/media/post-1162-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1159,
-      "slug": "inicia-fiscalia-investigacion-por-atropellamiento-de-un-canino-e-1159",
-      "title": "Inicia Fiscalía investigación por atropellamiento de un canino en Tepic",
-      "lead": "La Fiscalía General del Estado de Nayarit abrió una carpeta de investigación por el delito contra la ecología y la fauna, tras difundirse en redes sociales el reporte sobre el atropellamiento de un perro en la colonia...",
-      "paragraphs": [
-        "La Fiscalía General del Estado de Nayarit abrió una carpeta de investigación por el delito contra la ecología y la fauna, tras difundirse en redes sociales el reporte sobre el atropellamiento de un perro en la colonia Moctezuma, en la ciudad de Tepic.",
-        "Elementos de la Agencia de Investigación Criminal, adscritos a la Comandancia de Investigación del Delito de Abigeato, acudieron al lugar para verificar el caso e iniciar las diligencias correspondientes. Asimismo, se informó que el animal recibía atención veterinaria de urgencia y se encontraba en cirugía mientras continúan las indagatorias para deslindar responsabilidades."
-      ],
-      "category": "comunidad",
-      "publishedAt": "2026-12-12T23:36:14+00:00",
-      "fbPostId": "1702980446226659_122102898843576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1159-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
