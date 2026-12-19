@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-19T17:28:02+00:00"
+    "updatedAt": "2026-12-19T17:49:02+00:00"
   },
   "posts": [
     {
@@ -95,6 +95,26 @@
         {
           "type": "image",
           "url": "/media/post-1770-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1769,
+      "slug": "zumbido-sucesos-detienen-en-puerto-vallarta-a-director-de-crecen-1769",
+      "title": "🚨 Zumbido Sucesos: Detienen en Puerto Vallarta a director de Crecento y socio de 4CGI por presunto fraude",
+      "lead": "Alejandro “N”, director de Crecento y socio de 4CGI, fue detenido este jueves en el fraccionamiento Fluvial Vallarta por elementos de la Fiscalía de Jalisco. Aunque el empresario enfrenta distintos señalamientos y den...",
+      "paragraphs": [
+        "Alejandro “N”, director de Crecento y socio de 4CGI, fue detenido este jueves en el fraccionamiento Fluvial Vallarta por elementos de la Fiscalía de Jalisco. Aunque el empresario enfrenta distintos señalamientos y denuncias relacionados con proyectos inmobiliarios, esta detención estaría vinculada con un caso en particular, cuya denuncia fue presentada por el despacho jurídico Estévez Verduzco.",
+        "Entre los antecedentes de inconformidad de compradores se encuentran los desarrollos Zoho Skies, Isla 115, Andara, Andara Lagoon, Zyan Residencial y Senya, donde se han señalado problemas relacionados con la entrega de viviendas, escrituración y servicios básicos. También destaca Distrito Natura, proyecto que fue clausurado temporalmente por Profepa en 2023 por cuestiones relacionadas con autorizaciones ambientales. Entre los proyectos inmobiliarios vinculados con la empresa también figuran desarrollos habitacionales y de usos mixtos en distintas zonas de Puerto Vallarta."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-19T17:49:02+00:00",
+      "fbPostId": "1702980446226659_122108811837576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1769-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4470,26 +4490,6 @@
         {
           "type": "image",
           "url": "/media/post-1164-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1163,
-      "slug": "a-25-anos-del-fobaproa-el-rescate-bancario-que-se-convirtio-en-d-1163",
-      "title": "A 25 años del Fobaproa: el rescate bancario que se convirtió en deuda pública",
-      "lead": "El 12 de diciembre de 1998, durante el gobierno del presidente Ernesto Zedillo, la Cámara de Diputados aprobó la Ley de Protección al Ahorro Bancario, permitiendo que los compromisos del rescate bancario se convirtier...",
-      "paragraphs": [
-        "El 12 de diciembre de 1998, durante el gobierno del presidente Ernesto Zedillo, la Cámara de Diputados aprobó la Ley de Protección al Ahorro Bancario, permitiendo que los compromisos del rescate bancario se convirtieran en obligaciones respaldadas por recursos públicos. La medida contó con el respaldo mayoritario de los partidos PRI y PAN, en un contexto donde miles de familias mexicanas enfrentaban deudas impagables, pérdida de viviendas y el cierre de sus negocios tras la crisis económica de 1994.",
-        "Aunque el argumento oficial fue evitar el colapso del sistema bancario y proteger los ahorros ciudadanos, la decisión generó una amplia controversia debido a que las instituciones bancarias recibieron el rescate mientras la carga financiera recayó sobre los contribuyentes y las finanzas públicas, consolidándose como uno de los episodios más cuestionados de los gobiernos priistas y de la historia económica nacional."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-13T00:18:15+00:00",
-      "fbPostId": "1702980446226659_122102915913576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1163-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
