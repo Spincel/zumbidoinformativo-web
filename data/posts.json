@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-19T03:15:55+00:00"
+    "updatedAt": "2026-12-19T03:16:18+00:00"
   },
   "posts": [
     {
@@ -54,6 +54,38 @@
         {
           "type": "image",
           "url": "/media/post-1755-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1754,
+      "slug": "conmemora-congreso-dia-del-migrante-y-honra-a-ernesto-galarza-1754",
+      "title": "Conmemora Congreso Día del Migrante y honra a Ernesto Galarza",
+      "lead": "Tepic, 18 de diciembre de 2026.- En el marco del Día del Migrante Nayarita, el Congreso del Estado en su Trigésima Cuarta Legislatura destacó los avances alcanzados en materia de representación, participación y protec...",
+      "paragraphs": [
+        "Tepic, 18 de diciembre de 2026.- En el marco del Día del Migrante Nayarita, el Congreso del Estado en su Trigésima Cuarta Legislatura destacó los avances alcanzados en materia de representación, participación y protección de los derechos de las comunidades migrantes, resaltando un paquete de 36 iniciativas, la creación de espacios de atención en los 20 municipios y la realización del primer Parlamento del Migrante Nayarita. Durante el evento, el presidente de la Comisión de Asuntos Migratorios, diputado Flavio Obdulio Fonseca Robles, señaló que por primera vez en la historia de Nayarit la comunidad migrante tiene voz y voto, transformando la manera de legislar.",
+        "Por su parte, Octavio Macías, vicepresidente de la Federación Nacional e Internacional de Nayaritas en Estados Unidos, llamó a fortalecer la colaboración para impulsar obras y proyectos sociales, mientras que Yesenia González Gómez, representante de la Federación de Nayaritas Unidos, reconoció el legado de Ernesto Galarza y los sacrificios de las familias migrantes. Asimismo, Raúl Betancourt, representante de la Federación de Nayaritas en Estados Unidos, reconoció la apertura del Poder Legislativo para escuchar a las organizaciones. Como parte de la conmemoración, se develó una placa en honor a Ernesto Galarza, académico, escritor y defensor de los derechos laborales de los trabajadores agrícolas mexicanos en Estados Unidos."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-19T03:16:18+00:00",
+      "fbPostId": "1702980446226659_122108517369576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1754-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1754-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1754-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1754-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4447,26 +4479,6 @@
         {
           "type": "image",
           "url": "/media/post-1141-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1139,
-      "slug": "zumbido-noticias-oferta-de-productos-basicos-en-super-fruteria-r-1139",
-      "title": "📰 Zumbido Noticias: Oferta de productos básicos en Súper Frutería Ruiz",
-      "lead": "En la Súper Frutería Ruiz, con un total de 50 pesos, los clientes pueden adquirir una variedad de productos que incluye un kilo de plátano, un kilo de chayote, un kilo de pepino, un kilo de calabaza y un kilo de zanah...",
-      "paragraphs": [
-        "En la Súper Frutería Ruiz, con un total de 50 pesos, los clientes pueden adquirir una variedad de productos que incluye un kilo de plátano, un kilo de chayote, un kilo de pepino, un kilo de calabaza y un kilo de zanahoria.",
-        "Adicionalmente, el establecimiento ofrece cilantro gratis como parte de esta promoción exclusiva en sus instalaciones."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-12T16:59:11+00:00",
-      "fbPostId": "1702980446226659_122102688981576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1139-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
