@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-19T21:13:13+00:00"
+    "updatedAt": "2026-12-19T21:13:31+00:00"
   },
   "posts": [
     {
@@ -43,6 +43,26 @@
         {
           "type": "image",
           "url": "/media/post-1792-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1788,
+      "slug": "detienen-a-alcaldesa-de-donato-guerra-por-presunto-peculado-y-la-1788",
+      "title": "Detienen a alcaldesa de Donato Guerra por presunto peculado y la ingresan al Altiplano",
+      "lead": "La Fiscalía General de la República (FGR) confirmó la detención de María del Carmen Albarrán Gabriel, presidenta municipal de Donato Guerra, Estado de México, por su probable participación en el delito de peculado. La...",
+      "paragraphs": [
+        "La Fiscalía General de la República (FGR) confirmó la detención de María del Carmen Albarrán Gabriel, presidenta municipal de Donato Guerra, Estado de México, por su probable participación en el delito de peculado. La captura se llevó a cabo mediante una orden de aprehensión solicitada por la Fiscalía Especializada en Materia de Combate a la Corrupción, derivado de las investigaciones de la Agencia de Investigación Criminal.",
+        "La funcionaria fue localizada en un domicilio de la colonia Centro de dicho municipio durante un operativo conjunto de la Policía Federal Ministerial, la Secretaría de Seguridad y Protección Ciudadana y la Secretaría de Marina. Tras su aprehensión y certificación médica, fue trasladada al Centro Federal de Readaptación Social número 1 (El Altiplano), ubicado en Almoloya de Juárez, para quedar a disposición de la autoridad judicial que resolverá su situación jurídica."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-19T21:13:31+00:00",
+      "fbPostId": "1702980446226659_122108867379576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1788-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4471,30 +4491,6 @@
         {
           "type": "image",
           "url": "/media/post-1176-2.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1172,
-      "slug": "mexico-y-el-salvador-disputaran-el-trofeo-del-torneo-internacion-1172",
-      "title": "México y El Salvador disputarán el trofeo del Torneo Internacional Antonio Echevarría Domínguez en Nayarit",
-      "lead": "Este sábado a las 15:00 horas, las selecciones de México y El Salvador se enfrentarán para disputar el trofeo del Torneo Internacional Antonio Echevarría Domínguez.",
-      "paragraphs": [
-        "Este sábado a las 15:00 horas, las selecciones de México y El Salvador se enfrentarán para disputar el trofeo del Torneo Internacional Antonio Echevarría Domínguez.",
-        "El encuentro se llevará a cabo en el nuevo centro de fútbol de los Tigres de Álica y contará con entrada gratuita para los asistentes."
-      ],
-      "category": "deportes",
-      "publishedAt": "2026-12-13T01:42:16+00:00",
-      "fbPostId": "1702980446226659_122102947389576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1172-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1172-1.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
