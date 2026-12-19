@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-18T21:14:28+00:00"
+    "updatedAt": "2026-12-19T01:29:56+00:00"
   },
   "posts": [
+    {
+      "id": 1744,
+      "slug": "hector-santana-primer-confirmado-de-morena-en-nayarit-para-bahia-1744",
+      "title": "Héctor Santana, primer confirmado de Morena en Nayarit para Bahía de Banderas",
+      "lead": "El Comité Ejecutivo Nacional de Morena y la Comisión Nacional de Elecciones informaron sobre las Coordinaciones Municipales de los Comités de Defensa de la Transformación y la Soberanía Nacional en Nayarit, posicionan...",
+      "paragraphs": [
+        "El Comité Ejecutivo Nacional de Morena y la Comisión Nacional de Elecciones informaron sobre las Coordinaciones Municipales de los Comités de Defensa de la Transformación y la Soberanía Nacional en Nayarit, posicionando a Héctor Santana como el primer nombre confirmado para el estado, específicamente en el municipio de Bahía de Banderas.",
+        "Se prevé que en los próximos días se anuncien nuevas definiciones para el resto de los municipios nayaritas, dentro de un proceso que delimita el rumbo político del partido rumbo a 2027, quedando a la expectativa la revelación de los siguientes perfiles y demarcaciones.",
+        "¿Cuál es tu análisis tras este resultado? Déjalo en los comentarios."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-19T01:29:56+00:00",
+      "fbPostId": "1702980446226659_122108489133576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1744-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1713,
       "slug": "morena-emite-registro-definitivo-de-hector-javier-santana-garcia-1713",
@@ -4447,26 +4468,6 @@
         {
           "type": "image",
           "url": "/media/post-1133-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1131,
-      "slug": "zumbido-sucesos-detienen-a-exalcalde-de-zumpango-por-presunta-ex-1131",
-      "title": "🚨 Zumbido Sucesos: Detienen a exalcalde de Zumpango por presunta extorsión a comerciantes",
-      "lead": "Un exalcalde de Zumpango, identificado como Miguel Ángel “N”, enfrenta una orden de aprehensión por su presunta participación en una red de extorsión contra comerciantes, a quienes presuntamente se les exigían cuotas...",
-      "paragraphs": [
-        "Un exalcalde de Zumpango, identificado como Miguel Ángel “N”, enfrenta una orden de aprehensión por su presunta participación en una red de extorsión contra comerciantes, a quienes presuntamente se les exigían cuotas mensuales de hasta 5 mil pesos a través de la organización \"Comercio Digno\" para permitirles laborar.",
-        "Derivado de las investigaciones de la Fiscalía del Estado de México, en el marco del Operativo Enjambre, las autoridades señalan que el exfuncionario presuntamente mantenía vínculos con Guillermo “N”, dirigente de la Unión de Sindicatos y Organizaciones Nacionales (USON), así como con David “N”, alias “Ocra”, señalado como presunto generador de v10l3nc14 e integrante del Cártel Jalisco Nueva Generación (CJNG) e recluido en un penal por 4s3s1n4t0."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-12T15:52:35+00:00",
-      "fbPostId": "1702980446226659_122102647653576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1131-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
