@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-19T16:45:10+00:00"
+    "updatedAt": "2026-12-19T16:45:17+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,26 @@
         {
           "type": "image",
           "url": "/media/post-1779-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1777,
+      "slug": "nayarit-se-posiciona-en-quinto-lugar-nacional-en-atencion-visual-1777",
+      "title": "Nayarit se posiciona en quinto lugar nacional en atención visual escolar",
+      "lead": "Nayarit alcanzó el quinto lugar nacional en el seguimiento a la atención visual de estudiantes de educación básica mediante la estrategia “Vive Saludable, Vive Feliz”, informó el gobernador del estado, Miguel Ángel Na...",
+      "paragraphs": [
+        "Nayarit alcanzó el quinto lugar nacional en el seguimiento a la atención visual de estudiantes de educación básica mediante la estrategia “Vive Saludable, Vive Feliz”, informó el gobernador del estado, Miguel Ángel Navarro Quintero.",
+        "El mandatario estatal destacó que contar con lentes adecuados permite a niñas y niños leer con mayor facilidad, distinguir desde su lugar lo escrito en el pizarrón y disfrutar más de sus clases, reconociendo la labor del personal de la Secretaría de Educación y de los Servicios de Educación Pública del Estado de Nayarit (SEPEN) por acompañar a las familias para que reciban atención especializada y lentes graduados sin costo."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-19T16:45:17+00:00",
+      "fbPostId": "1702980446226659_122108792787576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1777-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4457,26 +4477,6 @@
         {
           "type": "image",
           "url": "/media/post-1159-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1158,
-      "slug": "zumbido-noticias-denuncian-a-gasolinera-valero-tras-error-de-des-1158",
-      "title": "📰 Zumbido Noticias: Denuncian a gasolinera Valero tras error de despachador que dañó vehículo",
-      "lead": "Un ciudadano acudió a cargar 500 pesos de diésel en la estación Valero ubicada en Segundo Anillo y Gabriela Mistral, pero el despachador se equivocó y le llenó el tanque con gasolina. Metros adelante, a la altura de W...",
-      "paragraphs": [
-        "Un ciudadano acudió a cargar 500 pesos de diésel en la estación Valero ubicada en Segundo Anillo y Gabriela Mistral, pero el despachador se equivocó y le llenó el tanque con gasolina. Metros adelante, a la altura de Walmart en Ejido Ojocaliente, el vehículo sufrió una falla mecánica y quedó varado, dejándolo sin su herramienta de trabajo.",
-        "El error quedó registrado en las cámaras de seguridad. Aunque la gerente vio la grabación, aceptó la culpa y prometió pagar los daños, posteriormente se retractó y ofreció únicamente 2,500 pesos \"de buena fe\", cantidad menor a los daños reales. Ante esta situación, el afectado solicita la intervención de la Profeco para exigir el pago completo."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-12T23:15:13+00:00",
-      "fbPostId": "1702980446226659_122102888877576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1158-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
