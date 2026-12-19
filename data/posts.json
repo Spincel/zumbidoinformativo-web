@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-19T18:10:09+00:00"
+    "updatedAt": "2026-12-19T19:13:47+00:00"
   },
   "posts": [
+    {
+      "id": 1792,
+      "slug": "cierran-circulacion-en-la-carretera-ramal-a-la-laguna-de-santa-m-1792",
+      "title": "Cierran circulación en la carretera ramal a la Laguna de Santa María del Oro por tráiler accidentado",
+      "lead": "Se reporta el cierre total del paso vehicular en la carretera ramal a La Laguna de Santa María del Oro, a la altura del kilómetro 10, en el municipio de Santa María del Oro, Nayarit. La interrupción vial se deriva de...",
+      "paragraphs": [
+        "Se reporta el cierre total del paso vehicular en la carretera ramal a La Laguna de Santa María del Oro, a la altura del kilómetro 10, en el municipio de Santa María del Oro, Nayarit. La interrupción vial se deriva de la caída de un tráiler hacia la cuneta, unidad que quedó invadiendo ambos carriles de la vía.",
+        "Elementos de las autoridades competentes ya se encuentran en el sitio para brindar la atención correspondiente a la contingencia. Ante esta situación, se exhorta a los automovilistas y usuarios a extremar precauciones, respetar los señalamientos viales y evitar exceder los límites de velocidad al transitar por la zona."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-19T19:13:47+00:00",
+      "fbPostId": "1702980446226659_122108837589576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1792-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1779,
       "slug": "el-maestro-hermilo-said-se-une-a-la-contienda-por-la-coordinacio-1779",
@@ -4483,26 +4503,6 @@
         {
           "type": "image",
           "url": "/media/post-1169-2.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1168,
-      "slug": "realizan-peregrinacion-en-honor-a-la-virgen-de-guadalupe-en-tecu-1168",
-      "title": "Realizan peregrinación en honor a la Virgen de Guadalupe en Tecuala",
-      "lead": "Una peregrinación en honor a la Virgen de Guadalupe recorrió diversas calles y barrios del municipio de Tecuala, en la zona norte de Nayarit, con la participación activa de los transportistas locales.",
-      "paragraphs": [
-        "Una peregrinación en honor a la Virgen de Guadalupe recorrió diversas calles y barrios del municipio de Tecuala, en la zona norte de Nayarit, con la participación activa de los transportistas locales.",
-        "Durante el trayecto, las calles se llenaron de fieles que acompañaron carros alegóricos decorados con motivos religiosos, imágenes de la Virgen y danzas tradicionales con la asistencia de familias enteras. La procesión estuvo encabezada por vehículos agrícolas adornados, carros con representaciones y contingentes a pie que portaban estandartes y ofrendas florales en señal de devoción."
-      ],
-      "category": "cultura",
-      "publishedAt": "2026-12-13T01:00:14+00:00",
-      "fbPostId": "1702980446226659_122102934615576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1168-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
