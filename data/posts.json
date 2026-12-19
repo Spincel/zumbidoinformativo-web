@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-19T03:37:02+00:00"
+    "updatedAt": "2026-12-19T03:58:02+00:00"
   },
   "posts": [
     {
@@ -127,6 +127,26 @@
         {
           "type": "image",
           "url": "/media/post-1744-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1729,
+      "slug": "zumbido-deportes-apoyan-a-familias-de-santiago-ixcuintla-para-tr-1729",
+      "title": "⚽ Zumbido Deportes: Apoyan a familias de Santiago Ixcuintla para trámite de visa y reencuentro en California",
+      "lead": "La asociación de Nayaritas en California ha brindado apoyo en el trámite de visado a un total de 15 familias para que puedan visitar a sus seres queridos, a quienes no han podido abrazar durante años.",
+      "paragraphs": [
+        "La asociación de Nayaritas en California ha brindado apoyo en el trámite de visado a un total de 15 familias para que puedan visitar a sus seres queridos, a quienes no han podido abrazar durante años.",
+        "Las familias beneficiadas son originarias de la localidad de Yago, perteneciente al municipio de Santiago Ixcuintla."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-19T03:58:02+00:00",
+      "fbPostId": "1702980446226659_122108525283576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1729-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4459,26 +4479,6 @@
         {
           "type": "image",
           "url": "/media/post-1150-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1145,
-      "slug": "realizan-en-nayarit-ceremonia-de-incineracion-de-narcoticos-y-de-1145",
-      "title": "Realizan en Nayarit ceremonia de incineración de narcóticos y destrucción de tragamonedas",
-      "lead": "Tepic, Nayarit; 12 de diciembre de 2026.- El Director General de Investigación Ministerial y Procesos Judiciales, Lic. Pedro Ortega Ulloa, asistió en representación de esta institución a la ceremonia de incineración d...",
-      "paragraphs": [
-        "Tepic, Nayarit; 12 de diciembre de 2026.- El Director General de Investigación Ministerial y Procesos Judiciales, Lic. Pedro Ortega Ulloa, asistió en representación de esta institución a la ceremonia de incineración de narcóticos y destrucción de máquinas tragamonedas. La actividad fue organizada por la Fiscalía General de la República (FGR), a través de la Fiscalía Federal en Nayarit y en coordinación con la Fiscalía Especializada en Materia de Delincuencia Organizada (FEMDO).",
-        "Durante la diligencia se contó con la participación de autoridades de los tres órdenes de gobierno, así como de representantes de instituciones de seguridad y procuración de justicia. Con su participación, la Fiscalía de Nayarit refrenda su compromiso con la coordinación interinstitucional y la colaboración en acciones encaminadas al combate de los delitos, en el ámbito de sus atribuciones legales."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-12T18:18:01+00:00",
-      "fbPostId": "1702980446226659_122102728443576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1145-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
