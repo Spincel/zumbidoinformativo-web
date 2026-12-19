@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-19T04:40:02+00:00"
+    "updatedAt": "2026-12-19T05:01:02+00:00"
   },
   "posts": [
     {
@@ -127,6 +127,26 @@
         {
           "type": "image",
           "url": "/media/post-1744-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1737,
+      "slug": "arbol-caido-obstruye-la-carretera-federal-15-a-la-altura-de-vall-1737",
+      "title": "Árbol caído obstruye la carretera federal 15 a la altura de Valle Lerma",
+      "lead": "Se reporta la caída de un árbol sobre la carretera federal número 15, específicamente a la altura de la localidad de Valle Lerma.",
+      "paragraphs": [
+        "Se reporta la caída de un árbol sobre la carretera federal número 15, específicamente a la altura de la localidad de Valle Lerma.",
+        "Se recomienda a los automovilistas tomar precauciones al circular por esta zona ante la presencia del obstículo en la vía."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-19T05:01:02+00:00",
+      "fbPostId": "1702980446226659_122108538093576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1737-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4457,26 +4477,6 @@
         {
           "type": "image",
           "url": "/media/post-1156-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1154,
-      "slug": "saquean-sistema-de-agua-potable-en-la-presa-tras-robar-cableado-1154",
-      "title": "Saquean sistema de agua potable en La Presa tras robar cableado y cloradora",
-      "lead": "Pobladores de La Presa reportan un saqueo sistemático en la infraestructura del sistema de agua potable de la localidad. Tras un primer robo de cableado eléctrico, los responsables regresaron a las instalaciones para...",
-      "paragraphs": [
-        "Pobladores de La Presa reportan un saqueo sistemático en la infraestructura del sistema de agua potable de la localidad. Tras un primer robo de cableado eléctrico, los responsables regresaron a las instalaciones para sustraer más equipo, incluyendo el aparato clorador encargado de la potabilización del agua.",
-        "La administración local del agua potable denunció públicamente que las instalaciones quedaron severamente comprometidas ante la pérdida total de los componentes esenciales para su operación. Los habitantes exigen atención ante la vulnerabilidad y el abandono en que se encuentra el suministro hídrico del poblado."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-12T22:12:14+00:00",
-      "fbPostId": "1702980446226659_122102855415576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1154-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
