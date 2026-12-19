@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-19T05:22:03+00:00"
+    "updatedAt": "2026-12-19T16:45:10+00:00"
   },
   "posts": [
+    {
+      "id": 1779,
+      "slug": "el-maestro-hermilo-said-se-une-a-la-contienda-por-la-coordinacio-1779",
+      "title": "El maestro Hermilo Said se une a la contienda por la coordinación de Tuxpan, Nayarit",
+      "lead": "El maestro Hermilo Said se ha sumado a la contienda por la coordinación de Tuxpan, Nayarit, de acuerdo con el anuncio difundido sobre su participación en este proceso político.",
+      "paragraphs": [
+        "El maestro Hermilo Said se ha sumado a la contienda por la coordinación de Tuxpan, Nayarit, de acuerdo con el anuncio difundido sobre su participación en este proceso político.",
+        "La incorporación del docente a las aspiraciones de coordinación en el municipio representa un nuevo movimiento dentro del escenario político local de cara a los próximos comicios."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-19T16:45:10+00:00",
+      "fbPostId": "1702980446226659_122108792649576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1779-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1757,
       "slug": "incertidumbre-en-el-club-america-panorama-complejo-entre-salidas-1757",
@@ -4457,27 +4477,6 @@
         {
           "type": "image",
           "url": "/media/post-1158-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1157,
-      "slug": "guatemala-vence-a-cuba-en-el-torneo-internacional-4-naciones-en-1157",
-      "title": "Guatemala vence a Cuba en el Torneo Internacional 4 Naciones en Nayarit",
-      "lead": "La selección de Guatemala se despidió del Torneo Internacional 4 Naciones, que se disputa en el estado de Nayarit, tras derrotar por la mínima diferencia de 1-0 a su similar de Cuba.",
-      "paragraphs": [
-        "La selección de Guatemala se despidió del Torneo Internacional 4 Naciones, que se disputa en el estado de Nayarit, tras derrotar por la mínima diferencia de 1-0 a su similar de Cuba.",
-        "Posteriormente, las representaciones de México y El Salvador se enfrentaron a las 15:00 horas para disputar el encuentro que definiría al campeón del certamen.",
-        "¿Cuál es tu análisis tras este resultado? Déjalo en los comentarios."
-      ],
-      "category": "deportes",
-      "publishedAt": "2026-12-12T22:54:14+00:00",
-      "fbPostId": "1702980446226659_122102878719576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1157-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
