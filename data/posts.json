@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-19T05:01:02+00:00"
+    "updatedAt": "2026-12-19T05:22:03+00:00"
   },
   "posts": [
+    {
+      "id": 1757,
+      "slug": "incertidumbre-en-el-club-america-panorama-complejo-entre-salidas-1757",
+      "title": "Incertidumbre en el Club América: panorama complejo entre salidas, negociaciones trabadas y suspensiones",
+      "lead": "La directiva del Club América enfrenta un escenario complicado en la planeación de su plantel, marcado por dificultades en las bajas, negociaciones sin avances concretos y situaciones contractuales definidas. En el ca...",
+      "paragraphs": [
+        "La directiva del Club América enfrenta un escenario complicado en la planeación de su plantel, marcado por dificultades en las bajas, negociaciones sin avances concretos y situaciones contractuales definidas. En el caso de Denis Bouanga, existe interés mutuo entre el jugador y la institución, aunque el salario y su costo representan un impedimento. Por su parte, Alexis saldrá de la institución al no entrar en planes; si bien hay equipos interesados y el Santos podría ser su destino, todavía no existen ofertas formales por él.",
+        "En cuanto a los posibles fichajes, la incorporación de Chávez se aleja debido a que la directiva no ha avanzado en las gestiones por quien se consideraba la prioridad. Paralelamente, Israel Reyes se encuentra a la espera de conocer la duración de su suspensión de las canchas, que podría ser de dos a cuatro años. Respecto a Álvaro Fidalgo, se mantiene en Europa con planes de continuar allá, ya sea en el Betis o en el Valencia, mientras que Julián Borja cumplirá su contrato con el equipo hasta el verano, momento en el que se evaluará su continuidad.",
+        "¿Cuál es tu análisis tras este resultado? Déjalo en los comentarios."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-19T05:22:03+00:00",
+      "fbPostId": "1702980446226659_122108544111576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1757-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1756,
       "slug": "avanzan-los-trabajos-de-construccion-en-el-bulevar-colosio-1756",
@@ -4457,26 +4478,6 @@
         {
           "type": "image",
           "url": "/media/post-1157-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1156,
-      "slug": "dif-nayarit-mantiene-entrega-de-juguetes-en-comunidades-para-la-1156",
-      "title": "DIF Nayarit mantiene entrega de juguetes en comunidades para la niñez",
-      "lead": "El Sistema DIF Nayarit, encabezado por la doctora Beatriz Estrada Martínez, continúa con la entrega de juguetes destinados a niñas y niños del estado con el objetivo de brindarles unas fiestas decembrinas llenas de il...",
-      "paragraphs": [
-        "El Sistema DIF Nayarit, encabezado por la doctora Beatriz Estrada Martínez, continúa con la entrega de juguetes destinados a niñas y niños del estado con el objetivo de brindarles unas fiestas decembrinas llenas de ilusión y felicidad.",
-        "Los obsequios fueron entregados a representantes de diversos Comités de Acción Ciudadana, quienes serán los encargados de llevarlos a las diferentes colonias y comunidades de la entidad como parte de las acciones institucionales dirigidas a la niñez nayarita."
-      ],
-      "category": "comunidad",
-      "publishedAt": "2026-12-12T22:33:14+00:00",
-      "fbPostId": "1702980446226659_122102868843576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1156-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
