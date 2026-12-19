@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-19T17:07:07+00:00"
+    "updatedAt": "2026-12-19T17:28:02+00:00"
   },
   "posts": [
     {
@@ -75,6 +75,26 @@
         {
           "type": "image",
           "url": "/media/post-1776-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1770,
+      "slug": "pronostican-lluvias-intensas-y-oleaje-elevado-en-nayarit-para-es-1770",
+      "title": "Pronostican lluvias intensas y oleaje elevado en Nayarit para este 19 de diciembre",
+      "lead": "Para este 19 de diciembre de 2026, la interacción de un río atmosférico, una vaguada y una circulación ciclónica en altura ocasionará lluvias puntuales intensas en el norte y noreste de Nayarit, así como en el sur de...",
+      "paragraphs": [
+        "Para este 19 de diciembre de 2026, la interacción de un río atmosférico, una vaguada y una circulación ciclónica en altura ocasionará lluvias puntuales intensas en el norte y noreste de Nayarit, así como en el sur de Sinaloa, sur de Durango y norte de Jalisco, con acumulados estimados de 75 a 150 mm. Estas precipitaciones podrían originar el incremento en los niveles de ríos y arroyos, deslaves, inundaciones, encharcamientos y visibilidad reducida.",
+        "En la región del Pacífico Centro prevalecerá cielo nublado durante el día. Por la mañana se registrará ambiente fresco, mientras que por la tarde el ambiente será templado en Nayarit, con vientos de dirección variable con rachas de hasta 35 km/h y oleaje de 1.5 a 2.5 metros de altura en las costas del estado, condiciones que también se presentarán en el litoral de Jalisco, Tamaulipas, Veracruz y Yucatán."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-19T17:28:02+00:00",
+      "fbPostId": "1702980446226659_122108804307576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1770-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4470,25 +4490,6 @@
         {
           "type": "image",
           "url": "/media/post-1163-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1162,
-      "slug": "asf-solicita-bloqueo-de-cuentas-a-los-gobernadores-samuel-garcia-1162",
-      "title": "ASF solicita bloqueo de cuentas a los gobernadores Samuel García y Rubén Rocha Moya",
-      "lead": "La Auditoría Superior de la Federación solicitó el bloqueo de las cuentas bancarias de dos mandatarios estatales, identificados como Samuel García y Rubén Rocha Moya.",
-      "paragraphs": [
-        "La Auditoría Superior de la Federación solicitó el bloqueo de las cuentas bancarias de dos mandatarios estatales, identificados como Samuel García y Rubén Rocha Moya."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-12T23:57:14+00:00",
-      "fbPostId": "1702980446226659_122102906235576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1162-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
