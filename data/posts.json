@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-19T04:19:02+00:00"
+    "updatedAt": "2026-12-19T04:40:02+00:00"
   },
   "posts": [
     {
@@ -127,6 +127,25 @@
         {
           "type": "image",
           "url": "/media/post-1744-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1736,
+      "slug": "bugarin-senala-la-importancia-de-trabajar-en-conjunto-por-el-pro-1736",
+      "title": "Bugarín señala la importancia de trabajar en conjunto por el proyecto de transformación",
+      "lead": "Bugarín consideró que ahora corresponde trabajar en conjunto por el proyecto de transformación.",
+      "paragraphs": [
+        "Bugarín consideró que ahora corresponde trabajar en conjunto por el proyecto de transformación."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-19T04:40:02+00:00",
+      "fbPostId": "1702980446226659_122108532663576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1736-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4458,26 +4477,6 @@
         {
           "type": "image",
           "url": "/media/post-1154-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1152,
-      "slug": "invitan-al-festival-navideno-2026-en-el-parque-la-loma-de-tepic-1152",
-      "title": "Invitan al Festival Navideño 2026 en el parque La Loma de Tepic",
-      "lead": "Este 16 de diciembre, el gobernador del estado, Miguel Ángel Navarro Quintero, y la presidenta del Sistema DIF Nayarit, Beatriz Estrada Martínez, invitan a las familias nayaritas a la inauguración del Festival Navideñ...",
-      "paragraphs": [
-        "Este 16 de diciembre, el gobernador del estado, Miguel Ángel Navarro Quintero, y la presidenta del Sistema DIF Nayarit, Beatriz Estrada Martínez, invitan a las familias nayaritas a la inauguración del Festival Navideño 2026, que se llevará a cabo a las 6:00 de la tarde en el parque La Loma, en Tepic.",
-        "Durante el evento, los asistentes podrán disfrutar de una tarde llena de magia, juegos y sorpresas, que incluirá el encendido de un árbol navideño de 15 metros de altura, la presentación de un nuevo trenecito del DIF Nayarit, una pista de hielo ecológica, fuentes danzarinas, cine al aire libre y un carrusel para compartir el espíritu de unión de la temporada."
-      ],
-      "category": "cultura",
-      "publishedAt": "2026-12-12T19:14:09+00:00",
-      "fbPostId": "1702980446226659_122102762703576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1152-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
