@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-19T21:13:31+00:00"
+    "updatedAt": "2026-12-19T21:13:38+00:00"
   },
   "posts": [
     {
@@ -63,6 +63,26 @@
         {
           "type": "image",
           "url": "/media/post-1788-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1787,
+      "slug": "gremios-de-neurocirugia-respaldan-a-medico-detenido-en-tepic-1787",
+      "title": "Gremios de neurocirugía respaldan a médico detenido en Tepic",
+      "lead": "El Colegio Nacional de Neurocirugía y la Sociedad Mexicana de Cirugía Neurológica se sumaron al gremio médico de Nayarit para brindar su respaldo al neurocirujano Mario Guevara.",
+      "paragraphs": [
+        "El Colegio Nacional de Neurocirugía y la Sociedad Mexicana de Cirugía Neurológica se sumaron al gremio médico de Nayarit para brindar su respaldo al neurocirujano Mario Guevara.",
+        "El especialista se encuentra detenido en la ciudad de Tepic, situación que ha generado la reacción y solidaridad de estas agrupaciones profesionales."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-19T21:13:38+00:00",
+      "fbPostId": "1702980446226659_122108867535576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1787-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4463,34 +4483,6 @@
         {
           "type": "image",
           "url": "/media/post-1177-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1176,
-      "slug": "zumbido-sucesos-menor-de-13-anos-resulta-lesionada-tras-caer-de-1176",
-      "title": "🚨 Zumbido Sucesos: Menor de 13 años resulta lesionada tras caer de escalera en la colonia Las Islas",
-      "lead": "Una menor de 13 años de edad, identificada como Jenifer Esmeralda \"N\", resultó lesionada tras sufrir una caída de espaldas desde una escalera metálica cuando intentaba bajar de un segundo piso.",
-      "paragraphs": [
-        "Una menor de 13 años de edad, identificada como Jenifer Esmeralda \"N\", resultó lesionada tras sufrir una caída de espaldas desde una escalera metálica cuando intentaba bajar de un segundo piso.",
-        "Los hechos se registraron en el cruce de las calles Nueva Guinea y Cuba, en la colonia Las Islas. Tras el accidente, su madre solicitó el apoyo de los servicios de emergencia, por lo que paramédicos de la Cruz Roja Mexicana acudieron al lugar para brindarle atención médica, siendo encontrados por elementos de la Policía Municipal quienes constataron la valoración de la menor."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-13T05:21:46+00:00",
-      "fbPostId": "1702980446226659_122103058923576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1176-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1176-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1176-2.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
