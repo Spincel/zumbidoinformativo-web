@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-19T03:58:02+00:00"
+    "updatedAt": "2026-12-19T04:19:02+00:00"
   },
   "posts": [
     {
@@ -127,6 +127,25 @@
         {
           "type": "image",
           "url": "/media/post-1744-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1731,
+      "slug": "santiago-en-redes-on-reels-1731",
+      "title": "Santiago En Redes on Reels",
+      "lead": "Santiago En Redes on Reels",
+      "paragraphs": [
+        "Santiago En Redes on Reels"
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-19T04:19:02+00:00",
+      "fbPostId": "1702980446226659_122108528793576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1731-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4459,26 +4478,6 @@
         {
           "type": "image",
           "url": "/media/post-1152-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1150,
-      "slug": "choque-entre-motocicleta-y-camioneta-moviliza-a-cuerpos-de-emerg-1150",
-      "title": "Choque entre motocicleta y camioneta moviliza a cuerpos de emergencia en Pantanal",
-      "lead": "En la localidad de Pantanal, municipio de Jalisco, se registró un reporte de emergencia debido a un accidente vial que involucró a un motociclista y un vehículo tipo camioneta.",
-      "paragraphs": [
-        "En la localidad de Pantanal, municipio de Jalisco, se registró un reporte de emergencia debido a un accidente vial que involucró a un motociclista y un vehículo tipo camioneta.",
-        "Al sitio acudieron elementos de corporaciones policiales y de tránsito, así como unidades de emergencia y rescate para atender el percance en la vía pública."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-12T18:18:08+00:00",
-      "fbPostId": "1702980446226659_122102728581576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1150-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
