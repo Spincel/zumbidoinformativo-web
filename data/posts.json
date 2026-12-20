@@ -4,9 +4,37 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-20T02:35:28+00:00"
+    "updatedAt": "2026-12-20T03:37:47+00:00"
   },
   "posts": [
+    {
+      "id": 1805,
+      "slug": "bloqueada-la-salida-a-guadalajara-en-tepic-por-trabajos-de-la-cf-1805",
+      "title": "Bloqueada la salida a Guadalajara en Tepic por trabajos de la CFE",
+      "lead": "La salida a Guadalajara se encuentra bloqueada en su totalidad, tanto en el sentido de entrada como de salida de Tepic, debido a los trabajos que realiza personal de la Comisión Federal de Electricidad (CFE) para reti...",
+      "paragraphs": [
+        "La salida a Guadalajara se encuentra bloqueada en su totalidad, tanto en el sentido de entrada como de salida de Tepic, debido a los trabajos que realiza personal de la Comisión Federal de Electricidad (CFE) para retirar dos postes de energía eléctrica que colapsaron.",
+        "Se recomienda a las y los automovilistas tomar vías alternas, evitar la zona y atender las indicaciones de las autoridades, conduciendo con precaución."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-20T03:37:47+00:00",
+      "fbPostId": "1702980446226659_122108942973576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1805-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1805-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1805-2.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1802,
       "slug": "facebook-1802",
@@ -4459,26 +4487,6 @@
         {
           "type": "image",
           "url": "/media/post-1189-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1188,
-      "slug": "vinculan-a-proceso-a-dos-hombres-por-el-delito-contra-la-segurid-1188",
-      "title": "Vinculan a proceso a dos hombres por el delito contra la seguridad pública en Tepic",
-      "lead": "Tepic, Nayarit; 12 de diciembre de 2026.- La Fiscalía General del Estado informó que Gilberto “N” y Graciano “N” fueron vinculados a proceso por su probable participación en el delito contra la seguridad pública, en s...",
-      "paragraphs": [
-        "Tepic, Nayarit; 12 de diciembre de 2026.- La Fiscalía General del Estado informó que Gilberto “N” y Graciano “N” fueron vinculados a proceso por su probable participación en el delito contra la seguridad pública, en su modalidad de halconeo. Según los datos de la investigación, los hechos ocurrieron el pasado 1 de diciembre de 2026, cuando elementos de la Policía Estatal detectaron a ambos sujetos sobre los muros de contención del libramiento carretero, a la altura del puente de Los Lobos, en la capital nayarita.",
-        "En el sitio, Gilberto “N” presuntamente apuntaba con la cámara de su teléfono celular hacia la unidad policial, al tiempo que Graciano “N” le indicaba que avisara sobre el paso de los agentes. Tras intentar huir, fueron interceptados metros adelante por los uniformados, quienes aseguraron un teléfono celular marca Infinix, color plata, con funda transparente. La autoridad judicial dictó prisión preventiva justificada como medida cautelar, mientras continúan las indagatorias correspondientes bajo el debido proceso."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-13T07:36:14+00:00",
-      "fbPostId": "1702980446226659_122103135189576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1188-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
