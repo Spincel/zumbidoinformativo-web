@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-21T21:35:45+00:00"
+    "updatedAt": "2026-12-21T23:50:06+00:00"
   },
   "posts": [
+    {
+      "id": 1859,
+      "slug": "zumbido-noticias-claudia-sheinbaum-y-miguel-angel-navarro-inaugu-1859",
+      "title": "📰 Zumbido Noticias: Claudia Sheinbaum y Miguel Ángel Navarro inauguran Hospital Regional Docente IMSS-Bienestar en Tepic",
+      "lead": "La presidenta de México, Claudia Sheinbaum Pardo, y el gobernador Miguel Ángel Navarro Quintero inauguraron el nuevo Hospital Regional Docente IMSS-Bienestar de Nayarit. La unidad cuenta con 220 camas, 34 especialidad...",
+      "paragraphs": [
+        "La presidenta de México, Claudia Sheinbaum Pardo, y el gobernador Miguel Ángel Navarro Quintero inauguraron el nuevo Hospital Regional Docente IMSS-Bienestar de Nayarit. La unidad cuenta con 220 camas, 34 especialidades, equipos de última generación para tomografía, resonancia magnética y hemodinamia, así como residencias en 12 especialidades en su primera etapa, con el objetivo de ofrecer atención médica especializada y gratuita a miles de familias.",
+        "Durante el evento, Sheinbaum reconoció que Nayarit fue el primer estado en implementar este modelo de salud y destacó el papel del gobernador en su creación, en una obra catalogada como un compromiso para garantizar salud digna, oportuna y sin distinciones para los nayaritas."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-21T23:50:06+00:00",
+      "fbPostId": "1702980446226659_122109652833576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1859-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1851,
       "slug": "presentan-plan-maestro-de-turismo-para-ordenar-el-crecimiento-en-1851",
@@ -4461,26 +4481,6 @@
         {
           "type": "image",
           "url": "/media/post-1194-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1193,
-      "slug": "dif-nayarit-entrega-apoyos-en-especie-a-artesanas-y-artesanos-de-1193",
-      "title": "DIF Nayarit entrega apoyos en especie a artesanas y artesanos del estado",
-      "lead": "La doctora Beatriz Estrada Martínez, presidenta del Sistema DIF Nayarit, entregó apoyos en especie destinados a fortalecer el trabajo y la economía de las artesanas y los artesanos de la entidad.",
-      "paragraphs": [
-        "La doctora Beatriz Estrada Martínez, presidenta del Sistema DIF Nayarit, entregó apoyos en especie destinados a fortalecer el trabajo y la economía de las artesanas y los artesanos de la entidad.",
-        "Con esta entrega, el organismo busca contribuir a que las tradiciones del sector artesanal del estado sigan vivas y continúe impulsándose su talento."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-13T09:00:15+00:00",
-      "fbPostId": "1702980446226659_122103202785576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1193-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
