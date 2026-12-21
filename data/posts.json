@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-21T21:05:42+00:00"
+    "updatedAt": "2026-12-21T21:35:45+00:00"
   },
   "posts": [
+    {
+      "id": 1851,
+      "slug": "presentan-plan-maestro-de-turismo-para-ordenar-el-crecimiento-en-1851",
+      "title": "Presentan plan maestro de turismo para ordenar el crecimiento en Nayarit",
+      "lead": "Durante su visita a Nayarit, la presidenta de México, Claudia Sheinbaum Pardo, destacó la creciente llegada de visitantes a la entidad y reconoció el trabajo del gobernador Miguel Ángel Navarro Quintero en materia de...",
+      "paragraphs": [
+        "Durante su visita a Nayarit, la presidenta de México, Claudia Sheinbaum Pardo, destacó la creciente llegada de visitantes a la entidad y reconoció el trabajo del gobernador Miguel Ángel Navarro Quintero en materia de seguridad e infraestructura, resaltando los atractivos turísticos y la riqueza cultural del estado.",
+        "Para atender este crecimiento y proteger las zonas naturales, la mandataria presentó, junto con el Gobierno del Estado, FONATUR y Banobras, el Plan Integral de Ordenamiento para el Turismo en Nayarit, con especial atención en el municipio de Compostela. Este proyecto busca ordenar el territorio mediante una planeación que garantice servicios públicos desde su inicio, priorice el bienestar de las comunidades y proteja el medio ambiente."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-21T21:35:45+00:00",
+      "fbPostId": "1702980446226659_122109629793576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1851-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1845,
       "slug": "reportan-disminucion-en-homicidios-dolosos-y-delitos-de-alto-imp-1845",
@@ -4461,26 +4481,6 @@
         {
           "type": "image",
           "url": "/media/post-1193-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1192,
-      "slug": "anuncian-gran-final-de-concurso-de-canto-en-la-colonia-nuevo-mex-1192",
-      "title": "Anuncian gran final de concurso de canto en la colonia Nuevo México de Santiago",
-      "lead": "El municipio de Santiago se alista para celebrar este día a las 8:00 de la noche la gran final del concurso de canto en el Santuario de la Virgen de Guadalupe, situado en la colonia Nuevo México.",
-      "paragraphs": [
-        "El municipio de Santiago se alista para celebrar este día a las 8:00 de la noche la gran final del concurso de canto en el Santuario de la Virgen de Guadalupe, situado en la colonia Nuevo México.",
-        "Durante el evento se entregarán regalos especiales gracias a la participación de patrocinadores locales y habrá una premiación en efectivo por parte del comité Guadalupano destinada a los tres primeros lugares del certamen."
-      ],
-      "category": "comunidad",
-      "publishedAt": "2026-12-13T08:39:14+00:00",
-      "fbPostId": "1702980446226659_122103186117576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1192-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
