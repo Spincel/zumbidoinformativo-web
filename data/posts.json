@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-21T20:35:25+00:00"
+    "updatedAt": "2026-12-21T21:05:42+00:00"
   },
   "posts": [
     {
@@ -27,6 +27,28 @@
         {
           "type": "image",
           "url": "/media/post-1845-1.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1834,
+      "slug": "claudia-sheinbaum-destaca-al-hospital-general-de-tepic-como-el-m-1834",
+      "title": "Claudia Sheinbaum destaca al Hospital General de Tepic como el mejor del país",
+      "lead": "Durante la Conferencia del Pueblo, realizada en Tepic, la presidenta de México, Claudia Sheinbaum Pardo, reconoció al Hospital Regional Docente IMSS-Bienestar de Nayarit como el mejor hospital que se está inaugurando...",
+      "paragraphs": [
+        "Durante la Conferencia del Pueblo, realizada en Tepic, la presidenta de México, Claudia Sheinbaum Pardo, reconoció al Hospital Regional Docente IMSS-Bienestar de Nayarit como el mejor hospital que se está inaugurando en el país, por su modelo de organización y la cantidad de especialidades que ofrece. Ver menos",
+        "Durante la Conferencia del Pueblo en Tepic, Nayarit, la presidenta de México, Claudia Sheinbaum Pardo, destacó los avances del IMSS-Bienestar en la entidad.",
+        "En su intervención, Sheinbaum Pardo resaltó la inauguración del Hospital General de Tepic, al cual calificó como el mejor hospital que se está inaugurando en el país debido a su organización y especialidades. Asimismo, abordó temas clave como infraestructura, turismo y salud.",
+        "¿Ya aplicabas este tip o conoces otro mejor? Cuéntanos en los comentarios."
+      ],
+      "category": "consejo",
+      "publishedAt": "2026-12-21T21:05:42+00:00",
+      "fbPostId": "1702980446226659_122109625845576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1834-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4459,38 +4481,6 @@
         {
           "type": "image",
           "url": "/media/post-1192-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1191,
-      "slug": "mexico-sub-16-se-corona-en-la-copa-4-naciones-en-nayarit-1191",
-      "title": "México Sub-16 se corona en la Copa 4 Naciones en Nayarit",
-      "lead": "La selección mexicana Sub-16 conquistó el título de la Copa 4 Naciones \"Antonio Echevarría Domínguez\" tras golear 4-0 a El Salvador en la gran final disputada en el municipio de Xalisco, Nayarit.",
-      "paragraphs": [
-        "La selección mexicana Sub-16 conquistó el título de la Copa 4 Naciones \"Antonio Echevarría Domínguez\" tras golear 4-0 a El Salvador en la gran final disputada en el municipio de Xalisco, Nayarit.",
-        "El conjunto dirigido por el nayarita Yasser Corona cerró una destacada participación en el torneo al acumular tres victorias, nueve goles a favor y cero en contra."
-      ],
-      "category": "deportes",
-      "publishedAt": "2026-12-13T08:18:20+00:00",
-      "fbPostId": "1702980446226659_122103174249576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1191-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1191-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1191-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1191-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
