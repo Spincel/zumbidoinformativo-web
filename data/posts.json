@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-20T03:37:47+00:00"
+    "updatedAt": "2026-12-21T16:36:33+00:00"
   },
   "posts": [
+    {
+      "id": 1813,
+      "slug": "policias-municipales-de-santiago-ixcuintla-se-manifiestan-por-fa-1813",
+      "title": "Policías municipales de Santiago Ixcuintla se manifiestan por falta de aguinaldo y prestaciones",
+      "lead": "Elementos de la policía municipal de Santiago Ixcuintla se manifestaron de forma pacífica en la plaza principal de la localidad para exigir el pago completo de aguinaldos y prestaciones laborales que se les adeudan.",
+      "paragraphs": [
+        "Elementos de la policía municipal de Santiago Ixcuintla se manifestaron de forma pacífica en la plaza principal de la localidad para exigir el pago completo de aguinaldos y prestaciones laborales que se les adeudan.",
+        "Durante una entrevista con un representante de los inconformes, se denunció que el presidente municipal ha declarado falsamente que se cubrieron 40 días de aguinaldo, cuando en realidad el pago recibido ha sido menor, oscilando entre los 30 y 35 días, además de señalar la falta de insumos adecuados para desempeñar sus funciones de seguridad pública."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-21T16:36:33+00:00",
+      "fbPostId": "1702980446226659_122109562455576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1813-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1805,
       "slug": "bloqueada-la-salida-a-guadalajara-en-tepic-por-trabajos-de-la-cf-1805",
@@ -4467,26 +4487,6 @@
         {
           "type": "image",
           "url": "/media/post-1190-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1189,
-      "slug": "dif-nayarit-entrega-apoyos-en-especie-a-artesanos-de-la-cultura-1189",
-      "title": "DIF Nayarit entrega apoyos en especie a artesanos de la cultura local",
-      "lead": "La doctora Beatriz Estrada Martínez, presidenta del Sistema DIF Nayarit, encabezó la entrega de apoyos en especie destinados a artesanas y artesanos de la entidad, con el objetivo de fortalecer su trabajo y su economí...",
-      "paragraphs": [
-        "La doctora Beatriz Estrada Martínez, presidenta del Sistema DIF Nayarit, encabezó la entrega de apoyos en especie destinados a artesanas y artesanos de la entidad, con el objetivo de fortalecer su trabajo y su economía, además de contribuir a que sus tradiciones sigan vivas.",
-        "Durante el evento, celebrado en un espacio institucional con muestras de cultura y tradiciones locales, se destacó la importancia de respaldar el talento creativo de hombres y mujeres dedicados a preservar su identidad a través de obras artesanales, dotándolos de herramientas e insumos necesarios para su producción."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-13T07:15:14+00:00",
-      "fbPostId": "1702980446226659_122103122931576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1189-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
