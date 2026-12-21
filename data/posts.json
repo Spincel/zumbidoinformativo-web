@@ -4,9 +4,33 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-21T16:36:33+00:00"
+    "updatedAt": "2026-12-21T20:35:25+00:00"
   },
   "posts": [
+    {
+      "id": 1845,
+      "slug": "reportan-disminucion-en-homicidios-dolosos-y-delitos-de-alto-imp-1845",
+      "title": "Reportan disminución en homicidios dolosos y delitos de alto impacto en Nayarit",
+      "lead": "Durante la conferencia matutina de la presidenta Claudia Sheinbaum Pardo, se dio a conocer que los h0m1c1d10s dolosos en el estado de Nayarit han registrado una disminución del 92 % desde el inicio de la administración.",
+      "paragraphs": [
+        "Durante la conferencia matutina de la presidenta Claudia Sheinbaum Pardo, se dio a conocer que los h0m1c1d10s dolosos en el estado de Nayarit han registrado una disminución del 92 % desde el inicio de la administración.",
+        "Asimismo, las cifras oficiales presentadas detallan que los delitos de alto impacto en la entidad han presentado una reducción del 66 % en el mismo periodo."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-21T20:35:25+00:00",
+      "fbPostId": "1702980446226659_122109620253576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1845-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1845-1.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1813,
       "slug": "policias-municipales-de-santiago-ixcuintla-se-manifiestan-por-fa-1813",
@@ -4467,26 +4491,6 @@
         {
           "type": "image",
           "url": "/media/post-1191-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1190,
-      "slug": "bendicen-el-centro-de-futbol-antonio-echevarria-dominguez-1190",
-      "title": "Bendicen el Centro de Fútbol Antonio Echevarría Domínguez",
-      "lead": "El Centro de Fútbol \"Antonio Echevarría Domínguez\", nueva casa de los Tigres de Álica, fue bendecido antes de la final disputada entre las selecciones de México y El Salvador.",
-      "paragraphs": [
-        "El Centro de Fútbol \"Antonio Echevarría Domínguez\", nueva casa de los Tigres de Álica, fue bendecido antes de la final disputada entre las selecciones de México y El Salvador.",
-        "¿Cuál es tu análisis tras este resultado? Déjalo en los comentarios."
-      ],
-      "category": "deportes",
-      "publishedAt": "2026-12-13T07:57:14+00:00",
-      "fbPostId": "1702980446226659_122103152325576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1190-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
