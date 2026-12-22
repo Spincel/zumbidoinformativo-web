@@ -4,9 +4,33 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-22T04:55:28+00:00"
+    "updatedAt": "2026-12-22T05:20:29+00:00"
   },
   "posts": [
+    {
+      "id": 1889,
+      "slug": "conductor-ebrio-atropella-y-mata-a-ciclista-en-el-libramiento-de-1889",
+      "title": "Conductor ebrio atropella y mata a ciclista en el libramiento de Tepic para después huir",
+      "lead": "Un ciclista de 61 años, identificado como Autelio, perdió la vida tras ser impactado por alcance por una camioneta Ford Aerostar de color verde en el kilómetro 1 del libramiento carretero de Tepic. Según los primeros...",
+      "paragraphs": [
+        "Un ciclista de 61 años, identificado como Autelio, perdió la vida tras ser impactado por alcance por una camioneta Ford Aerostar de color verde en el kilómetro 1 del libramiento carretero de Tepic. Según los primeros reportes, el conductor de la unidad presuntamente manejaba bajo los efectos del alcohol y abandonó el lugar tras el atropellamiento.",
+        "Minutos más tarde, la camioneta fue localizada a unos tres kilómetros sobre la carretera federal 15 libre Tepic-Guadalajara, a la altura de Los Toboganes, tras impactarse contra el camellón central del distribuidor vial y resultar severamente dañada. El conductor volvió a escapar del sitio, mientras elementos de seguridad acordonaron ambas zonas a la espera de las investigaciones ministeriales."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-22T05:20:29+00:00",
+      "fbPostId": "1702980446226659_122109723933576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1889-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1889-1.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1887,
       "slug": "fiscalia-de-nayarit-catea-negocio-presuntamente-propiedad-de-lay-1887",
@@ -4483,27 +4507,6 @@
         {
           "type": "image",
           "url": "/media/post-1206-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1205,
-      "slug": "hacienda-analiza-congelar-cuentas-de-samuel-garcia-y-mantiene-bl-1205",
-      "title": "Hacienda analiza congelar cuentas de Samuel García y mantiene bloqueadas las de Rubén Rocha Moya",
-      "lead": "La Secretaría de Hacienda analiza congelar las cuentas bancarias de Samuel García, gobernador de Nuevo León.",
-      "paragraphs": [
-        "La Secretaría de Hacienda analiza congelar las cuentas bancarias de Samuel García, gobernador de Nuevo León.",
-        "Por otra parte, las cuentas de Rubén Rocha Moya, gobernador con licencia de Sinaloa, se encuentran bloqueadas desde el mes de mayo.",
-        "Un tema clave para el país. ¿Cuál es tu punto de vista?"
-      ],
-      "category": "nacional",
-      "publishedAt": "2026-12-13T11:48:14+00:00",
-      "fbPostId": "1702980446226659_122103320883576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1205-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
