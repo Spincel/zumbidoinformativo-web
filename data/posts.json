@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-22T03:52:46+00:00"
+    "updatedAt": "2026-12-22T04:13:27+00:00"
   },
   "posts": [
     {
@@ -106,6 +106,26 @@
         {
           "type": "image",
           "url": "/media/post-1874-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1868,
+      "slug": "destaca-sheinbaum-fortalecimiento-policial-y-coordinacion-en-seg-1868",
+      "title": "Destaca Sheinbaum fortalecimiento policial y coordinación en seguridad en Nayarit",
+      "lead": "La preparación y el equipamiento de las corporaciones de seguridad en Nayarit fueron reconocidos por la presidenta de México, doctora Claudia Sheinbaum Pardo, quien destacó el trabajo que encabeza el gobernador del es...",
+      "paragraphs": [
+        "La preparación y el equipamiento de las corporaciones de seguridad en Nayarit fueron reconocidos por la presidenta de México, doctora Claudia Sheinbaum Pardo, quien destacó el trabajo que encabeza el gobernador del estado, Miguel Ángel Navarro Quintero, para mejorar las capacidades de la Policía Estatal.",
+        "La mandataria federal señaló que la coordinación entre los distintos órdenes de gobierno y la atención a las causas de la v10l3nc14 deben acompañarse de instituciones mejor preparadas para servir y proteger a la población, subrayando que este esfuerzo es fundamental para preservar la paz y la tranquilidad de las familias nayaritas."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-22T04:13:27+00:00",
+      "fbPostId": "1702980446226659_122109708717576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1868-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4484,26 +4504,6 @@
         {
           "type": "image",
           "url": "/media/post-1201-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1200,
-      "slug": "villa-hidalgo-conmemora-peregrinacion-guadalupana-dentro-de-su-f-1200",
-      "title": "Villa Hidalgo conmemora peregrinación guadalupana dentro de su feria patronal",
-      "lead": "En la localidad de Villa Hidalgo, ubicada en el municipio de Santiago Ixcuintla, Nayarit, se llevó a cabo una peregrinación nocturna en honor a la Santísima Virgen de Guadalupe como parte de las celebraciones por el 6...",
-      "paragraphs": [
-        "En la localidad de Villa Hidalgo, ubicada en el municipio de Santiago Ixcuintla, Nayarit, se llevó a cabo una peregrinación nocturna en honor a la Santísima Virgen de Guadalupe como parte de las celebraciones por el 60 aniversario de la feria local, reuniendo a numerosos habitantes y fieles a lo largo de las calles para presenciar el recorrido y las danzas tradicionales.",
-        "El contingente, integrado por grupos de danzantes con indumentaria típica y elementos religiosos, avanzó escoltado por unidades de tránsito municipal hasta llegar a la parroquia de la comunidad."
-      ],
-      "category": "cultura",
-      "publishedAt": "2026-12-13T10:45:14+00:00",
-      "fbPostId": "1702980446226659_122103274881576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1200-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
