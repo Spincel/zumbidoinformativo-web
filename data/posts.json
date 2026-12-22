@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-22T02:34:33+00:00"
+    "updatedAt": "2026-12-22T02:34:41+00:00"
   },
   "posts": [
+    {
+      "id": 1876,
+      "slug": "exigen-traslado-de-ney-desde-canada-y-anuncian-mas-carpetas-cont-1876",
+      "title": "Exigen traslado de Ney desde Canadá y anuncian más carpetas contra Roberto Sandoval",
+      "lead": "Durante su conferencia matutina, la presidenta Claudia Sheinbaum abordó temas polémicos relacionados con Nayarit, entre los que destacaron la solicitud para que Ney sea traído desde Canadá y el anuncio de que existen...",
+      "paragraphs": [
+        "Durante su conferencia matutina, la presidenta Claudia Sheinbaum abordó temas polémicos relacionados con Nayarit, entre los que destacaron la solicitud para que Ney sea traído desde Canadá y el anuncio de que existen más carpetas de investigación por judicializar en contra de Roberto Sandoval.",
+        "Los asuntos fueron expuestos en el espacio informativo nocturno, donde se detallaron los puntos centrales de la postura oficial respecto a estos casos de relevancia política y legal para la entidad."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-22T02:34:41+00:00",
+      "fbPostId": "1702980446226659_122109687933576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1876-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1874,
       "slug": "miguel-angel-luna-noticias-on-reels-1874",
@@ -4460,26 +4480,6 @@
         {
           "type": "image",
           "url": "/media/post-1196-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1195,
-      "slug": "zumbido-sucesos-detienen-en-flagrancia-a-zayra-mireya-n-por-deli-1195",
-      "title": "🚨 Zumbido Sucesos: Detienen en flagrancia a Zayra Mireya “N” por delitos contra la salud en Nayarit",
-      "lead": "La Fiscalía General del Estado de Nayarit, a través de elementos de la Agencia de Investigación Criminal, realizó la detención en flagrancia de Zayra Mireya “N” por su probable participación en hechos señalados como d...",
-      "paragraphs": [
-        "La Fiscalía General del Estado de Nayarit, a través de elementos de la Agencia de Investigación Criminal, realizó la detención en flagrancia de Zayra Mireya “N” por su probable participación en hechos señalados como delito contra la salud, en su modalidad de narcomenudeo con fines de venta. Durante labores de investigación, los agentes la ubicaron en posesión de diversas bolsas de plástico tipo ziploc con una sustancia cristalina y granulada con características similares al cristal.",
-        "En el operativo también fueron asegurados un teléfono celular, un monedero y dinero en efectivo, los cuales quedaron bajo resguardo de la autoridad ministerial. La detenida fue puesta a disposición del Ministerio Público para determinar su situación jurídica conforme a los principios de legalidad, presunción de inocencia y debido proceso. De enero a la fecha se ha detenido en flagrancia a 1,893 personas por este delito."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-13T09:42:14+00:00",
-      "fbPostId": "1702980446226659_122103233517576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1195-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
