@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-22T04:13:27+00:00"
+    "updatedAt": "2026-12-22T04:34:27+00:00"
   },
   "posts": [
     {
@@ -126,6 +126,26 @@
         {
           "type": "image",
           "url": "/media/post-1868-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1867,
+      "slug": "trabajadores-del-ayuntamiento-de-tuxpan-paran-labores-por-falta-1867",
+      "title": "Trabajadores del Ayuntamiento de Tuxpan paran labores por falta de aguinaldo",
+      "lead": "Trabajadores sindicalizados, jubilados, pensionados y de confianza del Ayuntamiento de Tuxpan mantienen un paro de labores ante la falta de pago de su aguinaldo y prima vacacional. El municipio necesita alrededor de 1...",
+      "paragraphs": [
+        "Trabajadores sindicalizados, jubilados, pensionados y de confianza del Ayuntamiento de Tuxpan mantienen un paro de labores ante la falta de pago de su aguinaldo y prima vacacional. El municipio necesita alrededor de 12 millones de pesos para cubrir estas prestaciones, de los cuales 5.4 millones corresponden a trabajadores activos y jubilados.",
+        "Ante esta situación, el sindicato solicitó al Gobierno estatal un adelanto de participaciones o un apoyo extraordinario, sin que hasta el 21 de diciembre se tenga una definición. Por su parte, el alcalde Gabriel Correa Alvarado señaló que el municipio no puede acceder a un nuevo crédito debido a problemas con un financiamiento contratado con Bansí en 2022 durante la administración anterior, por lo que el paro continúa mientras los empleados esperan la resolución de su pago."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-22T04:34:27+00:00",
+      "fbPostId": "1702980446226659_122109712071576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1867-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4484,26 +4504,6 @@
         {
           "type": "image",
           "url": "/media/post-1204-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1201,
-      "slug": "zumbido-deportes-david-faitelson-acusa-a-chivas-de-frenar-su-par-1201",
-      "title": "⚽ Zumbido Deportes: David Faitelson acusa a Chivas de frenar su participación en transmisión especial",
-      "lead": "A pocas horas de la final del Apertura 2026 entre Chivas y Cruz Azul, el periodista deportivo David Faitelson denunció que quedó fuera de la transmisión especial de Radio Fórmula debido a una presunta inconformidad de...",
-      "paragraphs": [
-        "A pocas horas de la final del Apertura 2026 entre Chivas y Cruz Azul, el periodista deportivo David Faitelson denunció que quedó fuera de la transmisión especial de Radio Fórmula debido a una presunta inconformidad del Club Guadalajara con su presencia. El comentarista de TUDN tenía contemplada una participación en la cobertura radiofónica, la cual había sido anunciada por Joaquín López-Dóriga, pero de último momento informó a través de su cuenta de X que no participaría.",
-        "Faitelson señaló que la decisión estaría relacionada con la directiva rojiblanca al publicar un mensaje de agradecimiento y reproche hacia la situación. Además, lanzó un comentario sobre las condiciones en las que se ejerce el periodismo deportivo en México, lo que encendió la conversación en redes sociales previo al esperado encuentro del futbol mexicano."
-      ],
-      "category": "deportes",
-      "publishedAt": "2026-12-13T11:06:15+00:00",
-      "fbPostId": "1702980446226659_122103290781576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1201-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
