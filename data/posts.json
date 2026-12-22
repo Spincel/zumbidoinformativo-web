@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-22T05:20:29+00:00"
+    "updatedAt": "2026-12-22T07:35:23+00:00"
   },
   "posts": [
+    {
+      "id": 1898,
+      "slug": "zumbido-noticias-jasmin-bugarin-fortalece-el-proyecto-de-morena-1898",
+      "title": "📰 Zumbido Noticias: Jasmin Bugarin fortalece el proyecto de Morena en Nayarit",
+      "lead": "Jasmin Bugarin, coordinadora estatal de la Defensa de la Transformación y la Soberanía Nacional en Nayarit, sostuvo una reunión de trabajo con Ariadna Montiel Reyes, presidenta nacional de Morena.",
+      "paragraphs": [
+        "Jasmin Bugarin, coordinadora estatal de la Defensa de la Transformación y la Soberanía Nacional en Nayarit, sostuvo una reunión de trabajo con Ariadna Montiel Reyes, presidenta nacional de Morena.",
+        "Durante el encuentro, ambas funcionarias coincidieron en la importancia de sumar esfuerzos y compartir ideas con el objetivo de dar continuidad y un nuevo impulso al proyecto del movimiento en la entidad, manteniendo como prioridad escuchar el sentir de las comunidades nayaritas."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-22T07:35:23+00:00",
+      "fbPostId": "1702980446226659_122109754983576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1898-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1889,
       "slug": "conductor-ebrio-atropella-y-mata-a-ciclista-en-el-libramiento-de-1889",
@@ -4486,27 +4506,6 @@
         {
           "type": "image",
           "url": "/media/post-1208-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1206,
-      "slug": "morena-avanza-en-nombramientos-municipales-rumbo-a-2027-y-crece-1206",
-      "title": "Morena avanza en nombramientos municipales rumbo a 2027 y crece la expectativa en Nayarit",
-      "lead": "Mientras Morena continúa con el anuncio de coordinaciones municipales de la Defensa de la Transformación y la Soberanía Nacional en distintas regiones del país, como en ocho alcaldías de la Ciudad de México, en Nayari...",
-      "paragraphs": [
-        "Mientras Morena continúa con el anuncio de coordinaciones municipales de la Defensa de la Transformación y la Soberanía Nacional en distintas regiones del país, como en ocho alcaldías de la Ciudad de México, en Nayarit persiste la espera sobre la definición de quienes encabezarán estos mismos cargos rumbo a 2027.",
-        "De acuerdo con la convocatoria nacional, la fecha clave establecida para publicar los registros aprobados de las coordinaciones municipales es el 31 de diciembre de 2026. Ante esto, la incertidumbre se mantiene en los municipios nayaritas y en demarcaciones específicas como Santiago Ixcuintla, donde existe especulación sobre una posible definición este lunes.",
-        "Un tema clave para el país. ¿Cuál es tu punto de vista?"
-      ],
-      "category": "nacional",
-      "publishedAt": "2026-12-13T12:09:14+00:00",
-      "fbPostId": "1702980446226659_122103336327576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1206-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
