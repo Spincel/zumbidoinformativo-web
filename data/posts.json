@@ -4,9 +4,28 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-21T23:50:06+00:00"
+    "updatedAt": "2026-12-22T02:34:33+00:00"
   },
   "posts": [
+    {
+      "id": 1874,
+      "slug": "miguel-angel-luna-noticias-on-reels-1874",
+      "title": "Miguel Ángel Luna Noticias on Reels",
+      "lead": "Miguel Ángel Luna Noticias on Reels",
+      "paragraphs": [
+        "Miguel Ángel Luna Noticias on Reels"
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-22T02:34:33+00:00",
+      "fbPostId": "1702980446226659_122109687717576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1874-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1859,
       "slug": "zumbido-noticias-claudia-sheinbaum-y-miguel-angel-navarro-inaugu-1859",
@@ -4461,26 +4480,6 @@
         {
           "type": "image",
           "url": "/media/post-1195-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1194,
-      "slug": "en-las-proximas-horas-ingresara-un-sistema-frontal-y-su-masa-de-1194",
-      "title": "En las próximas horas ingresará un sistema frontal y su masa de aire polar...",
-      "lead": "IMPORTANTE | En las próximas horas ingresará un sistema frontal y su masa de aire polar; provocará lluvias y rachas de viento. De acuerdo con un análisis meteorológico, a partir del 13 de diciembre se pronostica el in...",
-      "paragraphs": [
-        "IMPORTANTE | En las próximas horas ingresará un sistema frontal y su masa de aire polar; provocará lluvias y rachas de viento. De acuerdo con un análisis meteorológico, a partir del 13 de diciembre se pronostica el ingreso del nuevo #FrenteFrío12 en la región norte del país, impulsado por una masa de aire polar. El sistema frontal y su masa de aire se desplazarán hacia el noreste, oriente y parte del sureste del país, provocando: - Temperaturas frías - Lluvias fuertes - Rachas de viento - Nieblas en zonas altas ¿Dónde se concentrarán dichos efectos? La masa de aire frío se internará gradualmente a través del norte, noreste y oriente del país, específicamente en #Chihuahua, #Coahuila, #NuevoLeón, #Tamaulipas, #SanLuisPotosí y #Veracruz, provocando temperaturas muy frías a frescas. Sin embargo, no se descarta que el aire frío logre escurrirse hacia el bajío y centro del país, favoreciendo el registro de temperaturas frías a frescas.",
-        "En cuanto a las precipitaciones, estas serán más limitadas. De acuerdo con el análisis meteorológico, los mayores efectos se concentrarán en el oriente y sureste, estimando acumulados de entre 15 y 30 mm, sin descartar máximos de 50 mm o superiores en sectores de #Veracruz, #Oaxaca (norte), #Tabasco, #Chiapas (norte), #Campeche, #Yucatán y #QuintanaRoo. La mayor actividad de inestabilidad se concentrará entre el lunes 14 y el miércoles 16 de diciembre."
-      ],
-      "category": "deportes",
-      "publishedAt": "2026-12-13T09:21:14+00:00",
-      "fbPostId": "1702980446226659_122103218781576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1194-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
