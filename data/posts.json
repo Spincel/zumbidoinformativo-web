@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-22T03:37:11+00:00"
+    "updatedAt": "2026-12-22T03:52:46+00:00"
   },
   "posts": [
+    {
+      "id": 1887,
+      "slug": "fiscalia-de-nayarit-catea-negocio-presuntamente-propiedad-de-lay-1887",
+      "title": "Fiscalía de Nayarit catea negocio presuntamente propiedad de \"Layín\"",
+      "lead": "Elementos de la Fiscalía de Nayarit llevan a cabo un cateo a una bodega de un grupo cervecero, presuntamente propiedad del exalcalde de San Blas, Hilario Ramírez, alias \"Layín\".",
+      "paragraphs": [
+        "Elementos de la Fiscalía de Nayarit llevan a cabo un cateo a una bodega de un grupo cervecero, presuntamente propiedad del exalcalde de San Blas, Hilario Ramírez, alias \"Layín\".",
+        "Personal de la fiscalía mantiene cerrado el acceso de las calles Dresde y Roble, en la colonia Nueva Alemania, a un costado del libramiento carretero, sin que hasta el momento se conozcan mayores detalles."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-22T03:52:46+00:00",
+      "fbPostId": "1702980446226659_122109705057576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1887-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1887-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1887-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1887-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1885,
       "slug": "manana-por-fin-sabremos-quien-sera-la-o-el-coordinador-en-santia-1885",
@@ -4472,26 +4504,6 @@
         {
           "type": "image",
           "url": "/media/post-1200-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1199,
-      "slug": "cuatro-de-las-iglesias-mas-imponentes-de-mexico-altura-y-capacid-1199",
-      "title": "Cuatro de las iglesias más imponentes de México: altura y capacidad",
-      "lead": "México cuenta con impresionantes construcciones religiosas que destacan por sus dimensiones, arquitectura y capacidad para recibir a miles de personas. Entre ellas se encuentra el Templo de La Luz del Mundo en Guadala...",
-      "paragraphs": [
-        "México cuenta con impresionantes construcciones religiosas que destacan por sus dimensiones, arquitectura y capacidad para recibir a miles de personas. Entre ellas se encuentra el Templo de La Luz del Mundo en Guadalajara, Jalisco, inaugurado en 1992, con una altura aproximada de 83 metros y capacidad para 12,000 personas, destacando por su arquitectura piramidal como sede internacional de su congregación. Asimismo, el Santuario de los Mártires Mexicanos, ubicado en el Cerro del Tesoro en Guadalajara, tiene una altura aproximada de 60 metros, capacidad para 12,000 personas en su interior y hasta 50,000 en su atrio, sobresaliendo por sus enormes dimensiones y su monumental cúpula.",
-        "Por su parte, la Basílica de Santa María de Guadalupe en la Ciudad de México posee una altura aproximada de 42 metros, capacidad para 10,000 personas y hasta 50,000 en el atrio, con una arquitectura en forma de carpa que brinda amplia visibilidad hacia el altar. Finalmente, la Catedral Metropolitana de la Ciudad de México, cuya edificación comenzó en 1573 y concluyó en 1813 frente al Zócalo capitalino, cuenta con una altura aproximada de 67 metros y capacidad para 10,000 personas, consolidándose como una de las construcciones religiosas más emblemáticas de América que forman parte del patrimonio arquitectónico y cultural del país."
-      ],
-      "category": "cultura",
-      "publishedAt": "2026-12-13T10:24:14+00:00",
-      "fbPostId": "1702980446226659_122103259065576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1199-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
