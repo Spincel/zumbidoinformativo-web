@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-22T07:35:23+00:00"
+    "updatedAt": "2026-12-23T00:17:13+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,34 @@
         {
           "type": "image",
           "url": "/media/post-1898-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1894,
+      "slug": "avanzan-trabajos-en-el-puente-de-la-21-de-febrero-con-el-colado-1894",
+      "title": "Avanzan trabajos en el puente de la 21 de Febrero con el colado de concreto",
+      "lead": "Este lunes 21 de diciembre se llevó a cabo el colado de concreto en la obra del puente de la 21 de Febrero, a tres días de haber concluido su demolición.",
+      "paragraphs": [
+        "Este lunes 21 de diciembre se llevó a cabo el colado de concreto en la obra del puente de la 21 de Febrero, a tres días de haber concluido su demolición.",
+        "Las cuadrillas de Obras Públicas continúan laborando en vísperas de Navidad con el objetivo de reabrir la circulación en una semana y entregar una vialidad renovada y más segura para las familias de la zona."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-23T00:17:13+00:00",
+      "fbPostId": "1702980446226659_122110004649576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1894-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1894-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1894-2.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4486,26 +4514,6 @@
         {
           "type": "image",
           "url": "/media/post-1209-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1208,
-      "slug": "anuncian-gran-final-de-concurso-de-canto-en-la-colonia-nuevo-mex-1208",
-      "title": "Anuncian gran final de concurso de canto en la colonia Nuevo México de Santiago Ixcuintla",
-      "lead": "Todo está listo para la gran final del concurso de canto que se llevará a cabo desde el Santuario de la Virgen de Guadalupe, ubicado en la colonia Nuevo México.",
-      "paragraphs": [
-        "Todo está listo para la gran final del concurso de canto que se llevará a cabo desde el Santuario de la Virgen de Guadalupe, ubicado en la colonia Nuevo México.",
-        "El evento contará con regalos especiales gracias a la suma de patrocinadores como Happy Cell de Irma Andrade, Alex Reparaciones de Alexis Andrade —ubicados frente al KFC— y la Cenaduría “La Jarocha” de María Del Carmen Peña Bravo, en la Presa Nayarit, además de una premiación en efectivo otorgada por el comité Guadalupano para los tres primeros lugares."
-      ],
-      "category": "comunidad",
-      "publishedAt": "2026-12-13T12:30:14+00:00",
-      "fbPostId": "1702980446226659_122103353223576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1208-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
