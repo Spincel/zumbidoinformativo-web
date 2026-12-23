@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-23T00:38:10+00:00"
+    "updatedAt": "2026-12-23T00:59:10+00:00"
   },
   "posts": [
+    {
+      "id": 1903,
+      "slug": "pronostican-fuertes-rachas-de-viento-en-gran-parte-del-pais-para-1903",
+      "title": "Pronostican fuertes rachas de viento en gran parte del país para este día",
+      "lead": "Un análisis meteorológico advierte que en el transcurso de esta tarde y noche se registrarán fuertes a intensas rachas de viento en el noroeste, norte, bajío, centro y sectores del occidente y sur de México. Ante esta...",
+      "paragraphs": [
+        "Un análisis meteorológico advierte que en el transcurso de esta tarde y noche se registrarán fuertes a intensas rachas de viento en el noroeste, norte, bajío, centro y sectores del occidente y sur de México. Ante estas condiciones, las entidades de Chihuahua, Coahuila, Durango, Zacatecas, San Luis Potosí, además de las zonas sur de Nuevo León y norte de Guanajuato, deberán permanecer en alerta debido a la alta probabilidad de vientos con velocidades de entre 60 y 80 km/h.",
+        "Asimismo, se pronostican rachas de entre 40 y 60 km/h para el resto de Baja California, Baja California Sur, Sonora, la costa de Tamaulipas, Nayarit, Aguascalientes, norte y centro de Jalisco, el resto de Guanajuato, Querétaro, Hidalgo, Puebla, Estado de México, Ciudad de México, Tlaxcala, zonas altas de Guerrero y Oaxaca. Por lo anterior, se recomienda a la población asegurar objetos que puedan ser desplazados, evitar permanecer cerca de árboles, postes, espectaculares y estructuras vulnerables, y extremar precauciones al conducir en carreteras y zonas abiertas."
+      ],
+      "category": "nacional",
+      "publishedAt": "2026-12-23T00:59:10+00:00",
+      "fbPostId": "1702980446226659_122110013967576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1903-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1898,
       "slug": "zumbido-noticias-jasmin-bugarin-fortalece-el-proyecto-de-morena-1898",
@@ -4494,26 +4514,6 @@
         {
           "type": "image",
           "url": "/media/post-1211-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1210,
-      "slug": "zumbido-noticias-preven-lluvias-y-descenso-de-temperatura-en-nay-1210",
-      "title": "📰 Zumbido Noticias: Prevén lluvias y descenso de temperatura en Nayarit por temporal invernal",
-      "lead": "Nayarit se mantiene bajo vigilancia debido a un nuevo temporal invernal en México que prevalecerá del jueves 17 al lunes 21, generando efectos importantes sobre la entidad.",
-      "paragraphs": [
-        "Nayarit se mantiene bajo vigilancia debido a un nuevo temporal invernal en México que prevalecerá del jueves 17 al lunes 21, generando efectos importantes sobre la entidad.",
-        "Para el estado de Nayarit se prevén lluvias moderadas a fuertes acompañadas de un descenso en la temperatura, por lo que se recomienda a la población continuar consultando los avisos actualizados."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-13T05:30:45+00:00",
-      "fbPostId": "1702980446226659_122103064995576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1210-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
