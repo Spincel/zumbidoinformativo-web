@@ -4,9 +4,28 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-23T03:47:10+00:00"
+    "updatedAt": "2026-12-23T04:08:10+00:00"
   },
   "posts": [
+    {
+      "id": 1931,
+      "slug": "joven-futbolista-formado-en-nayarit-se-integra-a-venados-fc-1931",
+      "title": "Joven futbolista formado en Nayarit se integra a Venados FC",
+      "lead": "Un joven futbolista formado en el club nayarita continuará su carrera profesional al incorporarse a las filas de Venados FC, equipo que milita en la categoría de plata del fútbol mexicano.",
+      "paragraphs": [
+        "Un joven futbolista formado en el club nayarita continuará su carrera profesional al incorporarse a las filas de Venados FC, equipo que milita en la categoría de plata del fútbol mexicano."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-23T04:08:10+00:00",
+      "fbPostId": "1702980446226659_122110047159576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1931-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1929,
       "slug": "marcha-pacifica-exige-justicia-por-victimas-de-choque-en-canada-1929",
@@ -4490,26 +4509,6 @@
         {
           "type": "image",
           "url": "/media/post-1225-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1224,
-      "slug": "fgr-y-marina-catean-residencia-de-exalcaldesa-de-valle-de-bravo-1224",
-      "title": "FGR y Marina catean residencia de exalcaldesa de Valle de Bravo",
-      "lead": "Durante la madrugada del sábado 12 de diciembre, personal de la Fiscalía Especializada en Materia de Combate a la Corrupción (FEMCC) de la Fiscalía General de la República (FGR) ejecutó una orden de cateo en la reside...",
-      "paragraphs": [
-        "Durante la madrugada del sábado 12 de diciembre, personal de la Fiscalía Especializada en Materia de Combate a la Corrupción (FEMCC) de la Fiscalía General de la República (FGR) ejecutó una orden de cateo en la residencia de Michelle Núñez Ponce, exalcaldesa de Valle de Bravo. La diligencia forma parte de la carpeta de investigación federal FED/FEMCC-MEX/0000454/2026.",
-        "En el operativo participó también la Secretaría de Marina (Semar) para establecer un perímetro de seguridad y resguardar el inmueble. Hasta el momento no se han dado a conocer detalles sobre los resultados de la intervención ni se ha reportado oficialmente sobre detenciones."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-13T20:55:14+00:00",
-      "fbPostId": "1702980446226659_122103781095576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1224-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
