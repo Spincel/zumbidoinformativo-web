@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-23T00:17:13+00:00"
+    "updatedAt": "2026-12-23T00:38:10+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,26 @@
         {
           "type": "image",
           "url": "/media/post-1898-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1895,
+      "slug": "zumbido-sucesos-localizan-a-hombre-sin-vida-y-con-signos-de-viol-1895",
+      "title": "🚨 Zumbido Sucesos: Localizan a hombre sin vida y con signos de violencia en la autopista Tepic–Guadalajara",
+      "lead": "El cuerpo sin vida de un hombre fue localizado la noche de este lunes 21 de diciembre a un costado de la autopista Tepic–Guadalajara, en territorio nayarita. El hallazgo ocurrió a la altura del kilómetro 124+500, en l...",
+      "paragraphs": [
+        "El cuerpo sin vida de un hombre fue localizado la noche de este lunes 21 de diciembre a un costado de la autopista Tepic–Guadalajara, en territorio nayarita. El hallazgo ocurrió a la altura del kilómetro 124+500, en las inmediaciones del entronque hacia Chapalilla, sobre los carriles con dirección a Guadalajara, tras una movilización de corporaciones de seguridad.",
+        "La víctima, que permanece en calidad de desconocida, se encontraba envuelta en una cobija, atada y cubierta con cinta adhesiva, presentando aparentes signos de v10l3nc14. Elementos de la Fiscalía General del Estado y de la Policía Estatal acudieron al sitio para asegurar el perímetro, mientras que las autoridades ministeriales iniciaron las investigaciones correspondientes."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-23T00:38:10+00:00",
+      "fbPostId": "1702980446226659_122110007775576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1895-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4494,26 +4514,6 @@
         {
           "type": "image",
           "url": "/media/post-1210-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1209,
-      "slug": "zumbido-sucesos-detienen-a-presunto-jefe-regional-del-cjng-en-el-1209",
-      "title": "🚨 Zumbido Sucesos: Detienen a presunto jefe regional del CJNG en el Estado de México",
-      "lead": "Elementos de seguridad capturaron a Julio “N”, alias “Apa” o “Balak”, identificado por autoridades federales como presunto jefe regional del Cártel Jalisco Nueva Generación (CJNG) y considerado uno de los principales...",
-      "paragraphs": [
-        "Elementos de seguridad capturaron a Julio “N”, alias “Apa” o “Balak”, identificado por autoridades federales como presunto jefe regional del Cártel Jalisco Nueva Generación (CJNG) y considerado uno de los principales generadores de v10l3nc14 en municipios mexiquenses como Nezahualcóyotl, Chimalhuacán, Texcoco, Chalco y La Paz, además de contar con carpetas de investigación por h0m1c1d10 calificado.",
-        "Durante la misma operación, resultado de trabajos de inteligencia y coordinación entre fuerzas federales y estatales, fueron detenidos otros dos presuntos integrantes del grupo criminal vinculados con narcomenudeo, extorsión, s3cu3str0, lavado de dinero, robo de hidrocarburos y reclutamiento, asegurándoles cargadores, cartuchos, presunta dr0g4 y un vehículo."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-13T12:51:15+00:00",
-      "fbPostId": "1702980446226659_122103365463576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1209-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
