@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-23T03:05:12+00:00"
+    "updatedAt": "2026-12-23T03:26:09+00:00"
   },
   "posts": [
+    {
+      "id": 1927,
+      "slug": "transito-pesado-e-inundaciones-por-lluvia-en-santiago-ixcuintla-1927",
+      "title": "Tránsito pesado e inundaciones por lluvia en Santiago Ixcuintla",
+      "lead": "Durante una tarde lluviosa en Santiago Ixcuintla, Nayarit, se registró tránsito pesado y aglomeración vehicular en las calles del centro de la localidad. Las vialidades lucieron mojadas y congestionadas por automóvile...",
+      "paragraphs": [
+        "Durante una tarde lluviosa en Santiago Ixcuintla, Nayarit, se registró tránsito pesado y aglomeración vehicular en las calles del centro de la localidad. Las vialidades lucieron mojadas y congestionadas por automóviles, camionetas y motocicletas, mientras los peatones transitaron por las aceras protegidos con ropa adecuada para la lluvia.",
+        "La acumulación de vehículos y el cierre parcial de calles complicaron la movilidad en el municipio, por lo que se exhortó a la ciudadanía a extremar precauciones al circular por la zona centro ante las condiciones climatológicas adversas."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-23T03:26:09+00:00",
+      "fbPostId": "1702980446226659_122110039005576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1927-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1926,
       "slug": "mototortillero-derrapa-en-crucero-de-santiago-ixcuintla-debido-a-1926",
@@ -4489,26 +4509,6 @@
         {
           "type": "image",
           "url": "/media/post-1223-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1222,
-      "slug": "fuerte-choque-multiple-en-la-avenida-flores-magon-de-tepic-deja-1222",
-      "title": "Fuerte choque múltiple en la avenida Flores Magón de Tepic deja varios lesionados",
-      "lead": "Un fuerte accidente vial se registró la madrugada del viernes sobre la avenida Flores Magón, en su cruce con la calle Santa Teresita, en la ciudad de Tepic, Nayarit. El percance movilizó a distintas corporaciones de s...",
-      "paragraphs": [
-        "Un fuerte accidente vial se registró la madrugada del viernes sobre la avenida Flores Magón, en su cruce con la calle Santa Teresita, en la ciudad de Tepic, Nayarit. El percance movilizó a distintas corporaciones de seguridad y rescate debido a la gravedad del choque, en el cual se contabilizaron al menos cinco o seis vehículos que resultaron con daños severos tras el impacto múltiple.",
-        "Autoridades policiales y cuerpos de auxilio acudieron a la zona para atender la contingencia y recabar información sobre lo ocurrido. De acuerdo con los primeros reportes recabados en el sitio, varias personas resultaron con golpes y lesiones, trascendiendo de manera preliminar que el incidente vial pudo estar relacionado con exceso de velocidad por parte de un conductor menor de edad."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-13T20:03:14+00:00",
-      "fbPostId": "1702980446226659_122103748101576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1222-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
