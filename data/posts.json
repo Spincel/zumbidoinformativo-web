@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-23T04:29:09+00:00"
+    "updatedAt": "2026-12-23T04:50:10+00:00"
   },
   "posts": [
+    {
+      "id": 1939,
+      "slug": "zumbido-sucesos-vuelca-camion-en-la-carretera-entre-botadero-y-p-1939",
+      "title": "🚨 Zumbido Sucesos: Vuelca camión en la carretera entre Botadero y Puerta de Mangos",
+      "lead": "Se reportó un accidente vehicular en la carretera que comunica las localidades de Botadero y Puerta de Mangos, donde un camión sufrió una volcadura.",
+      "paragraphs": [
+        "Se reportó un accidente vehicular en la carretera que comunica las localidades de Botadero y Puerta de Mangos, donde un camión sufrió una volcadura.",
+        "El incidente quedó registrado en este tramo carretero, sin que hasta el momento se hayan detallado mayores datos sobre personas lesionadas o las causas que originaron el percance."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-23T04:50:10+00:00",
+      "fbPostId": "1702980446226659_122110056315576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1939-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1933,
       "slug": "aire-polar-y-lluvias-marcaran-la-nochebuena-y-navidad-en-mexico-1933",
@@ -4486,29 +4506,6 @@
         {
           "type": "image",
           "url": "/media/post-1229-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1227,
-      "slug": "marisol-contreras-fortalece-su-presencia-en-las-comunidades-de-s-1227",
-      "title": "MARISOL CONTRERAS FORTALECE SU PRESENCIA EN LAS COMUNIDADES DE SANTIAGO IXCUINTLA",
-      "lead": "Santiago Ixcuintla, Nayarit.– Con trabajo territorial, cercanía con la ciudadanía y encuentros informativos en distintas comunidades, Marisol Contreras continúa fortaleciendo su presencia en el municipio, en el marco...",
-      "paragraphs": [
-        "Santiago Ixcuintla, Nayarit.– Con trabajo territorial, cercanía con la ciudadanía y encuentros informativos en distintas comunidades, Marisol Contreras continúa fortaleciendo su presencia en el municipio, en el marco del proceso interno de MORENA rumbo a la Coordinación Municipal de los Comités de Defensa de la Transformación.",
-        "Originaria de Estación Yago, Marisol ha destacado por sus raíces en el campo y la sierra, así como por su conocimiento de las necesidades de las familias santiaguenses. En sus recientes encuentros ha recibido muestras de respaldo de ciudadanos, liderazgos y representantes comunitarios.",
-        "Como parte de estas actividades, ha encabezado asambleas informativas en Yago y La Presa, Villa Hidalgo, donde ha compartido su visión sobre la transformación, la organización y la importancia de mantener la unidad del movimiento.",
-        "Su mensaje ha sido claro: mantenerse cerca de la gente, escuchar sus necesidades y trabajar bajo los principios de no mentir, no robar y no traicionar al pueblo.",
-        "En Santiago, Marisol Contreras busca consolidar un proyecto cercano a las comunidades, con una frase que cada vez toma mayor fuerza entre sus simpatizantes: ¡En Santiago es tiempo de mujeres! Ver menos"
-      ],
-      "category": "deportes",
-      "publishedAt": "2026-12-13T21:37:13+00:00",
-      "fbPostId": "1702980446226659_122103807633576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1227-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
