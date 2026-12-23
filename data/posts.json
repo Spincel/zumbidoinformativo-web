@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-23T05:11:09+00:00"
+    "updatedAt": "2026-12-23T05:14:05+00:00"
   },
   "posts": [
+    {
+      "id": 1972,
+      "slug": "frena-cabildo-de-santiago-privatizacion-del-servicio-de-recolecc-1972",
+      "title": "Frena Cabildo de Santiago privatización del servicio de recolección de basura",
+      "lead": "La concesión del servicio de recolección de basura en Santiago Ixcuintla por un periodo de 25 años no fue aprobada al no alcanzar la mayoría calificada requerida por la ley. Según la Ley Municipal para el Estado de Na...",
+      "paragraphs": [
+        "La concesión del servicio de recolección de basura en Santiago Ixcuintla por un periodo de 25 años no fue aprobada al no alcanzar la mayoría calificada requerida por la ley. Según la Ley Municipal para el Estado de Nayarit, en su artículo 189 y 55, se exigía el voto de las dos terceras partes de los integrantes del Cabildo, es decir, 10 de los 15 votos totales, lográndose únicamente 9 respaldos.",
+        "La propuesta, que comprometería recursos por cerca de 900 millones de pesos a lo largo de ocho administraciones municipales, enfrentó la oposición de trabajadores y ciudadanía. Ante la falta de los votos necesarios para su aprobación, la medida fue detenida, mientras se señaló que la concesión también requeriría la ratificación de la próxima administración municipal conforme al artículo 147."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-23T05:14:05+00:00",
+      "fbPostId": "1702980446226659_122110061469576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1972-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1942,
       "slug": "densa-neblina-cubre-las-calles-de-tepic-durante-la-tarde-1942",
@@ -4486,26 +4506,6 @@
         {
           "type": "image",
           "url": "/media/post-1231-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1230,
-      "slug": "tragedia-en-el-nayar-accidente-de-autobus-deja-7-personas-sin-vi-1230",
-      "title": "Tragedia en El Nayar: Accidente de autobús deja 7 personas sin vida y 27 lesionadas",
-      "lead": "Un accidente de autobús registrado en el municipio de El Nayar, Nayarit, dejó un saldo preliminar de siete personas fallecidas y 27 lesionadas, según informaron autoridades estatales.",
-      "paragraphs": [
-        "Un accidente de autobús registrado en el municipio de El Nayar, Nayarit, dejó un saldo preliminar de siete personas fallecidas y 27 lesionadas, según informaron autoridades estatales.",
-        "En la unidad viajaban 35 pasajeros en total; sin embargo, tras el percance, una persona aún no ha sido localizada mientras continúan las labores de información en desarrollo."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-13T18:15:53+00:00",
-      "fbPostId": "1702980446226659_122103657633576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1230-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
