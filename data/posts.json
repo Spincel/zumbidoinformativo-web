@@ -4,9 +4,37 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-23T00:59:10+00:00"
+    "updatedAt": "2026-12-23T01:20:14+00:00"
   },
   "posts": [
+    {
+      "id": 1906,
+      "slug": "fuerte-choque-entre-taxi-y-motocicleta-deja-un-herido-grave-en-t-1906",
+      "title": "Fuerte choque entre taxi y motocicleta deja un herido grave en Tepic",
+      "lead": "La mañana de este martes 22 de diciembre se registró un fuerte accidente vial en el cruce de la avenida Insurgentes y Flores Magón, frente a la clínica del IMSS en Tepic, donde un taxi color amarillo que circulaba por...",
+      "paragraphs": [
+        "La mañana de este martes 22 de diciembre se registró un fuerte accidente vial en el cruce de la avenida Insurgentes y Flores Magón, frente a la clínica del IMSS en Tepic, donde un taxi color amarillo que circulaba por la lateral de poniente a oriente realizó una maniobra para incorporarse hacia la izquierda en dirección a Flores Magón y, al ingresar a los carriles centrales, se impactó contra una motocicleta tipo chopper color negro.",
+        "Tras el golpe, el conductor de la moto salió proyectado varios metros atravesando los carriles hasta quedar en sentido contrario. El hombre fue auxiliado y trasladado de urgencia, presuntamente a la clínica del IMSS, donde su estado de salud se reporta como grave, mientras las autoridades investigan un posible semaforazo para deslindar responsabilidades."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-23T01:20:14+00:00",
+      "fbPostId": "1702980446226659_122110018263576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1906-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1906-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1906-2.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1903,
       "slug": "pronostican-fuertes-rachas-de-viento-en-gran-parte-del-pais-para-1903",
@@ -4495,25 +4523,6 @@
         {
           "type": "image",
           "url": "/media/post-1212-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1211,
-      "slug": "santiago-en-redes-on-reels-1211",
-      "title": "Santiago En Redes on Reels",
-      "lead": "Santiago En Redes on Reels",
-      "paragraphs": [
-        "Santiago En Redes on Reels"
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-13T17:24:35+00:00",
-      "fbPostId": "1702980446226659_122103619191576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1211-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
