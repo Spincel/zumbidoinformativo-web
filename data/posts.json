@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-23T05:14:05+00:00"
+    "updatedAt": "2026-12-23T05:34:10+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,26 @@
         {
           "type": "image",
           "url": "/media/post-1972-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1943,
+      "slug": "reducen-condena-a-fofo-marquez-tras-obtener-amparo-saldria-de-pr-1943",
+      "title": "Reducen condena a 'Fofo' Márquez tras obtener amparo; saldría de prisión en 2037",
+      "lead": "La defensa legal de Rodolfo ‘Fofo’ Márquez consiguió un amparo que permitió reducir en cuatro años y dos meses la sentencia que cumple por el delito de feminicidio en grado de tentativa. En enero de 2025, el influence...",
+      "paragraphs": [
+        "La defensa legal de Rodolfo ‘Fofo’ Márquez consiguió un amparo que permitió reducir en cuatro años y dos meses la sentencia que cumple por el delito de feminicidio en grado de tentativa. En enero de 2025, el influencer había sido condenado a 17 años y 6 meses de prisión tras ser declarado culpable de agredir a una mujer en el Estado de México.",
+        "Con esta modificación jurídica, se prevé que Márquez recupere su libertad en agosto de 2037, a la edad de 40 años."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-23T05:34:10+00:00",
+      "fbPostId": "1702980446226659_122110065165576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1943-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4486,26 +4506,6 @@
         {
           "type": "image",
           "url": "/media/post-1233-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1231,
-      "slug": "incierta-la-permanencia-de-los-jaguares-en-tepic-ante-malos-resu-1231",
-      "title": "Incierta la permanencia de los Jaguares en Tepic ante malos resultados deportivos",
-      "lead": "El equipo de los Jaguares se encuentra en el último lugar de la competencia con 7.5 puntos y 31 derrotas, lo que descarta su pase a los playoffs y genera incertidumbre sobre su continuidad en Tepic para la próxima tem...",
-      "paragraphs": [
-        "El equipo de los Jaguares se encuentra en el último lugar de la competencia con 7.5 puntos y 31 derrotas, lo que descarta su pase a los playoffs y genera incertidumbre sobre su continuidad en Tepic para la próxima temporada. La falta de inversión para armar un equipo competitivo contrasta con los altos costos de los boletos, una situación que se complica ante el cambio de gobierno en puerta y la falta de certeza sobre el respaldo al proyecto.",
-        "Los días del equipo en la capital nayarita parecen contados ante este escenario. Hasta el momento, la directiva no ha emitido posturas ni aclaraciones públicas sobre las acciones a tomar para garantizar que la franquicia permanezca en la ciudad."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-13T18:18:40+00:00",
-      "fbPostId": "1702980446226659_122103661005576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1231-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
