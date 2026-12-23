@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-23T03:26:09+00:00"
+    "updatedAt": "2026-12-23T03:47:10+00:00"
   },
   "posts": [
+    {
+      "id": 1929,
+      "slug": "marcha-pacifica-exige-justicia-por-victimas-de-choque-en-canada-1929",
+      "title": "Marcha pacífica exige justicia por víctimas de choque en Cañada del Tabaco",
+      "lead": "Ciudadanos realizaron una marcha pacífica para exigir justicia por el fallecimiento de las cuatro víctimas del choque registrado en Cañada del Tabaco.",
+      "paragraphs": [
+        "Ciudadanos realizaron una marcha pacífica para exigir justicia por el fallecimiento de las cuatro víctimas del choque registrado en Cañada del Tabaco.",
+        "Los participantes en la movilización solicitaron cárcel para el responsable de este fuerte accidente."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-23T03:47:10+00:00",
+      "fbPostId": "1702980446226659_122110043739576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1929-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1927,
       "slug": "transito-pesado-e-inundaciones-por-lluvia-en-santiago-ixcuintla-1927",
@@ -4490,25 +4510,6 @@
         {
           "type": "image",
           "url": "/media/post-1224-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1223,
-      "slug": "santiago-en-redes-on-reels-1223",
-      "title": "Santiago En Redes on Reels",
-      "lead": "Santiago En Redes on Reels",
-      "paragraphs": [
-        "Santiago En Redes on Reels"
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-13T20:34:14+00:00",
-      "fbPostId": "1702980446226659_122103768303576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1223-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
