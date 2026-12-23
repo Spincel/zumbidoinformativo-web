@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-23T02:02:09+00:00"
+    "updatedAt": "2026-12-23T02:23:15+00:00"
   },
   "posts": [
+    {
+      "id": 1922,
+      "slug": "detienen-a-dos-hombres-con-marihuana-y-ponchallantas-en-san-clem-1922",
+      "title": "Detienen a dos hombres con marihuana y ponchallantas en San Clemente de Lima",
+      "lead": "Elementos de la Secretaría de la Defensa Nacional y la Guardia Nacional detuvieron en San Clemente de Lima a Jonathan “N” y Miguel “N” en posesión de un costal de marihuana, un vehículo y objetos conocidos como poncha...",
+      "paragraphs": [
+        "Elementos de la Secretaría de la Defensa Nacional y la Guardia Nacional detuvieron en San Clemente de Lima a Jonathan “N” y Miguel “N” en posesión de un costal de marihuana, un vehículo y objetos conocidos como ponchallantas.",
+        "Los presuntos responsables fueron puestos a disposición de la Fiscalía General de República (FGR) en Nayarit para dar continuidad a los trámites legales correspondientes."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-23T02:23:15+00:00",
+      "fbPostId": "1702980446226659_122110027161576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1922-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1922-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1922-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1922-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1916,
       "slug": "gobierno-de-nayarit-confirma-gestiones-internacionales-sobre-ney-1916",
@@ -4481,26 +4513,6 @@
         {
           "type": "image",
           "url": "/media/post-1215-2.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1214,
-      "slug": "zumbido-noticias-preven-lluvias-y-descenso-de-temperatura-en-nay-1214",
-      "title": "📰 Zumbido Noticias: Prevén lluvias y descenso de temperatura en Nayarit por temporal invernal",
-      "lead": "Nayarit se mantiene bajo vigilancia debido a un nuevo temporal invernal en México que prevalecerá del jueves 17 al lunes 21, generando efectos importantes sobre la entidad.",
-      "paragraphs": [
-        "Nayarit se mantiene bajo vigilancia debido a un nuevo temporal invernal en México que prevalecerá del jueves 17 al lunes 21, generando efectos importantes sobre la entidad.",
-        "Para el estado de Nayarit se prevén lluvias moderadas a fuertes acompañadas de un descenso en la temperatura, por lo que se recomienda a la población continuar consultando los avisos actualizados."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-13T19:00:14+00:00",
-      "fbPostId": "1702980446226659_122103696849576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1214-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
