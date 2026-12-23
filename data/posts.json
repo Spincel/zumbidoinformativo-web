@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-23T01:41:10+00:00"
+    "updatedAt": "2026-12-23T02:02:09+00:00"
   },
   "posts": [
+    {
+      "id": 1916,
+      "slug": "gobierno-de-nayarit-confirma-gestiones-internacionales-sobre-ney-1916",
+      "title": "Gobierno de Nayarit confirma gestiones internacionales sobre Ney González y la FGR pide 15 años contra Roberto Sandoval",
+      "lead": "Al abordar el caso de Ney González, prófugo de la justicia desde 2022, el gobernador Miguel Ángel Navarro Quintero reiteró que las fiscalías mantienen contacto con autoridades de Canadá y Reino Unido, países en donde...",
+      "paragraphs": [
+        "Al abordar el caso de Ney González, prófugo de la justicia desde 2022, el gobernador Miguel Ángel Navarro Quintero reiteró que las fiscalías mantienen contacto con autoridades de Canadá y Reino Unido, países en donde se esconde él y uno de sus cómplices.",
+        "Por otra parte, la Fiscalía General de la República (FGR) solicitó una pena de 15 años de prisión para el exgobernador Roberto Sandoval por el posible delito de operaciones con recursos de procedencia ilícita, y se advierte que faltarían más carpetas de investigación por abrirle."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-23T02:02:09+00:00",
+      "fbPostId": "1702980446226659_122110024215576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1916-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1915,
       "slug": "en-nayarit-nace-el-bloque-amplio-opositor-1915",
@@ -4481,38 +4501,6 @@
         {
           "type": "image",
           "url": "/media/post-1214-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1213,
-      "slug": "invitan-a-vivir-la-temporada-navidena-en-plaza-cigarrera-1213",
-      "title": "Invitan a vivir la temporada navideña en Plaza Cigarrera",
-      "lead": "Plaza Cigarrera dio inicio a las festividades decembrinas con la instalación de su tradicional árbol navideño, diseñado en colaboración con ZM Home Collection y los locatarios del establecimiento.",
-      "paragraphs": [
-        "Plaza Cigarrera dio inicio a las festividades decembrinas con la instalación de su tradicional árbol navideño, diseñado en colaboración con ZM Home Collection y los locatarios del establecimiento.",
-        "El espacio se encuentra abierto para recibir a niñas, niños y adultos durante toda la temporada, ofreciendo un escenario para la convivencia familiar y la toma de fotografías."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-13T18:39:19+00:00",
-      "fbPostId": "1702980446226659_122103677037576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1213-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1213-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1213-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1213-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
