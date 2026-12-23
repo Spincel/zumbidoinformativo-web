@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-23T02:23:15+00:00"
+    "updatedAt": "2026-12-23T02:44:10+00:00"
   },
   "posts": [
+    {
+      "id": 1924,
+      "slug": "nevada-inesperada-paraliza-seattle-y-deja-a-miles-sin-electricid-1924",
+      "title": "Nevada inesperada paraliza Seattle y deja a miles sin electricidad en pleno inicio de temporada navideña",
+      "lead": "Una inesperada nevada paralizó Seattle, complicó el tránsito y canceló cientos de vuelos, en un posible anticipo de los problemas que el sistema podría provocar en el resto del país durante la ajetreada semana de viaj...",
+      "paragraphs": [
+        "Una inesperada nevada paralizó Seattle, complicó el tránsito y canceló cientos de vuelos, en un posible anticipo de los problemas que el sistema podría provocar en el resto del país durante la ajetreada semana de viajes navideños. Unos 350 mil clientes seguían sin electricidad este lunes por la tarde y las compañías de servicios públicos no pudieron precisar cuándo se restablecerá el suministro.",
+        "Alrededor de 13 centímetros de nieve cayeron en la ciudad, dejando calles, vías y autopistas resbaladizas y desbordando las labores de retiro de hielo en el Aeropuerto Internacional Seattle-Tacoma, donde los pasajeros permanecen varados tras la cancelación de los vuelos del domingo. La tormenta dejó casi la cantidad de nieve de toda una temporada, que normalmente recibe unos 15 centímetros al año, mientras que las autoridades no reportan hasta el momento lesiones graves o muertes."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-23T02:44:10+00:00",
+      "fbPostId": "1702980446226659_122110030869576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1924-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1922,
       "slug": "detienen-a-dos-hombres-con-marihuana-y-ponchallantas-en-san-clem-1922",
@@ -4485,34 +4505,6 @@
         {
           "type": "image",
           "url": "/media/post-1218-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1215,
-      "slug": "retiran-delimitaciones-que-impedian-el-libre-transito-en-playa-v-1215",
-      "title": "Retiran delimitaciones que impedían el libre tránsito en playa Varadero, Nuevo Vallarta",
-      "lead": "Derivado de una denuncia ciudadana por restricciones al paso en la zona federal marítimo terrestre, se ordenó el retiro inmediato de las delimitaciones que impedían el libre tránsito en playa Varadero, ubicada en Nuev...",
-      "paragraphs": [
-        "Derivado de una denuncia ciudadana por restricciones al paso en la zona federal marítimo terrestre, se ordenó el retiro inmediato de las delimitaciones que impedían el libre tránsito en playa Varadero, ubicada en Nuevo Vallarta, Nayarit.",
-        "Asimismo, se informó a los responsables sobre las sanciones que podrían aplicarse en caso de persistir en estas prácticas, conforme a lo establecido en la Ley General de Bienes Nacionales."
-      ],
-      "category": "comunidad",
-      "publishedAt": "2026-12-13T19:21:17+00:00",
-      "fbPostId": "1702980446226659_122103716583576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1215-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1215-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1215-2.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
