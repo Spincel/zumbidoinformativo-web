@@ -4,9 +4,33 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-23T02:44:10+00:00"
+    "updatedAt": "2026-12-23T03:05:12+00:00"
   },
   "posts": [
+    {
+      "id": 1926,
+      "slug": "mototortillero-derrapa-en-crucero-de-santiago-ixcuintla-debido-a-1926",
+      "title": "Mototortillero derrapa en crucero de Santiago Ixcuintla debido a las condiciones del pavimento",
+      "lead": "Un motociclista que laboraba como repartidor de tortillas sufrió un derrape a causa del asfalto y los empedrados mojados por las condiciones climáticas en el crucero de Santiago Ixcuintla. Tras el accidente ocurrido m...",
+      "paragraphs": [
+        "Un motociclista que laboraba como repartidor de tortillas sufrió un derrape a causa del asfalto y los empedrados mojados por las condiciones climáticas en el crucero de Santiago Ixcuintla. Tras el accidente ocurrido mientras cumplía con su trabajo, el joven quedó tendido sobre la carretera con una posible fractura en la pierna izquierda.",
+        "El afectado recibió atención en el lugar y posteriormente fue trasladado a un hospital en el municipio de Santiago Ixcuintla para recibir la atención médica correspondiente."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-23T03:05:12+00:00",
+      "fbPostId": "1702980446226659_122110034211576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1926-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1926-1.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1924,
       "slug": "nevada-inesperada-paraliza-seattle-y-deja-a-miles-sin-electricid-1924",
@@ -4485,26 +4509,6 @@
         {
           "type": "image",
           "url": "/media/post-1222-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1218,
-      "slug": "fuerte-accidente-tipo-carambola-en-cruce-de-avenida-flores-magon-1218",
-      "title": "Fuerte accidente tipo carambola en cruce de avenida Flores Magón y Santa Teresita",
-      "lead": "Un fuerte accidente tipo carambola se registró en el cruce de la avenida Flores Magón y Santa Teresita, un percance presuntamente provocado por un conductor que se encontraba en estado de ebriedad.",
-      "paragraphs": [
-        "Un fuerte accidente tipo carambola se registró en el cruce de la avenida Flores Magón y Santa Teresita, un percance presuntamente provocado por un conductor que se encontraba en estado de ebriedad.",
-        "El choque múltiple involucró a varios automóviles particulares que sufrieron daños materiales considerables y quedaron a la orilla de la vialidad, mientras fragmentos de carrocería quedaron esparcidos sobre el pavimento y el tráfico continuó circulando con precaución por el carril contiguo."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-13T19:42:15+00:00",
-      "fbPostId": "1702980446226659_122103726609576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1218-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
