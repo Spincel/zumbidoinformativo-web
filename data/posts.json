@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-24T05:48:51+00:00"
+    "updatedAt": "2026-12-24T06:09:49+00:00"
   },
   "posts": [
+    {
+      "id": 1996,
+      "slug": "lluvia-no-impide-la-realizacion-de-la-posada-intergrupal-alica-2-1996",
+      "title": "Lluvia no impide la realización de la Posada Intergrupal Álica 2026",
+      "lead": "Ni los pronósticos meteorológicos ni el lodo del ruedo impidieron que 6 mil 380 asistentes disfrutaran de la Posada Intergrupal Álica 2026.",
+      "paragraphs": [
+        "Ni los pronósticos meteorológicos ni el lodo del ruedo impidieron que 6 mil 380 asistentes disfrutaran de la Posada Intergrupal Álica 2026.",
+        "A pesar de las condiciones climatológicas que amagaban con cancelar el evento, la celebración se llevó a cabo tras una decisión que desafió al mal tiempo."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-24T06:09:49+00:00",
+      "fbPostId": "1702980446226659_122110504725576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1996-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1993,
       "slug": "zumbido-sucesos-vinculan-a-proceso-a-exregidor-del-pan-y-a-otro-1993",
@@ -4442,37 +4462,6 @@
         {
           "type": "image",
           "url": "/media/post-1249-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1246,
-      "slug": "instalan-arbol-navideno-en-boca-de-camichin-1246",
-      "title": "Instalan árbol navideño en Boca de Camichín",
-      "lead": "El establecimiento Juan El Pescador, ubicado en Boca de Camichín, colocó un árbol navideño para que sus clientes disfruten de la decoración durante la temporada decembrina.",
-      "paragraphs": [
-        "El establecimiento Juan El Pescador, ubicado en Boca de Camichín, colocó un árbol navideño para que sus clientes disfruten de la decoración durante la temporada decembrina."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-14T14:55:59+00:00",
-      "fbPostId": "1702980446226659_122104579053576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1246-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1246-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1246-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1246-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
