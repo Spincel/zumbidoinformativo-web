@@ -4,9 +4,33 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-24T05:27:50+00:00"
+    "updatedAt": "2026-12-24T05:48:51+00:00"
   },
   "posts": [
+    {
+      "id": 1993,
+      "slug": "zumbido-sucesos-vinculan-a-proceso-a-exregidor-del-pan-y-a-otro-1993",
+      "title": "🚨 Zumbido Sucesos: Vinculan a proceso a exregidor del PAN y a otro implicado por presunto desvío en ejido El Rincón",
+      "lead": "La Fiscalía General de Nayarit informó que Rodolfo “N”, conocido como “Cachetes” Santillán y exregidor del PAN, junto con Fernando “N”, fueron vinculados a proceso por su probable responsabilidad en el delito de admin...",
+      "paragraphs": [
+        "La Fiscalía General de Nayarit informó que Rodolfo “N”, conocido como “Cachetes” Santillán y exregidor del PAN, junto con Fernando “N”, fueron vinculados a proceso por su probable responsabilidad en el delito de administración fraudulenta en agravio del ejido El Rincón, en el municipio de Tepic. Según la institución, durante su gestión en el comisariado ejidal habrían realizado un manejo indebido de recursos por indemnizaciones de la CFE, lo que generó un presunto daño patrimonial superior a los 409 mil pesos.",
+        "Por su parte, personas cercanas al exregidor sostienen que no hubo apropiación de dinero, sino una suspensión en la distribución debido a que la indemnización de más de 1.2 millones de pesos abarcaba terrenos de uso común y propiedades de posesionarios con avalúos distintos por estar a bordo de carretera, requiriendo definir legalmente los montos para cada beneficiario. La defensa argumenta que se trata de un recurso pendiente y no de un desfalco, y cuestionó que se les haya negado enfrentar el proceso en libertad, por lo que ambos imputados permanecerán en prisión preventiva justificada durante los dos meses fijados para la investigación complementaria, bajo el principio de presunción de inocencia."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-24T05:48:51+00:00",
+      "fbPostId": "1702980446226659_122110500819576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1993-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1993-1.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1991,
       "slug": "puerto-vallarta-registra-doble-arribo-de-cruceros-en-vispera-de-1991",
@@ -4449,38 +4473,6 @@
         {
           "type": "image",
           "url": "/media/post-1246-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1245,
-      "slug": "masa-de-aire-polar-del-frente-frio-12-provocara-temperaturas-de-1245",
-      "title": "Masa de aire polar del Frente Frío 12 provocará temperaturas de hasta -10°C en el norte y noroeste de México",
-      "lead": "La masa de aire polar asociada al Frente Frío 12 generará condiciones de ambiente frío a helado durante esta noche y las primeras horas del 14 de diciembre en el norte y noroeste del territorio nacional. Las regiones...",
-      "paragraphs": [
-        "La masa de aire polar asociada al Frente Frío 12 generará condiciones de ambiente frío a helado durante esta noche y las primeras horas del 14 de diciembre en el norte y noroeste del territorio nacional. Las regiones más afectadas serán el norte de Sonora, Chihuahua, Durango y el norte de Coahuila, donde se estiman temperaturas mínimas de entre 5 y -5 grados Celsius, con posibilidad de registrar hasta -10 grados Celsius en zonas rurales y montañosas.",
-        "Asimismo, se pronostican valores mínimos de entre 5 y 10 grados Celsius para Baja California, el resto de Sonora, el norte y centro de Baja California Sur, el norte y centro de Sinaloa, Zacatecas, el resto de Coahuila, el norte de Nuevo León, el norte de San Luis Potosí y Aguascalientes, mientras que en el resto del país no se espera un descenso térmico significativo."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-14T14:55:46+00:00",
-      "fbPostId": "1702980446226659_122104578255576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1245-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1245-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1245-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1245-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
