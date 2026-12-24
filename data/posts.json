@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-24T06:09:49+00:00"
+    "updatedAt": "2026-12-24T06:30:56+00:00"
   },
   "posts": [
+    {
+      "id": 1997,
+      "slug": "invitan-a-exhibicion-de-binomios-caninos-de-la-marina-en-plaza-g-1997",
+      "title": "Invitan a exhibición de binomios caninos de la Marina en Plaza Galerías Vallarta",
+      "lead": "La Décima Segunda Zona Naval de la Secretaría de Marina invita a las familias de Puerto Vallarta y Bahía de Banderas a una exhibición especial de sus binomios caninos, programada para este miércoles 23 de diciembre de...",
+      "paragraphs": [
+        "La Décima Segunda Zona Naval de la Secretaría de Marina invita a las familias de Puerto Vallarta y Bahía de Banderas a una exhibición especial de sus binomios caninos, programada para este miércoles 23 de diciembre de 2026 a las 5:00 de la tarde en la Plaza Galerías Vallarta.",
+        "El evento tiene como propósito que los asistentes conozcan de cerca el trabajo, la disciplina y la labor que realizan estos ejemplares junto con el personal naval, fortaleciendo así la proximidad social con la ciudadanía durante la temporada vacacional."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-24T06:30:56+00:00",
+      "fbPostId": "1702980446226659_122110509177576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1997-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1997-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1997-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-1997-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1996,
       "slug": "lluvia-no-impide-la-realizacion-de-la-posada-intergrupal-alica-2-1996",
@@ -4442,26 +4474,6 @@
         {
           "type": "image",
           "url": "/media/post-1258-2.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1249,
-      "slug": "aseguran-tractocamion-con-casi-media-tonelada-de-metanfetamina-e-1249",
-      "title": "Aseguran tractocamión con casi media tonelada de metanfetamina en Elota, Sinaloa",
-      "lead": "Autoridades federales realizaron un importante decomiso este sábado 12 de diciembre en el municipio de Elota, Sinaloa, tras localizar un tractocamión que transportaba cerca de 480 kilogramos de una sustancia con carac...",
-      "paragraphs": [
-        "Autoridades federales realizaron un importante decomiso este sábado 12 de diciembre en el municipio de Elota, Sinaloa, tras localizar un tractocamión que transportaba cerca de 480 kilogramos de una sustancia con características similares a la metanfetamina. La Secretaría de Seguridad y Protección Ciudadana (SSPC) informó que elementos navales que realizaban recorridos de vigilancia en el ejido Culiacán detectaron la unidad, la cual obstruía el paso.",
-        "Al percatarse de la presencia de las autoridades, los dos ocupantes del vehículo abandonaron el sitio y escaparon. Durante la inspección a la caja del tractocamión, los elementos aseguraron 478 paquetes con la sustancia presuntamente ilícita. La dependencia federal estimó que este golpe representa una afectación económica de aproximadamente 3.04 millones de dólares para la delincuencia, mientras que el vehículo y la carga quedaron a disposición de las autoridades para las investigaciones correspondientes."
-      ],
-      "category": "deportes",
-      "publishedAt": "2026-12-14T14:56:07+00:00",
-      "fbPostId": "1702980446226659_122104579413576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1249-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
