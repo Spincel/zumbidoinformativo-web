@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-24T06:30:56+00:00"
+    "updatedAt": "2026-12-24T06:51:49+00:00"
   },
   "posts": [
+    {
+      "id": 2001,
+      "slug": "cristiano-ronaldo-gana-la-supercopa-de-arabia-saudi-y-llega-a-99-2001",
+      "title": "Cristiano Ronaldo gana la Supercopa de Arabia Saudí y llega a 992 goles",
+      "lead": "El delantero portugués Cristiano Ronaldo levantó la Supercopa de Arabia Saudí tras imponerse en la final con el Al Nassr. Con un gol anotado en el encuentro decisivo, el atacante llegó a 992 anotaciones oficiales en s...",
+      "paragraphs": [
+        "El delantero portugués Cristiano Ronaldo levantó la Supercopa de Arabia Saudí tras imponerse en la final con el Al Nassr. Con un gol anotado en el encuentro decisivo, el atacante llegó a 992 anotaciones oficiales en su carrera.",
+        "Este triunfo representa su tercer campeonato con el conjunto saudí, acercándolo cada vez más a la histórica barrera de los 1,000 goles.",
+        "¿Cuál es tu análisis tras este resultado? Déjalo en los comentarios."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-24T06:51:49+00:00",
+      "fbPostId": "1702980446226659_122110513269576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-2001-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1997,
       "slug": "invitan-a-exhibicion-de-binomios-caninos-de-la-marina-en-plaza-g-1997",
@@ -4446,34 +4467,6 @@
         {
           "type": "image",
           "url": "/media/post-1260-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1258,
-      "slug": "cruz-azul-se-corona-bicampeon-al-vencer-a-chivas-1258",
-      "title": "Cruz Azul se corona bicampeón al vencer a Chivas",
-      "lead": "Cruz Azul se convirtió esta noche en bicampeón del torneo tras dejar en el campo al conjunto de las Chivas.",
-      "paragraphs": [
-        "Cruz Azul se convirtió esta noche en bicampeón del torneo tras dejar en el campo al conjunto de las Chivas.",
-        "Con este resultado, la Máquina consumó el campeonato en una definición donde superó al Rebaño Sagrado."
-      ],
-      "category": "deportes",
-      "publishedAt": "2026-12-14T14:56:22+00:00",
-      "fbPostId": "1702980446226659_122104580151576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1258-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1258-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1258-2.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
