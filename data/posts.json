@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-23T16:50:21+00:00"
+    "updatedAt": "2026-12-24T05:27:50+00:00"
   },
   "posts": [
+    {
+      "id": 1991,
+      "slug": "puerto-vallarta-registra-doble-arribo-de-cruceros-en-vispera-de-1991",
+      "title": "Puerto Vallarta registra doble arribo de cruceros en víspera de Nochebuena",
+      "lead": "Este miércoles 23 de diciembre, la terminal marítima de Puerto Vallarta tiene programado un doble arribo de cruceros conformado por el Discovery Princess, con horario de 5:15 AM a 4:00 PM, y el Norwegian Star, de 6:45...",
+      "paragraphs": [
+        "Este miércoles 23 de diciembre, la terminal marítima de Puerto Vallarta tiene programado un doble arribo de cruceros conformado por el Discovery Princess, con horario de 5:15 AM a 4:00 PM, y el Norwegian Star, de 6:45 AM a 3:00 PM, de acuerdo con el calendario de ASIPONA Vallarta.",
+        "Debido a que ambas embarcaciones transportan a miles de pasajeros, se prevé una alta concentración de visitantes en la terminal, el Malecón y la Zona Hotelera, así como un incremento en la movilidad durante la tarde previo al reembarque de los turistas antes de las 3:00 y 4:00 PM."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-24T05:27:49+00:00",
+      "fbPostId": "1702980446226659_122110496733576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1991-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 1983,
       "slug": "nota-informativa-1983",
@@ -4461,38 +4481,6 @@
         {
           "type": "image",
           "url": "/media/post-1245-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1242,
-      "slug": "zumbido-noticias-mantiene-marisol-contreras-recorridos-por-comun-1242",
-      "title": "📰 Zumbido Noticias: Mantiene Marisol Contreras recorridos por comunidades de Santiago Ixcuintla",
-      "lead": "La diputada local Marisol Contreras continúa con sus visitas a cada rincón de Santiago Ixcuintla para llevar el mensaje de defensa de la transformación y la soberanía, además de escuchar de viva voz las necesidades de...",
-      "paragraphs": [
-        "La diputada local Marisol Contreras continúa con sus visitas a cada rincón de Santiago Ixcuintla para llevar el mensaje de defensa de la transformación y la soberanía, además de escuchar de viva voz las necesidades de los habitantes en cada ejido y comunidad del municipio.",
-        "En su carácter de aspirante a coordinar los trabajos de defensa de la transformación y soberanía en la demarcación, la originaria de Estación Yago ha encabezado encuentros informativos en la región de las haciendas, Yago, La Presa, Villa Hidalgo, la cabecera municipal y diversas localidades, donde dialoga con ciudadanos, representantes comunitarios y liderazgos. Durante las reuniones aborda temas de organización del movimiento, la importancia de la unidad y la atención a las inquietudes familiares, reiterando su compromiso con el contacto directo y los principios del movimiento, mientras entre sus simpatizantes resuena la consigna ¡En Santiago es tiempo de mujeres!"
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-14T03:10:50+00:00",
-      "fbPostId": "1702980446226659_122104005789576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1242-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1242-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1242-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1242-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
