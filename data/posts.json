@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-24T06:51:49+00:00"
+    "updatedAt": "2026-12-24T07:12:49+00:00"
   },
   "posts": [
+    {
+      "id": 2002,
+      "slug": "piden-extremar-precauciones-ante-baches-en-la-avenida-amado-nerv-2002",
+      "title": "Piden extremar precauciones ante baches en la avenida Amado Nervo de Santiago Ixcuintla",
+      "lead": "Automovilistas y motociclistas que transitan por el municipio de Santiago Ixcuintla reportan severas afectaciones en la carpeta asfáltica de la avenida Amado Nervo, específicamente en su esquina con la calle Luis Figu...",
+      "paragraphs": [
+        "Automovilistas y motociclistas que transitan por el municipio de Santiago Ixcuintla reportan severas afectaciones en la carpeta asfáltica de la avenida Amado Nervo, específicamente en su esquina con la calle Luis Figueroa. En el lugar se observan múltiples baches de consideración y de gran profundidad, los cuales presentan acumulaciones de agua que dificultan el paso vehicular.",
+        "Debido a estas condiciones, tanto automovilistas particulares como operadores de taxis y motocicletas deben maniobrar con precaución para evitar daños en sus unidades al circular por la zona, donde también se encuentran instalados reductores de velocidad metálicos."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-24T07:12:49+00:00",
+      "fbPostId": "1702980446226659_122110516527576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-2002-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 2001,
       "slug": "cristiano-ronaldo-gana-la-supercopa-de-arabia-saudi-y-llega-a-99-2001",
@@ -4434,39 +4454,6 @@
         {
           "type": "image",
           "url": "/media/post-1261-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1260,
-      "slug": "oscar-alexis-tolentino-gana-automovil-en-la-inauguracion-de-carn-1260",
-      "title": "Óscar Alexis Tolentino gana automóvil en la inauguración de Carnes Selectas Nayarit en Mazatlán",
-      "lead": "📣 La Audiencia Zumba",
-      "paragraphs": [
-        "📣 La Audiencia Zumba",
-        "Durante la gran apertura de la quinta sucursal de Carnes Selectas Nayarit en Mazatlán —que representa la unidad número 28 de la empresa, ubicada en la calle Aquiles Serdán #1216 Sur, esquina con Mariano Escobedo en la colonia Centro—, Óscar Alexis Tolentino resultó ganador de un automóvil último modelo con el boleto #1016.",
-        "El ganador, originario de la colonia Villas del Sol e hijo del conocido \"Profe Tole\" de la UAS, obtuvo su premio durante el cierre de la celebración realizada este domingo 13 de diciembre, evento que contó con música en vivo, promociones especiales y una alta participación de las familias mazatlecas."
-      ],
-      "category": "comunidad",
-      "publishedAt": "2026-12-14T14:56:53+00:00",
-      "fbPostId": "1702980446226659_122104581111576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1260-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1260-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1260-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1260-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
