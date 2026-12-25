@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-24T07:33:49+00:00"
+    "updatedAt": "2026-12-25T22:04:54+00:00"
   },
   "posts": [
+    {
+      "id": 2072,
+      "slug": "adahan-casas-es-nombrado-coordinador-de-la-4t-en-tepic-2072",
+      "title": "Adahán Casas es nombrado coordinador de la 4T en Tepic",
+      "lead": "El Comité Ejecutivo Nacional (CEN) de Morena y la Comisión Nacional de Elecciones emitieron un comunicado oficial para dar a conocer el nombramiento del diputado Adahán Casas como coordinador de la 4T en Tepic.",
+      "paragraphs": [
+        "El Comité Ejecutivo Nacional (CEN) de Morena y la Comisión Nacional de Elecciones emitieron un comunicado oficial para dar a conocer el nombramiento del diputado Adahán Casas como coordinador de la 4T en Tepic.",
+        "La designación forma parte del proceso de definición de las coordinaciones municipales de los Comités de Defensa de la Transformación y la Soberanía Nacional en el estado de Nayarit."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-25T22:04:54+00:00",
+      "fbPostId": "1702980446226659_122111108577576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-2072-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 2005,
       "slug": "avanza-masa-de-aire-frio-del-frente-frio-14-en-el-pais-y-nayarit-2005",
@@ -4423,37 +4443,6 @@
         {
           "type": "image",
           "url": "/media/post-1268-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1262,
-      "slug": "arcano-regresa-a-nayarit-con-concierto-en-el-teatro-del-pueblo-1262",
-      "title": "Arcano regresa a Nayarit con concierto en el Teatro del Pueblo",
-      "lead": "El grupo Arcano se presentó en su tierra natal con un concierto en el Teatro del Pueblo Alí Chumacero, ubicado en la ciudad de Tepic. Durante el evento, los hermanos Erika, Vick y Sara Victoria del Real combinaron ins...",
-      "paragraphs": [
-        "El grupo Arcano se presentó en su tierra natal con un concierto en el Teatro del Pueblo Alí Chumacero, ubicado en la ciudad de Tepic. Durante el evento, los hermanos Erika, Vick y Sara Victoria del Real combinaron instrumentos como violines, violonchelo, piano y sintetizadores, como parte de las actividades de su gira nacional."
-      ],
-      "category": "cultura",
-      "publishedAt": "2026-12-14T14:57:11+00:00",
-      "fbPostId": "1702980446226659_122104581981576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1262-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1262-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1262-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1262-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
