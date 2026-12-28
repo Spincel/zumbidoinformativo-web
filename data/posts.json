@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-28T20:12:53+00:00"
+    "updatedAt": "2026-12-28T20:33:49+00:00"
   },
   "posts": [
+    {
+      "id": 2077,
+      "slug": "zumbido-sucesos-nina-de-10-anos-pierde-la-vida-en-el-rio-de-vill-2077",
+      "title": "🚨 Zumbido Sucesos: Niña de 10 años pierde la vida en el río de Villa Hidalgo durante Navidad",
+      "lead": "Una tragedia enlutó este viernes de Navidad a una familia nayarita que había regresado a su tierra para pasar las fiestas decembrinas, luego de que una niña de apenas 10 años de edad perdiera la vida en el río que pas...",
+      "paragraphs": [
+        "Una tragedia enlutó este viernes de Navidad a una familia nayarita que había regresado a su tierra para pasar las fiestas decembrinas, luego de que una niña de apenas 10 años de edad perdiera la vida en el río que pasa por las inmediaciones de la comunidad de Villa Hidalgo, en el municipio de Santiago Ixcuintla. La alerta se difundió alrededor del mediodía tras informarse sobre una menor en riesgo en el afluente, confirmándose poco después su lamentable fallecimiento.",
+        "La familia era originaria de Villa Hidalgo y radicaría en Tijuana, Baja California, desde donde viajó para pasar las vacaciones navideñas; la menor fallecida era la mayor de tres hermanos. El accidente ocurrió momentos después de que arribaran a la zona del río, mientras algunos integrantes regresaban por más familiares. Elementos de la Policía Municipal y personal de la Fiscalía acudieron al sitio para realizar las diligencias correspondientes, mientras que la identidad de la pequeña se mantiene en reserva en respeto a sus seres queridos."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-28T20:33:49+00:00",
+      "fbPostId": "1702980446226659_122112025269576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-2077-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 2076,
       "slug": "phoenix-amanece-con-sorpresiva-caida-de-nieve-2076",
@@ -4430,38 +4450,6 @@
         {
           "type": "image",
           "url": "/media/post-1285-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1284,
-      "slug": "seguridad-en-territorio-y-coordinacion-institucional-son-priorid-1284",
-      "title": "Seguridad en territorio y coordinación institucional son prioridad en Nayarit: MANQ",
-      "lead": "El gobernador del estado, Miguel Ángel Navarro Quintero, destacó que en materia de seguridad no hay espacio para bajar la guardia, por lo que todas las instituciones deben mantenerse presentes en territorio, conocer d...",
-      "paragraphs": [
-        "El gobernador del estado, Miguel Ángel Navarro Quintero, destacó que en materia de seguridad no hay espacio para bajar la guardia, por lo que todas las instituciones deben mantenerse presentes en territorio, conocer de cerca las condiciones de cada municipio y actuar de manera oportuna.",
-        "Durante la Mesa Estatal de Construcción de la Paz y la Seguridad, señaló que el intercambio de información y el análisis permanente de las condiciones de cada región permiten tomar decisiones y coordinar las acciones correspondientes entre las distintas autoridades, reiterando que la seguridad exige atención y vigilancia las 24 horas del día para preservar la paz de las familias nayaritas."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-15T02:49:24+00:00",
-      "fbPostId": "1702980446226659_122105117319576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1284-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1284-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1284-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1284-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
