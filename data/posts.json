@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-28T17:19:59+00:00"
+    "updatedAt": "2026-12-28T17:33:10+00:00"
   },
   "posts": [
     {
@@ -23,27 +23,6 @@
         {
           "type": "image",
           "url": "/media/post-2072-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 2035,
-      "slug": "saturan-calles-del-centro-de-santiago-ixcuintla-por-compras-navi-2035",
-      "title": "Saturan calles del centro de Santiago Ixcuintla por compras navideñas",
-      "lead": "📰 Zumbido Noticias",
-      "paragraphs": [
-        "📰 Zumbido Noticias",
-        "En Santiago Ixcuintla, las calles del Centro continúan saturadas debido a la movilización de la ciudadanía en víspera de Navidad.",
-        "La población realiza las últimas compras con motivo de la celebración de la Noche Buena."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-28T17:19:59+00:00",
-      "fbPostId": "1702980446226659_122111964195576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-2035-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4444,6 +4423,26 @@
         {
           "type": "image",
           "url": "/media/post-1269-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 1268,
+      "slug": "hombre-ebrio-resulta-lesionado-tras-ser-arrollado-por-el-tren-en-1268",
+      "title": "Hombre ebrio resulta lesionado tras ser arrollado por el tren en Tepic",
+      "lead": "Un hombre en aparente estado de ebriedad fue atropellado por una locomotora mientras se encontraba sobre las vías del tren, en la colonia Dos de Agosto de Tepic, Nayarit. El incidente movilizó a unidades de emergencia...",
+      "paragraphs": [
+        "Un hombre en aparente estado de ebriedad fue atropellado por una locomotora mientras se encontraba sobre las vías del tren, en la colonia Dos de Agosto de Tepic, Nayarit. El incidente movilizó a unidades de emergencia y corporaciones de seguridad locales y estatales.",
+        "Elementos policiales y paramédicos acudieron al lugar del reporte para atender a la persona lesionada, quien presentaba heridas en la cabeza tras el impacto. Posteriormente, los servicios de emergencia procedieron al traslado del herido a un hospital de la zona para su atención médica."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-14T14:57:19+00:00",
+      "fbPostId": "1702980446226659_122104582245576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-1268-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
