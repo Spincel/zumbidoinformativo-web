@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-28T19:09:49+00:00"
+    "updatedAt": "2026-12-28T19:30:49+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,26 @@
         {
           "type": "image",
           "url": "/media/post-2072-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 2033,
+      "slug": "dif-nayarit-destaca-acciones-sociales-y-deportivas-en-febrero-de-2033",
+      "title": "DIF Nayarit destaca acciones sociales y deportivas en febrero de 2026",
+      "lead": "El Sistema DIF Nayarit presentó un recuento de las principales acciones realizadas durante febrero de 2026 en beneficio de las familias de la entidad. Entre las actividades destacadas se encuentran el respaldo a jóven...",
+      "paragraphs": [
+        "El Sistema DIF Nayarit presentó un recuento de las principales acciones realizadas durante febrero de 2026 en beneficio de las familias de la entidad. Entre las actividades destacadas se encuentran el respaldo a jóvenes deportistas que participaron en el torneo nacional de street soccer en San Luis Potosí, así como la inauguración del programa 'Carril Rosa' en la unidad deportiva estatal para promover la rehabilitación acuática y la salud de las mujeres.",
+        "Asimismo, el organismo llevó a cabo las Bodas Colectivas 2026, donde 126 parejas de diversos puntos del estado formalizaron su unión civil en un evento encabezado por autoridades estatales. Estas iniciativas forman parte de las políticas implementadas por el gobierno de Nayarit y el DIF estatal para fortalecer el bienestar social y la atención integral de la población."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-28T19:30:49+00:00",
+      "fbPostId": "1702980446226659_122111996115576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-2033-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4434,25 +4454,6 @@
         {
           "type": "image",
           "url": "/media/post-1281-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1277,
-      "slug": "podrian-cambiar-las-condiciones-meteorologicas-en-nayarit-1277",
-      "title": "Podrían cambiar las condiciones meteorológicas en Nayarit",
-      "lead": "Las condiciones meteorológicas podrían cambiar hacia finales de esta semana en el estado de Nayarit.",
-      "paragraphs": [
-        "Las condiciones meteorológicas podrían cambiar hacia finales de esta semana en el estado de Nayarit."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-15T03:34:41+00:00",
-      "fbPostId": "1702980446226659_122105141775576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1277-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
