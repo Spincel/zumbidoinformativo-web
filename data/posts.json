@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-28T18:06:49+00:00"
+    "updatedAt": "2026-12-28T18:27:49+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,26 @@
         {
           "type": "image",
           "url": "/media/post-2072-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 2026,
+      "slug": "llaman-a-evitar-conducir-bajo-los-efectos-del-alcohol-2026",
+      "title": "Llaman a evitar conducir bajo los efectos del alcohol",
+      "lead": "Ante el consumo de bebidas alcohólicas, se hace un llamado a evitar conducir para prevenir poner en peligro la vida propia y la de los demás.",
+      "paragraphs": [
+        "Ante el consumo de bebidas alcohólicas, se hace un llamado a evitar conducir para prevenir poner en peligro la vida propia y la de los demás.",
+        "Existen alternativas para regresar a casa de manera segura, como el uso de taxi, destacando que la prevención comienza con decisiones responsables."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-28T18:27:49+00:00",
+      "fbPostId": "1702980446226659_122111981517576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-2026-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4424,26 +4444,6 @@
         {
           "type": "image",
           "url": "/media/post-1274-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1273,
-      "slug": "salida-de-camino-y-volcadura-en-la-carretera-tepic-mazatlan-1273",
-      "title": "Salida de camino y volcadura en la carretera Tepic-Mazatlán",
-      "lead": "La mañana de este lunes 14 de diciembre de 2026, a las 7:38 a. m. hora del Pacífico, se registró un accidente en la carretera federal 15 libre, en el tramo Tepic–Mazatlán, específicamente en el kilómetro 19.",
-      "paragraphs": [
-        "La mañana de este lunes 14 de diciembre de 2026, a las 7:38 a. m. hora del Pacífico, se registró un accidente en la carretera federal 15 libre, en el tramo Tepic–Mazatlán, específicamente en el kilómetro 19.",
-        "El hecho consistió en la salida de camino y volcadura de un vehículo, el cual no invade la cinta asfáltica. Las autoridades ya se encuentran en el lugar y no se reportan personas lesionadas, por lo que se exhorta a los automovilistas a extremar precauciones, reducir la velocidad y respetar las indicaciones viales."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-15T02:48:49+00:00",
-      "fbPostId": "1702980446226659_122105116659576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1273-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
