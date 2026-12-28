@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-28T23:00:49+00:00"
+    "updatedAt": "2026-12-28T23:21:49+00:00"
   },
   "posts": [
+    {
+      "id": 2091,
+      "slug": "accidente-fatal-en-la-autopista-tepic-mazatlan-deja-una-persona-2091",
+      "title": "Accidente fatal en la autopista Tepic-Mazatlán deja una persona sin vida",
+      "lead": "Un accidente fatal registrado la mañana del sábado 26 de diciembre, a las 8:25 a. m. hora de Tepic, dejó como saldo una persona sin vida en la autopista federal 15D Tepic–Mazatlán, específicamente en el kilómetro 107...",
+      "paragraphs": [
+        "Un accidente fatal registrado la mañana del sábado 26 de diciembre, a las 8:25 a. m. hora de Tepic, dejó como saldo una persona sin vida en la autopista federal 15D Tepic–Mazatlán, específicamente en el kilómetro 107 del tramo que comprende Rosamorada y Acaponeta.",
+        "Ante el percance, se hizo un llamado a los automovilistas a extremar precauciones al circular por la zona y a reducir la velocidad."
+      ],
+      "category": "suceso",
+      "publishedAt": "2026-12-28T23:21:49+00:00",
+      "fbPostId": "1702980446226659_122112068319576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-2091-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 2088,
       "slug": "piden-modernizacion-vial-y-semaforizacion-inteligente-en-bahia-d-2088",
@@ -4439,26 +4459,6 @@
         {
           "type": "image",
           "url": "/media/post-1302-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1301,
-      "slug": "anuncian-entrega-del-premio-estatal-de-ciencia-y-tecnologia-en-n-1301",
-      "title": "Anuncian entrega del Premio Estatal de Ciencia y Tecnología en Nayarit",
-      "lead": "El H. Congreso del Estado de Nayarit será sede de la ceremonia de entrega del Premio Estatal de Ciencia y Tecnología \"Medalla Nayarit a la Investigación Científica y Tecnológica 2025 y 2026\".",
-      "paragraphs": [
-        "El H. Congreso del Estado de Nayarit será sede de la ceremonia de entrega del Premio Estatal de Ciencia y Tecnología \"Medalla Nayarit a la Investigación Científica y Tecnológica 2025 y 2026\".",
-        "El evento tiene como objetivo reconocer las aportaciones destacadas a la investigación científica y tecnológica en la entidad, contando con transmisión abierta para el seguimiento de la ciudadanía."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-14T18:34:34+00:00",
-      "fbPostId": "1702980446226659_122104783185576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1301-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
