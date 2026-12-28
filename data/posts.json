@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-28T20:54:49+00:00"
+    "updatedAt": "2026-12-28T21:15:55+00:00"
   },
   "posts": [
+    {
+      "id": 2082,
+      "slug": "cocos-reyes-tradicion-viva-en-las-calles-de-santiago-ixcuintla-2082",
+      "title": "Cocos Reyes: Tradición viva en las calles de Santiago Ixcuintla",
+      "lead": "Los tradicionales cocos helados de Cocos Reyes forman parte de la identidad de Santiago Ixcuintla, preparados por las manos expertas del coquero más antiguo que permanece activo en las calles del municipio.",
+      "paragraphs": [
+        "Los tradicionales cocos helados de Cocos Reyes forman parte de la identidad de Santiago Ixcuintla, preparados por las manos expertas del coquero más antiguo que permanece activo en las calles del municipio.",
+        "Esta emblemática pareja y su recorrido cotidiano representan una arraigada tradición para los habitantes de la demarcación nayarita."
+      ],
+      "category": "cultura",
+      "publishedAt": "2026-12-28T21:15:55+00:00",
+      "fbPostId": "1702980446226659_122112036075576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-2082-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-2082-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-2082-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-2082-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 2078,
       "slug": "enrique-che-reyes-toma-el-mando-de-los-jaguares-de-nayarit-para-2078",
@@ -4430,26 +4462,6 @@
         {
           "type": "image",
           "url": "/media/post-1291-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1290,
-      "slug": "sube-a-61-la-cifra-de-muertos-y-121-heridos-tras-terremoto-en-el-1290",
-      "title": "Sube a 61 la cifra de muertos y 121 heridos tras terremoto en el noroeste de China",
-      "lead": "Un terremoto de magnitud 5.8 registrado durante la madrugada de este lunes, a las 05:13 horas tiempo local, en el condado de Huining, perteneciente a la ciudad de Baiyin en la provincia de Gansu, dejó un saldo de 61 p...",
-      "paragraphs": [
-        "Un terremoto de magnitud 5.8 registrado durante la madrugada de este lunes, a las 05:13 horas tiempo local, en el condado de Huining, perteneciente a la ciudad de Baiyin en la provincia de Gansu, dejó un saldo de 61 personas fallecidas y al menos 121 lesionadas. El movimiento telúrico ocurrió a una profundidad aproximada de 10 kilómetros, generando severas afectaciones en la región.",
-        "El reporte oficial detalla que 59 de las víctimas mortales y 116 de los heridos corresponden a la provincia de Gansu, en tanto que en la vecina región de Ningxia se confirmaron dos fallecidos y cinco lesionados. Las autoridades mantienen las labores de evaluación de daños y la atención a los afectados por el desastre natural."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-15T04:37:41+00:00",
-      "fbPostId": "1702980446226659_122105179197576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1290-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
