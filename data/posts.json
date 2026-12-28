@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-28T17:33:10+00:00"
+    "updatedAt": "2026-12-28T17:45:49+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,27 @@
         {
           "type": "image",
           "url": "/media/post-2072-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 2023,
+      "slug": "zumbido-deportes-dif-nayarit-impulsa-bienestar-salud-y-deporte-e-2023",
+      "title": "⚽ Zumbido Deportes: DIF Nayarit impulsa bienestar, salud y deporte en el estado",
+      "lead": "Durante el mes de febrero de 2026, el Sistema DIF Nayarit llevó a cabo diversas acciones destacadas en beneficio de las familias del estado. Entre las actividades resaltan el impulso y reconocimiento a jóvenes deporti...",
+      "paragraphs": [
+        "Durante el mes de febrero de 2026, el Sistema DIF Nayarit llevó a cabo diversas acciones destacadas en beneficio de las familias del estado. Entre las actividades resaltan el impulso y reconocimiento a jóvenes deportistas nayaritas tras su participación en torneos nacionales de fútbol street soccer, así como la celebración de bodas colectivas para formalizar la unión de numerosas parejas.",
+        "Asimismo, se promovieron iniciativas enfocadas en el bienestar y la salud pública, tales como la inauguración de espacios de rehabilitación acuática como el Carril Rosa en unidades deportivas y la entrega de apoyos para fortalecer la atención médica en la entidad.",
+        "¿Cuál es tu análisis tras este resultado? Déjalo en los comentarios."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-28T17:45:49+00:00",
+      "fbPostId": "1702980446226659_122111971599576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-2023-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4423,26 +4444,6 @@
         {
           "type": "image",
           "url": "/media/post-1269-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1268,
-      "slug": "hombre-ebrio-resulta-lesionado-tras-ser-arrollado-por-el-tren-en-1268",
-      "title": "Hombre ebrio resulta lesionado tras ser arrollado por el tren en Tepic",
-      "lead": "Un hombre en aparente estado de ebriedad fue atropellado por una locomotora mientras se encontraba sobre las vías del tren, en la colonia Dos de Agosto de Tepic, Nayarit. El incidente movilizó a unidades de emergencia...",
-      "paragraphs": [
-        "Un hombre en aparente estado de ebriedad fue atropellado por una locomotora mientras se encontraba sobre las vías del tren, en la colonia Dos de Agosto de Tepic, Nayarit. El incidente movilizó a unidades de emergencia y corporaciones de seguridad locales y estatales.",
-        "Elementos policiales y paramédicos acudieron al lugar del reporte para atender a la persona lesionada, quien presentaba heridas en la cabeza tras el impacto. Posteriormente, los servicios de emergencia procedieron al traslado del herido a un hospital de la zona para su atención médica."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-14T14:57:19+00:00",
-      "fbPostId": "1702980446226659_122104582245576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1268-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
