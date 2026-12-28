@@ -4,9 +4,30 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-28T21:57:49+00:00"
+    "updatedAt": "2026-12-28T22:18:49+00:00"
   },
   "posts": [
+    {
+      "id": 2086,
+      "slug": "alerta-claudia-sheinbaum-por-frio-intenso-ante-frente-frio-14-y-2086",
+      "title": "Alerta Claudia Sheinbaum por frío intenso ante frente frío 14 y tormenta invernal",
+      "lead": "La presidenta de México, Claudia Sheinbaum Pardo, alertó sobre el descenso de temperaturas previsto para esta noche y la madrugada del sábado, derivado del frente frío número 14 y la segunda tormenta invernal de la te...",
+      "paragraphs": [
+        "La presidenta de México, Claudia Sheinbaum Pardo, alertó sobre el descenso de temperaturas previsto para esta noche y la madrugada del sábado, derivado del frente frío número 14 y la segunda tormenta invernal de la temporada, condiciones que ocasionarán ambiente de frío a gélido y heladas en diversas entidades del norte y centro del país, además de lluvias fuertes en el sureste mexicano.",
+        "💡 Zumbido Consejos: Ante este pronóstico, la mandataria exhortó a la población a seguir las recomendaciones de Protección Civil, las cuales incluyen proteger a adultos mayores, niñas, niños y mascotas; evitar cruzar ríos y corrientes de agua; y abstenerse de utilizar anafres o estufas para calentar habitaciones debido al riesgo de intoxicación.",
+        "Guarda este consejo y compártelo con alguien a quien le pueda servir hoy."
+      ],
+      "category": "consejo",
+      "publishedAt": "2026-12-28T22:18:49+00:00",
+      "fbPostId": "1702980446226659_122112049413576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-2086-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 2085,
       "slug": "confirma-comision-nacional-de-elecciones-cinco-nuevos-registros-2085",
@@ -4449,26 +4470,6 @@
         {
           "type": "image",
           "url": "/media/post-1297-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1293,
-      "slug": "aseguran-motocicleta-con-reporte-de-robo-en-la-zona-centro-de-te-1293",
-      "title": "Aseguran motocicleta con reporte de robo en la zona centro de Tepic",
-      "lead": "Tepic, Nayarit; 13 de diciembre de 2026.- Durante un recorrido preventivo realizado en la zona centro de Tepic por la Base de Operaciones Interinstitucionales (B.O.I.) —conformada por la Secretaría de Seguridad y Prot...",
-      "paragraphs": [
-        "Tepic, Nayarit; 13 de diciembre de 2026.- Durante un recorrido preventivo realizado en la zona centro de Tepic por la Base de Operaciones Interinstitucionales (B.O.I.) —conformada por la Secretaría de Seguridad y Protección Ciudadana (SSPC), la Guardia Nacional y la Policía Municipal de Tepic—, elementos de seguridad atendieron un reporte sobre una motocicleta abandonada.",
-        "En el sitio, los agentes localizaron una unidad en color rojo con negro, sin placas de circulación y con daños en el área de encendido. Al verificar su número de serie en el departamento de robo de vehículos, se confirmó que contaba con reporte de robo vigentes, por lo que la motocicleta fue puesta a disposición de la autoridad competente."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-15T05:40:41+00:00",
-      "fbPostId": "1702980446226659_122105217885576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1293-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
