@@ -4,7 +4,7 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-28T18:48:53+00:00"
+    "updatedAt": "2026-12-28T19:09:49+00:00"
   },
   "posts": [
     {
@@ -23,6 +23,26 @@
         {
           "type": "image",
           "url": "/media/post-2072-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
+    {
+      "id": 2031,
+      "slug": "registran-baja-afluencia-en-clinica-del-imss-en-santiago-ixcuint-2031",
+      "title": "Registran baja afluencia en clínica del IMSS en Santiago Ixcuintla durante días festivos",
+      "lead": "Durante los días de fiestas, la unidad del IMSS en Santiago Ixcuintla ha registrado una ausencia total de pacientes, sin que se reporten personas enfermas o que acudan a recibir atención médica en este periodo vacacio...",
+      "paragraphs": [
+        "Durante los días de fiestas, la unidad del IMSS en Santiago Ixcuintla ha registrado una ausencia total de pacientes, sin que se reporten personas enfermas o que acudan a recibir atención médica en este periodo vacacional.",
+        "Un tema clave para el país. ¿Cuál es tu punto de vista?"
+      ],
+      "category": "nacional",
+      "publishedAt": "2026-12-28T19:09:49+00:00",
+      "fbPostId": "1702980446226659_122111992125576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-2031-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
@@ -4433,26 +4453,6 @@
         {
           "type": "image",
           "url": "/media/post-1277-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1276,
-      "slug": "cae-en-michoacan-cesar-n-alias-el-guero-loco-presunto-lider-crim-1276",
-      "title": "Cae en Michoacán César “N”, alias “El Güero Loco”, presunto líder criminal y buscado por el FBI",
-      "lead": "Elementos de la Secretaría de la Defensa Nacional (Sedena) detuvieron este domingo 13 de diciembre a César “N”, alias “El Güero Loco” o “J3”, señalado como presunto líder de la célula criminal “Los Calaveras”, vincula...",
-      "paragraphs": [
-        "Elementos de la Secretaría de la Defensa Nacional (Sedena) detuvieron este domingo 13 de diciembre a César “N”, alias “El Güero Loco” o “J3”, señalado como presunto líder de la célula criminal “Los Calaveras”, vinculada al Cártel Jalisco Nueva Generación (CJNG). La captura se logró en el municipio de Marcos Castellanos, Michoacán, tras una persecución que concluyó en un choque luego de que el sospechoso y su acompañante, identificado como Kevin Michel “N”, intentaran escapar a bordo de un vehículo tipo Racer al percatarse de la presencia militar.",
-        "Ambos ocupantes resultaron lesionados durante el impacto y fueron trasladados a un hospital de la región para recibir atención médica. Posteriormente, mediante labores de inteligencia e investigación, la Fiscalía General del Estado de Michoacán estableció la verdadera identidad de César “N”, quien presuntamente había proporcionado un nombre falso; registros oficiales lo señalan como presunto jefe de plaza en Tingüindín, Cotija y Tocumbo, además de contar con una búsqueda activa por parte del FBI."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-15T03:13:41+00:00",
-      "fbPostId": "1702980446226659_122105130165576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1276-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
