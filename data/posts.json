@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-28T22:39:48+00:00"
+    "updatedAt": "2026-12-28T23:00:49+00:00"
   },
   "posts": [
+    {
+      "id": 2088,
+      "slug": "piden-modernizacion-vial-y-semaforizacion-inteligente-en-bahia-d-2088",
+      "title": "Piden modernización vial y semaforización inteligente en Bahía de Banderas",
+      "lead": "Ante el crecimiento constante del municipio, surge la solicitud de que el presidente municipal, Héctor Santana, y las autoridades destinen inversión pública real mediante presupuesto asignado por el Ayuntamiento y el...",
+      "paragraphs": [
+        "Ante el crecimiento constante del municipio, surge la solicitud de que el presidente municipal, Héctor Santana, y las autoridades destinen inversión pública real mediante presupuesto asignado por el Ayuntamiento y el Gobierno Estatal dentro de los planes de obra pública y movilidad para dejar atrás los semáforos manuales.",
+        "Asimismo, se demanda la creación de un Centro de Gestión de Movilidad, planteado como un C4 o C5 Vial con una sala de monitoreo para que ingenieros de tránsito supervisen crucruceros críticos, ajusten tiempos ante embotellamientos, accidentes o horas pico, y eviten que los elementos de tránsito se expongan al sol y al tráfico."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-28T23:00:49+00:00",
+      "fbPostId": "1702980446226659_122112062691576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-2088-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 2087,
       "slug": "nayarit-registrara-bajas-temperaturas-este-sabado-por-masa-de-ai-2087",
@@ -4439,25 +4459,6 @@
         {
           "type": "image",
           "url": "/media/post-1301-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1298,
-      "slug": "fotografia-oficial-de-la-presidenta-claudia-sheinbaum-pardo-en-l-1298",
-      "title": "Fotografía oficial de la presidenta Claudia Sheinbaum Pardo en la Cumbre de Líderes del G20 2026",
-      "lead": "Miami, Florida, Estados Unidos.",
-      "paragraphs": [
-        "Miami, Florida, Estados Unidos."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-15T06:22:41+00:00",
-      "fbPostId": "1702980446226659_122105248335576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1298-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
