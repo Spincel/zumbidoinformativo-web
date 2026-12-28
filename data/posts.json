@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-28T22:18:49+00:00"
+    "updatedAt": "2026-12-28T22:39:48+00:00"
   },
   "posts": [
+    {
+      "id": 2087,
+      "slug": "nayarit-registrara-bajas-temperaturas-este-sabado-por-masa-de-ai-2087",
+      "title": "Nayarit registrará bajas temperaturas este sábado por masa de aire polar",
+      "lead": "Por tercer día consecutivo, una masa de aire polar mantendrá temperaturas frías a gélidas en gran parte del territorio mexicano. Para la madrugada y el amanecer de este sábado 26 de diciembre, el pronóstico meteorológ...",
+      "paragraphs": [
+        "Por tercer día consecutivo, una masa de aire polar mantendrá temperaturas frías a gélidas en gran parte del territorio mexicano. Para la madrugada y el amanecer de este sábado 26 de diciembre, el pronóstico meteorológico indica que Nayarit podría registrar temperaturas de entre 10 y 14°C en zonas costeras y de entre 1 y 10°C en algunas regiones serranas, mientras que en estados del norte del país el termómetro podría descender hasta los -5°C.",
+        "Ante estas condiciones, se recomienda a la población nayarita abrigarse adecuadamente y proteger de manera especial a niñas, niños, adultos mayores y mascotas."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-28T22:39:48+00:00",
+      "fbPostId": "1702980446226659_122112056025576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-2087-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 2086,
       "slug": "alerta-claudia-sheinbaum-por-frio-intenso-ante-frente-frio-14-y-2086",
@@ -4438,38 +4458,6 @@
         {
           "type": "image",
           "url": "/media/post-1298-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1297,
-      "slug": "alertan-por-presencia-de-enjambre-de-abejas-en-el-bordo-sur-de-t-1297",
-      "title": "Alertan por presencia de enjambre de abejas en el bordo sur de Tuxpan",
-      "lead": "El Gobierno Municipal de Tuxpan emitió un aviso preventivo debido a la presencia de un enjambre de abejas en el bordo sur, ubicado entre las calles Morelos y Fortuna. En el lugar, elementos de Protección Civil y Bombe...",
-      "paragraphs": [
-        "El Gobierno Municipal de Tuxpan emitió un aviso preventivo debido a la presencia de un enjambre de abejas en el bordo sur, ubicado entre las calles Morelos y Fortuna. En el lugar, elementos de Protección Civil y Bomberos, en coordinación con la Dirección de Seguridad Pública, llevan a cabo maniobras de atención para controlar el riesgo.",
-        "Por motivos de seguridad, las autoridades exhortaron a la ciudadanía a evitar transitar por la zona y a utilizar rutas alternas mientras concluyen los trabajos correspondientes."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-15T06:01:46+00:00",
-      "fbPostId": "1702980446226659_122105230911576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1297-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1297-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1297-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1297-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
