@@ -4,9 +4,37 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-28T21:15:55+00:00"
+    "updatedAt": "2026-12-28T21:36:55+00:00"
   },
   "posts": [
+    {
+      "id": 2083,
+      "slug": "cierran-circulacion-en-ambos-sentidos-de-la-carretera-libre-tepi-2083",
+      "title": "Cierran circulación en ambos sentidos de la carretera libre Tepic-Guadalajara",
+      "lead": "📰 Zumbido Noticias — Este 25 de diciembre de 2026, a las 6:27 de la tarde, se registró el cierre de circulación en ambos sentidos sobre la carretera libre Tepic-Guadalajara, a la altura de la gasolinera de Chapalilla.",
+      "paragraphs": [
+        "📰 Zumbido Noticias — Este 25 de diciembre de 2026, a las 6:27 de la tarde, se registró el cierre de circulación en ambos sentidos sobre la carretera libre Tepic-Guadalajara, a la altura de la gasolinera de Chapalilla.",
+        "Se exhorta a la ciudadanía a tomar las precauciones necesarias al transitar por esta vía ante la interrupción del paso vehicular."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-28T21:36:55+00:00",
+      "fbPostId": "1702980446226659_122112040485576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-2083-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-2083-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-2083-2.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 2082,
       "slug": "cocos-reyes-tradicion-viva-en-las-calles-de-santiago-ixcuintla-2082",
@@ -4442,26 +4470,6 @@
         {
           "type": "image",
           "url": "/media/post-1292-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1291,
-      "slug": "detienen-en-flagrancia-a-geovanny-n-por-narcomenudeo-en-nayarit-1291",
-      "title": "Detienen en flagrancia a Geovanny “N” por narcomenudeo en Nayarit",
-      "lead": "La Fiscalía General del Estado de Nayarit, a través de elementos de la Agencia de Investigación Criminal, detuvo en flagrancia a Geovanny “N” por su probable participación en el delito contra la salud en la modalidad...",
-      "paragraphs": [
-        "La Fiscalía General del Estado de Nayarit, a través de elementos de la Agencia de Investigación Criminal, detuvo en flagrancia a Geovanny “N” por su probable participación en el delito contra la salud en la modalidad de narcomenudeo con fines de venta. Durante la intervención se aseguraron diversas bolsas con una sustancia cristalina y granulada con características de la dr0g4 conocida como cristal, así como bolsas con vegetal verde y seco similar a la marihuana.",
-        "Asimismo, los agentes decomisaron dos pipas de cristal, 15 tarjetas de presentación con leyendas, dos teléfonos celulares y una bolsa tipo mochila. El detenido y los indicios quedaron a disposición del Ministerio Público para definir su situación jurídica. La dependencia estatal indicó que, de enero a la fecha, se ha detenido en flagrancia a un total de 1,895 personas por este delito."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-15T04:58:41+00:00",
-      "fbPostId": "1702980446226659_122105192577576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1291-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
