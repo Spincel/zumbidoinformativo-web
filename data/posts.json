@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-29T03:12:56+00:00"
+    "updatedAt": "2026-12-29T03:33:49+00:00"
   },
   "posts": [
+    {
+      "id": 2111,
+      "slug": "causa-indignacion-en-base-morenista-de-santiago-listado-de-coord-2111",
+      "title": "Causa indignación en base morenista de Santiago listado de coordinadores",
+      "lead": "La Comisión Nacional de Elecciones de Morena dio a conocer una nueva lista de designaciones municipales en Nayarit, lo que generó cuestionamientos y descontento entre la base morenista de Santiago Ixcuintla.",
+      "paragraphs": [
+        "La Comisión Nacional de Elecciones de Morena dio a conocer una nueva lista de designaciones municipales en Nayarit, lo que generó cuestionamientos y descontento entre la base morenista de Santiago Ixcuintla.",
+        "Las críticas se centran en la incorporación de perfiles provenientes de otras fuerzas políticas, como el coordinador designado en Santiago, quien en la elección pasada participó por Movimiento Ciudadano y hace seis años fue postulado por la alianza PRI-PAN, abriendo el debate sobre el reconocimiento a la trayectoria de los fundadores y militantes del movimiento."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-29T03:33:49+00:00",
+      "fbPostId": "1702980446226659_122112127923576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-2111-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 2109,
       "slug": "avanzan-los-trabajos-de-construccion-de-la-nueva-terminal-2-en-e-2109",
@@ -4432,38 +4452,6 @@
         {
           "type": "image",
           "url": "/media/post-1329-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1326,
-      "slug": "mantienen-operativos-de-vigilancia-en-zonas-serranas-de-nayarit-1326",
-      "title": "Mantienen operativos de vigilancia en zonas serranas de Nayarit",
-      "lead": "El Gobierno del Estado, a través de la Secretaría de Seguridad y Protección Ciudadana, mantiene operativos de vigilancia y prevención en las zonas serranas de Nayarit, mediante la Policía Estatal en coordinación con e...",
-      "paragraphs": [
-        "El Gobierno del Estado, a través de la Secretaría de Seguridad y Protección Ciudadana, mantiene operativos de vigilancia y prevención en las zonas serranas de Nayarit, mediante la Policía Estatal en coordinación con el Ejército Mexicano, la Secretaría de Marina y la Guardia Nacional.",
-        "Estas acciones tienen como objetivo fortalecer la presencia institucional, preservar el orden y brindar seguridad a las familias nayaritas, mediante recorridos y labores coordinadas en las distintas localidades."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-15T10:34:46+00:00",
-      "fbPostId": "1702980446226659_122105439147576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1326-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1326-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1326-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1326-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
