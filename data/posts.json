@@ -4,9 +4,38 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-29T02:30:49+00:00"
+    "updatedAt": "2026-12-29T02:51:53+00:00"
   },
   "posts": [
+    {
+      "id": 2106,
+      "slug": "pronostican-lluvias-viento-y-ambiente-fresco-por-frente-frio-y-m-2106",
+      "title": "Pronostican lluvias, viento y ambiente fresco por frente frío y masa de aire polar",
+      "lead": "Este 27 de diciembre se pronostica el potencial de precipitaciones en el sureste del país debido al avance del Frente Frío 15. Las lluvias se presentarán durante las próximas 12 a 24 horas de manera dispersa en la zon...",
+      "paragraphs": [
+        "Este 27 de diciembre se pronostica el potencial de precipitaciones en el sureste del país debido al avance del Frente Frío 15. Las lluvias se presentarán durante las próximas 12 a 24 horas de manera dispersa en la zona sur de Veracruz, Tabasco, el noreste de Oaxaca, el norte de Chiapas, Campeche, Yucatán y Quintana Roo, con acumulados estimados entre 10 y 25 mm y máximas aisladas de 50 mm o superiores.",
+        "Durante la tarde se prevén temperaturas frescas a templadas de entre 15 y 22 °C en el norte, noreste, oriente, bajío, centro y sureste del territorio nacional por la masa de aire polar, mientras que el litoral del Pacífico mantendrá temperaturas cálidas. Asimismo, se esperan rachas de viento de 40 a 70 km/h en el norte, bajío, centro y litoral del Golfo de México, y superiores a 90 km/h en el Istmo y Golfo de Tehuantepec.",
+        "¿Cuál es tu análisis tras este resultado? Déjalo en los comentarios."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-29T02:51:53+00:00",
+      "fbPostId": "1702980446226659_122112120063576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-2106-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-2106-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-2106-2.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 2105,
       "slug": "salud-y-tradicion-convergen-con-tomografo-en-jesus-maria-nayarit-2105",
@@ -4423,26 +4452,6 @@
         {
           "type": "image",
           "url": "/media/post-1324-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1320,
-      "slug": "denuncian-fuga-de-agua-y-excavacion-abierta-en-la-colonia-lopez-1320",
-      "title": "Denuncian fuga de agua y excavación abierta en la colonia López Mateos de Tepic",
-      "lead": "Vecinos de la colonia López Mateos, en Tepic, reportaron la reaparición de una abundante fuga de agua y una excavación abierta sobre la calle Francisco I. Madero, entre Plutarco Elías Calles y Cicacalco. El problema s...",
-      "paragraphs": [
-        "Vecinos de la colonia López Mateos, en Tepic, reportaron la reaparición de una abundante fuga de agua y una excavación abierta sobre la calle Francisco I. Madero, entre Plutarco Elías Calles y Cicacalco. El problema se originó luego de que personal acudiera a reparar una falla hidráulica que llevaba varios días en la zona; sin embargo, durante la noche, al restablecerse el suministro, el agua volvió a brotar con intensidad y llenó la excavación, generando un derrame constante.",
-        "Ante esta situación, la ciudadanía hace un llamado al SIAPA Tepic para que acuda a verificar si faltó material o si la reparación quedó mal realizada, solicitando que se atienda nuevamente el desperfecto para frenar el desperdicio de agua y evitar riesgos en el lugar."
-      ],
-      "category": "comunidad",
-      "publishedAt": "2026-12-15T09:52:41+00:00",
-      "fbPostId": "1702980446226659_122105403657576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1320-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
