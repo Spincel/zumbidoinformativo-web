@@ -4,9 +4,41 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-29T02:51:53+00:00"
+    "updatedAt": "2026-12-29T03:12:56+00:00"
   },
   "posts": [
+    {
+      "id": 2109,
+      "slug": "avanzan-los-trabajos-de-construccion-de-la-nueva-terminal-2-en-e-2109",
+      "title": "Avanzan los trabajos de construcción de la nueva Terminal 2 en el Aeropuerto de Puerto Vallarta",
+      "lead": "La construcción de la nueva Terminal 2 del Aeropuerto de Puerto Vallarta registra un avance significativo, destacando la edificación de grandes áreas techadas diseñadas para brindar sombra y mejorar las condiciones de...",
+      "paragraphs": [
+        "La construcción de la nueva Terminal 2 del Aeropuerto de Puerto Vallarta registra un avance significativo, destacando la edificación de grandes áreas techadas diseñadas para brindar sombra y mejorar las condiciones del personal que labora en la plataforma.",
+        "La estructura, que previamente mostraba únicamente su esqueleto, avanza hacia la consolidación de esta obra catalogada como de primer nivel para el destino turístico y la recepción de viajeros."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-29T03:12:56+00:00",
+      "fbPostId": "1702980446226659_122112124389576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-2109-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-2109-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-2109-2.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-2109-3.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 2106,
       "slug": "pronostican-lluvias-viento-y-ambiente-fresco-por-frente-frio-y-m-2106",
@@ -4432,26 +4464,6 @@
         {
           "type": "image",
           "url": "/media/post-1326-3.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1324,
-      "slug": "motociclista-sobrevive-tras-impactarse-contra-camioneta-en-santi-1324",
-      "title": "Motociclista sobrevive tras impactarse contra camioneta en Santiago Ixcuintla",
-      "lead": "Un motociclista identificado como Nazario García, de 41 años, sobrevivió tras impactarse contra una camioneta en las inmediaciones del Vado del Solito, sobre la carretera que va de El Corte a General Victoria, en Sant...",
-      "paragraphs": [
-        "Un motociclista identificado como Nazario García, de 41 años, sobrevivió tras impactarse contra una camioneta en las inmediaciones del Vado del Solito, sobre la carretera que va de El Corte a General Victoria, en Santiago Ixcuintla. Tras la colisión, la motocicleta salió volando hacia un canal, mientras que el conductor quedó sobre la carretera.",
-        "Paramédicos de Grupo Green Villa Hidalgo, a cargo del comandante Juan, acudieron como primeros respondientes para brindar los primeros auxilios, contando posteriormente con el apoyo de la Cruz Roja Mexicana. El lesionado fue reportado como estable."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-15T10:13:41+00:00",
-      "fbPostId": "1702980446226659_122105419137576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1324-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
