@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-29T04:15:50+00:00"
+    "updatedAt": "2026-12-29T04:36:49+00:00"
   },
   "posts": [
+    {
+      "id": 2114,
+      "slug": "zumbido-noticias-reportan-activacion-de-sirenas-de-alarma-en-la-2114",
+      "title": "📰 Zumbido Noticias: Reportan activación de sirenas de alarma en La Habana, Cuba",
+      "lead": "Videos y reportes difundidos a través de redes sociales alertaron sobre la activación de sirenas de alarma en distintos puntos de La Habana, Cuba, lo que generó incertidumbre entre la población de la capital.",
+      "paragraphs": [
+        "Videos y reportes difundidos a través de redes sociales alertaron sobre la activación de sirenas de alarma en distintos puntos de La Habana, Cuba, lo que generó incertidumbre entre la población de la capital.",
+        "Hasta el momento, las autoridades cubanas no han confirmado de manera oficial el motivo de estas alertas, por lo que se espera que esclarezcan lo sucedido en las próximas horas mientras la información continúa en desarrollo."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-29T04:36:49+00:00",
+      "fbPostId": "1702980446226659_122112141669576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-2114-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 2113,
       "slug": "rosamorada-raices-indigenas-historia-y-su-vinculo-con-los-origen-2113",
@@ -4428,26 +4448,6 @@
         {
           "type": "image",
           "url": "/media/post-1340-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1339,
-      "slug": "joel-huiqui-encabeza-el-primer-bicampeonato-de-cruz-azul-en-torn-1339",
-      "title": "Joel Huiqui encabeza el primer bicampeonato de Cruz Azul en torneos cortos",
-      "lead": "En apenas 35 partidos, Joel Huiqui llevó a Cruz Azul a conquistar su primer bicampeonato en torneos cortos mediante una fórmula basada en reunir a los mejores jugadores y ubicarlos en el lugar correcto. Con este logro...",
-      "paragraphs": [
-        "En apenas 35 partidos, Joel Huiqui llevó a Cruz Azul a conquistar su primer bicampeonato en torneos cortos mediante una fórmula basada en reunir a los mejores jugadores y ubicarlos en el lugar correcto. Con este logro, La Máquina llegó a 11 títulos de liga y se encuentra a uno de alcanzar al Guadalajara.",
-        "Por su parte, el Club Deportivo Guadalajara volvió a quedarse en la orilla y se acerca a una década sin levantar el trofeo de la Liga MX."
-      ],
-      "category": "deportes",
-      "publishedAt": "2026-12-15T11:37:41+00:00",
-      "fbPostId": "1702980446226659_122105490303576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1339-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
