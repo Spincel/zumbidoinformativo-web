@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-29T03:33:49+00:00"
+    "updatedAt": "2026-12-29T03:54:49+00:00"
   },
   "posts": [
+    {
+      "id": 2112,
+      "slug": "tecuala-historia-cultura-prehispanica-y-atractivos-de-la-playa-m-2112",
+      "title": "Tecuala: Historia, cultura prehispánica y atractivos de la playa más extensa de México",
+      "lead": "El municipio de Tecuala, cuyo nombre deriva del vocablo náhuatl Tecuallan que significa «lugar de muchas fieras», hunde sus raíces históricas en el antiguo reino de Aztatlán. Tras la llegada de Nuño Beltrán de Guzmán...",
+      "paragraphs": [
+        "El municipio de Tecuala, cuyo nombre deriva del vocablo náhuatl Tecuallan que significa «lugar de muchas fieras», hunde sus raíces históricas en el antiguo reino de Aztatlán. Tras la llegada de Nuño Beltrán de Guzmán en 1530, crónicas como la de fray Antonio Tello documentan hechos de la época colonial en la región. En 1754, la Real Audiencia de Nueva Galicia otorgó el fundo legal al pueblo conocido entonces como Olita, y para 1918 la localidad fue erigida como municipio.",
+        "A veinticuatro kilómetros de la cabecera municipal se encuentra Playa Novillero, reconocida como la más extensa de México al contar con 82 kilómetros de longitud, oleaje tranquilo y poca profundidad que permite adentrarse caminando mar adentro. El territorio municipal comprende también parte de la Reserva de la Biosfera Marismas Nacionales, mientras que en la localidad de San Felipe Aztatán el INAH sitúa una de las capitales costeras más relevantes de la cultura Aztatlán."
+      ],
+      "category": "comunidad",
+      "publishedAt": "2026-12-29T03:54:49+00:00",
+      "fbPostId": "1702980446226659_122112131373576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-2112-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 2111,
       "slug": "causa-indignacion-en-base-morenista-de-santiago-listado-de-coord-2111",
@@ -4432,26 +4452,6 @@
         {
           "type": "image",
           "url": "/media/post-1332-1.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1329,
-      "slug": "zumbido-sucesos-reforzaran-revisiones-en-transporte-tras-acciden-1329",
-      "title": "🚨 Zumbido Sucesos: Reforzarán revisiones en transporte tras accidente en la Ruiz-Zacatecas",
-      "lead": "Tras el accidente de un autobús de transporte público en la carretera Ruiz-Zacatecas, que dejó un saldo de una persona fallecida y siete lesionadas, la Secretaría de Movilidad implementará operativos para revisar las...",
-      "paragraphs": [
-        "Tras el accidente de un autobús de transporte público en la carretera Ruiz-Zacatecas, que dejó un saldo de una persona fallecida y siete lesionadas, la Secretaría de Movilidad implementará operativos para revisar las unidades y aplicar más pruebas a los choferes para constatar que sean aptos para prestar el servicio.",
-        "Sistiel Buhaya, titular de la dependencia, informó que trabajarán en coordinación con la Secretaría de Comunicaciones y Transportes y la Guardia Nacional, debido a que se trata de una ruta con tramos federales y estatales, donde las unidades deben cumplir requisitos especiales por las condiciones de la zona serrana. Asimismo, señaló que esperarán los peritajes para determinar las causas del hecho."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-15T10:55:41+00:00",
-      "fbPostId": "1702980446226659_122105455605576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1329-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
