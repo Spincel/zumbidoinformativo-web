@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-29T01:27:49+00:00"
+    "updatedAt": "2026-12-29T01:48:49+00:00"
   },
   "posts": [
+    {
+      "id": 2103,
+      "slug": "tren-de-carga-cruza-puente-ferroviario-en-nayarit-2103",
+      "title": "Tren de carga cruza puente ferroviario en Nayarit",
+      "lead": "Un tren de carga con locomotoras rotuladas de Ferromex fue captado mientras cruzaba un puente metálico de celosía sobre un cuerpo de agua en Santiago, Nayarit.",
+      "paragraphs": [
+        "Un tren de carga con locomotoras rotuladas de Ferromex fue captado mientras cruzaba un puente metálico de celosía sobre un cuerpo de agua en Santiago, Nayarit.",
+        "La estructura ferroviaria se encuentra rodeada de abundante vegetación arbórea en ambas riberas del afluente, y el convoy transporta diversos vagones tolva cerrados destinados al traslado de materiales granulares durante un día de cielo despejado."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-29T01:48:49+00:00",
+      "fbPostId": "1702980446226659_122112102333576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-2103-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 2102,
       "slug": "zumbido-noticias-fgr-obtiene-sentencia-condenatoria-contra-el-ex-2102",
@@ -4435,26 +4455,6 @@
         {
           "type": "image",
           "url": "/media/post-1318-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1315,
-      "slug": "ataque-armado-en-irapuato-deja-un-militar-muerto-y-otro-herido-1315",
-      "title": "Ataque armado en Irapuato deja un militar muerto y otro herido",
-      "lead": "Un ataque a balazos perpetrado contra dos elementos de la Secretaría de la Defensa Nacional (Defensa) dejó como saldo un militar sin vida y otro más lesionado en el municipio de Irapuato, Guanajuato. Los hechos ocurri...",
-      "paragraphs": [
-        "Un ataque a balazos perpetrado contra dos elementos de la Secretaría de la Defensa Nacional (Defensa) dejó como saldo un militar sin vida y otro más lesionado en el municipio de Irapuato, Guanajuato. Los hechos ocurrieron en la colonia Emiliano Zapata II, donde los dos uniformados se encontraban en su día de descanso y fueron sorprendidos por sujetos armados que viajaban a bordo de una motocicleta y abrieron fuego en su contra.",
-        "Tras la agresión, los presuntos responsables escaparon del lugar. Uno de los elementos perdió la vida en el sitio, mientras que su compañero resultó herido y fue trasladado a un hospital en un vehículo particular. Policías municipales acudieron a resguardar la zona y elementos de la Defensa desplegaron un operativo de búsqueda sin que se reportaran detenciones, quedando la Fiscalía General del Estado de Guanajuato a cargo de las investigaciones."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-15T08:49:42+00:00",
-      "fbPostId": "1702980446226659_122105358939576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1315-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
