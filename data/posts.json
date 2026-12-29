@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-29T00:45:49+00:00"
+    "updatedAt": "2026-12-29T01:06:49+00:00"
   },
   "posts": [
+    {
+      "id": 2101,
+      "slug": "registran-trafico-lento-en-la-via-corta-guadalajara-puerto-valla-2101",
+      "title": "Registran tráfico lento en la Vía Corta Guadalajara-Puerto Vallarta por cierre de año",
+      "lead": "Las carreteras rumbo a Puerto Vallarta y la bahía registran avance lento este cierre de año debido a la llegada de vacacionistas nacionales y extranjeros que arriban para despedir el 2026 frente al mar. La Vía Corta G...",
+      "paragraphs": [
+        "Las carreteras rumbo a Puerto Vallarta y la bahía registran avance lento este cierre de año debido a la llegada de vacacionistas nacionales y extranjeros que arriban para despedir el 2026 frente al mar. La Vía Corta Guadalajara–Puerto Vallarta, especialmente a la altura de la caseta de Amado Nervo, presenta largas filas de vehículos.",
+        "Por su parte, el sector hotelero y restaurantero reporta una ocupación de entre el 85 % y 90 %, con una proyección de lleno total para Fin de Año."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-29T01:06:49+00:00",
+      "fbPostId": "1702980446226659_122112094887576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-2101-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 2100,
       "slug": "fgr-revela-que-roberto-sandoval-lavo-dinero-desde-su-gestion-com-2100",
@@ -4435,25 +4455,6 @@
         {
           "type": "image",
           "url": "/media/post-1310-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1308,
-      "slug": "miguel-angel-luna-noticias-on-reels-1308",
-      "title": "Miguel Ángel Luna Noticias on Reels",
-      "lead": "Miguel Ángel Luna Noticias on Reels",
-      "paragraphs": [
-        "Miguel Ángel Luna Noticias on Reels"
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-15T08:07:41+00:00",
-      "fbPostId": "1702980446226659_122105329293576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1308-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
