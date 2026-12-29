@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-29T00:24:50+00:00"
+    "updatedAt": "2026-12-29T00:45:49+00:00"
   },
   "posts": [
+    {
+      "id": 2100,
+      "slug": "fgr-revela-que-roberto-sandoval-lavo-dinero-desde-su-gestion-com-2100",
+      "title": "FGR revela que Roberto Sandoval lavó dinero desde su gestión como alcalde de Tepic",
+      "lead": "📰 Zumbido Noticias",
+      "paragraphs": [
+        "📰 Zumbido Noticias",
+        "La Fiscalía General de la República (FGR) confirmó, a través de un comunicado oficial, que Roberto Sandoval lavó dinero desde que era alcalde de Tepic. El organismo federal respaldó el adelanto informativo sobre la nueva condena de siete años y medio de prisión impuesta al exfuncionario y anunció que interpondrá una apelación con el objetivo de buscar una pena mayor."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-29T00:45:49+00:00",
+      "fbPostId": "1702980446226659_122112090975576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-2100-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 2097,
       "slug": "zumbido-noticias-foto-navidena-de-exdirector-tecnico-del-atlas-d-2097",
@@ -4434,26 +4454,6 @@
         {
           "type": "image",
           "url": "/media/post-1308-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1307,
-      "slug": "anuncian-ruta-de-transporte-de-pasajeros-de-santiago-ixcuintla-a-1307",
-      "title": "Anuncian ruta de transporte de pasajeros de Santiago Ixcuintla a Tijuana",
-      "lead": "La empresa Autobuses Ejecutivos del Nayar ofrece servicios de transporte de pasajeros con ruta hacia Tijuana, operando desde su agencia ubicada en Santiago Ixcuintla, Nayarit.",
-      "paragraphs": [
-        "La empresa Autobuses Ejecutivos del Nayar ofrece servicios de transporte de pasajeros con ruta hacia Tijuana, operando desde su agencia ubicada en Santiago Ixcuintla, Nayarit.",
-        "Las unidades asignadas a este servicio, identificadas con los números 005, 006, 007, 009 y 010, cuentan con Wi-Fi Starlink ilimitado, cargadores para dispositivos, servicio de WC y seguro de viajero. Para la atención a los usuarios que buscan realizar informes y reservaciones, la línea dispuso el número telefónico 311 1623524."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-15T07:46:41+00:00",
-      "fbPostId": "1702980446226659_122105314221576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1307-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
