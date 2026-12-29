@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-29T02:09:49+00:00"
+    "updatedAt": "2026-12-29T02:30:49+00:00"
   },
   "posts": [
+    {
+      "id": 2105,
+      "slug": "salud-y-tradicion-convergen-con-tomografo-en-jesus-maria-nayarit-2105",
+      "title": "Salud y tradición convergen con tomógrafo en Jesús María, Nayarit",
+      "lead": "En Jesús María, Nayarit, una mujer wixárika recibe atención en un tomógrafo de 64 cortes como parte de un modelo de hospital mixto que integra la medicina tradicional y la alópata, el cual cuenta con el respaldo de te...",
+      "paragraphs": [
+        "En Jesús María, Nayarit, una mujer wixárika recibe atención en un tomógrafo de 64 cortes como parte de un modelo de hospital mixto que integra la medicina tradicional y la alópata, el cual cuenta con el respaldo de tecnología de vanguardia y médicos especialistas del IMSS Bienestar.",
+        "Este esquema busca conjuntar el conocimiento ancestral, el respeto a las culturas y los avances de la medicina moderna para garantizar el acceso a servicios de salud dignos, especializados y de calidad, honrando las raíces de las comunidades."
+      ],
+      "category": "cultura",
+      "publishedAt": "2026-12-29T02:30:49+00:00",
+      "fbPostId": "1702980446226659_122112110547576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-2105-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 2104,
       "slug": "registran-trafico-lento-en-la-via-corta-guadalajara-puerto-valla-2104",
@@ -4423,38 +4443,6 @@
         {
           "type": "image",
           "url": "/media/post-1320-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1319,
-      "slug": "mantienen-operativos-de-vigilancia-y-seguridad-en-zonas-serranas-1319",
-      "title": "Mantienen operativos de vigilancia y seguridad en zonas serranas de Nayarit",
-      "lead": "El Gobierno del Estado, a través de la Secretaría de Seguridad y Protección Ciudadana, mantiene operativos de vigilancia y prevención en las zonas serranas de Nayarit, mediante la Policía Estatal en coordinación con e...",
-      "paragraphs": [
-        "El Gobierno del Estado, a través de la Secretaría de Seguridad y Protección Ciudadana, mantiene operativos de vigilancia y prevención en las zonas serranas de Nayarit, mediante la Policía Estatal en coordinación con el Ejército Mexicano, la Secretaría de Marina y la Guardia Nacional.",
-        "Estas acciones tienen como objetivo fortalecer la presencia institucional, preservar el orden y brindar seguridad a las familias nayaritas, mediante recorridos y labores coordinadas en las distintas localidades."
-      ],
-      "category": "suceso",
-      "publishedAt": "2026-12-15T09:31:47+00:00",
-      "fbPostId": "1702980446226659_122105391549576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1319-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1319-1.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1319-2.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1319-3.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
