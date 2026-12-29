@@ -4,9 +4,29 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-29T00:03:49+00:00"
+    "updatedAt": "2026-12-29T00:24:50+00:00"
   },
   "posts": [
+    {
+      "id": 2097,
+      "slug": "zumbido-noticias-foto-navidena-de-exdirector-tecnico-del-atlas-d-2097",
+      "title": "📰 Zumbido Noticias: Foto navideña de exdirector técnico del Atlas desata polémica por diferencia de edad",
+      "lead": "El entrenador argentino Gustavo Costas, quien dirigió al Atlas en 2016, se volvió tendencia en redes sociales tras compartir una fotografía navideña junto a su esposa, Zully Ayala, de 31 años, con quien mantiene una d...",
+      "paragraphs": [
+        "El entrenador argentino Gustavo Costas, quien dirigió al Atlas en 2016, se volvió tendencia en redes sociales tras compartir una fotografía navideña junto a su esposa, Zully Ayala, de 31 años, con quien mantiene una diferencia de edad de 32 años.",
+        "La imagen generó sorpresa entre los internautas, quienes en algunos casos llegaron a confundirla con su hija, aunque se confirmó que son pareja y tienen un hijo en común. La situación dividió opiniones en las plataformas digitales; Costas tomó los comentarios con humor, mientras que su esposa destacó la personalidad apasionada del estratega argentino."
+      ],
+      "category": "noticia",
+      "publishedAt": "2026-12-29T00:24:50+00:00",
+      "fbPostId": "1702980446226659_122112086043576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-2097-0.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 2093,
       "slug": "reportan-caos-vial-en-inmediaciones-del-aeropuerto-de-vallarta-2093",
@@ -4434,30 +4454,6 @@
         {
           "type": "image",
           "url": "/media/post-1307-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1304,
-      "slug": "zumbido-noticias-emiten-alerta-en-tuxpan-por-ataque-de-abejas-en-1304",
-      "title": "📰 Zumbido Noticias: Emiten alerta en Tuxpan por ataque de abejas en el bordo de contención",
-      "lead": "Familias del municipio de Tuxpan recibieron un atento aviso para evitar transitar en este momento por el bordo de contención sur, en el tramo comprendido desde la calle Fortuna hasta la calle Morelos, a la altura del...",
-      "paragraphs": [
-        "Familias del municipio de Tuxpan recibieron un atento aviso para evitar transitar en este momento por el bordo de contención sur, en el tramo comprendido desde la calle Fortuna hasta la calle Morelos, a la altura del Hotel Emperador.",
-        "La medida se debe a que en dicha zona se encuentran abejas atacando a la población, por lo que se pidió extremar precauciones y mantenerse alejados del lugar para salvaguardar la integridad física."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-15T07:25:43+00:00",
-      "fbPostId": "1702980446226659_122105296509576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1304-0.jpg"
-        },
-        {
-          "type": "image",
-          "url": "/media/post-1304-1.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
