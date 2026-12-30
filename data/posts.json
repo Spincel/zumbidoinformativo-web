@@ -4,9 +4,38 @@
     "tagline": "Zumbando la Noticia en Nayarit y México",
     "domain": "https://zumbidoinformativo.online",
     "facebookPageUrl": "https://www.facebook.com/1702980446226659",
-    "updatedAt": "2026-12-29T04:36:49+00:00"
+    "updatedAt": "2026-12-30T19:50:09+00:00"
   },
   "posts": [
+    {
+      "id": 2199,
+      "slug": "zumbido-deportes-asi-queda-el-reparto-de-los-20-municipios-en-na-2199",
+      "title": "⚽ Zumbido Deportes: Así queda el reparto de los 20 municipios en Nayarit entre Morena y sus aliados",
+      "lead": "Tras las designaciones previas de Morena en 13 municipios de Nayarit, el Partido Verde, Redes Sociales Progresistas y Nueva Alianza dieron a conocer los nombramientos correspondientes a los siete municipios restantes...",
+      "paragraphs": [
+        "Tras las designaciones previas de Morena en 13 municipios de Nayarit, el Partido Verde, Redes Sociales Progresistas y Nueva Alianza dieron a conocer los nombramientos correspondientes a los siete municipios restantes de cara al proceso electoral de 2027.",
+        "Por el Partido Verde fueron nombrados María Concepción Rojo Ramírez en Amatlán de Cañas, Mariano Carrillo Valdez en Del Nayar y Pedro Partida Coronado en Tecuala. En Redes Sociales Progresistas se designó a Ana Lorely Parra Valle en San Pedro Lagunillas y a Martín Delgado Ramos en Jala, mientras que Nueva Alianza asignó a Karen del Rocío García Pérez en Santa María del Oro y a Deyanira Miramontes Frausto en La Yesca. De este modo, quedan definidos los trabajos políticos y organizativos en los 20 municipios del estado entre Morena y sus aliados, quedando fuera el Partido del Trabajo, y se aclaró que estos nombramientos internos aún no constituyen candidaturas oficiales.",
+        "¿Cuál es tu análisis tras este resultado? Déjalo en los comentarios."
+      ],
+      "category": "deportes",
+      "publishedAt": "2026-12-30T19:50:09+00:00",
+      "fbPostId": "1702980446226659_122112660003576969",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/post-2199-0.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-2199-1.jpg"
+        },
+        {
+          "type": "image",
+          "url": "/media/post-2199-2.jpg"
+        }
+      ],
+      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
+    },
     {
       "id": 2114,
       "slug": "zumbido-noticias-reportan-activacion-de-sirenas-de-alarma-en-la-2114",
@@ -4428,26 +4457,6 @@
         {
           "type": "image",
           "url": "/media/post-1341-0.jpg"
-        }
-      ],
-      "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
-    },
-    {
-      "id": 1340,
-      "slug": "zumbido-noticias-preven-temporal-invernal-para-el-occidente-baji-1340",
-      "title": "📰 Zumbido Noticias: Prevén temporal invernal para el occidente, bajío y centro de México",
-      "lead": "En los próximos días podría establecerse un temporal invernal en el occidente, bajío y centro de México, de acuerdo con un análisis meteorológico que indica que hacia el final de la semana podría desarrollarse una baj...",
-      "paragraphs": [
-        "En los próximos días podría establecerse un temporal invernal en el occidente, bajío y centro de México, de acuerdo con un análisis meteorológico que indica que hacia el final de la semana podría desarrollarse una baja presión en niveles medios y altos de la troposfera frente a las costas del occidente del país, con el potencial de favorecer la activación de la corriente subtropical.",
-        "La circulación y el desplazamiento de este sistema podrían propiciar lluvias, nubosidad densa, descenso de temperatura y caída de nieve en zonas altas. Por el momento, se mantiene una vigilancia sobre dichas regiones, por lo que se recomienda a la población mantenerse atenta a las próximas actualizaciones."
-      ],
-      "category": "noticia",
-      "publishedAt": "2026-12-15T11:58:42+00:00",
-      "fbPostId": "1702980446226659_122105509767576969",
-      "media": [
-        {
-          "type": "image",
-          "url": "/media/post-1340-0.jpg"
         }
       ],
       "slogan": "🦟 Zumbido Informativo — Zumbando la Noticia en Nayarit y México"
